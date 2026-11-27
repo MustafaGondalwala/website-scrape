@@ -1,0 +1,682 @@
+[
+  {
+    "number": 1,
+    "prompt": "1.D’après La Poste",
+    "passage": "Ce document liste différents moyens pour SERVICE CONSOMMATEURS DE LA POSTE Chers clients, pour tous renseignements, vous pouvez nous joindre: → Par Internet : www.laposte.fr → Par téléphone : 3631 → Par courrier : SERVICE CONSOMMATEURS 99999 LA POSTE",
+    "passageHtml": "<p>Ce document liste différents moyens pour</p>\n<p>SERVICE CONSOMMATEURS DE LA POSTE</p>\n<p>Chers clients, pour tous renseignements, vous pouvez nous joindre:<br>\n→ Par Internet : www.laposte.fr<br>\n → Par téléphone : 3631<br>\n → Par courrier :<br>\n SERVICE CONSOMMATEURS<br>\n 99999 LA POSTE</p>\n",
+    "options": [
+      "commander un produit.",
+      "régler ses achats.",
+      "contacter un service.",
+      "ouvrir un compte postal."
+    ],
+    "correctIndex": 2,
+    "explanation": "Le document donne les coordonnées pour joindre le service consommateurs de La Poste par différents moyens (Internet, téléphone, courrier). Il s'agit donc d'informations pour contacter un service, et non pour acheter ou payer quelque chose.",
+    "passage_html": "<p>Ce document liste différents moyens pour</p>\n<p>SERVICE CONSOMMATEURS DE LA POSTE</p>\n<p>Chers clients, pour tous renseignements, vous pouvez nous joindre:<br>\n→ Par Internet : www.laposte.fr<br>\n → Par téléphone : 3631<br>\n → Par courrier :<br>\n SERVICE CONSOMMATEURS<br>\n 99999 LA POSTE</p>\n",
+    "correct_index": 2,
+    "correct_text": "contacter un service."
+  },
+  {
+    "number": 2,
+    "prompt": "2.Ce message propose",
+    "passage": "Salut Caroline, Ça va ? Ça te dit de venir chez moi le week-end prochain ? On pourrait faire une randonnée en montagne et un pique-nique au bord d’un lac ! Bises, Lucas",
+    "passageHtml": "<p>Salut Caroline,</p>\n<p>Ça va ? Ça te dit de venir chez moi le week-end prochain ? On pourrait faire une randonnée en montagne et un pique-nique au bord d’un lac !</p>\n<p>Bises,<br>\n Lucas</p>\n",
+    "options": [
+      "une sortie en nature.",
+      "une réunion de travail.",
+      "un repas au restaurant.",
+      "une activité culturelle."
+    ],
+    "correctIndex": 0,
+    "explanation": "Le message parle d’une randonnée en montagne et d’un pique-nique au bord d’un lac, ce qui correspond clairement à une sortie en nature.",
+    "passage_html": "<p>Salut Caroline,</p>\n<p>Ça va ? Ça te dit de venir chez moi le week-end prochain ? On pourrait faire une randonnée en montagne et un pique-nique au bord d’un lac !</p>\n<p>Bises,<br>\n Lucas</p>\n",
+    "correct_index": 0,
+    "correct_text": "une sortie en nature."
+  },
+  {
+    "number": 3,
+    "prompt": "3.Ce service propose aux entreprises de s’occuper",
+    "passage": "Qui nettoie votre bureau quand vous partez en vacances? AVEC SERVICE MÉNAGE, NOUS VENONS DIRECTEMENT DANS VOTRE ENTREPRISE! Comme nous savons que vos besoins en matière de ménage sont importants, nous vous offrons nos services pour vous simplifier la vie ! Pour en savoir plus: 0820 00 2288",
+    "passageHtml": "<p>Qui nettoie votre bureau quand vous partez en vacances?</p>\n<p>AVEC SERVICE MÉNAGE, NOUS VENONS DIRECTEMENT DANS VOTRE ENTREPRISE!</p>\n<p>Comme nous savons que vos besoins en matière de ménage sont importants, nous vous offrons nos services pour vous simplifier la vie !</p>\n<p>Pour en savoir plus: 0820 00 2288</p>\n",
+    "options": [
+      "de la décoration.",
+      "de l'organisation.",
+      "du rangement.",
+      "de la propreté."
+    ],
+    "correctIndex": 3,
+    "explanation": "Le texte parle de services de ménage dans les bureaux, ce qui concerne directement la propreté des lieux, et non la décoration, l'organisation ou le simple rangement.",
+    "passage_html": "<p>Qui nettoie votre bureau quand vous partez en vacances?</p>\n<p>AVEC SERVICE MÉNAGE, NOUS VENONS DIRECTEMENT DANS VOTRE ENTREPRISE!</p>\n<p>Comme nous savons que vos besoins en matière de ménage sont importants, nous vous offrons nos services pour vous simplifier la vie !</p>\n<p>Pour en savoir plus: 0820 00 2288</p>\n",
+    "correct_index": 3,
+    "correct_text": "de la propreté."
+  },
+  {
+    "number": 4,
+    "prompt": "4.Ce document",
+    "passage": "Vous avez besoin d’énergie ? Profitez des bienfaits du magnésium avec Saint-Antonin ! Particulièrement riche en magnésium, l’eau minérale Saint-Antonin vous aide à lutter efficacement contre la fatigue et le stress. Et si vous l’aimez pour son prix, vous l’aimerez aussi pour son goût !",
+    "passageHtml": "<p>Vous avez besoin d’énergie ?</p>\n<p>Profitez des bienfaits du magnésium avec Saint-Antonin !</p>\n<p>Particulièrement riche en magnésium, l’eau minérale Saint-Antonin vous aide à lutter efficacement contre la fatigue et le stress.</p>\n<p>Et si vous l’aimez pour son prix, vous l’aimerez aussi pour son goût !</p>\n",
+    "options": [
+      "recommande un médicament.",
+      "fait la promotion d'une boisson.",
+      "avertit des dangers du stress.",
+      "annonce un service de santé."
+    ],
+    "correctIndex": 1,
+    "explanation": "Le texte vante les bienfaits de l'eau minérale Saint-Antonin, notamment sa richesse en magnésium. Il s’agit donc clairement de la promotion d’une boisson, et non d’un médicament, d’un avertissement ou d’un service de santé.",
+    "passage_html": "<p>Vous avez besoin d’énergie ?</p>\n<p>Profitez des bienfaits du magnésium avec Saint-Antonin !</p>\n<p>Particulièrement riche en magnésium, l’eau minérale Saint-Antonin vous aide à lutter efficacement contre la fatigue et le stress.</p>\n<p>Et si vous l’aimez pour son prix, vous l’aimerez aussi pour son goût !</p>\n",
+    "correct_index": 1,
+    "correct_text": "fait la promotion d'une boisson."
+  },
+  {
+    "number": 5,
+    "prompt": "5.Ce message recommande",
+    "passage": "Attachez-le à la vie Pour bien protéger votre enfant, attachez-le correctement dans un siège d’auto pour enfants ou un siège d’appoint. Ne lui enlevez pas trop tôt ! Beaucoup d’enfants sont encore blessés ou tués dans un accident parce qu’ils sont trop petits pour être protégés seulement par la ceinture de sécurité.",
+    "passageHtml": "<p>Attachez-le à la vie</p>\n<p>Pour bien protéger votre enfant, attachez-le correctement dans un siège d’auto pour enfants ou un siège d’appoint. Ne lui enlevez pas trop tôt ! Beaucoup d’enfants sont encore blessés ou tués dans un accident parce qu’ils sont trop petits pour être protégés seulement par la ceinture de sécurité.</p>\n",
+    "options": [
+      "de placer l'enfant sur le siège avant.",
+      "d'acheter un nouveau siège pour bébé.",
+      "de respecter le code de la route.",
+      "de prendre plus de précautions."
+    ],
+    "correctIndex": 3,
+    "explanation": "Le texte insiste sur l’importance d’attacher correctement les enfants dans un siège adapté pour éviter les blessures en cas d’accident, ce qui relève d’une recommandation de prendre plus de précautions.",
+    "passage_html": "<p>Attachez-le à la vie</p>\n<p>Pour bien protéger votre enfant, attachez-le correctement dans un siège d’auto pour enfants ou un siège d’appoint. Ne lui enlevez pas trop tôt ! Beaucoup d’enfants sont encore blessés ou tués dans un accident parce qu’ils sont trop petits pour être protégés seulement par la ceinture de sécurité.</p>\n",
+    "correct_index": 3,
+    "correct_text": "de prendre plus de précautions."
+  },
+  {
+    "number": 6,
+    "prompt": "6.Ce document",
+    "passage": "OBJECTIF 100 MILLIONS D’ARBRES À PLANTER Beauté.com s’engage aux côtés de la Fondation Pour La Vie à préserver la biodiversité et lutter pour la protection de l’environnement. Pour un shampooing et un gel douche achetés, un arbre sera planté. Grâce à vous, plus de 90 millions d’arbres ont déjà été plantés dans 30 pays.",
+    "passageHtml": "<p>OBJECTIF 100 MILLIONS D’ARBRES À PLANTER</p>\n<p>Beauté.com s’engage aux côtés de la Fondation Pour La Vie à préserver la biodiversité et lutter pour la protection de l’environnement. Pour un shampooing et un gel douche achetés, un arbre sera planté.</p>\n<p>Grâce à vous, plus de 90 millions d’arbres ont déjà été plantés dans 30 pays.</p>\n",
+    "options": [
+      "propose d'adhérer à la Fondation Pour la Vie.",
+      "informe sur les actions d'une entreprise.",
+      "offre des cours de jardinage dans plusieurs pays.",
+      "invite les clients à planter un arbre chez eux."
+    ],
+    "correctIndex": 1,
+    "explanation": "Le texte décrit l'engagement d'une entreprise à planter des arbres à chaque achat, ce qui informe sur ses actions en faveur de l'environnement.",
+    "passage_html": "<p>OBJECTIF 100 MILLIONS D’ARBRES À PLANTER</p>\n<p>Beauté.com s’engage aux côtés de la Fondation Pour La Vie à préserver la biodiversité et lutter pour la protection de l’environnement. Pour un shampooing et un gel douche achetés, un arbre sera planté.</p>\n<p>Grâce à vous, plus de 90 millions d’arbres ont déjà été plantés dans 30 pays.</p>\n",
+    "correct_index": 1,
+    "correct_text": "informe sur les actions d'une entreprise."
+  },
+  {
+    "number": 7,
+    "prompt": "7.L’atelier permet de",
+    "passage": "Améliorez la qualité de votre sommeil Ne restez pas seul·e face à vos difficultés : venez en parler ! Cet atelier vous proposera des outils simples et efficaces que vous pourrez utiliser chez vous, en toute autonomie. Informez-vous sur les différentes causes de l’insomnie. Apprenez à maintenir une bonne hygiène du sommeil et à mieux comprendre les cycles veille-sommeil. Et surtout, découvrez des techniques de relaxation pour retrouver un sommeil réparateur.",
+    "passageHtml": "<p>Améliorez la qualité de votre sommeil</p>\n<p>Ne restez pas seul·e face à vos difficultés : venez en parler !<br>\n Cet atelier vous proposera des outils simples et efficaces que vous pourrez utiliser chez vous, en toute autonomie.</p>\n<p>Informez-vous sur les différentes causes de l’insomnie. Apprenez à maintenir une bonne hygiène du sommeil et à mieux comprendre les cycles veille-sommeil.<br>\n Et surtout, découvrez des techniques de relaxation pour retrouver un sommeil réparateur.</p>\n",
+    "options": [
+      "pratiquer la méditation en groupe.",
+      "connaître l'importance du sommeil.",
+      "comprendre la relation entre alimentation et sommeil.",
+      "découvrir des techniques pour mieux dormir."
+    ],
+    "correctIndex": 3,
+    "explanation": "L’atelier propose des outils simples et efficaces pour mieux dormir, aborde l’hygiène du sommeil, les cycles veille-sommeil et la relaxation. Il s’agit donc clairement de découvrir des techniques pour mieux dormir.",
+    "passage_html": "<p>Améliorez la qualité de votre sommeil</p>\n<p>Ne restez pas seul·e face à vos difficultés : venez en parler !<br>\n Cet atelier vous proposera des outils simples et efficaces que vous pourrez utiliser chez vous, en toute autonomie.</p>\n<p>Informez-vous sur les différentes causes de l’insomnie. Apprenez à maintenir une bonne hygiène du sommeil et à mieux comprendre les cycles veille-sommeil.<br>\n Et surtout, découvrez des techniques de relaxation pour retrouver un sommeil réparateur.</p>\n",
+    "correct_index": 3,
+    "correct_text": "découvrir des techniques pour mieux dormir."
+  },
+  {
+    "number": 8,
+    "prompt": "8.Nos locaux sont devenus trop petits, nous ________ le mois prochain.",
+    "passage": "",
+    "passageHtml": "",
+    "options": [
+      "habitons",
+      "déménageons",
+      "déplaçons",
+      "allons"
+    ],
+    "correctIndex": 1,
+    "explanation": "Quand des locaux deviennent trop petits, on parle généralement de déménager (changer de lieu). Les autres options ne conviennent pas dans ce contexte : \"habitons\" est au présent sans sens ici, \"déplaçons\" est trop vague, \"allons\" est incomplet.",
+    "passage_html": "",
+    "correct_index": 1,
+    "correct_text": "déménageons"
+  },
+  {
+    "number": 9,
+    "prompt": "9.Le matin, la majorité des adolescents préfèrent ________ léger.",
+    "passage": "",
+    "passageHtml": "",
+    "options": [
+      "cuire",
+      "manger",
+      "marcher",
+      "couper"
+    ],
+    "correctIndex": 1,
+    "explanation": "L’expression correcte est \"manger léger\", c’est-à-dire prendre un repas léger. Les autres verbes ne s’emploient pas naturellement avec \"léger\" dans ce contexte.",
+    "passage_html": "",
+    "correct_index": 1,
+    "correct_text": "manger"
+  },
+  {
+    "number": 10,
+    "prompt": "10.Je ________ des cours de piano deux fois par semaine depuis mes 8 ans.",
+    "passage": "",
+    "passageHtml": "",
+    "options": [
+      "prends",
+      "trouve",
+      "cherche",
+      "commence"
+    ],
+    "correctIndex": 0,
+    "explanation": "Le verbe prendre des cours est l’expression correcte pour dire qu’on suit des cours régulièrement. Les autres verbes ne conviennent pas dans ce contexte.",
+    "passage_html": "",
+    "correct_index": 0,
+    "correct_text": "prends"
+  },
+  {
+    "number": 11,
+    "prompt": "11.La médiathèque permet de ________ quatre DVD pour trois semaines.",
+    "passage": "",
+    "passageHtml": "",
+    "options": [
+      "l'emprunt",
+      "l'achat",
+      "la donation",
+      "le retour"
+    ],
+    "correctIndex": 0,
+    "explanation": "Dans une médiathèque, on peut emprunter des DVD pour une durée limitée. Les autres options (achat, donation, retour) ne correspondent pas au fait de garder temporairement les DVD.",
+    "passage_html": "",
+    "correct_index": 0,
+    "correct_text": "l'emprunt"
+  },
+  {
+    "number": 12,
+    "prompt": "12.Son ________ témoignait de la précipitation avec laquelle Rolin était venu.",
+    "passage": "",
+    "passageHtml": "",
+    "options": [
+      "Halètement",
+      "Harcèlement",
+      "Dilemme",
+      "Respiration"
+    ],
+    "correctIndex": 0,
+    "explanation": "Dans ce contexte, \"halètement\" ou \"respiration\" sont des termes liés à la manière dont une personne souffle, mais \"halètement\" est plus approprié, car il évoque un souffle court et rapide, indiquant une grande précipitation ou un effort.",
+    "passage_html": "",
+    "correct_index": 0,
+    "correct_text": "Halètement"
+  },
+  {
+    "number": 13,
+    "prompt": "13.Chacun de nous est régulièrement ________ et peut s’en trouver dérangé, ou pas, par des appels téléphoniques commerciaux.",
+    "passage": "",
+    "passageHtml": "",
+    "options": [
+      "dépisté",
+      "dérouté",
+      "sollicité",
+      "obsédé"
+    ],
+    "correctIndex": 2,
+    "explanation": "Dans ce contexte, les appels commerciaux sollicitent les gens, c’est-à-dire les contactent pour proposer quelque chose. Les autres mots ne conviennent pas : \"dépisté\" signifie détecté, \"dérouté\" signifie perdu, \"obsédé\" signifie préoccupé de manière excessive.",
+    "passage_html": "",
+    "correct_index": 2,
+    "correct_text": "sollicité"
+  },
+  {
+    "number": 14,
+    "prompt": "14.(1)",
+    "passage": "Le poisson-escargot a été découvert au large des côtes du Japon. Il nageait à plus de 8000 mètres sous le niveau de la mer. Les scientifiques [1] ________ que ce nouveau record d’observation d’un poisson à une telle profondeur ne sera pas [2] ________ ou de très peu, car la pression y est 800 fois plus élevée qu’à la surface.",
+    "passageHtml": "<p>Le poisson-escargot a été découvert au large des côtes du Japon. Il nageait à plus de 8000 mètres sous le niveau de la mer. Les scientifiques [1] ________ que ce nouveau record d’observation d’un poisson à une telle profondeur ne sera pas [2] ________ ou de très peu, car la pression y est 800 fois plus élevée qu’à la surface.</p>\n",
+    "options": [
+      "demandent",
+      "pensent",
+      "entendent",
+      "font"
+    ],
+    "correctIndex": 1,
+    "explanation": "On utilise « pensent » parce que les scientifiques donnent leur avis ou leur hypothèse sur le record.",
+    "passage_html": "<p>Le poisson-escargot a été découvert au large des côtes du Japon. Il nageait à plus de 8000 mètres sous le niveau de la mer. Les scientifiques [1] ________ que ce nouveau record d’observation d’un poisson à une telle profondeur ne sera pas [2] ________ ou de très peu, car la pression y est 800 fois plus élevée qu’à la surface.</p>\n",
+    "correct_index": 1,
+    "correct_text": "pensent"
+  },
+  {
+    "number": 15,
+    "prompt": "15.(2)",
+    "passage": "Le poisson-escargot a été découvert au large des côtes du Japon. Il nageait à plus de 8000 mètres sous le niveau de la mer. Les scientifiques [1] ________ que ce nouveau record d’observation d’un poisson à une telle profondeur ne sera pas [2] ________ ou de très peu, car la pression y est 800 fois plus élevée qu’à la surface.",
+    "passageHtml": "<p>Le poisson-escargot a été découvert au large des côtes du Japon. Il nageait à plus de 8000 mètres sous le niveau de la mer. Les scientifiques [1] ________ que ce nouveau record d’observation d’un poisson à une telle profondeur ne sera pas [2] ________ ou de très peu, car la pression y est 800 fois plus élevée qu’à la surface.</p>\n",
+    "options": [
+      "battu",
+      "défait",
+      "compte",
+      "vendu"
+    ],
+    "correctIndex": 0,
+    "explanation": "On choisit « battu » car on parle d’un record, et un record peut être battu (c’est-à-dire dépassé).",
+    "passage_html": "<p>Le poisson-escargot a été découvert au large des côtes du Japon. Il nageait à plus de 8000 mètres sous le niveau de la mer. Les scientifiques [1] ________ que ce nouveau record d’observation d’un poisson à une telle profondeur ne sera pas [2] ________ ou de très peu, car la pression y est 800 fois plus élevée qu’à la surface.</p>\n",
+    "correct_index": 0,
+    "correct_text": "battu"
+  },
+  {
+    "number": 16,
+    "prompt": "16.(1)",
+    "passage": "Les cryptomonnaies Longtemps réduites au rang de curiosité, les monnaies numériques font depuis quelques années les gros titres de la presse. Et pour cause : le [1] ________ de l’une des plus connues, le bitcoin, a quadruplé au semestre précédent, avant de [2] ________ et de perdre plus du tiers de sa valeur.",
+    "passageHtml": "<p>Les cryptomonnaies</p>\n<p>Longtemps réduites au rang de curiosité, les monnaies numériques font depuis quelques années les gros titres de la presse. Et pour cause : le [1] ________ de l’une des plus connues, le bitcoin, a quadruplé au semestre précédent, avant de [2] ________ et de perdre plus du tiers de sa valeur.</p>\n",
+    "options": [
+      "poids",
+      "chiffre",
+      "coût",
+      "taux"
+    ],
+    "correctIndex": 3,
+    "explanation": "Taux est le mot approprié pour parler de la variation de valeur ou de prix d'une monnaie.",
+    "passage_html": "<p>Les cryptomonnaies</p>\n<p>Longtemps réduites au rang de curiosité, les monnaies numériques font depuis quelques années les gros titres de la presse. Et pour cause : le [1] ________ de l’une des plus connues, le bitcoin, a quadruplé au semestre précédent, avant de [2] ________ et de perdre plus du tiers de sa valeur.</p>\n",
+    "correct_index": 3,
+    "correct_text": "taux"
+  },
+  {
+    "number": 17,
+    "prompt": "17.(2)",
+    "passage": "Les cryptomonnaies Longtemps réduites au rang de curiosité, les monnaies numériques font depuis quelques années les gros titres de la presse. Et pour cause : le [1] ________ de l’une des plus connues, le bitcoin, a quadruplé au semestre précédent, avant de [2] ________ et de perdre plus du tiers de sa valeur.",
+    "passageHtml": "<p>Les cryptomonnaies</p>\n<p>Longtemps réduites au rang de curiosité, les monnaies numériques font depuis quelques années les gros titres de la presse. Et pour cause : le [1] ________ de l’une des plus connues, le bitcoin, a quadruplé au semestre précédent, avant de [2] ________ et de perdre plus du tiers de sa valeur.</p>\n",
+    "options": [
+      "tomber",
+      "baisser",
+      "grimper",
+      "plonger"
+    ],
+    "correctIndex": 3,
+    "explanation": "Plonger est le verbe juste pour décrire une chute brutale de valeur sur les marchés.",
+    "passage_html": "<p>Les cryptomonnaies</p>\n<p>Longtemps réduites au rang de curiosité, les monnaies numériques font depuis quelques années les gros titres de la presse. Et pour cause : le [1] ________ de l’une des plus connues, le bitcoin, a quadruplé au semestre précédent, avant de [2] ________ et de perdre plus du tiers de sa valeur.</p>\n",
+    "correct_index": 3,
+    "correct_text": "plonger"
+  },
+  {
+    "number": 18,
+    "prompt": "18.Quelle annonce présente un événement comique ?",
+    "passage": "Annonce 1 La troisième édition du festival itinérant << Marocains rigolos >> se poursuit à Tanger, Casablanca et Rabat. Venez découvrir une sélection d’artistes passionnés, ancrés dans la tradition de l’humour maghrébin ! Annonce 2 Le Grand Théâtre de Bruxelles propose une découverte de << Marchons ensemble >>, un opéra moderne. Vous serez transportés dans les origines grecques avec ce ballet mêlant chants contemporains et danses classiques. Annonce 3 Chaque année, Alger a le plaisir d’accueillir la troupe du Cirque des Étoiles. Retrouvez les jongleurs, les trapézistes et d’autres numéros extraordinaires, le 17 mars prochain. Réservez sans plus attendre, les places sont limitées ! Annonce 4 Comme chaque année, la ville de Bordeaux organise un festival autour du piano. En ouverture, l’artiste Kita Yarimoto y jouera << Do Ré Mi >>, son chef-d’œuvre absolu. À écouter sans modération !",
+    "passageHtml": "<p>Annonce 1<br>\n La troisième édition du festival itinérant &lt;&lt; Marocains rigolos &gt;&gt; se poursuit à Tanger, Casablanca et Rabat. Venez découvrir une sélection d’artistes passionnés, ancrés dans la tradition de l’humour maghrébin ! </p>\n<p>Annonce 2<br>\n Le Grand Théâtre de Bruxelles propose une découverte de &lt;&lt; Marchons ensemble &gt;&gt;, un opéra moderne. Vous serez transportés dans les origines grecques avec ce ballet mêlant chants contemporains et danses classiques. </p>\n<p>Annonce 3<br>\n Chaque année, Alger a le plaisir d’accueillir la troupe du Cirque des Étoiles. Retrouvez les jongleurs, les trapézistes et d’autres numéros extraordinaires, le 17 mars prochain. Réservez sans plus attendre, les places sont limitées ! </p>\n<p>Annonce 4<br>\n Comme chaque année, la ville de Bordeaux organise un festival autour du piano. En ouverture, l’artiste Kita Yarimoto y jouera &lt;&lt; Do Ré Mi &gt;&gt;, son chef-d’œuvre absolu. À écouter sans modération ! </p>\n",
+    "options": [
+      "Annonce 1",
+      "Annonce 2",
+      "Annonce 3",
+      "Annonce 4"
+    ],
+    "correctIndex": 0,
+    "explanation": "L’annonce 1 présente un festival intitulé « Marocains rigolos », dédié à l’humour maghrébin. C’est donc clairement un événement comique. Les autres annonces parlent de musique, d’opéra et de cirque, mais ne sont pas spécifiquement humoristiques.",
+    "passage_html": "<p>Annonce 1<br>\n La troisième édition du festival itinérant &lt;&lt; Marocains rigolos &gt;&gt; se poursuit à Tanger, Casablanca et Rabat. Venez découvrir une sélection d’artistes passionnés, ancrés dans la tradition de l’humour maghrébin ! </p>\n<p>Annonce 2<br>\n Le Grand Théâtre de Bruxelles propose une découverte de &lt;&lt; Marchons ensemble &gt;&gt;, un opéra moderne. Vous serez transportés dans les origines grecques avec ce ballet mêlant chants contemporains et danses classiques. </p>\n<p>Annonce 3<br>\n Chaque année, Alger a le plaisir d’accueillir la troupe du Cirque des Étoiles. Retrouvez les jongleurs, les trapézistes et d’autres numéros extraordinaires, le 17 mars prochain. Réservez sans plus attendre, les places sont limitées ! </p>\n<p>Annonce 4<br>\n Comme chaque année, la ville de Bordeaux organise un festival autour du piano. En ouverture, l’artiste Kita Yarimoto y jouera &lt;&lt; Do Ré Mi &gt;&gt;, son chef-d’œuvre absolu. À écouter sans modération ! </p>\n",
+    "correct_index": 0,
+    "correct_text": "Annonce 1"
+  },
+  {
+    "number": 19,
+    "prompt": "19.Lequel de ces textes est une critique littéraire ?",
+    "passage": "Texte 1 La tresse raconte trois moments dans la vie de trois femmes vivant sur des continents différents, chacune ayant un combat à mener. Si elles ne se connaissent pas et ne se rencontreront même jamais, leurs choix et les actes qui en découleront auront des répercussions sur la vie de chacune. D’après On l’a lu Texte 2 Trois femmes, trois vies, trois continents. Une même soif de liberté. Liées sans le savoir par ce qu’elles ont de plus intime et de plus singulier, Smita, Giulia et Sarah, les trois héroïnes de La tresse refusent le sort qui leur est destiné et décident de se battre. Leurs histoires tissent une tresse d’espoir et de solidarité. D’après Babelio Texte 3 Le premier roman de la cinéaste et actrice française Laetitia Colombani La tresse raconte l’histoire de trois femmes sur trois continents qui doivent affronter une grande épreuve pour se libérer de leurs chaînes. Trois histoires bien personnelles qui deviennent universelles. Trois femmes qui doivent faire preuve de courage pour construire une nouvelle vie. D’après La Presse Texte 4 Trois histoires qui s’entrelacent, se révèlent entre les lignes de ce roman prenant. Sans pathos, mais infiniment touchante, La tresse est une histoire de solidarité, pleine de charme. On se reconnaît dans les trois protagonistes attachantes et combatives. Le style est efficace, les descriptions très poétiques et l’histoire bien rythmée. D’après France Inter",
+    "passageHtml": "<p>Texte 1<br>\nLa tresse raconte trois moments dans la vie de trois femmes vivant sur des continents différents, chacune ayant un combat à mener. Si elles ne se connaissent pas et ne se rencontreront même jamais, leurs choix et les actes qui en découleront auront des répercussions sur la vie de chacune.<br>\n D’après On l’a lu </p>\n<p>Texte 2<br>\nTrois femmes, trois vies, trois continents. Une même soif de liberté. Liées sans le savoir par ce qu’elles ont de plus intime et de plus singulier, Smita, Giulia et Sarah, les trois héroïnes de La tresse refusent le sort qui leur est destiné et décident de se battre. Leurs histoires tissent une tresse d’espoir et de solidarité.<br>\n D’après Babelio </p>\n<p>Texte 3<br>\nLe premier roman de la cinéaste et actrice française Laetitia Colombani La tresse raconte l’histoire de trois femmes sur trois continents qui doivent affronter une grande épreuve pour se libérer de leurs chaînes. Trois histoires bien personnelles qui deviennent universelles. Trois femmes qui doivent faire preuve de courage pour construire une nouvelle vie.<br>\nD’après La Presse </p>\n<p>Texte 4<br>\nTrois histoires qui s’entrelacent, se révèlent entre les lignes de ce roman prenant. Sans pathos, mais infiniment touchante, La tresse est une histoire de solidarité, pleine de charme. On se reconnaît dans les trois protagonistes attachantes et combatives. Le style est efficace, les descriptions très poétiques et l’histoire bien rythmée.<br>\nD’après France Inter</p>\n",
+    "options": [
+      "Texte 1",
+      "Texte 2",
+      "Texte 3",
+      "Texte 4"
+    ],
+    "correctIndex": 3,
+    "explanation": "Le Texte 4 donne un avis argumenté sur le roman : il parle du style, du rythme, des personnages, et utilise un ton subjectif (« prenant », « touchante », « on se reconnaît »), ce qui en fait une critique littéraire. Les autres textes résument principalement l’histoire.",
+    "passage_html": "<p>Texte 1<br>\nLa tresse raconte trois moments dans la vie de trois femmes vivant sur des continents différents, chacune ayant un combat à mener. Si elles ne se connaissent pas et ne se rencontreront même jamais, leurs choix et les actes qui en découleront auront des répercussions sur la vie de chacune.<br>\n D’après On l’a lu </p>\n<p>Texte 2<br>\nTrois femmes, trois vies, trois continents. Une même soif de liberté. Liées sans le savoir par ce qu’elles ont de plus intime et de plus singulier, Smita, Giulia et Sarah, les trois héroïnes de La tresse refusent le sort qui leur est destiné et décident de se battre. Leurs histoires tissent une tresse d’espoir et de solidarité.<br>\n D’après Babelio </p>\n<p>Texte 3<br>\nLe premier roman de la cinéaste et actrice française Laetitia Colombani La tresse raconte l’histoire de trois femmes sur trois continents qui doivent affronter une grande épreuve pour se libérer de leurs chaînes. Trois histoires bien personnelles qui deviennent universelles. Trois femmes qui doivent faire preuve de courage pour construire une nouvelle vie.<br>\nD’après La Presse </p>\n<p>Texte 4<br>\nTrois histoires qui s’entrelacent, se révèlent entre les lignes de ce roman prenant. Sans pathos, mais infiniment touchante, La tresse est une histoire de solidarité, pleine de charme. On se reconnaît dans les trois protagonistes attachantes et combatives. Le style est efficace, les descriptions très poétiques et l’histoire bien rythmée.<br>\nD’après France Inter</p>\n",
+    "correct_index": 3,
+    "correct_text": "Texte 4"
+  },
+  {
+    "number": 20,
+    "prompt": "20.Quelle offre d’emploi propose un poste de commercial ?",
+    "passage": "Offre 1 Dans le cadre de notre expansion récente, nous recherchons actuellement un Expert-comptable (h/f) spécialiste de l’immobilier. Nous vous offrons la possibilité de mettre votre talent au service d’une entreprise renommée à l’international. Emploi à pourvoir immédiatement. Offre 2 Vous aimez le sport ? Dynamique et souriant vous savez convaincre ? Vous êtes disponible pour des déplacements au niveau international ? Dans le cadre du développement de notre entreprise, nous recherchons un représentant en ventes sur toute la zone Europe. Offre 3 Notre groupe dispose d’une offre élargie qui le rend unique, avec une vision novatrice de la relation entre tous les acteurs du domaine : entreprises, candidats à l’emploi, institutionnels. Nous recherchons pour notre agence spécialisée, plusieurs conseillers emploi et carrière h/f. Offre 4 Nous recherchons, dans le cadre de l’ouverture d’une agence spécialisée dans le secteur de la restauration, un(e) Responsable d’agence. Notre entreprise est devenue un groupe référent avec ses solutions innovantes dans le recrutement et le détachement de compétences.",
+    "passageHtml": "<p>Offre 1<br>\n Dans le cadre de notre expansion récente, nous recherchons actuellement un Expert-comptable (h/f) spécialiste de l’immobilier. Nous vous offrons la possibilité de mettre votre talent au service d’une entreprise renommée à l’international. Emploi à pourvoir immédiatement. </p>\n<p>Offre 2<br>\n Vous aimez le sport ? Dynamique et souriant vous savez convaincre ? Vous êtes disponible pour des déplacements au niveau international ? Dans le cadre du développement de notre entreprise, nous recherchons un représentant en ventes sur toute la zone Europe. </p>\n<p>Offre 3<br>\n Notre groupe dispose d’une offre élargie qui le rend unique, avec une vision novatrice de la relation entre tous les acteurs du domaine : entreprises, candidats à l’emploi, institutionnels. Nous recherchons pour notre agence spécialisée, plusieurs conseillers emploi et carrière h/f. </p>\n<p>Offre 4<br>\n Nous recherchons, dans le cadre de l’ouverture d’une agence spécialisée dans le secteur de la restauration, un(e) Responsable d’agence. Notre entreprise est devenue un groupe référent avec ses solutions innovantes dans le recrutement et le détachement de compétences.</p>\n",
+    "options": [
+      "Offre 1",
+      "Offre 2",
+      "Offre 3",
+      "Offre 4"
+    ],
+    "correctIndex": 1,
+    "explanation": "Offre 2 cherche un représentant en ventes, ce qui est clairement un poste de commercial, notamment avec des déplacements internationaux et des compétences en persuasion.",
+    "passage_html": "<p>Offre 1<br>\n Dans le cadre de notre expansion récente, nous recherchons actuellement un Expert-comptable (h/f) spécialiste de l’immobilier. Nous vous offrons la possibilité de mettre votre talent au service d’une entreprise renommée à l’international. Emploi à pourvoir immédiatement. </p>\n<p>Offre 2<br>\n Vous aimez le sport ? Dynamique et souriant vous savez convaincre ? Vous êtes disponible pour des déplacements au niveau international ? Dans le cadre du développement de notre entreprise, nous recherchons un représentant en ventes sur toute la zone Europe. </p>\n<p>Offre 3<br>\n Notre groupe dispose d’une offre élargie qui le rend unique, avec une vision novatrice de la relation entre tous les acteurs du domaine : entreprises, candidats à l’emploi, institutionnels. Nous recherchons pour notre agence spécialisée, plusieurs conseillers emploi et carrière h/f. </p>\n<p>Offre 4<br>\n Nous recherchons, dans le cadre de l’ouverture d’une agence spécialisée dans le secteur de la restauration, un(e) Responsable d’agence. Notre entreprise est devenue un groupe référent avec ses solutions innovantes dans le recrutement et le détachement de compétences.</p>\n",
+    "correct_index": 1,
+    "correct_text": "Offre 2"
+  },
+  {
+    "number": 21,
+    "prompt": "21.Quel évènement est un spectacle de rue ?",
+    "passage": "Spectacle 1 Assistez à Nantes à un spectacle unique! Danseurs, musiciens et artistes de renommée se produiront pour une soirée inoubliable. Rendez-vous ce samedi à 20h au Théâtre Graslin pour une expérience artistique exceptionnelle. Ne manquez pas cet événement ! Spectacle 2 Ne manquez pas un spectacle d’acrobates époustouflant au musée de Nantes! Venez admirer des performances aériennes incroyables et des numéros spectaculaires ce samedi à 18h. Une soirée magique vous attend, alliant art et prouesses physiques. Soyez de la partie ! Spectacle 3 Venez découvrir un opéra grandiose à Nantes ! Des voix envoûtantes et des musiciens talentueux vous transporteront dans une soirée magique. Rendez-vous ce samedi à 20h au Théâtre du Moule pour une performance inoubliable. Ne manquez pas cet événement exceptionnel ! Spectacle 4 Venez à Nantes découvrir un spectacle urbain exceptionnel, à ciel ouvert ! Acrobates, jongleurs et musiciens vous enchanteront avec leurs talents éblouissants. Rendez-vous samedi à 18h place Royale pour une soirée magique pleine de surprises et d’émotions. Ne manquez pas cet événement !",
+    "passageHtml": "<p>Spectacle 1<br>\n Assistez à Nantes à un spectacle unique! Danseurs, musiciens et artistes de renommée se produiront pour une soirée inoubliable. Rendez-vous ce samedi à 20h au Théâtre Graslin pour une expérience artistique exceptionnelle. Ne manquez pas cet événement !</p>\n<p>Spectacle 2<br>\n Ne manquez pas un spectacle d’acrobates époustouflant au musée de Nantes! Venez admirer des performances aériennes incroyables et des numéros spectaculaires ce samedi à 18h. Une soirée magique vous attend, alliant art et prouesses physiques. Soyez de la partie ! </p>\n<p>Spectacle 3<br>\n Venez découvrir un opéra grandiose à Nantes ! Des voix envoûtantes et des musiciens talentueux vous transporteront dans une soirée magique. Rendez-vous ce samedi à 20h au Théâtre du Moule pour une performance inoubliable. Ne manquez pas cet événement exceptionnel !</p>\n<p>Spectacle 4<br>\n Venez à Nantes découvrir un spectacle urbain exceptionnel, à ciel ouvert ! Acrobates, jongleurs et musiciens vous enchanteront avec leurs talents éblouissants. Rendez-vous samedi à 18h place Royale pour une soirée magique pleine de surprises et d’émotions. Ne manquez pas cet événement !</p>\n",
+    "options": [
+      "Spectacle 1",
+      "Spectacle 2",
+      "Spectacle 3",
+      "Spectacle 4"
+    ],
+    "correctIndex": 3,
+    "explanation": "Le Spectacle 4 est un spectacle urbain en plein air, ce qui en fait un événement de rue, à la différence des autres spectacles qui se déroulent dans des théâtres ou musées.",
+    "passage_html": "<p>Spectacle 1<br>\n Assistez à Nantes à un spectacle unique! Danseurs, musiciens et artistes de renommée se produiront pour une soirée inoubliable. Rendez-vous ce samedi à 20h au Théâtre Graslin pour une expérience artistique exceptionnelle. Ne manquez pas cet événement !</p>\n<p>Spectacle 2<br>\n Ne manquez pas un spectacle d’acrobates époustouflant au musée de Nantes! Venez admirer des performances aériennes incroyables et des numéros spectaculaires ce samedi à 18h. Une soirée magique vous attend, alliant art et prouesses physiques. Soyez de la partie ! </p>\n<p>Spectacle 3<br>\n Venez découvrir un opéra grandiose à Nantes ! Des voix envoûtantes et des musiciens talentueux vous transporteront dans une soirée magique. Rendez-vous ce samedi à 20h au Théâtre du Moule pour une performance inoubliable. Ne manquez pas cet événement exceptionnel !</p>\n<p>Spectacle 4<br>\n Venez à Nantes découvrir un spectacle urbain exceptionnel, à ciel ouvert ! Acrobates, jongleurs et musiciens vous enchanteront avec leurs talents éblouissants. Rendez-vous samedi à 18h place Royale pour une soirée magique pleine de surprises et d’émotions. Ne manquez pas cet événement !</p>\n",
+    "correct_index": 3,
+    "correct_text": "Spectacle 4"
+  },
+  {
+    "number": 22,
+    "prompt": "22.Quel graphique correspond au commentaire suivant ?",
+    "passage": "“Au Grand Prix cette saison: le meneur s’est nettement démarqué tandis que deux des pilotes se qualifient à la seconde place du podium. L’ancien champion du monde termine tout de même en troisième position suivie de près par les autres.”",
+    "passageHtml": "<p>“Au Grand Prix cette saison: le meneur s’est nettement démarqué tandis que deux des pilotes se qualifient à la seconde place du podium. L’ancien champion du monde termine tout de même en troisième position suivie de près par les autres.”</p>\n",
+    "options": [
+      "Graphique 1",
+      "Graphique 2",
+      "Graphique 3",
+      "Graphique 4"
+    ],
+    "correctIndex": 2,
+    "explanation": "Le Graphique 3 est correct car il montre un leader clairement dominant, deux pilotes à égalité à la deuxième place, puis une troisième position suivie de près par les autres, ce qui correspond exactement à la description.",
+    "passage_html": "<p>“Au Grand Prix cette saison: le meneur s’est nettement démarqué tandis que deux des pilotes se qualifient à la seconde place du podium. L’ancien champion du monde termine tout de même en troisième position suivie de près par les autres.”</p>\n",
+    "correct_index": 2,
+    "correct_text": "Graphique 3"
+  },
+  {
+    "number": 23,
+    "prompt": "23.Les bénéficiaires de ce service ont",
+    "passage": "Musicien – 3 postes Vous jouez de la musique sur nos différents sites pour une durée de 30 à 60 minutes sur chaque site. Vous êtes habitué à une clientèle à mobilité réduite et souffrant de problèmes de mémoire. Le bénévole devra se déplacer dans les espaces collectifs (restauration) et individuels (chambres) des résidents, et il doit donc faire preuve d’un immense respect. Prise en charge des déplacements entre le domicile et les lieux d’intervention prévue par l’organisme. Repas offert lors des missions en extérieur (2 sorties collectives annuelles).",
+    "passageHtml": "<p>Musicien – 3 postes </p>\n<p>Vous jouez de la musique sur nos différents sites pour une durée de 30 à 60 minutes sur chaque site.<br>\n Vous êtes habitué à une clientèle à mobilité réduite et souffrant de problèmes de mémoire.<br>\n Le bénévole devra se déplacer dans les espaces collectifs (restauration) et individuels (chambres) des résidents, et il doit donc faire preuve d’un immense respect.<br>\n Prise en charge des déplacements entre le domicile et les lieux d’intervention prévue par l’organisme. Repas offert lors des missions en extérieur (2 sorties collectives annuelles).</p>\n",
+    "options": [
+      "des difficultés à se déplacer.",
+      "des problèmes de vue.",
+      "des crises d'anxiété.",
+      "des maladies respiratoires."
+    ],
+    "correctIndex": 0,
+    "explanation": "Le texte précise que la clientèle est \"à mobilité réduite\", ce qui signifie qu'elle a des difficultés à se déplacer. Les autres options ne sont pas mentionnées ou suggérées dans le texte.",
+    "passage_html": "<p>Musicien – 3 postes </p>\n<p>Vous jouez de la musique sur nos différents sites pour une durée de 30 à 60 minutes sur chaque site.<br>\n Vous êtes habitué à une clientèle à mobilité réduite et souffrant de problèmes de mémoire.<br>\n Le bénévole devra se déplacer dans les espaces collectifs (restauration) et individuels (chambres) des résidents, et il doit donc faire preuve d’un immense respect.<br>\n Prise en charge des déplacements entre le domicile et les lieux d’intervention prévue par l’organisme. Repas offert lors des missions en extérieur (2 sorties collectives annuelles).</p>\n",
+    "correct_index": 0,
+    "correct_text": "des difficultés à se déplacer."
+  },
+  {
+    "number": 24,
+    "prompt": "24.Les musiciens reçoivent",
+    "passage": "Musicien – 3 postes Vous jouez de la musique sur nos différents sites pour une durée de 30 à 60 minutes sur chaque site. Vous êtes habitué à une clientèle à mobilité réduite et souffrant de problèmes de mémoire. Le bénévole devra se déplacer dans les espaces collectifs (restauration) et individuels (chambres) des résidents, et il doit donc faire preuve d’un immense respect. Prise en charge des déplacements entre le domicile et les lieux d’intervention prévue par l’organisme. Repas offert lors des missions en extérieur (2 sorties collectives annuelles).",
+    "passageHtml": "<p>Musicien – 3 postes </p>\n<p>Vous jouez de la musique sur nos différents sites pour une durée de 30 à 60 minutes sur chaque site.<br>\n Vous êtes habitué à une clientèle à mobilité réduite et souffrant de problèmes de mémoire.<br>\n Le bénévole devra se déplacer dans les espaces collectifs (restauration) et individuels (chambres) des résidents, et il doit donc faire preuve d’un immense respect.<br>\n Prise en charge des déplacements entre le domicile et les lieux d’intervention prévue par l’organisme. Repas offert lors des missions en extérieur (2 sorties collectives annuelles).</p>\n",
+    "options": [
+      "une aide financière au transport.",
+      "des invitations à des concerts.",
+      "un repas gratuit par jour.",
+      "une prime deux fois par an."
+    ],
+    "correctIndex": 0,
+    "explanation": "Le texte mentionne que la \"prise en charge des déplacements entre le domicile et les lieux d'intervention [est] prévue par l'organisme\", ce qui correspond à une aide financière au transport. Le repas offert concerne uniquement les missions en extérieur, pas un repas gratuit quotidien, et aucune invitation ou prime n’est mentionnée.",
+    "passage_html": "<p>Musicien – 3 postes </p>\n<p>Vous jouez de la musique sur nos différents sites pour une durée de 30 à 60 minutes sur chaque site.<br>\n Vous êtes habitué à une clientèle à mobilité réduite et souffrant de problèmes de mémoire.<br>\n Le bénévole devra se déplacer dans les espaces collectifs (restauration) et individuels (chambres) des résidents, et il doit donc faire preuve d’un immense respect.<br>\n Prise en charge des déplacements entre le domicile et les lieux d’intervention prévue par l’organisme. Repas offert lors des missions en extérieur (2 sorties collectives annuelles).</p>\n",
+    "correct_index": 0,
+    "correct_text": "une aide financière au transport."
+  },
+  {
+    "number": 25,
+    "prompt": "25.Ce message informe sur",
+    "passage": "L’activité partielle, appelée aussi « chômage partiel », est un dispositif d’aide aux entreprises qui font face à des difficultés économiques. Il permet aux salariés, placés en activité partielle, de recevoir de la part de leur employeur une indemnité visant à compenser la perte de rémunération du fait des heures non travaillées. Le salarié placé en activité partielle voit son nombre d’heures de travail réduit partiellement ou en totalité pour une période déterminée. La période indemnisée au titre de l’activité partielle par l’employeur est considérée comme chômée. Cela signifie que le contrat de travail est suspendu mais n’est pas rompu.",
+    "passageHtml": "<p>L’activité partielle, appelée aussi « chômage partiel », est un dispositif d’aide aux entreprises qui font face à des difficultés économiques. Il permet aux salariés, placés en activité partielle, de recevoir de la part de leur employeur une indemnité visant à compenser la perte de rémunération du fait des heures non travaillées. </p>\n<p>Le salarié placé en activité partielle voit son nombre d’heures de travail réduit partiellement ou en totalité pour une période déterminée. La période indemnisée au titre de l’activité partielle par l’employeur est considérée comme chômée. Cela signifie que le contrat de travail est suspendu mais n’est pas rompu.</p>\n",
+    "options": [
+      "la limite du temps de travail lors d'une période chômée.",
+      "les conditions de rupture du contrat de travail.",
+      "les droits au chômage lors de la perte d'un emploi.",
+      "les possibilités de compensation financière pour les salariés."
+    ],
+    "correctIndex": 3,
+    "explanation": "Le texte explique que le salarié en activité partielle reçoit une indemnité compensant la perte de salaire liée aux heures non travaillées, ce qui correspond aux possibilités de compensation financière. Les autres options ne sont pas l'objet principal du message.",
+    "passage_html": "<p>L’activité partielle, appelée aussi « chômage partiel », est un dispositif d’aide aux entreprises qui font face à des difficultés économiques. Il permet aux salariés, placés en activité partielle, de recevoir de la part de leur employeur une indemnité visant à compenser la perte de rémunération du fait des heures non travaillées. </p>\n<p>Le salarié placé en activité partielle voit son nombre d’heures de travail réduit partiellement ou en totalité pour une période déterminée. La période indemnisée au titre de l’activité partielle par l’employeur est considérée comme chômée. Cela signifie que le contrat de travail est suspendu mais n’est pas rompu.</p>\n",
+    "correct_index": 3,
+    "correct_text": "les possibilités de compensation financière pour les salariés."
+  },
+  {
+    "number": 26,
+    "prompt": "26.Selon ce document,",
+    "passage": "L’activité partielle, appelée aussi « chômage partiel », est un dispositif d’aide aux entreprises qui font face à des difficultés économiques. Il permet aux salariés, placés en activité partielle, de recevoir de la part de leur employeur une indemnité visant à compenser la perte de rémunération du fait des heures non travaillées. Le salarié placé en activité partielle voit son nombre d’heures de travail réduit partiellement ou en totalité pour une période déterminée. La période indemnisée au titre de l’activité partielle par l’employeur est considérée comme chômée. Cela signifie que le contrat de travail est suspendu mais n’est pas rompu.",
+    "passageHtml": "<p>L’activité partielle, appelée aussi « chômage partiel », est un dispositif d’aide aux entreprises qui font face à des difficultés économiques. Il permet aux salariés, placés en activité partielle, de recevoir de la part de leur employeur une indemnité visant à compenser la perte de rémunération du fait des heures non travaillées. </p>\n<p>Le salarié placé en activité partielle voit son nombre d’heures de travail réduit partiellement ou en totalité pour une période déterminée. La période indemnisée au titre de l’activité partielle par l’employeur est considérée comme chômée. Cela signifie que le contrat de travail est suspendu mais n’est pas rompu.</p>\n",
+    "options": [
+      "l'entreprise peut verser une compensation financière au salarié.",
+      "l'État peut pénaliser le dépassement de la durée légale de travail.",
+      "l'employeur peut interrompre la rémunération des salariés.",
+      "l'entreprise peut rompre un contrat de travail sans préavis."
+    ],
+    "correctIndex": 0,
+    "explanation": "Le texte indique clairement que l'employeur verse une indemnité pour compenser la perte de rémunération liée aux heures non travaillées. Il est aussi précisé que le contrat de travail est suspendu mais pas rompu, ce qui exclut les options C et D. Rien n'est dit concernant une sanction de l'État (option B).",
+    "passage_html": "<p>L’activité partielle, appelée aussi « chômage partiel », est un dispositif d’aide aux entreprises qui font face à des difficultés économiques. Il permet aux salariés, placés en activité partielle, de recevoir de la part de leur employeur une indemnité visant à compenser la perte de rémunération du fait des heures non travaillées. </p>\n<p>Le salarié placé en activité partielle voit son nombre d’heures de travail réduit partiellement ou en totalité pour une période déterminée. La période indemnisée au titre de l’activité partielle par l’employeur est considérée comme chômée. Cela signifie que le contrat de travail est suspendu mais n’est pas rompu.</p>\n",
+    "correct_index": 0,
+    "correct_text": "l'entreprise peut verser une compensation financière au salarié."
+  },
+  {
+    "number": 27,
+    "prompt": "27.L’immatriculation consulaire…",
+    "passage": "L’immatriculation consulaire L’immatriculation consulaire est une formalité administrative qui concerne les Algériens résidant régulièrement dans un pays étranger. Elle constitue un préalable pour bénéficier de la protection consulaire et des différentes prestations fournies par les représentations consulaires. La carte d’immatriculation consulaire est délivrée gratuitement. Elle est valable cinq (5) ans; son renouvellement doit être demandé. Les personnes souhaitant se faire immatriculer pour la première fois, doivent obligatoirement se présenter au siège du consulat couvrant leur lieu de résidence. Les enfants mineurs (moins de 19 ans) sont immatriculés à la demande du titulaire de l’autorité parentale. En cas de divorce, il est obligatoire de présenter le jugement de divorce. Après l’immatriculation, tout changement de situation (état civil, adresse, profession, etc.) doit être signalé au consulat en fournissant les justificatifs correspondants. Un droit de timbre de deux (02) euros est requis pour l’établissement d’une attestation d’immatriculation.",
+    "passageHtml": "<p>L’immatriculation consulaire</p>\n<p>L’immatriculation consulaire est une formalité administrative qui concerne les Algériens résidant régulièrement dans un pays étranger. Elle constitue un préalable pour bénéficier de la protection consulaire et des différentes prestations fournies par les représentations consulaires. </p>\n<p>La carte d’immatriculation consulaire est délivrée gratuitement. Elle est valable cinq (5) ans; son renouvellement doit être demandé. Les personnes souhaitant se faire immatriculer pour la première fois, doivent obligatoirement se présenter au siège du consulat couvrant leur lieu de résidence.</p>\n<p>Les enfants mineurs (moins de 19 ans) sont immatriculés à la demande du titulaire de l’autorité parentale. En cas de divorce, il est obligatoire de présenter le jugement de divorce.</p>\n<p>Après l’immatriculation, tout changement de situation (état civil, adresse, profession, etc.) doit être signalé au consulat en fournissant les justificatifs correspondants. </p>\n<p>Un droit de timbre de deux (02) euros est requis pour l’établissement d’une attestation d’immatriculation.</p>\n",
+    "options": [
+      "Peut être utilisée pour régler les dépenses engagées par le citoyen.",
+      "Permet de se faire délivrer son passeport dans la minute.",
+      "Disculpe l'auteur d'un délit en terre étrangère.",
+      "Garantit un accès aux droits et aux services consulaires."
+    ],
+    "correctIndex": 3,
+    "explanation": "L'immatriculation consulaire permet d'avoir accès à la protection consulaire et aux services fournis par les représentations consulaires, comme mentionné dans le texte.",
+    "passage_html": "<p>L’immatriculation consulaire</p>\n<p>L’immatriculation consulaire est une formalité administrative qui concerne les Algériens résidant régulièrement dans un pays étranger. Elle constitue un préalable pour bénéficier de la protection consulaire et des différentes prestations fournies par les représentations consulaires. </p>\n<p>La carte d’immatriculation consulaire est délivrée gratuitement. Elle est valable cinq (5) ans; son renouvellement doit être demandé. Les personnes souhaitant se faire immatriculer pour la première fois, doivent obligatoirement se présenter au siège du consulat couvrant leur lieu de résidence.</p>\n<p>Les enfants mineurs (moins de 19 ans) sont immatriculés à la demande du titulaire de l’autorité parentale. En cas de divorce, il est obligatoire de présenter le jugement de divorce.</p>\n<p>Après l’immatriculation, tout changement de situation (état civil, adresse, profession, etc.) doit être signalé au consulat en fournissant les justificatifs correspondants. </p>\n<p>Un droit de timbre de deux (02) euros est requis pour l’établissement d’une attestation d’immatriculation.</p>\n",
+    "correct_index": 3,
+    "correct_text": "Garantit un accès aux droits et aux services consulaires."
+  },
+  {
+    "number": 28,
+    "prompt": "28.Quelle affirmation est correcte ?",
+    "passage": "L’immatriculation consulaire L’immatriculation consulaire est une formalité administrative qui concerne les Algériens résidant régulièrement dans un pays étranger. Elle constitue un préalable pour bénéficier de la protection consulaire et des différentes prestations fournies par les représentations consulaires. La carte d’immatriculation consulaire est délivrée gratuitement. Elle est valable cinq (5) ans; son renouvellement doit être demandé. Les personnes souhaitant se faire immatriculer pour la première fois, doivent obligatoirement se présenter au siège du consulat couvrant leur lieu de résidence. Les enfants mineurs (moins de 19 ans) sont immatriculés à la demande du titulaire de l’autorité parentale. En cas de divorce, il est obligatoire de présenter le jugement de divorce. Après l’immatriculation, tout changement de situation (état civil, adresse, profession, etc.) doit être signalé au consulat en fournissant les justificatifs correspondants. Un droit de timbre de deux (02) euros est requis pour l’établissement d’une attestation d’immatriculation.",
+    "passageHtml": "<p>L’immatriculation consulaire</p>\n<p>L’immatriculation consulaire est une formalité administrative qui concerne les Algériens résidant régulièrement dans un pays étranger. Elle constitue un préalable pour bénéficier de la protection consulaire et des différentes prestations fournies par les représentations consulaires.</p>\n<p>La carte d’immatriculation consulaire est délivrée gratuitement. Elle est valable cinq (5) ans; son renouvellement doit être demandé. Les personnes souhaitant se faire immatriculer pour la première fois, doivent obligatoirement se présenter au siège du consulat couvrant leur lieu de résidence.</p>\n<p>Les enfants mineurs (moins de 19 ans) sont immatriculés à la demande du titulaire de l’autorité parentale. En cas de divorce, il est obligatoire de présenter le jugement de divorce.</p>\n<p>Après l’immatriculation, tout changement de situation (état civil, adresse, profession, etc.) doit être signalé au consulat en fournissant les justificatifs correspondants.</p>\n<p>Un droit de timbre de deux (02) euros est requis pour l’établissement d’une attestation d’immatriculation.</p>\n",
+    "options": [
+      "La carte consulaire est renouvelée automatiquement tous les cinq ans.",
+      "L'immatriculation consulaire est exigée uniquement pour les adultes.",
+      "La carte consulaire est exigée aux personnes résidant en terre étrangère.",
+      "L'établissement d'une carte consulaire est exempt de frais."
+    ],
+    "correctIndex": 3,
+    "explanation": "La carte consulaire est gratuite. Elle doit être demandée pour les adultes et les mineurs vivant à l’étranger. Son renouvellement n’est pas automatique et seuls les documents officiels doivent être fournis pour les changements de situation.",
+    "passage_html": "<p>L’immatriculation consulaire</p>\n<p>L’immatriculation consulaire est une formalité administrative qui concerne les Algériens résidant régulièrement dans un pays étranger. Elle constitue un préalable pour bénéficier de la protection consulaire et des différentes prestations fournies par les représentations consulaires.</p>\n<p>La carte d’immatriculation consulaire est délivrée gratuitement. Elle est valable cinq (5) ans; son renouvellement doit être demandé. Les personnes souhaitant se faire immatriculer pour la première fois, doivent obligatoirement se présenter au siège du consulat couvrant leur lieu de résidence.</p>\n<p>Les enfants mineurs (moins de 19 ans) sont immatriculés à la demande du titulaire de l’autorité parentale. En cas de divorce, il est obligatoire de présenter le jugement de divorce.</p>\n<p>Après l’immatriculation, tout changement de situation (état civil, adresse, profession, etc.) doit être signalé au consulat en fournissant les justificatifs correspondants.</p>\n<p>Un droit de timbre de deux (02) euros est requis pour l’établissement d’une attestation d’immatriculation.</p>\n",
+    "correct_index": 3,
+    "correct_text": "L'établissement d'une carte consulaire est exempt de frais."
+  },
+  {
+    "number": 29,
+    "prompt": "29.Elle doit envoyer ses identifiants bancaires pour",
+    "passage": "Madame Damiens, Suite à l’étude de votre Recours Administratif Préalable concernant l’avis de paiement N°2134017 nous vous informons que votre demande est acceptée. Les détenteurs d’une carte d’invalidité bénéficient de 24h consécutives de stationnement gratuit sur les places payantes sur voirie à Montpellier. Néanmoins, le stationnement payant de la Ville implique l’enregistrement du véhicule sur un horodateur ou une application mobile de paiement puisque sa durée est limitée. Aussi, afin de prévenir l’émission d’une contravention sans avoir à vous enregistrer à l’horodateur pour chaque stationnement, vous pouvez déclarer votre véhicule en ligne sur www.tam-voyages.com. Si vous avez déjà payé cette contravention, merci de nous transmettre vos coordonnées bancaires complètes afin que nous puissions vous restituer la somme indûment perçue.",
+    "passageHtml": "<p>Madame Damiens, </p>\n<p>Suite à l’étude de votre Recours Administratif Préalable concernant l’avis de paiement N°2134017 nous vous informons que votre demande est acceptée. </p>\n<p>Les détenteurs d’une carte d’invalidité bénéficient de 24h consécutives de stationnement gratuit sur les places payantes sur voirie à Montpellier. </p>\n<p>Néanmoins, le stationnement payant de la Ville implique l’enregistrement du véhicule sur un horodateur ou une application mobile de paiement puisque sa durée est limitée. Aussi, afin de prévenir l’émission d’une contravention sans avoir à vous enregistrer à l’horodateur pour chaque stationnement, vous pouvez déclarer votre véhicule en ligne sur www.tam-voyages.com. </p>\n<p>Si vous avez déjà payé cette contravention, merci de nous transmettre vos coordonnées bancaires complètes afin que nous puissions vous restituer la somme indûment perçue.</p>\n",
+    "options": [
+      "enregistrer son véhicule sur le site de la Mairie.",
+      "être remboursée du montant de l'amende.",
+      "acheter un forfait pour le stationnement en ville.",
+      "pouvoir payer son amende sans majoration."
+    ],
+    "correctIndex": 1,
+    "explanation": "Le texte demande d’envoyer les coordonnées bancaires uniquement si la contravention a déjà été payée, afin de restituer la somme indûment perçue, c’est-à-dire pour un remboursement.",
+    "passage_html": "<p>Madame Damiens, </p>\n<p>Suite à l’étude de votre Recours Administratif Préalable concernant l’avis de paiement N°2134017 nous vous informons que votre demande est acceptée. </p>\n<p>Les détenteurs d’une carte d’invalidité bénéficient de 24h consécutives de stationnement gratuit sur les places payantes sur voirie à Montpellier. </p>\n<p>Néanmoins, le stationnement payant de la Ville implique l’enregistrement du véhicule sur un horodateur ou une application mobile de paiement puisque sa durée est limitée. Aussi, afin de prévenir l’émission d’une contravention sans avoir à vous enregistrer à l’horodateur pour chaque stationnement, vous pouvez déclarer votre véhicule en ligne sur www.tam-voyages.com. </p>\n<p>Si vous avez déjà payé cette contravention, merci de nous transmettre vos coordonnées bancaires complètes afin que nous puissions vous restituer la somme indûment perçue.</p>\n",
+    "correct_index": 1,
+    "correct_text": "être remboursée du montant de l'amende."
+  },
+  {
+    "number": 30,
+    "prompt": "30.Madame Damiens reçoit ce courrier car",
+    "passage": "Madame Damiens, Suite à l’étude de votre Recours Administratif Préalable concernant l’avis de paiement N°2134017 nous vous informons que votre demande est acceptée. Les détenteurs d’une carte d’invalidité bénéficient de 24h consécutives de stationnement gratuit sur les places payantes sur voirie à Montpellier. Néanmoins, le stationnement payant de la Ville implique l’enregistrement du véhicule sur un horodateur ou une application mobile de paiement puisque sa durée est limitée. Aussi, afin de prévenir l’émission d’une contravention sans avoir à vous enregistrer à l’horodateur pour chaque stationnement, vous pouvez déclarer votre véhicule en ligne sur www.tam-voyages.com. Si vous avez déjà payé cette contravention, merci de nous transmettre vos coordonnées bancaires complètes afin que nous puissions vous restituer la somme indûment perçue.",
+    "passageHtml": "<p>Madame Damiens, </p>\n<p>Suite à l’étude de votre Recours Administratif Préalable concernant l’avis de paiement N°2134017 nous vous informons que votre demande est acceptée. </p>\n<p>Les détenteurs d’une carte d’invalidité bénéficient de 24h consécutives de stationnement gratuit sur les places payantes sur voirie à Montpellier. </p>\n<p>Néanmoins, le stationnement payant de la Ville implique l’enregistrement du véhicule sur un horodateur ou une application mobile de paiement puisque sa durée est limitée. Aussi, afin de prévenir l’émission d’une contravention sans avoir à vous enregistrer à l’horodateur pour chaque stationnement, vous pouvez déclarer votre véhicule en ligne sur www.tam-voyages.com. </p>\n<p>Si vous avez déjà payé cette contravention, merci de nous transmettre vos coordonnées bancaires complètes afin que nous puissions vous restituer la somme indûment perçue.</p>\n",
+    "options": [
+      "elle a demandé un abonnement pour le stationnement.",
+      "elle a déposé une plainte suite à une contravention.",
+      "elle a refusé de s'acquitter des frais de stationnement.",
+      "elle a effectué une demande de réservation de parking."
+    ],
+    "correctIndex": 1,
+    "explanation": "Le courrier mentionne un \"Recours Administratif Préalable\" lié à un avis de paiement, ce qui correspond à une contestation ou plainte contre une contravention. Les autres options ne sont pas évoquées dans le texte.",
+    "passage_html": "<p>Madame Damiens, </p>\n<p>Suite à l’étude de votre Recours Administratif Préalable concernant l’avis de paiement N°2134017 nous vous informons que votre demande est acceptée. </p>\n<p>Les détenteurs d’une carte d’invalidité bénéficient de 24h consécutives de stationnement gratuit sur les places payantes sur voirie à Montpellier. </p>\n<p>Néanmoins, le stationnement payant de la Ville implique l’enregistrement du véhicule sur un horodateur ou une application mobile de paiement puisque sa durée est limitée. Aussi, afin de prévenir l’émission d’une contravention sans avoir à vous enregistrer à l’horodateur pour chaque stationnement, vous pouvez déclarer votre véhicule en ligne sur www.tam-voyages.com. </p>\n<p>Si vous avez déjà payé cette contravention, merci de nous transmettre vos coordonnées bancaires complètes afin que nous puissions vous restituer la somme indûment perçue.</p>\n",
+    "correct_index": 1,
+    "correct_text": "elle a déposé une plainte suite à une contravention."
+  },
+  {
+    "number": 31,
+    "prompt": "31.L’objectif principal du texte est",
+    "passage": "Gérer les litiges de consommation La médiation entre consommateurs et professionnels constitue une alternative efficiente et préférable aux procédures judiciaires, favorisant une résolution amiable des litiges. Le professionnel doit informer le consommateur des coordonnées du médiateur compétent, via son site web, conditions de vente, bons de commande, ou autres supports appropriés. Si un litige survient sans résolution directe, cette information reste essentielle. Si un médiateur couvre un domaine économique entier, ses coordonnées doivent également être fournies. La médiation est gratuite pour le consommateur, les coûts étant supportés par le professionnel. Seul le consommateur peut lancer cette médiation, qui doit être résolue dans les 90 jours suivant sa notification. Pour les litiges complexes, ce délai peut s’étendre. Les parties en sont informées.",
+    "passageHtml": "<p>Gérer les litiges de consommation </p>\n<p>La médiation entre consommateurs et professionnels constitue une alternative efficiente et préférable aux procédures judiciaires, favorisant une résolution amiable des litiges. Le professionnel doit informer le consommateur des coordonnées du médiateur compétent, via son site web, conditions de vente, bons de commande, ou autres supports appropriés. Si un litige survient sans résolution directe, cette information reste essentielle. Si un médiateur couvre un domaine économique entier, ses coordonnées doivent également être fournies. La médiation est gratuite pour le consommateur, les coûts étant supportés par le professionnel. Seul le consommateur peut lancer cette médiation, qui doit être résolue dans les 90 jours suivant sa notification. Pour les litiges complexes, ce délai peut s’étendre. Les parties en sont informées.</p>\n",
+    "options": [
+      "de préciser les coûts des différents types de contestations.",
+      "de proposer aux professionnels des moyens pour éviter les litiges.",
+      "de présenter le processus de conciliation en cas de contentieux.",
+      "de présenter les responsabilités pénales du consommateur."
+    ],
+    "correctIndex": 2,
+    "explanation": "Le texte explique clairement comment la médiation peut être utilisée pour résoudre un litige de manière amiable, en détaillant les étapes, les acteurs concernés et les délais. Il ne traite pas directement des coûts variés, ni des moyens pour éviter les litiges, ni des responsabilités pénales.",
+    "passage_html": "<p>Gérer les litiges de consommation </p>\n<p>La médiation entre consommateurs et professionnels constitue une alternative efficiente et préférable aux procédures judiciaires, favorisant une résolution amiable des litiges. Le professionnel doit informer le consommateur des coordonnées du médiateur compétent, via son site web, conditions de vente, bons de commande, ou autres supports appropriés. Si un litige survient sans résolution directe, cette information reste essentielle. Si un médiateur couvre un domaine économique entier, ses coordonnées doivent également être fournies. La médiation est gratuite pour le consommateur, les coûts étant supportés par le professionnel. Seul le consommateur peut lancer cette médiation, qui doit être résolue dans les 90 jours suivant sa notification. Pour les litiges complexes, ce délai peut s’étendre. Les parties en sont informées.</p>\n",
+    "correct_index": 2,
+    "correct_text": "de présenter le processus de conciliation en cas de contentieux."
+  },
+  {
+    "number": 32,
+    "prompt": "32.Il appartient au professionnel d’",
+    "passage": "Gérer les litiges de consommation La médiation entre consommateurs et professionnels constitue une alternative efficiente et préférable aux procédures judiciaires, favorisant une résolution amiable des litiges. Le professionnel doit informer le consommateur des coordonnées du médiateur compétent, via son site web, conditions de vente, bons de commande, ou autres supports appropriés. Si un litige survient sans résolution directe, cette information reste essentielle. Si un médiateur couvre un domaine économique entier, ses coordonnées doivent également être fournies. La médiation est gratuite pour le consommateur, les coûts étant supportés par le professionnel. Seul le consommateur peut lancer cette médiation, qui doit être résolue dans les 90 jours suivant sa notification. Pour les litiges complexes, ce délai peut s’étendre. Les parties en sont informées.",
+    "passageHtml": "<p>Gérer les litiges de consommation </p>\n<p>La médiation entre consommateurs et professionnels constitue une alternative efficiente et préférable aux procédures judiciaires, favorisant une résolution amiable des litiges. Le professionnel doit informer le consommateur des coordonnées du médiateur compétent, via son site web, conditions de vente, bons de commande, ou autres supports appropriés. Si un litige survient sans résolution directe, cette information reste essentielle. Si un médiateur couvre un domaine économique entier, ses coordonnées doivent également être fournies. La médiation est gratuite pour le consommateur, les coûts étant supportés par le professionnel. Seul le consommateur peut lancer cette médiation, qui doit être résolue dans les 90 jours suivant sa notification. Pour les litiges complexes, ce délai peut s’étendre. Les parties en sont informées.</p>\n",
+    "options": [
+      "assumer la charge financière liée à la médiation.",
+      "appeler l'organisme de médiation approprié.",
+      "appuyer financièrement le consommateur.",
+      "initier la démarche de médiation avant le consommateur."
+    ],
+    "correctIndex": 0,
+    "explanation": "Le texte précise que la médiation est gratuite pour le consommateur et que les coûts sont pris en charge par le professionnel. Ainsi, c’est à ce dernier d’assumer la charge financière. Les autres options sont incorrectes car seul le consommateur peut initier la médiation, et le professionnel doit seulement informer, pas appeler ou soutenir financièrement le consommateur.",
+    "passage_html": "<p>Gérer les litiges de consommation </p>\n<p>La médiation entre consommateurs et professionnels constitue une alternative efficiente et préférable aux procédures judiciaires, favorisant une résolution amiable des litiges. Le professionnel doit informer le consommateur des coordonnées du médiateur compétent, via son site web, conditions de vente, bons de commande, ou autres supports appropriés. Si un litige survient sans résolution directe, cette information reste essentielle. Si un médiateur couvre un domaine économique entier, ses coordonnées doivent également être fournies. La médiation est gratuite pour le consommateur, les coûts étant supportés par le professionnel. Seul le consommateur peut lancer cette médiation, qui doit être résolue dans les 90 jours suivant sa notification. Pour les litiges complexes, ce délai peut s’étendre. Les parties en sont informées.</p>\n",
+    "correct_index": 0,
+    "correct_text": "assumer la charge financière liée à la médiation."
+  },
+  {
+    "number": 33,
+    "prompt": "33.Selon le chercheur Patrick Borel, manger des insectes est",
+    "passage": "L’industrie des insectes en plein fourmillement L’entomophagie, c’est-à-dire le fait de manger des insectes, est déjà répandue dans de nombreux pays. Quelque deux milliards d’habitants sur la planète consomment près de deux mille espèces d’insectes différentes. << Manger moins de viande et davantage de fruits et légumes implique de jouer sur des leviers psychologiques et culturels, insiste le chercheur Patrick Borel. Il faut tout d'abord éduquer les populations à cette consommation. Côté environnement, pas d'hésitation. <<< Les fermes à insectes présentent de nombreux avantages par rapport aux élevages de porcs et de bovins, explique le chercheur. Les insectes ont besoin de beaucoup moins d'eau, de moins d'espace, ils produisent moins de gaz à effet de serre. >>> Restent les coûts. <<< L'un des problèmes actuels est le coût du kilo de protéine d'insectes, encore trop élevé », souligne Patrick Borel. La filière est naissante, elle aurait besoin d'un coup de pouce pour devenir compétitive. L'Organisation des Nations Unies pour l'alimentation et l'agriculture, et l'Autorité européenne de sécurité des aliments encouragent l'utilisation des insectes qui peuvent contribuer à la sécurité alimentaire et présentent des bénéfices pour l'environnement. << Mais sur le plan gouvernemental, en France, c'est encore hésitant », conclut Patrick Borel.",
+    "passageHtml": "<p>L’industrie des insectes en plein fourmillement </p>\n<p>L’entomophagie, c’est-à-dire le fait de manger des insectes, est déjà répandue dans de nombreux pays. Quelque deux milliards d’habitants sur la planète consomment près de deux mille espèces d’insectes différentes. &lt;&lt; Manger moins de viande et davantage de fruits et légumes implique de jouer sur des leviers psychologiques et culturels, insiste le chercheur Patrick Borel. Il faut tout d'abord éduquer les populations à cette consommation. \n\nCôté environnement, pas d'hésitation. &lt;&lt;&lt; Les fermes à insectes présentent de nombreux avantages par rapport aux élevages de porcs et de bovins, explique le chercheur. Les insectes ont besoin de beaucoup moins d'eau, de moins d'espace, ils produisent moins de gaz à effet de serre. &gt;&gt;&gt; </p>\n<p>Restent les coûts. &lt;&lt;&lt; L'un des problèmes actuels est le coût du kilo de protéine d'insectes, encore trop élevé », souligne Patrick Borel. La filière est naissante, elle aurait besoin d'un coup de pouce pour devenir compétitive. L'Organisation des Nations Unies pour l'alimentation et l'agriculture, et l'Autorité européenne de sécurité des aliments encouragent l'utilisation des insectes qui peuvent contribuer à la sécurité alimentaire et présentent des bénéfices pour l'environnement. &lt;&lt; Mais sur le plan gouvernemental, en France, c'est encore hésitant », conclut Patrick Borel.\n\n</p>\n",
+    "options": [
+      "est une pratique plébiscitée pour ses bienfaits thérapeutiques.",
+      "est un mode alimentaire usité qui provoque encore des réticences.",
+      "est un marqueur culturel spécifique aux cultures africaines et asiatiques.",
+      "une habitude alimentaire qui suscite un engouement mondial."
+    ],
+    "correctIndex": 1,
+    "explanation": "Patrick Borel explique que manger des insectes est une pratique déjà répandue dans le monde (usité), mais il souligne aussi qu’il faut encore éduquer les populations, indiquant qu’il existe des réticences. Les autres options sont inexactes ou trop limitées par rapport au contenu du texte.",
+    "passage_html": "<p>L’industrie des insectes en plein fourmillement </p>\n<p>L’entomophagie, c’est-à-dire le fait de manger des insectes, est déjà répandue dans de nombreux pays. Quelque deux milliards d’habitants sur la planète consomment près de deux mille espèces d’insectes différentes. &lt;&lt; Manger moins de viande et davantage de fruits et légumes implique de jouer sur des leviers psychologiques et culturels, insiste le chercheur Patrick Borel. Il faut tout d'abord éduquer les populations à cette consommation. \n\nCôté environnement, pas d'hésitation. &lt;&lt;&lt; Les fermes à insectes présentent de nombreux avantages par rapport aux élevages de porcs et de bovins, explique le chercheur. Les insectes ont besoin de beaucoup moins d'eau, de moins d'espace, ils produisent moins de gaz à effet de serre. &gt;&gt;&gt; </p>\n<p>Restent les coûts. &lt;&lt;&lt; L'un des problèmes actuels est le coût du kilo de protéine d'insectes, encore trop élevé », souligne Patrick Borel. La filière est naissante, elle aurait besoin d'un coup de pouce pour devenir compétitive. L'Organisation des Nations Unies pour l'alimentation et l'agriculture, et l'Autorité européenne de sécurité des aliments encouragent l'utilisation des insectes qui peuvent contribuer à la sécurité alimentaire et présentent des bénéfices pour l'environnement. &lt;&lt; Mais sur le plan gouvernemental, en France, c'est encore hésitant », conclut Patrick Borel.\n\n</p>\n",
+    "correct_index": 1,
+    "correct_text": "est un mode alimentaire usité qui provoque encore des réticences."
+  },
+  {
+    "number": 34,
+    "prompt": "34.L’élevage d’insectes",
+    "passage": "L’industrie des insectes en plein fourmillement L’entomophagie, c’est-à-dire le fait de manger des insectes, est déjà répandue dans de nombreux pays. Quelque deux milliards d’habitants sur la planète consomment près de deux mille espèces d’insectes différentes. << Manger moins de viande et davantage de fruits et légumes implique de jouer sur des leviers psychologiques et culturels, insiste le chercheur Patrick Borel. Il faut tout d'abord éduquer les populations à cette consommation. Côté environnement, pas d'hésitation. <<< Les fermes à insectes présentent de nombreux avantages par rapport aux élevages de porcs et de bovins, explique le chercheur. Les insectes ont besoin de beaucoup moins d'eau, de moins d'espace, ils produisent moins de gaz à effet de serre. >>> Restent les coûts. <<< L'un des problèmes actuels est le coût du kilo de protéine d'insectes, encore trop élevé », souligne Patrick Borel. La filière est naissante, elle aurait besoin d'un coup de pouce pour devenir compétitive. L'Organisation des Nations Unies pour l'alimentation et l'agriculture, et l'Autorité européenne de sécurité des aliments encouragent l'utilisation des insectes qui peuvent contribuer à la sécurité alimentaire et présentent des bénéfices pour l'environnement. << Mais sur le plan gouvernemental, en France, c'est encore hésitant », conclut Patrick Borel.",
+    "passageHtml": "<p>L’industrie des insectes en plein fourmillement </p>\n<p>L’entomophagie, c’est-à-dire le fait de manger des insectes, est déjà répandue dans de nombreux pays. Quelque deux milliards d’habitants sur la planète consomment près de deux mille espèces d’insectes différentes. &lt;&lt; Manger moins de viande et davantage de fruits et légumes implique de jouer sur des leviers psychologiques et culturels, insiste le chercheur Patrick Borel. Il faut tout d'abord éduquer les populations à cette consommation. \n\nCôté environnement, pas d'hésitation. &lt;&lt;&lt; Les fermes à insectes présentent de nombreux avantages par rapport aux élevages de porcs et de bovins, explique le chercheur. Les insectes ont besoin de beaucoup moins d'eau, de moins d'espace, ils produisent moins de gaz à effet de serre. &gt;&gt;&gt; </p>\n<p>Restent les coûts. &lt;&lt;&lt; L'un des problèmes actuels est le coût du kilo de protéine d'insectes, encore trop élevé », souligne Patrick Borel. La filière est naissante, elle aurait besoin d'un coup de pouce pour devenir compétitive. L'Organisation des Nations Unies pour l'alimentation et l'agriculture, et l'Autorité européenne de sécurité des aliments encouragent l'utilisation des insectes qui peuvent contribuer à la sécurité alimentaire et présentent des bénéfices pour l'environnement. &lt;&lt; Mais sur le plan gouvernemental, en France, c'est encore hésitant », conclut Patrick Borel.\n\n</p>\n",
+    "options": [
+      "est encouragé par les associations d'agriculteurs.",
+      "présente un intérêt écologique évident.",
+      "permet de produire des protéines bon marché.",
+      "peut se développer sans aide financière."
+    ],
+    "correctIndex": 1,
+    "explanation": "Le texte souligne clairement que les fermes à insectes consomment moins d’eau, d’espace, et émettent moins de gaz à effet de serre, ce qui démontre un fort intérêt écologique. Les coûts sont encore élevés, donc ce n’est pas encore bon marché, et un soutien financier est nécessaire pour se développer.",
+    "passage_html": "<p>L’industrie des insectes en plein fourmillement </p>\n<p>L’entomophagie, c’est-à-dire le fait de manger des insectes, est déjà répandue dans de nombreux pays. Quelque deux milliards d’habitants sur la planète consomment près de deux mille espèces d’insectes différentes. &lt;&lt; Manger moins de viande et davantage de fruits et légumes implique de jouer sur des leviers psychologiques et culturels, insiste le chercheur Patrick Borel. Il faut tout d'abord éduquer les populations à cette consommation. \n\nCôté environnement, pas d'hésitation. &lt;&lt;&lt; Les fermes à insectes présentent de nombreux avantages par rapport aux élevages de porcs et de bovins, explique le chercheur. Les insectes ont besoin de beaucoup moins d'eau, de moins d'espace, ils produisent moins de gaz à effet de serre. &gt;&gt;&gt; </p>\n<p>Restent les coûts. &lt;&lt;&lt; L'un des problèmes actuels est le coût du kilo de protéine d'insectes, encore trop élevé », souligne Patrick Borel. La filière est naissante, elle aurait besoin d'un coup de pouce pour devenir compétitive. L'Organisation des Nations Unies pour l'alimentation et l'agriculture, et l'Autorité européenne de sécurité des aliments encouragent l'utilisation des insectes qui peuvent contribuer à la sécurité alimentaire et présentent des bénéfices pour l'environnement. &lt;&lt; Mais sur le plan gouvernemental, en France, c'est encore hésitant », conclut Patrick Borel.\n\n</p>\n",
+    "correct_index": 1,
+    "correct_text": "présente un intérêt écologique évident."
+  },
+  {
+    "number": 35,
+    "prompt": "35.D’après l’article, les feux de végétation",
+    "passage": "Au Canada, les feux de végétation brûlent en moyenne 2,5 millions d’hectares de forêts par année. Les incendies posent alors un défi pour l’aménagement forestier car ils sont à la fois bénéfiques et dangereux. Les feux non-maitrisés peuvent représenter une menace pour les collectivités et détruire d’importantes quantités de ressources. Toutefois, les incendies sont aussi un phénomène naturel et ils participent à la régénération de l’écosystème forestier. Des évaluations de plus en plus précises de la situation des feux au Canada aident les gestionnaires des terres à utiliser les connaissances de la science forestière pour réduire les risques de feu de végétation et à optimiser les avantages de tels feux. Un petit nombre de feux consiste alors en des brûlages dirigés par des forestiers autorisés. Le but est de reproduire les processus naturels liés aux feux de végétation. Ils constituent un précieux outil pour les ressources lorsqu’il s’agit d’améliorer les conditions écologiques et d’éliminer l’accumulation excessive de combustibles. Cependant, tous les feux de végétation ne peuvent pas être contrôlés. Les organismes responsables des forêts exploitent donc la force du feu naturel pour tirer avantage de ses bénéfices écologiques tout en limitant les dommages et les coûts potentiels.",
+    "passageHtml": "<p>Au Canada, les feux de végétation brûlent en moyenne 2,5 millions d’hectares de forêts par année. Les incendies posent alors un défi pour l’aménagement forestier car ils sont à la fois bénéfiques et dangereux.</p>\n<p>Les feux non-maitrisés peuvent représenter une menace pour les collectivités et détruire d’importantes quantités de ressources. Toutefois, les incendies sont aussi un phénomène naturel et ils participent à la régénération de l’écosystème forestier. Des évaluations de plus en plus précises de la situation des feux au Canada aident les gestionnaires des terres à utiliser les connaissances de la science forestière pour réduire les risques de feu de végétation et à optimiser les avantages de tels feux. Un petit nombre de feux consiste alors en des brûlages dirigés par des forestiers autorisés. Le but est de reproduire les processus naturels liés aux feux de végétation. Ils constituent un précieux outil pour les ressources lorsqu’il s’agit d’améliorer les conditions écologiques et d’éliminer l’accumulation excessive de combustibles. </p>\n<p>Cependant, tous les feux de végétation ne peuvent pas être contrôlés. Les organismes responsables des forêts exploitent donc la force du feu naturel pour tirer avantage de ses bénéfices écologiques tout en limitant les dommages et les coûts potentiels.</p>\n",
+    "options": [
+      "représentent une opportunité pour la gestion forestière.",
+      "surviennent de moins en moins à proximité des zones habitées.",
+      "contribuent à la régulation de la superficie des forêts.",
+      "constituent un danger pour le renouvellement de la biodiversité."
+    ],
+    "correctIndex": 0,
+    "explanation": "Le texte indique que les feux peuvent être bénéfiques, notamment pour la régénération de l’écosystème et l’amélioration des conditions écologiques. Les gestionnaires forestiers peuvent les utiliser de manière contrôlée, ce qui montre qu’ils constituent une opportunité pour gérer efficacement les forêts.",
+    "passage_html": "<p>Au Canada, les feux de végétation brûlent en moyenne 2,5 millions d’hectares de forêts par année. Les incendies posent alors un défi pour l’aménagement forestier car ils sont à la fois bénéfiques et dangereux.</p>\n<p>Les feux non-maitrisés peuvent représenter une menace pour les collectivités et détruire d’importantes quantités de ressources. Toutefois, les incendies sont aussi un phénomène naturel et ils participent à la régénération de l’écosystème forestier. Des évaluations de plus en plus précises de la situation des feux au Canada aident les gestionnaires des terres à utiliser les connaissances de la science forestière pour réduire les risques de feu de végétation et à optimiser les avantages de tels feux. Un petit nombre de feux consiste alors en des brûlages dirigés par des forestiers autorisés. Le but est de reproduire les processus naturels liés aux feux de végétation. Ils constituent un précieux outil pour les ressources lorsqu’il s’agit d’améliorer les conditions écologiques et d’éliminer l’accumulation excessive de combustibles. </p>\n<p>Cependant, tous les feux de végétation ne peuvent pas être contrôlés. Les organismes responsables des forêts exploitent donc la force du feu naturel pour tirer avantage de ses bénéfices écologiques tout en limitant les dommages et les coûts potentiels.</p>\n",
+    "correct_index": 0,
+    "correct_text": "représentent une opportunité pour la gestion forestière."
+  },
+  {
+    "number": 36,
+    "prompt": "36.L’article démontre qu’il faut",
+    "passage": "Au Canada, les feux de végétation brûlent en moyenne 2,5 millions d’hectares de forêts par année. Les incendies posent alors un défi pour l’aménagement forestier car ils sont à la fois bénéfiques et dangereux. Les feux non-maitrisés peuvent représenter une menace pour les collectivités et détruire d’importantes quantités de ressources. Toutefois, les incendies sont aussi un phénomène naturel et ils participent à la régénération de l’écosystème forestier. Des évaluations de plus en plus précises de la situation des feux au Canada aident les gestionnaires des terres à utiliser les connaissances de la science forestière pour réduire les risques de feu de végétation et à optimiser les avantages de tels feux. Un petit nombre de feux consiste alors en des brûlages dirigés par des forestiers autorisés. Le but est de reproduire les processus naturels liés aux feux de végétation. Ils constituent un précieux outil pour les ressources lorsqu’il s’agit d’améliorer les conditions écologiques et d’éliminer l’accumulation excessive de combustibles. Cependant, tous les feux de végétation ne peuvent pas être contrôlés. Les organismes responsables des forêts exploitent donc la force du feu naturel pour tirer avantage de ses bénéfices écologiques tout en limitant les dommages et les coûts potentiels.",
+    "passageHtml": "<p>Au Canada, les feux de végétation brûlent en moyenne 2,5 millions d’hectares de forêts par année. Les incendies posent alors un défi pour l’aménagement forestier car ils sont à la fois bénéfiques et dangereux.</p>\n<p>Les feux non-maitrisés peuvent représenter une menace pour les collectivités et détruire d’importantes quantités de ressources. Toutefois, les incendies sont aussi un phénomène naturel et ils participent à la régénération de l’écosystème forestier. Des évaluations de plus en plus précises de la situation des feux au Canada aident les gestionnaires des terres à utiliser les connaissances de la science forestière pour réduire les risques de feu de végétation et à optimiser les avantages de tels feux. Un petit nombre de feux consiste alors en des brûlages dirigés par des forestiers autorisés. Le but est de reproduire les processus naturels liés aux feux de végétation. Ils constituent un précieux outil pour les ressources lorsqu’il s’agit d’améliorer les conditions écologiques et d’éliminer l’accumulation excessive de combustibles. </p>\n<p>Cependant, tous les feux de végétation ne peuvent pas être contrôlés. Les organismes responsables des forêts exploitent donc la force du feu naturel pour tirer avantage de ses bénéfices écologiques tout en limitant les dommages et les coûts potentiels.</p>\n",
+    "options": [
+      "utiliser de manière réfléchie les feux de végétation.",
+      "respecter le cycle naturel de régénération de la forêt.",
+      "faire pousser davantage de bois pour le chauffage.",
+      "financer les recherches sur les bienfaits des feux de végétation."
+    ],
+    "correctIndex": 0,
+    "explanation": "L’article insiste sur l’importance de maîtriser certains incendies pour profiter de leurs effets positifs tout en limitant les risques. Il parle de brûlages dirigés et d'une gestion stratégique des feux naturels, ce qui montre une approche réfléchie et contrôlée.",
+    "passage_html": "<p>Au Canada, les feux de végétation brûlent en moyenne 2,5 millions d’hectares de forêts par année. Les incendies posent alors un défi pour l’aménagement forestier car ils sont à la fois bénéfiques et dangereux.</p>\n<p>Les feux non-maitrisés peuvent représenter une menace pour les collectivités et détruire d’importantes quantités de ressources. Toutefois, les incendies sont aussi un phénomène naturel et ils participent à la régénération de l’écosystème forestier. Des évaluations de plus en plus précises de la situation des feux au Canada aident les gestionnaires des terres à utiliser les connaissances de la science forestière pour réduire les risques de feu de végétation et à optimiser les avantages de tels feux. Un petit nombre de feux consiste alors en des brûlages dirigés par des forestiers autorisés. Le but est de reproduire les processus naturels liés aux feux de végétation. Ils constituent un précieux outil pour les ressources lorsqu’il s’agit d’améliorer les conditions écologiques et d’éliminer l’accumulation excessive de combustibles. </p>\n<p>Cependant, tous les feux de végétation ne peuvent pas être contrôlés. Les organismes responsables des forêts exploitent donc la force du feu naturel pour tirer avantage de ses bénéfices écologiques tout en limitant les dommages et les coûts potentiels.</p>\n",
+    "correct_index": 0,
+    "correct_text": "utiliser de manière réfléchie les feux de végétation."
+  },
+  {
+    "number": 37,
+    "prompt": "37.L’accès en ligne aux services administratifs",
+    "passage": "Maltraitance institutionnelle Conduite à marche forcée, la numérisation de l’accès aux services publics s’applique désormais à des démarches aussi indispensables qu’une demande d’état civil, le règlement d’un impôt, l’obtention d’un permis de séjour. Pourtant, l’obligation de recourir à Internet quotidiennement implique un effort particulier pour ceux qui sont les moins en mesure de le fournir faute de matériel, de savoirs informatiques ou d’assistance des proches. Dès les premiers mots du rapport qu’elle consacre au rôle croissant du numérique dans la relation entre l’administration et ses usagers, la défenseuse des droits Claire Hédon donne le ton: « Dans les permanences de nos délégués territoriaux arrivent des personnes épuisées et désespérées, qui font part de leur soulagement à pouvoir, enfin parler à quelqu’un en chair et en os. » Les plus en difficulté sont souvent les personnes âgées, les ruraux, les non diplômés, les étrangers. Inversement, les cadres, hauts revenus et diplômés du supérieur sont bien équipés en ordinateurs, smartphones et recourent volontiers à l’administration numérique. En somme, plus une personne affronte une situation de précarité sociale, plus il lui est difficile d’accéder à ses droits, à ses prestations, aux services publics. Observant que la situation tend à se dégrader, Mme Hédon rappelle que nul ne peut être privé de ses droits au motif qu’il ne recourt pas au numérique lors de ses échanges avec l’administration. Car pour beaucoup, la dématérialisation forcée n’a pas représenté une simplification mais une forme de maltraitance institutionnelle.",
+    "passageHtml": "<p>Maltraitance institutionnelle </p>\n<p>Conduite à marche forcée, la numérisation de l’accès aux services publics s’applique désormais à des démarches aussi indispensables qu’une demande d’état civil, le règlement d’un impôt, l’obtention d’un permis de séjour. Pourtant, l’obligation de recourir à Internet quotidiennement implique un effort particulier pour ceux qui sont les moins en mesure de le fournir faute de matériel, de savoirs informatiques ou d’assistance des proches. </p>\n<p>Dès les premiers mots du rapport qu’elle consacre au rôle croissant du numérique dans la relation entre l’administration et ses usagers, la défenseuse des droits Claire Hédon donne le ton: « Dans les permanences de nos délégués territoriaux arrivent des personnes épuisées et désespérées, qui font part de leur soulagement à pouvoir, enfin parler à quelqu’un en chair et en os. » Les plus en difficulté sont souvent les personnes âgées, les ruraux, les non diplômés, les étrangers. Inversement, les cadres, hauts revenus et diplômés du supérieur sont bien équipés en ordinateurs, smartphones et recourent volontiers à l’administration numérique. En somme, plus une personne affronte une situation de précarité sociale, plus il lui est difficile d’accéder à ses droits, à ses prestations, aux services publics. </p>\n<p>Observant que la situation tend à se dégrader, Mme Hédon rappelle que nul ne peut être privé de ses droits au motif qu’il ne recourt pas au numérique lors de ses échanges avec l’administration. Car pour beaucoup, la dématérialisation forcée n’a pas représenté une simplification mais une forme de maltraitance institutionnelle.</p>\n",
+    "options": [
+      "justifie des suppressions de postes dans la fonction publique.",
+      "complexifie les démarches pour certaines catégories d'usagers.",
+      "est plébiscité par la plus grande partie de la population française.",
+      "motive les citoyens à développer leurs compétences informatiques."
+    ],
+    "correctIndex": 1,
+    "explanation": "Le texte insiste sur le fait que les personnes en situation de précarité (âgées, peu diplômées, vivant en zone rurale) rencontrent de grandes difficultés face à la dématérialisation des services publics, ce qui rend les démarches plus complexes pour elles.",
+    "passage_html": "<p>Maltraitance institutionnelle </p>\n<p>Conduite à marche forcée, la numérisation de l’accès aux services publics s’applique désormais à des démarches aussi indispensables qu’une demande d’état civil, le règlement d’un impôt, l’obtention d’un permis de séjour. Pourtant, l’obligation de recourir à Internet quotidiennement implique un effort particulier pour ceux qui sont les moins en mesure de le fournir faute de matériel, de savoirs informatiques ou d’assistance des proches. </p>\n<p>Dès les premiers mots du rapport qu’elle consacre au rôle croissant du numérique dans la relation entre l’administration et ses usagers, la défenseuse des droits Claire Hédon donne le ton: « Dans les permanences de nos délégués territoriaux arrivent des personnes épuisées et désespérées, qui font part de leur soulagement à pouvoir, enfin parler à quelqu’un en chair et en os. » Les plus en difficulté sont souvent les personnes âgées, les ruraux, les non diplômés, les étrangers. Inversement, les cadres, hauts revenus et diplômés du supérieur sont bien équipés en ordinateurs, smartphones et recourent volontiers à l’administration numérique. En somme, plus une personne affronte une situation de précarité sociale, plus il lui est difficile d’accéder à ses droits, à ses prestations, aux services publics. </p>\n<p>Observant que la situation tend à se dégrader, Mme Hédon rappelle que nul ne peut être privé de ses droits au motif qu’il ne recourt pas au numérique lors de ses échanges avec l’administration. Car pour beaucoup, la dématérialisation forcée n’a pas représenté une simplification mais une forme de maltraitance institutionnelle.</p>\n",
+    "correct_index": 1,
+    "correct_text": "complexifie les démarches pour certaines catégories d'usagers."
+  },
+  {
+    "number": 38,
+    "prompt": "38.La défenseure des droits dénonce",
+    "passage": "Maltraitance institutionnelle Conduite à marche forcée, la numérisation de l’accès aux services publics s’applique désormais à des démarches aussi indispensables qu’une demande d’état civil, le règlement d’un impôt, l’obtention d’un permis de séjour. Pourtant, l’obligation de recourir à Internet quotidiennement implique un effort particulier pour ceux qui sont les moins en mesure de le fournir faute de matériel, de savoirs informatiques ou d’assistance des proches. Dès les premiers mots du rapport qu’elle consacre au rôle croissant du numérique dans la relation entre l’administration et ses usagers, la défenseuse des droits Claire Hédon donne le ton: « Dans les permanences de nos délégués territoriaux arrivent des personnes épuisées et désespérées, qui font part de leur soulagement à pouvoir, enfin parler à quelqu’un en chair et en os. » Les plus en difficulté sont souvent les personnes âgées, les ruraux, les non diplômés, les étrangers. Inversement, les cadres, hauts revenus et diplômés du supérieur sont bien équipés en ordinateurs, smartphones et recourent volontiers à l’administration numérique. En somme, plus une personne affronte une situation de précarité sociale, plus il lui est difficile d’accéder à ses droits, à ses prestations, aux services publics. Observant que la situation tend à se dégrader, Mme Hédon rappelle que nul ne peut être privé de ses droits au motif qu’il ne recourt pas au numérique lors de ses échanges avec l’administration. Car pour beaucoup, la dématérialisation forcée n’a pas représenté une simplification mais une forme de maltraitance institutionnelle.",
+    "passageHtml": "<p>Maltraitance institutionnelle </p>\n<p>Conduite à marche forcée, la numérisation de l’accès aux services publics s’applique désormais à des démarches aussi indispensables qu’une demande d’état civil, le règlement d’un impôt, l’obtention d’un permis de séjour. Pourtant, l’obligation de recourir à Internet quotidiennement implique un effort particulier pour ceux qui sont les moins en mesure de le fournir faute de matériel, de savoirs informatiques ou d’assistance des proches. </p>\n<p>Dès les premiers mots du rapport qu’elle consacre au rôle croissant du numérique dans la relation entre l’administration et ses usagers, la défenseuse des droits Claire Hédon donne le ton: « Dans les permanences de nos délégués territoriaux arrivent des personnes épuisées et désespérées, qui font part de leur soulagement à pouvoir, enfin parler à quelqu’un en chair et en os. » Les plus en difficulté sont souvent les personnes âgées, les ruraux, les non diplômés, les étrangers. Inversement, les cadres, hauts revenus et diplômés du supérieur sont bien équipés en ordinateurs, smartphones et recourent volontiers à l’administration numérique. En somme, plus une personne affronte une situation de précarité sociale, plus il lui est difficile d’accéder à ses droits, à ses prestations, aux services publics. </p>\n<p>Observant que la situation tend à se dégrader, Mme Hédon rappelle que nul ne peut être privé de ses droits au motif qu’il ne recourt pas au numérique lors de ses échanges avec l’administration. Car pour beaucoup, la dématérialisation forcée n’a pas représenté une simplification mais une forme de maltraitance institutionnelle.</p>\n",
+    "options": [
+      "la complexité d'usage de la plateforme numérique.",
+      "la fragilisation accrue des personnes en difficulté.",
+      "l'insuffisance de l'accueil dans les centres administratifs.",
+      "les dépenses liées à l'achat de matériel pour les particuliers."
+    ],
+    "correctIndex": 1,
+    "explanation": "Claire Hédon, la défenseure des droits, met en lumière le fait que la numérisation des services publics pénalise principalement les personnes déjà vulnérables (personnes âgées, non diplômées, étrangers…), aggravant ainsi leur difficulté d’accès à leurs droits. Ce n’est pas simplement une question de plateforme ou de coût, mais d’exclusion sociale accrue.",
+    "passage_html": "<p>Maltraitance institutionnelle </p>\n<p>Conduite à marche forcée, la numérisation de l’accès aux services publics s’applique désormais à des démarches aussi indispensables qu’une demande d’état civil, le règlement d’un impôt, l’obtention d’un permis de séjour. Pourtant, l’obligation de recourir à Internet quotidiennement implique un effort particulier pour ceux qui sont les moins en mesure de le fournir faute de matériel, de savoirs informatiques ou d’assistance des proches. </p>\n<p>Dès les premiers mots du rapport qu’elle consacre au rôle croissant du numérique dans la relation entre l’administration et ses usagers, la défenseuse des droits Claire Hédon donne le ton: « Dans les permanences de nos délégués territoriaux arrivent des personnes épuisées et désespérées, qui font part de leur soulagement à pouvoir, enfin parler à quelqu’un en chair et en os. » Les plus en difficulté sont souvent les personnes âgées, les ruraux, les non diplômés, les étrangers. Inversement, les cadres, hauts revenus et diplômés du supérieur sont bien équipés en ordinateurs, smartphones et recourent volontiers à l’administration numérique. En somme, plus une personne affronte une situation de précarité sociale, plus il lui est difficile d’accéder à ses droits, à ses prestations, aux services publics. </p>\n<p>Observant que la situation tend à se dégrader, Mme Hédon rappelle que nul ne peut être privé de ses droits au motif qu’il ne recourt pas au numérique lors de ses échanges avec l’administration. Car pour beaucoup, la dématérialisation forcée n’a pas représenté une simplification mais une forme de maltraitance institutionnelle.</p>\n",
+    "correct_index": 1,
+    "correct_text": "la fragilisation accrue des personnes en difficulté."
+  },
+  {
+    "number": 39,
+    "prompt": "39.Selon cet article, la dégradation de l’environnement pourrait susciter",
+    "passage": "La peur ou le déni de l’apocalypse climatique ? Pour comprendre l’étrange accoutumance à des périls amplement démontrés par les scientifiques, l’historienne Judith Rainhorn, décrypte dans ses travaux les processus historiques qui nourrissent, depuis plus d’un siècle, la « fabrique du consentement » aux risques environnementaux. Dans ce domaine comme dans bien d’autres, une puissante mécanique de « déni » étouffe à petit feu la perception de risques qui ne cessent pourtant de s’aggraver. Si ces processus d’accommodements ont permis, au cours de l’histoire, d’apprivoiser la peur des pollutions, ils semblent pourtant impuissants, aujourd’hui, à endiguer la crainte que suscite la dégradation irréversible de la biodiversité et du climat. Les enquêtes d’opinion montrent que la « fabrique du consentement » aux risques environnementaux est en train de s’épuiser : la peur est là, même si elle n’est pas forcément mauvaise conseillère. Cette « heuristique de la peur » permet en effet, selon le philosophe Hans Jonas, de préparer efficacement l’avenir. La peur fonde et stimule la responsabilité sociale de ceux qui ont à décider. Elle est un moyen de prévenir, en l’imaginant, l’expérience d’un mal futur. Elle responsabilise, à la fois sur le plan du sentiment, par l’intuition qu’elle réveille, et sur le plan de l’intelligence, par la réflexion qu’elle ouvre sur la possibilité d’un danger rationnellement prévisible et sur ses conséquences. Est-ce cela qui engendre, ici et là, des projets vertueux destinés à lutter contre les dérèglements climatiques ? Est-ce grâce à ce sentiment souvent décrié que les citoyens prennent peu à peu conscience des dangers engendrés par la folle fuite en avant du progrès ? Est-ce cette crainte qui pousse aujourd’hui les sociétés occidentales à modifier une à une leurs habitudes de production, de consommation et de mobilité ?",
+    "passageHtml": "<p>La peur ou le déni de l’apocalypse climatique ? </p>\n<p> Pour comprendre l’étrange accoutumance à des périls amplement démontrés par les scientifiques, l’historienne Judith Rainhorn, décrypte dans ses travaux les processus historiques qui nourrissent, depuis plus d’un siècle, la « fabrique du consentement » aux risques environnementaux. </p>\n<p>Dans ce domaine comme dans bien d’autres, une puissante mécanique de « déni » étouffe à petit feu la perception de risques qui ne cessent pourtant de s’aggraver. Si ces processus d’accommodements ont permis, au cours de l’histoire, d’apprivoiser la peur des pollutions, ils semblent pourtant impuissants, aujourd’hui, à endiguer la crainte que suscite la dégradation irréversible de la biodiversité et du climat.</p>\n<p>Les enquêtes d’opinion montrent que la « fabrique du consentement » aux risques environnementaux est en train de s’épuiser : la peur est là, même si elle n’est pas forcément mauvaise conseillère. </p>\n<p>Cette « heuristique de la peur » permet en effet, selon le philosophe Hans Jonas, de préparer efficacement l’avenir. La peur fonde et stimule la responsabilité sociale de ceux qui ont à décider. Elle est un moyen de prévenir, en l’imaginant, l’expérience d’un mal futur. Elle responsabilise, à la fois sur le plan du sentiment, par l’intuition qu’elle réveille, et sur le plan de l’intelligence, par la réflexion qu’elle ouvre sur la possibilité d’un danger rationnellement prévisible et sur ses conséquences.</p>\n<p>Est-ce cela qui engendre, ici et là, des projets vertueux destinés à lutter contre les dérèglements climatiques ? Est-ce grâce à ce sentiment souvent décrié que les citoyens prennent peu à peu conscience des dangers engendrés par la folle fuite en avant du progrès ? Est-ce cette crainte qui pousse aujourd’hui les sociétés occidentales à modifier une à une leurs habitudes de production, de consommation et de mobilité ?</p>\n",
+    "options": [
+      "un sentiment de culpabilité chez les citoyens.",
+      "la prise de décision des gouvernements.",
+      "la résignation à un déclin inexorable.",
+      "l'adoption de comportements engagés."
+    ],
+    "correctIndex": 3,
+    "explanation": "Le texte suggère que la peur face à la dégradation environnementale peut avoir un effet positif : elle stimule la responsabilité et encourage des actions concrètes (changements de consommation, production, mobilité). Cette peur permet de prendre conscience du danger et d'agir en conséquence.",
+    "passage_html": "<p>La peur ou le déni de l’apocalypse climatique ? </p>\n<p> Pour comprendre l’étrange accoutumance à des périls amplement démontrés par les scientifiques, l’historienne Judith Rainhorn, décrypte dans ses travaux les processus historiques qui nourrissent, depuis plus d’un siècle, la « fabrique du consentement » aux risques environnementaux. </p>\n<p>Dans ce domaine comme dans bien d’autres, une puissante mécanique de « déni » étouffe à petit feu la perception de risques qui ne cessent pourtant de s’aggraver. Si ces processus d’accommodements ont permis, au cours de l’histoire, d’apprivoiser la peur des pollutions, ils semblent pourtant impuissants, aujourd’hui, à endiguer la crainte que suscite la dégradation irréversible de la biodiversité et du climat.</p>\n<p>Les enquêtes d’opinion montrent que la « fabrique du consentement » aux risques environnementaux est en train de s’épuiser : la peur est là, même si elle n’est pas forcément mauvaise conseillère. </p>\n<p>Cette « heuristique de la peur » permet en effet, selon le philosophe Hans Jonas, de préparer efficacement l’avenir. La peur fonde et stimule la responsabilité sociale de ceux qui ont à décider. Elle est un moyen de prévenir, en l’imaginant, l’expérience d’un mal futur. Elle responsabilise, à la fois sur le plan du sentiment, par l’intuition qu’elle réveille, et sur le plan de l’intelligence, par la réflexion qu’elle ouvre sur la possibilité d’un danger rationnellement prévisible et sur ses conséquences.</p>\n<p>Est-ce cela qui engendre, ici et là, des projets vertueux destinés à lutter contre les dérèglements climatiques ? Est-ce grâce à ce sentiment souvent décrié que les citoyens prennent peu à peu conscience des dangers engendrés par la folle fuite en avant du progrès ? Est-ce cette crainte qui pousse aujourd’hui les sociétés occidentales à modifier une à une leurs habitudes de production, de consommation et de mobilité ?</p>\n",
+    "correct_index": 3,
+    "correct_text": "l'adoption de comportements engagés."
+  },
+  {
+    "number": 40,
+    "prompt": "40.D’après l’auteur, la peur",
+    "passage": "La peur ou le déni de l’apocalypse climatique ? Pour comprendre l’étrange accoutumance à des périls amplement démontrés par les scientifiques, l’historienne Judith Rainhorn, décrypte dans ses travaux les processus historiques qui nourrissent, depuis plus d’un siècle, la « fabrique du consentement » aux risques environnementaux. Dans ce domaine comme dans bien d’autres, une puissante mécanique de « déni » étouffe à petit feu la perception de risques qui ne cessent pourtant de s’aggraver. Si ces processus d’accommodements ont permis, au cours de l’histoire, d’apprivoiser la peur des pollutions, ils semblent pourtant impuissants, aujourd’hui, à endiguer la crainte que suscite la dégradation irréversible de la biodiversité et du climat. Les enquêtes d’opinion montrent que la « fabrique du consentement » aux risques environnementaux est en train de s’épuiser : la peur est là, même si elle n’est pas forcément mauvaise conseillère. Cette « heuristique de la peur » permet en effet, selon le philosophe Hans Jonas, de préparer efficacement l’avenir. La peur fonde et stimule la responsabilité sociale de ceux qui ont à décider. Elle est un moyen de prévenir, en l’imaginant, l’expérience d’un mal futur. Elle responsabilise, à la fois sur le plan du sentiment, par l’intuition qu’elle réveille, et sur le plan de l’intelligence, par la réflexion qu’elle ouvre sur la possibilité d’un danger rationnellement prévisible et sur ses conséquences. Est-ce cela qui engendre, ici et là, des projets vertueux destinés à lutter contre les dérèglements climatiques ? Est-ce grâce à ce sentiment souvent décrié que les citoyens prennent peu à peu conscience des dangers engendrés par la folle fuite en avant du progrès ? Est-ce cette crainte qui pousse aujourd’hui les sociétés occidentales à modifier une à une leurs habitudes de production, de consommation et de mobilité ?",
+    "passageHtml": "<p>La peur ou le déni de l’apocalypse climatique ? </p>\n<p> Pour comprendre l’étrange accoutumance à des périls amplement démontrés par les scientifiques, l’historienne Judith Rainhorn, décrypte dans ses travaux les processus historiques qui nourrissent, depuis plus d’un siècle, la « fabrique du consentement » aux risques environnementaux. </p>\n<p>Dans ce domaine comme dans bien d’autres, une puissante mécanique de « déni » étouffe à petit feu la perception de risques qui ne cessent pourtant de s’aggraver. Si ces processus d’accommodements ont permis, au cours de l’histoire, d’apprivoiser la peur des pollutions, ils semblent pourtant impuissants, aujourd’hui, à endiguer la crainte que suscite la dégradation irréversible de la biodiversité et du climat.</p>\n<p>Les enquêtes d’opinion montrent que la « fabrique du consentement » aux risques environnementaux est en train de s’épuiser : la peur est là, même si elle n’est pas forcément mauvaise conseillère. </p>\n<p>Cette « heuristique de la peur » permet en effet, selon le philosophe Hans Jonas, de préparer efficacement l’avenir. La peur fonde et stimule la responsabilité sociale de ceux qui ont à décider. Elle est un moyen de prévenir, en l’imaginant, l’expérience d’un mal futur. Elle responsabilise, à la fois sur le plan du sentiment, par l’intuition qu’elle réveille, et sur le plan de l’intelligence, par la réflexion qu’elle ouvre sur la possibilité d’un danger rationnellement prévisible et sur ses conséquences.</p>\n<p>Est-ce cela qui engendre, ici et là, des projets vertueux destinés à lutter contre les dérèglements climatiques ? Est-ce grâce à ce sentiment souvent décrié que les citoyens prennent peu à peu conscience des dangers engendrés par la folle fuite en avant du progrès ? Est-ce cette crainte qui pousse aujourd’hui les sociétés occidentales à modifier une à une leurs habitudes de production, de consommation et de mobilité ?</p>\n",
+    "options": [
+      "entrave l'action en exagérant le danger.",
+      "invite à remettre en cause certaines hypothèses.",
+      "permet de visualiser la menace pour mieux l'éviter.",
+      "déclenche des réactions chaotiques face à l'urgence."
+    ],
+    "correctIndex": 2,
+    "explanation": "Le texte évoque l’heuristique de la peur (concept du philosophe Hans Jonas) comme un outil positif : elle permet d’anticiper les dangers, de réfléchir aux conséquences possibles et donc de préparer l’avenir. La peur responsabilise et stimule l’action réfléchie, loin des réactions paniquées ou irrationnelles.",
+    "passage_html": "<p>La peur ou le déni de l’apocalypse climatique ? </p>\n<p> Pour comprendre l’étrange accoutumance à des périls amplement démontrés par les scientifiques, l’historienne Judith Rainhorn, décrypte dans ses travaux les processus historiques qui nourrissent, depuis plus d’un siècle, la « fabrique du consentement » aux risques environnementaux. </p>\n<p>Dans ce domaine comme dans bien d’autres, une puissante mécanique de « déni » étouffe à petit feu la perception de risques qui ne cessent pourtant de s’aggraver. Si ces processus d’accommodements ont permis, au cours de l’histoire, d’apprivoiser la peur des pollutions, ils semblent pourtant impuissants, aujourd’hui, à endiguer la crainte que suscite la dégradation irréversible de la biodiversité et du climat.</p>\n<p>Les enquêtes d’opinion montrent que la « fabrique du consentement » aux risques environnementaux est en train de s’épuiser : la peur est là, même si elle n’est pas forcément mauvaise conseillère. </p>\n<p>Cette « heuristique de la peur » permet en effet, selon le philosophe Hans Jonas, de préparer efficacement l’avenir. La peur fonde et stimule la responsabilité sociale de ceux qui ont à décider. Elle est un moyen de prévenir, en l’imaginant, l’expérience d’un mal futur. Elle responsabilise, à la fois sur le plan du sentiment, par l’intuition qu’elle réveille, et sur le plan de l’intelligence, par la réflexion qu’elle ouvre sur la possibilité d’un danger rationnellement prévisible et sur ses conséquences.</p>\n<p>Est-ce cela qui engendre, ici et là, des projets vertueux destinés à lutter contre les dérèglements climatiques ? Est-ce grâce à ce sentiment souvent décrié que les citoyens prennent peu à peu conscience des dangers engendrés par la folle fuite en avant du progrès ? Est-ce cette crainte qui pousse aujourd’hui les sociétés occidentales à modifier une à une leurs habitudes de production, de consommation et de mobilité ?</p>\n",
+    "correct_index": 2,
+    "correct_text": "permet de visualiser la menace pour mieux l'éviter."
+  }
+]

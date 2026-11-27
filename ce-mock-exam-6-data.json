@@ -1,0 +1,682 @@
+[
+  {
+    "number": 1,
+    "prompt": "1.Où peut-on trouver ce panneau ?",
+    "passage": "INTERDICTION ! TEMPORAIRE DE BAIGNADE",
+    "passageHtml": "<p>INTERDICTION !<br>\nTEMPORAIRE DE BAIGNADE</p>\n",
+    "options": [
+      "À un passage à niveau.",
+      "À l'entrée d'une école de danse.",
+      "À l'entrée d'une plage.",
+      "À l'entrée d'un marché."
+    ],
+    "correctIndex": 2,
+    "explanation": "Ce panneau est placé principalement à l'entrée des plages pour informer les baigneurs qu'il est temporairement interdit de se baigner. Il n'est pas utilisé dans des contextes comme les passages à niveau, les écoles de danse ou les marchés.",
+    "passage_html": "<p>INTERDICTION !<br>\nTEMPORAIRE DE BAIGNADE</p>\n",
+    "correct_index": 2,
+    "correct_text": "À l'entrée d'une plage."
+  },
+  {
+    "number": 2,
+    "prompt": "2.Ce document représente…",
+    "passage": "Médiathèque Armand Dubois La lecture, une porte ouverte sur un monde enchante Carte de lecteur UN Tél. +33 73 24 67 90 33 Place de la Mairie-Merville www.Armandduboisbib.fr",
+    "passageHtml": "<p>Médiathèque Armand Dubois<br>\nLa lecture, une porte ouverte sur un monde enchante</p>\n<p>Carte de lecteur</p>\n<p>UN<br>\nTél. +33 73 24 67 90<br>\n33 Place de la Mairie-Merville<br>\nwww.Armandduboisbib.fr</p>\n",
+    "options": [
+      "Une carte permettant de participer à une élection.",
+      "Un laissez-passer permettant l'accès à une bibliothèque.",
+      "Une carte permettant d'acheter des livres à bas prix.",
+      "Une carte permettant d'accéder au salon du livre."
+    ],
+    "correctIndex": 1,
+    "explanation": "Le document mentionné est une \"carte de lecteur\" pour la médiathèque Armand Dubois, ce qui en fait un laissez-passer permettant l'accès à la bibliothèque.",
+    "passage_html": "<p>Médiathèque Armand Dubois<br>\nLa lecture, une porte ouverte sur un monde enchante</p>\n<p>Carte de lecteur</p>\n<p>UN<br>\nTél. +33 73 24 67 90<br>\n33 Place de la Mairie-Merville<br>\nwww.Armandduboisbib.fr</p>\n",
+    "correct_index": 1,
+    "correct_text": "Un laissez-passer permettant l'accès à une bibliothèque."
+  },
+  {
+    "number": 3,
+    "prompt": "3.Ce document est…",
+    "passage": "Résidence SITARELLA Votre maison de vacances!!! Idéale pour les familles et les groupes Domaine de 600 m² en pleine campagne Grande piscine, aires de jeux, four à pizza, baby-foot, billard, Internet, etc. Contact: +33 45 23 12 89 76",
+    "passageHtml": "<p>Résidence SITARELLA<br>\nVotre maison de vacances!!!</p>\n<p>Idéale pour les familles et les groupes</p>\n<p>Domaine de 600 m² en pleine campagne</p>\n<p>Grande piscine, aires de jeux, four à pizza, baby-foot, billard, Internet, etc.<br>\nContact: +33 45 23 12 89 76</p>\n",
+    "options": [
+      "Un programme de loisirs.",
+      "Une annonce publicitaire.",
+      "Un plan de maison.",
+      "Une petite annonce."
+    ],
+    "correctIndex": 1,
+    "explanation": "Le document présente les caractéristiques et les services d'une résidence de vacances, ce qui en fait une annonce publicitaire.",
+    "passage_html": "<p>Résidence SITARELLA<br>\nVotre maison de vacances!!!</p>\n<p>Idéale pour les familles et les groupes</p>\n<p>Domaine de 600 m² en pleine campagne</p>\n<p>Grande piscine, aires de jeux, four à pizza, baby-foot, billard, Internet, etc.<br>\nContact: +33 45 23 12 89 76</p>\n",
+    "correct_index": 1,
+    "correct_text": "Une annonce publicitaire."
+  },
+  {
+    "number": 4,
+    "prompt": "4.Chez Adelaïde & Partenaires, on peut…",
+    "passage": "Adelaide & Partenaires La beauté à portée de main Mettez au point des produits cosmétiques avec des ingrédients sains et naturels au travers de différents ateliers. Découvrez comment faire vos propres produits pour le corps, le visage et les cheveux. Pour vous, vos amis et pour faire des cadeaux!",
+    "passageHtml": "<p>Adelaide &amp; Partenaires<br>\n La beauté à portée de main</p>\n<p>Mettez au point des produits cosmétiques avec des ingrédients sains et naturels au travers de différents ateliers. Découvrez comment faire vos propres produits pour le corps, le visage et les cheveux. Pour vous, vos amis et pour faire des cadeaux!</p>\n",
+    "options": [
+      "Commander des produits cosmétiques.",
+      "Créer des soins de beauté maison.",
+      "Acheter des produits de beauté en ligne.",
+      "Acheter des soins de beauté naturels."
+    ],
+    "correctIndex": 1,
+    "explanation": "Adelaïde & Partenaires propose des ateliers pour créer soi-même des produits cosmétiques naturels, ce qui permet de fabriquer des soins de beauté maison.",
+    "passage_html": "<p>Adelaide &amp; Partenaires<br>\n La beauté à portée de main</p>\n<p>Mettez au point des produits cosmétiques avec des ingrédients sains et naturels au travers de différents ateliers. Découvrez comment faire vos propres produits pour le corps, le visage et les cheveux. Pour vous, vos amis et pour faire des cadeaux!</p>\n",
+    "correct_index": 1,
+    "correct_text": "Créer des soins de beauté maison."
+  },
+  {
+    "number": 5,
+    "prompt": "5.Ce document ne précise pas…",
+    "passage": "Découvrez le nouveau centre de relaxation Spa Sérénité ! Profitez de notre offre de lancement gratuite le 20 juillet dès 13 heures. Rejoignez-nous pour une journée de bien-être exceptionnel à travers des séances de massage. Réservez dès maintenant. Spa Sérénité, votre havre de paix en plein cœur de la ville sis à côté de la pharmacie Dalia.",
+    "passageHtml": "<p>Découvrez le nouveau centre de relaxation Spa Sérénité !</p>\n<p>Profitez de notre offre de lancement gratuite le 20 juillet dès 13 heures. Rejoignez-nous pour une journée de bien-être exceptionnel à travers des séances de massage. Réservez dès maintenant.</p>\n<p>Spa Sérénité, votre havre de paix en plein cœur de la ville sis à côté de la pharmacie Dalia.</p>\n",
+    "options": [
+      "Le contact téléphonique.",
+      "Le prix des séances.",
+      "La date et l'heure.",
+      "La localisation."
+    ],
+    "correctIndex": 0,
+    "explanation": "Le document indique le prix, la date et l’heure, et la localisation, mais aucun numéro de téléphone n’est mentionné.",
+    "passage_html": "<p>Découvrez le nouveau centre de relaxation Spa Sérénité !</p>\n<p>Profitez de notre offre de lancement gratuite le 20 juillet dès 13 heures. Rejoignez-nous pour une journée de bien-être exceptionnel à travers des séances de massage. Réservez dès maintenant.</p>\n<p>Spa Sérénité, votre havre de paix en plein cœur de la ville sis à côté de la pharmacie Dalia.</p>\n",
+    "correct_index": 0,
+    "correct_text": "Le contact téléphonique."
+  },
+  {
+    "number": 6,
+    "prompt": "6.Peuvent prendre part à cette activité…",
+    "passage": "Rejoignez-nous pour des séances de marche nordique, spécialement conçues pour les personnes âgées amateurs de bien-être et de convivialité! Rendez-vous tous les mardis et jeudis à partir du 15 juillet, de 10h à 11h30. Prix: 10€ par session. Nos animateurs expérimentés vous accompagneront pour une expérience agréable, adaptée à tous les niveaux. Inscrivez-vous dès maintenant en appelant le 123-456-789 ou en visitant notre site web www.helsinkisport.fi. Redécouvrez la joie de bouger ensemble!",
+    "passageHtml": "<p>Rejoignez-nous pour des séances de marche nordique, spécialement conçues pour les personnes âgées amateurs de bien-être et de convivialité!</p>\n<p>Rendez-vous tous les mardis et jeudis à partir du 15 juillet, de 10h à 11h30. Prix: 10€ par session. Nos animateurs expérimentés vous accompagneront pour une expérience agréable, adaptée à tous les niveaux. Inscrivez-vous dès maintenant en appelant le 123-456-789 ou en visitant notre site web www.helsinkisport.fi. Redécouvrez la joie de bouger ensemble!</p>\n",
+    "options": [
+      "Les séniors sans expérience.",
+      "Tout individu passionné de marche.",
+      "Les séniors avec ou sans expérience.",
+      "Les personnes âgées ayant de l'expérience."
+    ],
+    "correctIndex": 2,
+    "explanation": "L'activité est spécialement adaptée pour les personnes âgées, avec des séances qui conviennent à tous les niveaux, qu'elles aient de l'expérience en marche nordique ou non.",
+    "passage_html": "<p>Rejoignez-nous pour des séances de marche nordique, spécialement conçues pour les personnes âgées amateurs de bien-être et de convivialité!</p>\n<p>Rendez-vous tous les mardis et jeudis à partir du 15 juillet, de 10h à 11h30. Prix: 10€ par session. Nos animateurs expérimentés vous accompagneront pour une expérience agréable, adaptée à tous les niveaux. Inscrivez-vous dès maintenant en appelant le 123-456-789 ou en visitant notre site web www.helsinkisport.fi. Redécouvrez la joie de bouger ensemble!</p>\n",
+    "correct_index": 2,
+    "correct_text": "Les séniors avec ou sans expérience."
+  },
+  {
+    "number": 7,
+    "prompt": "7.Éléanore me parle a pour ambition de…",
+    "passage": "Eléanore me parle Rejoignez Éléanore pour un voyage ludique vers une alimentation plus saine et joyeuse! L’activité propose de découvrir le plaisir de manger sainement à travers des jeux interactifs et des ateliers créatifs. Les enfants apprendront l’importance des fruits et légumes, des repas équilibrés, et des portions adéquates. Des histoires et des chansons sur les aliments compléteront l’expérience, rendant l’apprentissage amusant et engageant.",
+    "passageHtml": "<p>Eléanore me parle</p>\n<p>Rejoignez Éléanore pour un voyage ludique vers une alimentation plus saine et joyeuse! L’activité propose de découvrir le plaisir de manger sainement à travers des jeux interactifs et des ateliers créatifs. Les enfants apprendront l’importance des fruits et légumes, des repas équilibrés, et des portions adéquates. Des histoires et des chansons sur les aliments compléteront l’expérience, rendant l’apprentissage amusant et engageant.</p>\n",
+    "options": [
+      "Faire découvrir des histoires et des chansons sur les aliments.",
+      "Apprendre aux enfants à cuisiner des recettes simples.",
+      "Maîtriser le profil alimentaire des tout-petits.",
+      "Promouvoir de meilleurs comportements alimentaires."
+    ],
+    "correctIndex": 3,
+    "explanation": "L'activité d'Éléanore vise à promouvoir de meilleurs comportements alimentaires chez les enfants, en les sensibilisant à l'importance d'une alimentation saine et équilibrée à travers des jeux et des ateliers.",
+    "passage_html": "<p>Eléanore me parle</p>\n<p>Rejoignez Éléanore pour un voyage ludique vers une alimentation plus saine et joyeuse! L’activité propose de découvrir le plaisir de manger sainement à travers des jeux interactifs et des ateliers créatifs. Les enfants apprendront l’importance des fruits et légumes, des repas équilibrés, et des portions adéquates. Des histoires et des chansons sur les aliments compléteront l’expérience, rendant l’apprentissage amusant et engageant.</p>\n",
+    "correct_index": 3,
+    "correct_text": "Promouvoir de meilleurs comportements alimentaires."
+  },
+  {
+    "number": 8,
+    "prompt": "8.Reprenons notre récit après cette petite _______",
+    "passage": "",
+    "passageHtml": "",
+    "options": [
+      "Angulation",
+      "Élision",
+      "Digression",
+      "Complexion"
+    ],
+    "correctIndex": 2,
+    "explanation": "Le terme \"digression\" fait référence à un écart par rapport au sujet principal du récit, souvent pour ajouter une parenthèse ou un commentaire avant de revenir au fil principal de l'histoire.",
+    "passage_html": "",
+    "correct_index": 2,
+    "correct_text": "Digression"
+  },
+  {
+    "number": 9,
+    "prompt": "9.Quel candidat ________ son adversaire durant la campagne.",
+    "passage": "",
+    "passageHtml": "",
+    "options": [
+      "Il joue",
+      "Étendu",
+      "Affublé",
+      "Vilipendé"
+    ],
+    "correctIndex": 3,
+    "explanation": "Le mot \"vilipendé\" signifie critiqué ou dénigré de manière sévère. Dans ce contexte, il désigne un candidat qui a été violemment critiqué ou attaqué par son adversaire durant la campagne.",
+    "passage_html": "",
+    "correct_index": 3,
+    "correct_text": "Vilipendé"
+  },
+  {
+    "number": 10,
+    "prompt": "10.Ce placement a _______ nos économies.",
+    "passage": "",
+    "passageHtml": "",
+    "options": [
+      "Gazouillé",
+      "Bonifié",
+      "Arpenté",
+      "Entrepris"
+    ],
+    "correctIndex": 1,
+    "explanation": "Le verbe \"bonifié\" signifie améliorer ou augmenter la valeur de quelque chose. Dans ce cas, il indique que le placement a eu un effet positif sur les économies, les augmentant ou les améliorant.",
+    "passage_html": "",
+    "correct_index": 1,
+    "correct_text": "Bonifié"
+  },
+  {
+    "number": 11,
+    "prompt": "11.Ce titre du journal ‘La Tribune’ a _______ l’opinion publique.",
+    "passage": "",
+    "passageHtml": "",
+    "options": [
+      "Sympathisé",
+      "Effleuré",
+      "Frimé",
+      "Ému"
+    ],
+    "correctIndex": 3,
+    "explanation": "Le verbe \"ému\" signifie susciter une émotion ou toucher profondément. Ici, il indique que le titre du journal a provoqué une réaction émotionnelle dans l'opinion publique.",
+    "passage_html": "",
+    "correct_index": 3,
+    "correct_text": "Ému"
+  },
+  {
+    "number": 12,
+    "prompt": "12.Il est ________ contre le mauvais comportement de sa fille.",
+    "passage": "",
+    "passageHtml": "",
+    "options": [
+      "Redescendu",
+      "Remonté",
+      "Revenu",
+      "Renvoyé"
+    ],
+    "correctIndex": 1,
+    "explanation": "L'expression \"remonté\" signifie être en colère ou agité. Dans ce cas, cela indique que la personne est énervée ou contrariée par le mauvais comportement de sa fille.",
+    "passage_html": "",
+    "correct_index": 1,
+    "correct_text": "Remonté"
+  },
+  {
+    "number": 13,
+    "prompt": "13.Cette histoire s’apparente à une _______ policière.",
+    "passage": "",
+    "passageHtml": "",
+    "options": [
+      "Détective",
+      "Écharde",
+      "Bavure",
+      "Envol"
+    ],
+    "correctIndex": 0,
+    "explanation": "L'expression correcte ici est \"une enquête policière\". Le mot \"envol\" ne correspond pas, mais \"détective\" ferait sens si l'on parlait de ce genre d'histoire.",
+    "passage_html": "",
+    "correct_index": 0,
+    "correct_text": "Détective"
+  },
+  {
+    "number": 14,
+    "prompt": "14.(1)",
+    "passage": "(1) _________ à la physiologie de l’entreprise compare son fonctionnement à celui d’un organisme vivant. Chaque département agit comme un organe, interconnecté et essentiel à la survie globale. L’équilibre, la communication interne et l’adaptation aux externes sont cruciaux pour maintenir la santé et la performance de l’entreprise. (2) _________ dans l’environnement économique sont des facteurs clés qui influencent la stratégie de l’entreprise.",
+    "passageHtml": "<p> (1) _________ à la physiologie de l’entreprise compare son fonctionnement à celui d’un organisme vivant. Chaque département agit comme un organe, interconnecté et essentiel à la survie globale. L’équilibre, la communication interne et l’adaptation aux externes sont cruciaux pour maintenir la santé et la performance de l’entreprise. (2) _________ dans l’environnement économique sont des facteurs clés qui influencent la stratégie de l’entreprise.</p>\n",
+    "options": [
+      "Bridement",
+      "Accablement",
+      "Déploiement",
+      "Fonctionnement"
+    ],
+    "correctIndex": 3,
+    "explanation": "Le mot \"fonctionnement\" est le plus adapté ici, car il se réfère au mode de fonctionnement de l'entreprise, comparé à celui d'un organisme vivant.",
+    "passage_html": "<p> (1) _________ à la physiologie de l’entreprise compare son fonctionnement à celui d’un organisme vivant. Chaque département agit comme un organe, interconnecté et essentiel à la survie globale. L’équilibre, la communication interne et l’adaptation aux externes sont cruciaux pour maintenir la santé et la performance de l’entreprise. (2) _________ dans l’environnement économique sont des facteurs clés qui influencent la stratégie de l’entreprise.</p>\n",
+    "correct_index": 3,
+    "correct_text": "Fonctionnement"
+  },
+  {
+    "number": 15,
+    "prompt": "15.(2)",
+    "passage": "(1) _________ à la physiologie de l’entreprise compare son fonctionnement à celui d’un organisme vivant. Chaque département agit comme un organe, interconnecté et essentiel à la survie globale. L’équilibre, la communication interne et l’adaptation aux externes sont cruciaux pour maintenir la santé et la performance de l’entreprise. (2) _________ dans l’environnement économique sont des facteurs clés qui influencent la stratégie de l’entreprise.",
+    "passageHtml": "<p> (1) _________ à la physiologie de l’entreprise compare son fonctionnement à celui d’un organisme vivant. Chaque département agit comme un organe, interconnecté et essentiel à la survie globale. L’équilibre, la communication interne et l’adaptation aux externes sont cruciaux pour maintenir la santé et la performance de l’entreprise. (2) _________ dans l’environnement économique sont des facteurs clés qui influencent la stratégie de l’entreprise.</p>\n",
+    "options": [
+      "Délitements",
+      "Examens",
+      "Changements",
+      "Développements"
+    ],
+    "correctIndex": 2,
+    "explanation": "Les \"changements\" dans l'environnement économique sont des facteurs clés qui influencent la stratégie de l'entreprise, ce qui est le sens de la phrase.",
+    "passage_html": "<p> (1) _________ à la physiologie de l’entreprise compare son fonctionnement à celui d’un organisme vivant. Chaque département agit comme un organe, interconnecté et essentiel à la survie globale. L’équilibre, la communication interne et l’adaptation aux externes sont cruciaux pour maintenir la santé et la performance de l’entreprise. (2) _________ dans l’environnement économique sont des facteurs clés qui influencent la stratégie de l’entreprise.</p>\n",
+    "correct_index": 2,
+    "correct_text": "Changements"
+  },
+  {
+    "number": 16,
+    "prompt": "16.(1)",
+    "passage": "(1) _________ Les rapports des pays qui se regardent en chiens de faïence se caractérisent par une … mutuelle et des tensions latentes. Bien qu’évitant les conflits ouverts, ces relations sont marquées par des rivalités et des provocations. Cette situation instable rend difficile la coopération et le dialogue entre les nations. Ces relations ne sont pas propices à un dialogue (2) _________ entre les nations.",
+    "passageHtml": "<p>(1) _________ Les rapports des pays qui se regardent en chiens de faïence se caractérisent par une … mutuelle et des tensions latentes. Bien qu’évitant les conflits ouverts, ces relations sont marquées par des rivalités et des provocations. Cette situation instable rend difficile la coopération et le dialogue entre les nations. Ces relations ne sont pas propices à un dialogue  (2) _________ entre les nations.</p>\n",
+    "options": [
+      "Confiance",
+      "Méfiance",
+      "Crédulité",
+      "Assurance"
+    ],
+    "correctIndex": 1,
+    "explanation": "Le terme \"méfiance\" est le plus approprié ici, car il décrit l'absence de confiance, souvent caractéristique des relations tendues entre pays en conflit ou en rivalité.",
+    "passage_html": "<p>(1) _________ Les rapports des pays qui se regardent en chiens de faïence se caractérisent par une … mutuelle et des tensions latentes. Bien qu’évitant les conflits ouverts, ces relations sont marquées par des rivalités et des provocations. Cette situation instable rend difficile la coopération et le dialogue entre les nations. Ces relations ne sont pas propices à un dialogue  (2) _________ entre les nations.</p>\n",
+    "correct_index": 1,
+    "correct_text": "Méfiance"
+  },
+  {
+    "number": 17,
+    "prompt": "17.(2)",
+    "passage": "(1) _________ Les rapports des pays qui se regardent en chiens de faïence se caractérisent par une … mutuelle et des tensions latentes. Bien qu’évitant les conflits ouverts, ces relations sont marquées par des rivalités et des provocations. Cette situation instable rend difficile la coopération et le dialogue entre les nations. Ces relations ne sont pas propices à un dialogue (2) _________ entre les nations.",
+    "passageHtml": "<p>(1) _________ Les rapports des pays qui se regardent en chiens de faïence se caractérisent par une … mutuelle et des tensions latentes. Bien qu’évitant les conflits ouverts, ces relations sont marquées par des rivalités et des provocations. Cette situation instable rend difficile la coopération et le dialogue entre les nations. Ces relations ne sont pas propices à un dialogue  (2) _________ entre les nations.</p>\n",
+    "options": [
+      "Idéaliste",
+      "Carlin",
+      "Constructif",
+      "Communicatif"
+    ],
+    "correctIndex": 2,
+    "explanation": "Le terme \"constructif\" est le plus adapté ici, car il évoque un dialogue positif et productif, qui est difficile à établir dans des relations marquées par la méfiance et les tensions.",
+    "passage_html": "<p>(1) _________ Les rapports des pays qui se regardent en chiens de faïence se caractérisent par une … mutuelle et des tensions latentes. Bien qu’évitant les conflits ouverts, ces relations sont marquées par des rivalités et des provocations. Cette situation instable rend difficile la coopération et le dialogue entre les nations. Ces relations ne sont pas propices à un dialogue  (2) _________ entre les nations.</p>\n",
+    "correct_index": 2,
+    "correct_text": "Constructif"
+  },
+  {
+    "number": 18,
+    "prompt": "18.Quel véhicule est de seconde main ?",
+    "passage": "Véhicule 1 À vendre : SUV neuf de marque Toyota, dernier modèle. Équipé de technologies de pointe et de fonctionnalités modernes, offrant confort et sécurité. Idéal pour tous types de trajets, en ville ou en pleine nature. Visite et essai sur rendez-vous. Ne manquez pas cette opportunité ! Véhicule 2 À vendre : Magnifique voiture avec seulement 5 000 kilomètres au compteur. En excellent état, entretenue avec soin. Équipée de fonctionnalités modernes pour un confort optimal. Idéale pour les trajets quotidiens ou les escapades du week-end. Ne manquez pas cette opportunité ! Véhicule 3 À vendre : Véhicule de campagne de marque Toyota. Dernier modèle avec équipements modernes, idéal pour les terrains variés et les escapades rurales. Confort et robustesse assurés. Visite et essai sur rendez-vous. Saisissez cette opportunité unique pour vos aventures en plein air! Véhicule 4 À vendre : Superbe Toyota, dernier modèle, jamais utilisé, avec boîte de vitesse automatique. Équipée des technologies les plus récentes, offrant confort et sécurité. Parfaite pour tous types de trajets. Visite et essai sur rendez-vous. Saisissez cette opportunité exceptionnelle !",
+    "passageHtml": "<p>Véhicule 1<br>\nÀ vendre : SUV neuf de marque Toyota, dernier modèle. Équipé de technologies de pointe et de fonctionnalités modernes, offrant confort et sécurité. Idéal pour tous types de trajets, en ville ou en pleine nature. Visite et essai sur rendez-vous. Ne manquez pas cette opportunité !</p>\n<p>Véhicule 2<br>\n À vendre : Magnifique voiture avec seulement 5 000 kilomètres au compteur. En excellent état, entretenue avec soin. Équipée de fonctionnalités modernes pour un confort optimal. Idéale pour les trajets quotidiens ou les escapades du week-end. Ne manquez pas cette opportunité !</p>\n<p>Véhicule 3<br>\n À vendre : Véhicule de campagne de marque Toyota. Dernier modèle avec équipements modernes, idéal pour les terrains variés et les escapades rurales. Confort et robustesse assurés. Visite et essai sur rendez-vous. Saisissez cette opportunité unique pour vos aventures en plein air!</p>\n<p>Véhicule 4<br>\n À vendre : Superbe Toyota, dernier modèle, jamais utilisé, avec boîte de vitesse automatique. Équipée des technologies les plus récentes, offrant confort et sécurité. Parfaite pour tous types de trajets. Visite et essai sur rendez-vous. Saisissez cette opportunité exceptionnelle !</p>\n",
+    "options": [
+      "Véhicule 1",
+      "Véhicule 2",
+      "Véhicule 3",
+      "Véhicule 4"
+    ],
+    "correctIndex": 1,
+    "explanation": "Le Véhicule 2 est de seconde main, car il est décrit comme ayant \"seulement 5 000 kilomètres au compteur\" et étant \"en excellent état, entretenue avec soin\", ce qui indique qu'il a déjà été utilisé.",
+    "passage_html": "<p>Véhicule 1<br>\nÀ vendre : SUV neuf de marque Toyota, dernier modèle. Équipé de technologies de pointe et de fonctionnalités modernes, offrant confort et sécurité. Idéal pour tous types de trajets, en ville ou en pleine nature. Visite et essai sur rendez-vous. Ne manquez pas cette opportunité !</p>\n<p>Véhicule 2<br>\n À vendre : Magnifique voiture avec seulement 5 000 kilomètres au compteur. En excellent état, entretenue avec soin. Équipée de fonctionnalités modernes pour un confort optimal. Idéale pour les trajets quotidiens ou les escapades du week-end. Ne manquez pas cette opportunité !</p>\n<p>Véhicule 3<br>\n À vendre : Véhicule de campagne de marque Toyota. Dernier modèle avec équipements modernes, idéal pour les terrains variés et les escapades rurales. Confort et robustesse assurés. Visite et essai sur rendez-vous. Saisissez cette opportunité unique pour vos aventures en plein air!</p>\n<p>Véhicule 4<br>\n À vendre : Superbe Toyota, dernier modèle, jamais utilisé, avec boîte de vitesse automatique. Équipée des technologies les plus récentes, offrant confort et sécurité. Parfaite pour tous types de trajets. Visite et essai sur rendez-vous. Saisissez cette opportunité exceptionnelle !</p>\n",
+    "correct_index": 1,
+    "correct_text": "Véhicule 2"
+  },
+  {
+    "number": 19,
+    "prompt": "19.Quelle technique permet de bonifier le vin ?",
+    "passage": "Technique 1 La macération carbonique est une technique ancestrale pour produire du vin rouge. Les grappes entières fermentent en milieu anaérobie, libérant des arômes fruités intenses et des tanins souples. Cette méthode traditionnelle crée des vins rouges frais, rappelant les pratiques de nos ancêtres. Technique 2 Le pressurage direct est une technique clé pour produire du vin blanc. Les raisins blancs sont pressés immédiatement après la récolte, sans macération. Ce procédé extrait le jus clair tout en évitant les tanins et la coloration, garantissant ainsi un vin blanc frais. Technique 3 L’élevage sur lies est une technique viticole qui améliore le goût du vin. En laissant le vin en contact prolongé avec ses levures mortes, il développe des arômes plus complexes et une texture plus riche, offrant ainsi une expérience gustative supérieure. Technique 4 La fermentation alcoolique est une technique essentielle pour produire du vin. Les levures transforment le sucre du raisin en alcool et en dioxyde de carbone. Ce processus, réalisé dans des cuves, permet de développer les arômes et la structure caractéristiques du vin.",
+    "passageHtml": "<p>Technique 1<br>\n La macération carbonique est une technique ancestrale pour produire du vin rouge. Les grappes entières fermentent en milieu anaérobie, libérant des arômes fruités intenses et des tanins souples. Cette méthode traditionnelle crée des vins rouges frais, rappelant les pratiques de nos ancêtres.</p>\n<p>Technique 2<br>\n Le pressurage direct est une technique clé pour produire du vin blanc. Les raisins blancs sont pressés immédiatement après la récolte, sans macération. Ce procédé extrait le jus clair tout en évitant les tanins et la coloration, garantissant ainsi un vin blanc frais.</p>\n<p>Technique 3<br>\n L’élevage sur lies est une technique viticole qui améliore le goût du vin. En laissant le vin en contact prolongé avec ses levures mortes, il développe des arômes plus complexes et une texture plus riche, offrant ainsi une expérience gustative supérieure.</p>\n<p>Technique 4<br>\n La fermentation alcoolique est une technique essentielle pour produire du vin. Les levures transforment le sucre du raisin en alcool et en dioxyde de carbone. Ce processus, réalisé dans des cuves, permet de développer les arômes et la structure caractéristiques du vin.</p>\n",
+    "options": [
+      "Technique 1",
+      "Technique 2",
+      "Technique 3",
+      "Technique 4"
+    ],
+    "correctIndex": 2,
+    "explanation": "L'élevage sur lies (Technique 3) permet de bonifier le vin en lui donnant des arômes plus complexes et une texture plus riche, ce qui améliore la qualité du vin.",
+    "passage_html": "<p>Technique 1<br>\n La macération carbonique est une technique ancestrale pour produire du vin rouge. Les grappes entières fermentent en milieu anaérobie, libérant des arômes fruités intenses et des tanins souples. Cette méthode traditionnelle crée des vins rouges frais, rappelant les pratiques de nos ancêtres.</p>\n<p>Technique 2<br>\n Le pressurage direct est une technique clé pour produire du vin blanc. Les raisins blancs sont pressés immédiatement après la récolte, sans macération. Ce procédé extrait le jus clair tout en évitant les tanins et la coloration, garantissant ainsi un vin blanc frais.</p>\n<p>Technique 3<br>\n L’élevage sur lies est une technique viticole qui améliore le goût du vin. En laissant le vin en contact prolongé avec ses levures mortes, il développe des arômes plus complexes et une texture plus riche, offrant ainsi une expérience gustative supérieure.</p>\n<p>Technique 4<br>\n La fermentation alcoolique est une technique essentielle pour produire du vin. Les levures transforment le sucre du raisin en alcool et en dioxyde de carbone. Ce processus, réalisé dans des cuves, permet de développer les arômes et la structure caractéristiques du vin.</p>\n",
+    "correct_index": 2,
+    "correct_text": "Technique 3"
+  },
+  {
+    "number": 20,
+    "prompt": "20.Quelle région est aride ?",
+    "passage": "Région 1 Ce village pittoresque est niché au creux des collines verdoyantes, avec ses maisons en pierre et ses ruelles pavées. Les habitants, chaleureux et accueillants, préservent les traditions locales. Le marché hebdomadaire regorge de produits frais et artisanaux, attirant visiteurs et curieux. Région 2 Dans cette vaste étendue désertique, le paysage se compose de dunes infinies et de chaleur implacable. La végétation y est rare, et la faune, adaptée à l’extrême, survit avec parcimonie. Le silence règne, seulement interrompu par le souffle du vent brûlant. Région 3 Cette région est dominée par des montagnes imposantes et des forêts denses. Les lacs scintillants et les rivières sinueuses ajoutent une touche de sérénité. Malgré sa beauté naturelle, aucun habitant ne s’y aventure, laissant la nature régner en maître absolu. Région 4 Cette région est enveloppée de glace et de neige, où les vents glaciaux sculptent les paysages. Les températures y sont extrêmes, et le sol est souvent gelé. Les rares visiteurs doivent braver des conditions rigoureuses, rendant la vie humaine quasi impossible.",
+    "passageHtml": "<p>Région 1<br>\n Ce village pittoresque est niché au creux des collines verdoyantes, avec ses maisons en pierre et ses ruelles pavées. Les habitants, chaleureux et accueillants, préservent les traditions locales. Le marché hebdomadaire regorge de produits frais et artisanaux, attirant visiteurs et curieux.</p>\n<p>Région 2<br>\n Dans cette vaste étendue désertique, le paysage se compose de dunes infinies et de chaleur implacable. La végétation y est rare, et la faune, adaptée à l’extrême, survit avec parcimonie. Le silence règne, seulement interrompu par le souffle du vent brûlant.</p>\n<p>Région 3<br>\n Cette région est dominée par des montagnes imposantes et des forêts denses. Les lacs scintillants et les rivières sinueuses ajoutent une touche de sérénité. Malgré sa beauté naturelle, aucun habitant ne s’y aventure, laissant la nature régner en maître absolu.</p>\n<p>Région 4<br>\n Cette région est enveloppée de glace et de neige, où les vents glaciaux sculptent les paysages. Les températures y sont extrêmes, et le sol est souvent gelé. Les rares visiteurs doivent braver des conditions rigoureuses, rendant la vie humaine quasi impossible.</p>\n",
+    "options": [
+      "Région 1",
+      "Région 2",
+      "Région 3",
+      "Région 4"
+    ],
+    "correctIndex": 1,
+    "explanation": "La Région 2 est décrite comme une étendue désertique, avec des dunes infinies et une chaleur implacable, ce qui en fait une région aride.",
+    "passage_html": "<p>Région 1<br>\n Ce village pittoresque est niché au creux des collines verdoyantes, avec ses maisons en pierre et ses ruelles pavées. Les habitants, chaleureux et accueillants, préservent les traditions locales. Le marché hebdomadaire regorge de produits frais et artisanaux, attirant visiteurs et curieux.</p>\n<p>Région 2<br>\n Dans cette vaste étendue désertique, le paysage se compose de dunes infinies et de chaleur implacable. La végétation y est rare, et la faune, adaptée à l’extrême, survit avec parcimonie. Le silence règne, seulement interrompu par le souffle du vent brûlant.</p>\n<p>Région 3<br>\n Cette région est dominée par des montagnes imposantes et des forêts denses. Les lacs scintillants et les rivières sinueuses ajoutent une touche de sérénité. Malgré sa beauté naturelle, aucun habitant ne s’y aventure, laissant la nature régner en maître absolu.</p>\n<p>Région 4<br>\n Cette région est enveloppée de glace et de neige, où les vents glaciaux sculptent les paysages. Les températures y sont extrêmes, et le sol est souvent gelé. Les rares visiteurs doivent braver des conditions rigoureuses, rendant la vie humaine quasi impossible.</p>\n",
+    "correct_index": 1,
+    "correct_text": "Région 2"
+  },
+  {
+    "number": 21,
+    "prompt": "21.Quel évènement décrit une vente aux enchères ?",
+    "passage": "Évènement 1 La brocante en ville était animée et colorée. Les stands offraient une variété d’objets anciens et rares. Les visiteurs flânaient, négociaient et découvraient des trésors cachés. Une ambiance conviviale régnait, renforçant l’esprit communautaire et le plaisir de chiner. Évènement 2 L’événement était électrisant, avec les participants rivalisant pour obtenir des objets précieux. Les offres montaient rapidement, créant une atmosphère de suspense et d’excitation. Chaque proposition réussie était accueillie par des applaudissements, renforçant le sentiment d’accomplissement des heureux acquéreurs. Évènement 3 Les stands colorés proposaient fruits, légumes, artisanat et spécialités locales. Les habitants se sont retrouvés, échangeant et profitant de l’ambiance conviviale. C’est un rendez-vous apprécié qui renforce les liens communautaires et célèbre la diversité locale. Évènement 4 La vente privée a attiré une clientèle sélecte. Les invités ont eu accès à des articles exclusifs à des prix avantageux. L’atmosphère était élégante et détendue, avec des conversations animées et des transactions discrètes. Chacun est reparti avec des acquisitions uniques et précieuses.",
+    "passageHtml": "<p>Évènement 1<br>\n La brocante en ville était animée et colorée. Les stands offraient une variété d’objets anciens et rares. Les visiteurs flânaient, négociaient et découvraient des trésors cachés. Une ambiance conviviale régnait, renforçant l’esprit communautaire et le plaisir de chiner.</p>\n<p>Évènement 2<br>\n L’événement était électrisant, avec les participants rivalisant pour obtenir des objets précieux. Les offres montaient rapidement, créant une atmosphère de suspense et d’excitation. Chaque proposition réussie était accueillie par des applaudissements, renforçant le sentiment d’accomplissement des heureux acquéreurs.</p>\n<p>Évènement 3<br>\n Les stands colorés proposaient fruits, légumes, artisanat et spécialités locales. Les habitants se sont retrouvés, échangeant et profitant de l’ambiance conviviale. C’est un rendez-vous apprécié qui renforce les liens communautaires et célèbre la diversité locale.</p>\n<p>Évènement 4<br>\n La vente privée a attiré une clientèle sélecte. Les invités ont eu accès à des articles exclusifs à des prix avantageux. L’atmosphère était élégante et détendue, avec des conversations animées et des transactions discrètes. Chacun est reparti avec des acquisitions uniques et précieuses.</p>\n",
+    "options": [
+      "Évènement 1",
+      "Évènement 2",
+      "Évènement 3",
+      "Évènement 4"
+    ],
+    "correctIndex": 1,
+    "explanation": "L'Évènement 2 décrit une ambiance où les participants rivalisent pour obtenir des objets précieux, et où les offres montent rapidement, créant une atmosphère de suspense et d'excitation. Ce sont des caractéristiques typiques d'une vente aux enchères.",
+    "passage_html": "<p>Évènement 1<br>\n La brocante en ville était animée et colorée. Les stands offraient une variété d’objets anciens et rares. Les visiteurs flânaient, négociaient et découvraient des trésors cachés. Une ambiance conviviale régnait, renforçant l’esprit communautaire et le plaisir de chiner.</p>\n<p>Évènement 2<br>\n L’événement était électrisant, avec les participants rivalisant pour obtenir des objets précieux. Les offres montaient rapidement, créant une atmosphère de suspense et d’excitation. Chaque proposition réussie était accueillie par des applaudissements, renforçant le sentiment d’accomplissement des heureux acquéreurs.</p>\n<p>Évènement 3<br>\n Les stands colorés proposaient fruits, légumes, artisanat et spécialités locales. Les habitants se sont retrouvés, échangeant et profitant de l’ambiance conviviale. C’est un rendez-vous apprécié qui renforce les liens communautaires et célèbre la diversité locale.</p>\n<p>Évènement 4<br>\n La vente privée a attiré une clientèle sélecte. Les invités ont eu accès à des articles exclusifs à des prix avantageux. L’atmosphère était élégante et détendue, avec des conversations animées et des transactions discrètes. Chacun est reparti avec des acquisitions uniques et précieuses.</p>\n",
+    "correct_index": 1,
+    "correct_text": "Évènement 2"
+  },
+  {
+    "number": 22,
+    "prompt": "22.Quel graphique correspond au commentaire suivant ?",
+    "passage": "En 2023, la pollution liée aux transports urbains s’est atténuée grâce aux mesures environnementales prises. En effet, vers le début du deuxième trimestre, la restriction de circulation des véhicules polluants et la promotion des transports publics ont montré des résultats significatifs et ce, jusqu’en fin d’année.",
+    "passageHtml": "<p>En 2023, la pollution liée aux transports urbains s’est atténuée grâce aux mesures environnementales prises. En effet, vers le début du deuxième trimestre, la restriction de circulation des véhicules polluants et la promotion des transports publics ont montré des résultats significatifs et ce, jusqu’en fin d’année.</p>\n",
+    "options": [
+      "Graphique 1",
+      "Graphique 2",
+      "Graphique 3",
+      "Graphique 4"
+    ],
+    "correctIndex": 3,
+    "explanation": "Le commentaire mentionne une atténuation de la pollution à partir du deuxième trimestre, ce qui suggère que le graphique correspondant devrait montrer une baisse progressive de la pollution à partir de ce point.",
+    "passage_html": "<p>En 2023, la pollution liée aux transports urbains s’est atténuée grâce aux mesures environnementales prises. En effet, vers le début du deuxième trimestre, la restriction de circulation des véhicules polluants et la promotion des transports publics ont montré des résultats significatifs et ce, jusqu’en fin d’année.</p>\n",
+    "correct_index": 3,
+    "correct_text": "Graphique 4"
+  },
+  {
+    "number": 23,
+    "prompt": "23.Sur cette plateforme, toute publication d’annonce par un bailleur…",
+    "passage": "Découvrez Speedrent – La Nouvelle Génération de Location Immobilière Vous cherchez à louer rapidement et sans tracas ? Speedrent est votre solution idéale ! Pour les Propriétaires : – Publiez votre annonce gratuitement en quelques clics. – Recevez des candidatures de locataires vérifiés en un temps record. – Gérez vos locations facilement grâce à notre plateforme intuitive. Pour les Locataires : – Trouvez votre logement de rêve parmi des milliers d’annonces actualisées. – Contactez directement les propriétaires sans intermédiaire. – Profitez de visites virtuelles pour gagner du temps. Rejoignez la révolution de la location immobilière avec Speedrent et faites de la recherche de logement une expérience simple et agréable. Visitez notre site web dès aujourd’hui et commencez votre recherche !",
+    "passageHtml": "<p>Découvrez Speedrent – La Nouvelle Génération de Location Immobilière</p>\n<p>Vous cherchez à louer rapidement et sans tracas ? Speedrent est votre solution idéale !</p>\n<p>Pour les Propriétaires :<br>\n– Publiez votre annonce gratuitement en quelques clics.<br>\n– Recevez des candidatures de locataires vérifiés en un temps record.<br>\n– Gérez vos locations facilement grâce à notre plateforme intuitive.</p>\n<p>Pour les Locataires :<br>\n– Trouvez votre logement de rêve parmi des milliers d’annonces actualisées.<br>\n– Contactez directement les propriétaires sans intermédiaire.<br>\n– Profitez de visites virtuelles pour gagner du temps.</p>\n<p>Rejoignez la révolution de la location immobilière avec Speedrent et faites de la recherche de logement une expérience simple et agréable.</p>\n<p>Visitez notre site web dès aujourd’hui et commencez votre recherche !</p>\n",
+    "options": [
+      "Se fait à vil prix.",
+      "Est exemptée de frais.",
+      "Se fait à un coût abordable.",
+      "Se fait moyennant une somme modique."
+    ],
+    "correctIndex": 1,
+    "explanation": "Le texte précise que la publication d'une annonce est gratuite pour les propriétaires, ce qui correspond à l'option b.",
+    "passage_html": "<p>Découvrez Speedrent – La Nouvelle Génération de Location Immobilière</p>\n<p>Vous cherchez à louer rapidement et sans tracas ? Speedrent est votre solution idéale !</p>\n<p>Pour les Propriétaires :<br>\n– Publiez votre annonce gratuitement en quelques clics.<br>\n– Recevez des candidatures de locataires vérifiés en un temps record.<br>\n– Gérez vos locations facilement grâce à notre plateforme intuitive.</p>\n<p>Pour les Locataires :<br>\n– Trouvez votre logement de rêve parmi des milliers d’annonces actualisées.<br>\n– Contactez directement les propriétaires sans intermédiaire.<br>\n– Profitez de visites virtuelles pour gagner du temps.</p>\n<p>Rejoignez la révolution de la location immobilière avec Speedrent et faites de la recherche de logement une expérience simple et agréable.</p>\n<p>Visitez notre site web dès aujourd’hui et commencez votre recherche !</p>\n",
+    "correct_index": 1,
+    "correct_text": "Est exemptée de frais."
+  },
+  {
+    "number": 24,
+    "prompt": "24.Sur cette plateforme, les locataires…",
+    "passage": "Découvrez Speedrent – La Nouvelle Génération de Location Immobilière Vous cherchez à louer rapidement et sans tracas ? Speedrent est votre solution idéale ! Pour les Propriétaires : – Publiez votre annonce gratuitement en quelques clics. – Recevez des candidatures de locataires vérifiés en un temps record. – Gérez vos locations facilement grâce à notre plateforme intuitive. Pour les Locataires : – Trouvez votre logement de rêve parmi des milliers d’annonces actualisées. – Contactez directement les propriétaires sans intermédiaire. – Profitez de visites virtuelles pour gagner du temps. Rejoignez la révolution de la location immobilière avec Speedrent et faites de la recherche de logement une expérience simple et agréable. Visitez notre site web dès aujourd’hui et commencez votre recherche !",
+    "passageHtml": "<p>Découvrez Speedrent – La Nouvelle Génération de Location Immobilière</p>\n<p>Vous cherchez à louer rapidement et sans tracas ? Speedrent est votre solution idéale !</p>\n<p>Pour les Propriétaires :<br>\n– Publiez votre annonce gratuitement en quelques clics.<br>\n– Recevez des candidatures de locataires vérifiés en un temps record.<br>\n– Gérez vos locations facilement grâce à notre plateforme intuitive.</p>\n<p>Pour les Locataires :<br>\n– Trouvez votre logement de rêve parmi des milliers d’annonces actualisées.<br>\n– Contactez directement les propriétaires sans intermédiaire.<br>\n– Profitez de visites virtuelles pour gagner du temps.</p>\n<p>Rejoignez la révolution de la location immobilière avec Speedrent et faites de la recherche de logement une expérience simple et agréable.</p>\n<p>Visitez notre site web dès aujourd’hui et commencez votre recherche !</p>\n",
+    "options": [
+      "Interagissent avec les loueurs.",
+      "Bénéficient de prix alléchants.",
+      "Négocient avec une tierce personne.",
+      "Ont recours aux services d'un agent immobilier."
+    ],
+    "correctIndex": 0,
+    "explanation": "Le texte mentionne que les locataires peuvent contacter directement les propriétaires sans intermédiaire, ce qui correspond à l'option a.",
+    "passage_html": "<p>Découvrez Speedrent – La Nouvelle Génération de Location Immobilière</p>\n<p>Vous cherchez à louer rapidement et sans tracas ? Speedrent est votre solution idéale !</p>\n<p>Pour les Propriétaires :<br>\n– Publiez votre annonce gratuitement en quelques clics.<br>\n– Recevez des candidatures de locataires vérifiés en un temps record.<br>\n– Gérez vos locations facilement grâce à notre plateforme intuitive.</p>\n<p>Pour les Locataires :<br>\n– Trouvez votre logement de rêve parmi des milliers d’annonces actualisées.<br>\n– Contactez directement les propriétaires sans intermédiaire.<br>\n– Profitez de visites virtuelles pour gagner du temps.</p>\n<p>Rejoignez la révolution de la location immobilière avec Speedrent et faites de la recherche de logement une expérience simple et agréable.</p>\n<p>Visitez notre site web dès aujourd’hui et commencez votre recherche !</p>\n",
+    "correct_index": 0,
+    "correct_text": "Interagissent avec les loueurs."
+  },
+  {
+    "number": 25,
+    "prompt": "25.L’auteur de cette note…",
+    "passage": "INDIGO Formation Hospitalière NOTE DE SERVICE N° 26 à : Service hospitalisation gériatrie De : Patrick Braithwaite Date : 21 août 2021 Pour la sécurité du service, il apparaît nécessaire de rappeler notre mode de fonctionnement concernant le stationnement des armoires plateaux repas. Les armoires garantissant le stockage des plateaux repas doivent être stockées dans le local prévu à cet effet, c’est-à-dire dans le local situé à gauche de l’ascenseur A; Tout le personnel du service devra faire montre d’une vigilance accrue au stationnement des armoires plateaux repas afin qu’elles n’obstruent plus les sorties de secours, ce qui est le cas actuellement; Ces règles sont effectives dès aujourd’hui et sont à appliquer immédiatement, pour la sécurité des personnes hospitalisées, des visiteurs et du personnel. Patrick Braithwaite Directeur",
+    "passageHtml": "<p>INDIGO<br>\nFormation Hospitalière</p>\n<p>NOTE DE SERVICE N° 26</p>\n<p>à : Service hospitalisation gériatrie<br>\nDe : Patrick Braithwaite<br>\nDate : 21 août 2021</p>\n<p>Pour la sécurité du service, il apparaît nécessaire de rappeler notre mode de fonctionnement concernant le stationnement des armoires plateaux repas.</p>\n<p>Les armoires garantissant le stockage des plateaux repas doivent être stockées dans le local prévu à cet effet, c’est-à-dire dans le local situé à gauche de l’ascenseur A;<br>\n Tout le personnel du service devra faire montre d’une vigilance accrue au stationnement des armoires plateaux repas afin qu’elles n’obstruent plus les sorties de secours, ce qui est le cas actuellement; Ces règles sont effectives dès aujourd’hui et sont à appliquer immédiatement, pour la sécurité des personnes hospitalisées, des visiteurs et du personnel.</p>\n<p>Patrick Braithwaite<br>\nDirecteur</p>\n",
+    "options": [
+      "Demande un usage approprié des ascenseurs.",
+      "Demande de délocaliser la restauration.",
+      "Exhorte à plus d'ardeur dans le service.",
+      "Appelle à plus de précautions."
+    ],
+    "correctIndex": 3,
+    "explanation": "L'auteur de la note appelle à la vigilance et à plus de précautions concernant le stationnement des armoires plateaux repas, notamment pour éviter qu'elles n'obstruent les sorties de secours.",
+    "passage_html": "<p>INDIGO<br>\nFormation Hospitalière</p>\n<p>NOTE DE SERVICE N° 26</p>\n<p>à : Service hospitalisation gériatrie<br>\nDe : Patrick Braithwaite<br>\nDate : 21 août 2021</p>\n<p>Pour la sécurité du service, il apparaît nécessaire de rappeler notre mode de fonctionnement concernant le stationnement des armoires plateaux repas.</p>\n<p>Les armoires garantissant le stockage des plateaux repas doivent être stockées dans le local prévu à cet effet, c’est-à-dire dans le local situé à gauche de l’ascenseur A;<br>\n Tout le personnel du service devra faire montre d’une vigilance accrue au stationnement des armoires plateaux repas afin qu’elles n’obstruent plus les sorties de secours, ce qui est le cas actuellement; Ces règles sont effectives dès aujourd’hui et sont à appliquer immédiatement, pour la sécurité des personnes hospitalisées, des visiteurs et du personnel.</p>\n<p>Patrick Braithwaite<br>\nDirecteur</p>\n",
+    "correct_index": 3,
+    "correct_text": "Appelle à plus de précautions."
+  },
+  {
+    "number": 26,
+    "prompt": "26.Ces règles sont à observer par…",
+    "passage": "INDIGO Formation Hospitalière NOTE DE SERVICE N° 26 à : Service hospitalisation gériatrie De : Patrick Braithwaite Date : 21 août 2021 Pour la sécurité du service, il apparaît nécessaire de rappeler notre mode de fonctionnement concernant le stationnement des armoires plateaux repas. Les armoires garantissant le stockage des plateaux repas doivent être stockées dans le local prévu à cet effet, c’est-à-dire dans le local situé à gauche de l’ascenseur A; Tout le personnel du service devra faire montre d’une vigilance accrue au stationnement des armoires plateaux repas afin qu’elles n’obstruent plus les sorties de secours, ce qui est le cas actuellement; Ces règles sont effectives dès aujourd’hui et sont à appliquer immédiatement, pour la sécurité des personnes hospitalisées, des visiteurs et du personnel. Patrick Braithwaite Directeur",
+    "passageHtml": "<p>INDIGO<br>\nFormation Hospitalière</p>\n<p>NOTE DE SERVICE N° 26</p>\n<p>à : Service hospitalisation gériatrie<br>\nDe : Patrick Braithwaite<br>\nDate : 21 août 2021</p>\n<p>Pour la sécurité du service, il apparaît nécessaire de rappeler notre mode de fonctionnement concernant le stationnement des armoires plateaux repas.</p>\n<p>Les armoires garantissant le stockage des plateaux repas doivent être stockées dans le local prévu à cet effet, c’est-à-dire dans le local situé à gauche de l’ascenseur A;<br>\n Tout le personnel du service devra faire montre d’une vigilance accrue au stationnement des armoires plateaux repas afin qu’elles n’obstruent plus les sorties de secours, ce qui est le cas actuellement; Ces règles sont effectives dès aujourd’hui et sont à appliquer immédiatement, pour la sécurité des personnes hospitalisées, des visiteurs et du personnel.</p>\n<p>Patrick Braithwaite<br>\nDirecteur</p>\n",
+    "options": [
+      "Les personnes hospitalisées.",
+      "Le personnel de sécurité.",
+      "Les visiteurs de l'hôpital.",
+      "Le service gériatrique."
+    ],
+    "correctIndex": 3,
+    "explanation": "Les règles concernent le stationnement des armoires plateaux repas dans le service gériatrique, c'est donc le personnel du service gériatrique qui doit les observer.",
+    "passage_html": "<p>INDIGO<br>\nFormation Hospitalière</p>\n<p>NOTE DE SERVICE N° 26</p>\n<p>à : Service hospitalisation gériatrie<br>\nDe : Patrick Braithwaite<br>\nDate : 21 août 2021</p>\n<p>Pour la sécurité du service, il apparaît nécessaire de rappeler notre mode de fonctionnement concernant le stationnement des armoires plateaux repas.</p>\n<p>Les armoires garantissant le stockage des plateaux repas doivent être stockées dans le local prévu à cet effet, c’est-à-dire dans le local situé à gauche de l’ascenseur A;<br>\n Tout le personnel du service devra faire montre d’une vigilance accrue au stationnement des armoires plateaux repas afin qu’elles n’obstruent plus les sorties de secours, ce qui est le cas actuellement; Ces règles sont effectives dès aujourd’hui et sont à appliquer immédiatement, pour la sécurité des personnes hospitalisées, des visiteurs et du personnel.</p>\n<p>Patrick Braithwaite<br>\nDirecteur</p>\n",
+    "correct_index": 3,
+    "correct_text": "Le service gériatrique."
+  },
+  {
+    "number": 27,
+    "prompt": "27.La substance proscrite…",
+    "passage": "Le gouvernement interdit Sniffy, une poudre à inhaler par le nez. La ministre de la Santé a annoncé mercredi avoir signé un arrêté d’interdiction de la poudre Sniffy, commercialisée depuis quelques mois sous la forme d’une poudre blanche et vendue comme un produit énergisant. La ministre a indiqué avoir saisi la Commission européenne le 3 juin pour demander l’autorisation de prendre un arrêté d’interdiction concernant le produit et avoir reçu une réponse favorable. L’arrêté devrait être publié dans la semaine au Journal officiel pour entrer en application, a précisé son cabinet. Le gouvernement avait déjà annoncé fin mai son intention d’interdire cette poudre blanche à inhaler par le nez qui suscite la controverse car sa consommation rappelle celle de la cocaïne. «Une poudre blanche qu’on inhale par le nez? Bien que cela puisse évoquer le plaisir interdit, c’est totalement conforme à la loi», vantait la marque Sniffy sur son site internet. Son produit qui se décline en plusieurs saveurs est vendu sur Internet et chez certains buralistes. La poudre est accompagnée d’une pipette. Elle est interdite aux mineurs. La publicité autour de ce produit a provoqué l’indignation et les condamnations de représentants de plusieurs professions, syndicats policiers ou buralistes et spécialistes des addictions.",
+    "passageHtml": "<p>Le gouvernement interdit Sniffy, une poudre à inhaler par le nez.</p>\n<p>La ministre de la Santé a annoncé mercredi avoir signé un arrêté d’interdiction de la poudre Sniffy, commercialisée depuis quelques mois sous la forme d’une poudre blanche et vendue comme un produit énergisant.</p>\n<p>La ministre a indiqué avoir saisi la Commission européenne le 3 juin pour demander l’autorisation de prendre un arrêté d’interdiction concernant le produit et avoir reçu une réponse favorable. L’arrêté devrait être publié dans la semaine au Journal officiel pour entrer en application, a précisé son cabinet.</p>\n<p>Le gouvernement avait déjà annoncé fin mai son intention d’interdire cette poudre blanche à inhaler par le nez qui suscite la controverse car sa consommation rappelle celle de la cocaïne.</p>\n<p>«Une poudre blanche qu’on inhale par le nez? Bien que cela puisse évoquer le plaisir interdit, c’est totalement conforme à la loi», vantait la marque Sniffy sur son site internet. Son produit qui se décline en plusieurs saveurs est vendu sur Internet et chez certains buralistes. La poudre est accompagnée d’une pipette. Elle est interdite aux mineurs.</p>\n<p>La publicité autour de ce produit a provoqué l’indignation et les condamnations de représentants de plusieurs professions, syndicats policiers ou buralistes et spécialistes des addictions.</p>\n",
+    "options": [
+      "Est une drogue dure.",
+      "Est un produit illicite.",
+      "Dérive de la cocaïne.",
+      "S'apparente à un stupéfiant."
+    ],
+    "correctIndex": 3,
+    "explanation": "Le texte indique que la consommation de la poudre Sniffy suscite la controverse car elle rappelle celle de la cocaïne, ce qui suggère qu'elle s'apparente à un stupéfiant, sans en être nécessairement un.",
+    "passage_html": "<p>Le gouvernement interdit Sniffy, une poudre à inhaler par le nez.</p>\n<p>La ministre de la Santé a annoncé mercredi avoir signé un arrêté d’interdiction de la poudre Sniffy, commercialisée depuis quelques mois sous la forme d’une poudre blanche et vendue comme un produit énergisant.</p>\n<p>La ministre a indiqué avoir saisi la Commission européenne le 3 juin pour demander l’autorisation de prendre un arrêté d’interdiction concernant le produit et avoir reçu une réponse favorable. L’arrêté devrait être publié dans la semaine au Journal officiel pour entrer en application, a précisé son cabinet.</p>\n<p>Le gouvernement avait déjà annoncé fin mai son intention d’interdire cette poudre blanche à inhaler par le nez qui suscite la controverse car sa consommation rappelle celle de la cocaïne.</p>\n<p>«Une poudre blanche qu’on inhale par le nez? Bien que cela puisse évoquer le plaisir interdit, c’est totalement conforme à la loi», vantait la marque Sniffy sur son site internet. Son produit qui se décline en plusieurs saveurs est vendu sur Internet et chez certains buralistes. La poudre est accompagnée d’une pipette. Elle est interdite aux mineurs.</p>\n<p>La publicité autour de ce produit a provoqué l’indignation et les condamnations de représentants de plusieurs professions, syndicats policiers ou buralistes et spécialistes des addictions.</p>\n",
+    "correct_index": 3,
+    "correct_text": "S'apparente à un stupéfiant."
+  },
+  {
+    "number": 28,
+    "prompt": "28.La commercialisation de ladite substance…",
+    "passage": "Le gouvernement interdit Sniffy, une poudre à inhaler par le nez. La ministre de la Santé a annoncé mercredi avoir signé un arrêté d’interdiction de la poudre Sniffy, commercialisée depuis quelques mois sous la forme d’une poudre blanche et vendue comme un produit énergisant. La ministre a indiqué avoir saisi la Commission européenne le 3 juin pour demander l’autorisation de prendre un arrêté d’interdiction concernant le produit et avoir reçu une réponse favorable. L’arrêté devrait être publié dans la semaine au Journal officiel pour entrer en application, a précisé son cabinet. Le gouvernement avait déjà annoncé fin mai son intention d’interdire cette poudre blanche à inhaler par le nez qui suscite la controverse car sa consommation rappelle celle de la cocaïne. «Une poudre blanche qu’on inhale par le nez? Bien que cela puisse évoquer le plaisir interdit, c’est totalement conforme à la loi», vantait la marque Sniffy sur son site internet. Son produit qui se décline en plusieurs saveurs est vendu sur Internet et chez certains buralistes. La poudre est accompagnée d’une pipette. Elle est interdite aux mineurs. La publicité autour de ce produit a provoqué l’indignation et les condamnations de représentants de plusieurs professions, syndicats policiers ou buralistes et spécialistes des addictions.",
+    "passageHtml": "<p>Le gouvernement interdit Sniffy, une poudre à inhaler par le nez.</p>\n<p>La ministre de la Santé a annoncé mercredi avoir signé un arrêté d’interdiction de la poudre Sniffy, commercialisée depuis quelques mois sous la forme d’une poudre blanche et vendue comme un produit énergisant.</p>\n<p>La ministre a indiqué avoir saisi la Commission européenne le 3 juin pour demander l’autorisation de prendre un arrêté d’interdiction concernant le produit et avoir reçu une réponse favorable. L’arrêté devrait être publié dans la semaine au Journal officiel pour entrer en application, a précisé son cabinet.</p>\n<p>Le gouvernement avait déjà annoncé fin mai son intention d’interdire cette poudre blanche à inhaler par le nez qui suscite la controverse car sa consommation rappelle celle de la cocaïne.</p>\n<p>«Une poudre blanche qu’on inhale par le nez? Bien que cela puisse évoquer le plaisir interdit, c’est totalement conforme à la loi», vantait la marque Sniffy sur son site internet. Son produit qui se décline en plusieurs saveurs est vendu sur Internet et chez certains buralistes. La poudre est accompagnée d’une pipette. Elle est interdite aux mineurs.</p>\n<p>La publicité autour de ce produit a provoqué l’indignation et les condamnations de représentants de plusieurs professions, syndicats policiers ou buralistes et spécialistes des addictions.</p>\n",
+    "options": [
+      "A offusqué le public.",
+      "A scandalisé les buralistes.",
+      "A suscité la critique des publicitaires.",
+      "A remis en question la justice."
+    ],
+    "correctIndex": 0,
+    "explanation": "Le texte mentionne que la publicité autour de ce produit a provoqué l'indignation de plusieurs représentants de professions, y compris les syndicats policiers et buralistes, mais également des spécialistes des addictions. Il s'agit donc bien d'une offense au public et aux autorités, ce qui correspond à l'option a.",
+    "passage_html": "<p>Le gouvernement interdit Sniffy, une poudre à inhaler par le nez.</p>\n<p>La ministre de la Santé a annoncé mercredi avoir signé un arrêté d’interdiction de la poudre Sniffy, commercialisée depuis quelques mois sous la forme d’une poudre blanche et vendue comme un produit énergisant.</p>\n<p>La ministre a indiqué avoir saisi la Commission européenne le 3 juin pour demander l’autorisation de prendre un arrêté d’interdiction concernant le produit et avoir reçu une réponse favorable. L’arrêté devrait être publié dans la semaine au Journal officiel pour entrer en application, a précisé son cabinet.</p>\n<p>Le gouvernement avait déjà annoncé fin mai son intention d’interdire cette poudre blanche à inhaler par le nez qui suscite la controverse car sa consommation rappelle celle de la cocaïne.</p>\n<p>«Une poudre blanche qu’on inhale par le nez? Bien que cela puisse évoquer le plaisir interdit, c’est totalement conforme à la loi», vantait la marque Sniffy sur son site internet. Son produit qui se décline en plusieurs saveurs est vendu sur Internet et chez certains buralistes. La poudre est accompagnée d’une pipette. Elle est interdite aux mineurs.</p>\n<p>La publicité autour de ce produit a provoqué l’indignation et les condamnations de représentants de plusieurs professions, syndicats policiers ou buralistes et spécialistes des addictions.</p>\n",
+    "correct_index": 0,
+    "correct_text": "A offusqué le public."
+  },
+  {
+    "number": 29,
+    "prompt": "29.Grâce à Visio-Emploi, on peut…",
+    "passage": "Visio-Emploi peut-il m’aider ? Plusieurs solutions s’offrent à toi qui te pose les questions ci-dessous : – Quel métier faire après son brevet ? – Quel métier faire après son bac ? – Quels sont les débouchés ? – Quelle formation faire après son bac ? – Quelle est la rémunération de ce métier ? – Comment trouver son premier emploi ? Visio-Emploi te propose de découvrir des métiers de tout horizon, de tout secteur d’activité et accessibles à tous niveaux de qualification grâce à un échange avec un professionnel qui, bénévolement, répondra à tes questions et te présentera son métier et son parcours. En pratique Après avoir recherché le ou les métiers qui te plaisent, en avoir découvert d’autres peut-être plus originaux ou que tu ne connaissais pas, tu peux contacter les professionnels via le bouton << contact >>> présent sur son profil. Tu leur laisses un mot où tu expliques pour quelles raisons tu souhaites les rencontrer. Ils te répondront le plus souvent dans les quelques jours qui suivent. Une fois la rencontre programmée, elle se déroule en visio conférence ou par téléphone et tu peux te servir du guide d’entretien pour la préparer.",
+    "passageHtml": "<p>Visio-Emploi peut-il m’aider ?</p>\n<p>Plusieurs solutions s’offrent à toi qui te pose les questions ci-dessous :<br>\n– Quel métier faire après son brevet ?<br>\n– Quel métier faire après son bac ?<br>\n– Quels sont les débouchés ?<br>\n– Quelle formation faire après son bac ?<br>\n– Quelle est la rémunération de ce métier ?<br>\n– Comment trouver son premier emploi ?</p>\n<p>Visio-Emploi te propose de découvrir des métiers de tout horizon, de tout secteur d’activité et accessibles à tous niveaux de qualification grâce à un échange avec un professionnel qui, bénévolement, répondra à tes questions et te présentera son métier et son parcours.</p>\n<p>En pratique<br>\n Après avoir recherché le ou les métiers qui te plaisent, en avoir découvert d’autres peut-être plus originaux ou que tu ne connaissais pas, tu peux contacter les professionnels via le bouton &lt;&lt; contact &gt;&gt;&gt; présent sur son profil. Tu leur laisses un mot où tu expliques pour quelles raisons tu souhaites les rencontrer. Ils te répondront le plus souvent dans les quelques jours qui suivent.</p>\n<p>Une fois la rencontre programmée, elle se déroule en visio conférence ou par téléphone et tu peux te servir du guide d’entretien pour la préparer.</p>\n",
+    "options": [
+      "Obtenir un stage en alternance.",
+      "Trouver la meilleure activité bénévole.",
+      "Affiner son orientation professionnelle.",
+      "Décrocher un emploi dans un domaine de son choix."
+    ],
+    "correctIndex": 2,
+    "explanation": "Visio-Emploi permet principalement de découvrir des métiers, d’affiner son orientation professionnelle en discutant avec des professionnels. Ce service aide à mieux comprendre les métiers et les parcours avant de faire un choix, ce qui correspond à l'option c.",
+    "passage_html": "<p>Visio-Emploi peut-il m’aider ?</p>\n<p>Plusieurs solutions s’offrent à toi qui te pose les questions ci-dessous :<br>\n– Quel métier faire après son brevet ?<br>\n– Quel métier faire après son bac ?<br>\n– Quels sont les débouchés ?<br>\n– Quelle formation faire après son bac ?<br>\n– Quelle est la rémunération de ce métier ?<br>\n– Comment trouver son premier emploi ?</p>\n<p>Visio-Emploi te propose de découvrir des métiers de tout horizon, de tout secteur d’activité et accessibles à tous niveaux de qualification grâce à un échange avec un professionnel qui, bénévolement, répondra à tes questions et te présentera son métier et son parcours.</p>\n<p>En pratique<br>\n Après avoir recherché le ou les métiers qui te plaisent, en avoir découvert d’autres peut-être plus originaux ou que tu ne connaissais pas, tu peux contacter les professionnels via le bouton &lt;&lt; contact &gt;&gt;&gt; présent sur son profil. Tu leur laisses un mot où tu expliques pour quelles raisons tu souhaites les rencontrer. Ils te répondront le plus souvent dans les quelques jours qui suivent.</p>\n<p>Une fois la rencontre programmée, elle se déroule en visio conférence ou par téléphone et tu peux te servir du guide d’entretien pour la préparer.</p>\n",
+    "correct_index": 2,
+    "correct_text": "Affiner son orientation professionnelle."
+  },
+  {
+    "number": 30,
+    "prompt": "30.Les rencontres avec les professionnels se font…",
+    "passage": "Visio-Emploi peut-il m’aider ? Plusieurs solutions s’offrent à toi qui te pose les questions ci-dessous : – Quel métier faire après son brevet ? – Quel métier faire après son bac ? – Quels sont les débouchés ? – Quelle formation faire après son bac ? – Quelle est la rémunération de ce métier ? – Comment trouver son premier emploi ? Visio-Emploi te propose de découvrir des métiers de tout horizon, de tout secteur d’activité et accessibles à tous niveaux de qualification grâce à un échange avec un professionnel qui, bénévolement, répondra à tes questions et te présentera son métier et son parcours. En pratique Après avoir recherché le ou les métiers qui te plaisent, en avoir découvert d’autres peut-être plus originaux ou que tu ne connaissais pas, tu peux contacter les professionnels via le bouton << contact >>> présent sur son profil. Tu leur laisses un mot où tu expliques pour quelles raisons tu souhaites les rencontrer. Ils te répondront le plus souvent dans les quelques jours qui suivent. Une fois la rencontre programmée, elle se déroule en visio conférence ou par téléphone et tu peux te servir du guide d’entretien pour la préparer.",
+    "passageHtml": "<p>Visio-Emploi peut-il m’aider ?</p>\n<p>Plusieurs solutions s’offrent à toi qui te pose les questions ci-dessous :<br>\n– Quel métier faire après son brevet ?<br>\n– Quel métier faire après son bac ?<br>\n– Quels sont les débouchés ?<br>\n– Quelle formation faire après son bac ?<br>\n– Quelle est la rémunération de ce métier ?<br>\n– Comment trouver son premier emploi ?</p>\n<p>Visio-Emploi te propose de découvrir des métiers de tout horizon, de tout secteur d’activité et accessibles à tous niveaux de qualification grâce à un échange avec un professionnel qui, bénévolement, répondra à tes questions et te présentera son métier et son parcours.</p>\n<p>En pratique<br>\n Après avoir recherché le ou les métiers qui te plaisent, en avoir découvert d’autres peut-être plus originaux ou que tu ne connaissais pas, tu peux contacter les professionnels via le bouton &lt;&lt; contact &gt;&gt;&gt; présent sur son profil. Tu leur laisses un mot où tu expliques pour quelles raisons tu souhaites les rencontrer. Ils te répondront le plus souvent dans les quelques jours qui suivent.</p>\n<p>Une fois la rencontre programmée, elle se déroule en visio conférence ou par téléphone et tu peux te servir du guide d’entretien pour la préparer.</p>\n",
+    "options": [
+      "Sur rendez-vous.",
+      "En présentiel.",
+      "Spontanément.",
+      "En personne."
+    ],
+    "correctIndex": 0,
+    "explanation": "Les rencontres avec les professionnels sont planifiées sur rendez-vous après avoir pris contact avec eux via la plateforme, comme mentionné dans le texte. Ce n’est donc pas un échange spontané ou en personne, mais un rendez-vous organisé.",
+    "passage_html": "<p>Visio-Emploi peut-il m’aider ?</p>\n<p>Plusieurs solutions s’offrent à toi qui te pose les questions ci-dessous :<br>\n– Quel métier faire après son brevet ?<br>\n– Quel métier faire après son bac ?<br>\n– Quels sont les débouchés ?<br>\n– Quelle formation faire après son bac ?<br>\n– Quelle est la rémunération de ce métier ?<br>\n– Comment trouver son premier emploi ?</p>\n<p>Visio-Emploi te propose de découvrir des métiers de tout horizon, de tout secteur d’activité et accessibles à tous niveaux de qualification grâce à un échange avec un professionnel qui, bénévolement, répondra à tes questions et te présentera son métier et son parcours.</p>\n<p>En pratique<br>\n Après avoir recherché le ou les métiers qui te plaisent, en avoir découvert d’autres peut-être plus originaux ou que tu ne connaissais pas, tu peux contacter les professionnels via le bouton &lt;&lt; contact &gt;&gt;&gt; présent sur son profil. Tu leur laisses un mot où tu expliques pour quelles raisons tu souhaites les rencontrer. Ils te répondront le plus souvent dans les quelques jours qui suivent.</p>\n<p>Une fois la rencontre programmée, elle se déroule en visio conférence ou par téléphone et tu peux te servir du guide d’entretien pour la préparer.</p>\n",
+    "correct_index": 0,
+    "correct_text": "Sur rendez-vous."
+  },
+  {
+    "number": 31,
+    "prompt": "31.Si l’un des héritiers décide de vendre ses parts à un autre, les cohéritiers…",
+    "passage": "La vente à un autre indivisaire : que dit la loi de 2009 ? Selon la loi de 2009, un indivisaire peut quitter l’indivision à tout moment en vendant ses parts à un autre héritier de la succession. Les autres indivisaires bénéficient alors d’un droit de préemption, qu’ils doivent exercer dans un délai d’un mois suivant la notification de la cession envisagée. La vente se réalise devant un notaire et entraîne des frais pour les autres indivisaires. Nouvelle loi sur l’indivision: peut-on vendre ses parts à un tiers ? La nouvelle loi autorise la vente des parts d’indivision à un acheteur extérieur à la succession. L’indivisaire souhaitant vendre doit notifier son intention aux autres indivisaires, qui disposent d’un mois pour accepter ou refuser. En cas de refus, ils ont un droit de préemption et doivent finaliser la vente dans les deux mois. Si plusieurs indivisaires exercent ce droit, ils acquièrent la portion vendue en proportion de leurs propres parts dans l’indivision. Un indivisaire peut toujours sortir de l’indivision au moment de son choix en revendant ses quotes-parts à un autre propriétaire de la succession.",
+    "passageHtml": "<p>La vente à un autre indivisaire : que dit la loi de 2009 ?</p>\n<p>Selon la loi de 2009, un indivisaire peut quitter l’indivision à tout moment en vendant ses parts à un autre héritier de la succession. Les autres indivisaires bénéficient alors d’un droit de préemption, qu’ils doivent exercer dans un délai d’un mois suivant la notification de la cession envisagée. La vente se réalise devant un notaire et entraîne des frais pour les autres indivisaires.</p>\n<p>Nouvelle loi sur l’indivision: peut-on vendre ses parts à un tiers ?</p>\n<p>La nouvelle loi autorise la vente des parts d’indivision à un acheteur extérieur à la succession. L’indivisaire souhaitant vendre doit notifier son intention aux autres indivisaires, qui disposent d’un mois pour accepter ou refuser. En cas de refus, ils ont un droit de préemption et doivent finaliser la vente dans les deux mois. Si plusieurs indivisaires exercent ce droit, ils acquièrent la portion vendue en proportion de leurs propres parts dans l’indivision.</p>\n<p>Un indivisaire peut toujours sortir de l’indivision au moment de son choix en revendant ses quotes-parts à un autre propriétaire de la succession.</p>\n",
+    "options": [
+      "Ont un délai d'un mois pour exercer leur droit de refus.",
+      "Ont un certain délai pour jouir de leur droit légal d'acquisition en priorité desdites parts.",
+      "Peuvent faire appel un mois après la notification de la cession envisagée.",
+      "Ne sauraient s'y opposer selon la loi en vigueur."
+    ],
+    "correctIndex": 1,
+    "explanation": "Les cohéritiers ont effectivement un délai d'un mois pour exercer leur droit de préemption et acquérir en priorité les parts. L'option b est la bonne réponse.",
+    "passage_html": "<p>La vente à un autre indivisaire : que dit la loi de 2009 ?</p>\n<p>Selon la loi de 2009, un indivisaire peut quitter l’indivision à tout moment en vendant ses parts à un autre héritier de la succession. Les autres indivisaires bénéficient alors d’un droit de préemption, qu’ils doivent exercer dans un délai d’un mois suivant la notification de la cession envisagée. La vente se réalise devant un notaire et entraîne des frais pour les autres indivisaires.</p>\n<p>Nouvelle loi sur l’indivision: peut-on vendre ses parts à un tiers ?</p>\n<p>La nouvelle loi autorise la vente des parts d’indivision à un acheteur extérieur à la succession. L’indivisaire souhaitant vendre doit notifier son intention aux autres indivisaires, qui disposent d’un mois pour accepter ou refuser. En cas de refus, ils ont un droit de préemption et doivent finaliser la vente dans les deux mois. Si plusieurs indivisaires exercent ce droit, ils acquièrent la portion vendue en proportion de leurs propres parts dans l’indivision.</p>\n<p>Un indivisaire peut toujours sortir de l’indivision au moment de son choix en revendant ses quotes-parts à un autre propriétaire de la succession.</p>\n",
+    "correct_index": 1,
+    "correct_text": "Ont un certain délai pour jouir de leur droit légal d'acquisition en priorité desdites parts."
+  },
+  {
+    "number": 32,
+    "prompt": "32.Selon la nouvelle loi en vigueur…",
+    "passage": "La vente à un autre indivisaire : que dit la loi de 2009 ? Selon la loi de 2009, un indivisaire peut quitter l’indivision à tout moment en vendant ses parts à un autre héritier de la succession. Les autres indivisaires bénéficient alors d’un droit de préemption, qu’ils doivent exercer dans un délai d’un mois suivant la notification de la cession envisagée. La vente se réalise devant un notaire et entraîne des frais pour les autres indivisaires. Nouvelle loi sur l’indivision: peut-on vendre ses parts à un tiers ? La nouvelle loi autorise la vente des parts d’indivision à un acheteur extérieur à la succession. L’indivisaire souhaitant vendre doit notifier son intention aux autres indivisaires, qui disposent d’un mois pour accepter ou refuser. En cas de refus, ils ont un droit de préemption et doivent finaliser la vente dans les deux mois. Si plusieurs indivisaires exercent ce droit, ils acquièrent la portion vendue en proportion de leurs propres parts dans l’indivision. Un indivisaire peut toujours sortir de l’indivision au moment de son choix en revendant ses quotes-parts à un autre propriétaire de la succession.",
+    "passageHtml": "<p>La vente à un autre indivisaire : que dit la loi de 2009 ?</p>\n<p>Selon la loi de 2009, un indivisaire peut quitter l’indivision à tout moment en vendant ses parts à un autre héritier de la succession. Les autres indivisaires bénéficient alors d’un droit de préemption, qu’ils doivent exercer dans un délai d’un mois suivant la notification de la cession envisagée. La vente se réalise devant un notaire et entraîne des frais pour les autres indivisaires.</p>\n<p>Nouvelle loi sur l’indivision: peut-on vendre ses parts à un tiers ?</p>\n<p>La nouvelle loi autorise la vente des parts d’indivision à un acheteur extérieur à la succession. L’indivisaire souhaitant vendre doit notifier son intention aux autres indivisaires, qui disposent d’un mois pour accepter ou refuser. En cas de refus, ils ont un droit de préemption et doivent finaliser la vente dans les deux mois. Si plusieurs indivisaires exercent ce droit, ils acquièrent la portion vendue en proportion de leurs propres parts dans l’indivision.</p>\n<p>Un indivisaire peut toujours sortir de l’indivision au moment de son choix en revendant ses quotes-parts à un autre propriétaire de la succession.</p>\n",
+    "options": [
+      "Les cohéritiers ne peuvent acquérir les parts de l'un d'entre eux.",
+      "Le cohériter ne peut que céder ses parts aux autres indivisaires.",
+      "Un cohéritier a le droit de vendre ses quotes-parts à un tiers.",
+      "Le droit de préemption a une durée de 90 jours."
+    ],
+    "correctIndex": 2,
+    "explanation": "La nouvelle loi permet à un cohéritier de vendre ses parts à un tiers, et non uniquement aux autres indivisaires. L'option c est donc correcte.",
+    "passage_html": "<p>La vente à un autre indivisaire : que dit la loi de 2009 ?</p>\n<p>Selon la loi de 2009, un indivisaire peut quitter l’indivision à tout moment en vendant ses parts à un autre héritier de la succession. Les autres indivisaires bénéficient alors d’un droit de préemption, qu’ils doivent exercer dans un délai d’un mois suivant la notification de la cession envisagée. La vente se réalise devant un notaire et entraîne des frais pour les autres indivisaires.</p>\n<p>Nouvelle loi sur l’indivision: peut-on vendre ses parts à un tiers ?</p>\n<p>La nouvelle loi autorise la vente des parts d’indivision à un acheteur extérieur à la succession. L’indivisaire souhaitant vendre doit notifier son intention aux autres indivisaires, qui disposent d’un mois pour accepter ou refuser. En cas de refus, ils ont un droit de préemption et doivent finaliser la vente dans les deux mois. Si plusieurs indivisaires exercent ce droit, ils acquièrent la portion vendue en proportion de leurs propres parts dans l’indivision.</p>\n<p>Un indivisaire peut toujours sortir de l’indivision au moment de son choix en revendant ses quotes-parts à un autre propriétaire de la succession.</p>\n",
+    "correct_index": 2,
+    "correct_text": "Un cohéritier a le droit de vendre ses quotes-parts à un tiers."
+  },
+  {
+    "number": 33,
+    "prompt": "33.Selon ce texte, le masculin neutre…",
+    "passage": "L’écriture inclusive L’écriture inclusive, qui cherche à rendre le langage plus égalitaire en intégrant une représentation équilibrée des genres, est souvent proposée comme un moyen de lutter contre les discriminations de genre et les préjugés sexistes. En interrogeant les gens de façon ouverte pour étudier leurs représentations mentales lorsqu’on emploie le masculin neutre, on se rend compte qu’ils sont incapables de penser la diversité du genre et la mixité lorsqu’on utilise le masculin comme règle de neutralité. L’un des principaux arguments en faveur de l’écriture inclusive est qu’elle contribue à rendre visible les femmes et les personnes non-binaires dans des contextes où elles ont historiquement été effacées ou marginalisées. Par exemple, utiliser des termes comme “les étudiant-e-s” au lieu de “les étudiants” rend explicitement compte de la présence des femmes et des personnes non-binaires, encourageant ainsi une perception plus égalitaire. Cependant, l’écriture inclusive ne fait pas l’unanimité. Ses détracteurs estiment qu’elle pourrait détourner l’attention des véritables enjeux de l’égalité de genre. Certains soutiennent que les changements linguistiques doivent être accompagnés de réformes sociales et économiques pour être véritablement efficaces. Malgré ces débats, de nombreuses études montrent que le langage influence la perception et les comportements. En ce sens, l’écriture inclusive pourrait jouer un rôle important dans la déconstruction des stéréotypes sexistes et la promotion de l’égalité. En rendant le langage plus inclusif, on peut espérer une évolution des mentalités vers une société plus juste et égalitaire. Ainsi, bien que l’écriture inclusive ne soit pas une solution miracle, elle représente un pas en avant vers la reconnaissance et le respect de toutes les identités de genre.",
+    "passageHtml": "<p>L’écriture inclusive</p>\n<p>L’écriture inclusive, qui cherche à rendre le langage plus égalitaire en intégrant une représentation équilibrée des genres, est souvent proposée comme un moyen de lutter contre les discriminations de genre et les préjugés sexistes.</p>\n<p>En interrogeant les gens de façon ouverte pour étudier leurs représentations mentales lorsqu’on emploie le masculin neutre, on se rend compte qu’ils sont incapables de penser la diversité du genre et la mixité lorsqu’on utilise le masculin comme règle de neutralité.</p>\n<p>L’un des principaux arguments en faveur de l’écriture inclusive est qu’elle contribue à rendre visible les femmes et les personnes non-binaires dans des contextes où elles ont historiquement été effacées ou marginalisées. Par exemple, utiliser des termes comme “les étudiant-e-s” au lieu de “les étudiants” rend explicitement compte de la présence des femmes et des personnes non-binaires, encourageant ainsi une perception plus égalitaire.</p>\n<p>Cependant, l’écriture inclusive ne fait pas l’unanimité. Ses détracteurs estiment qu’elle pourrait détourner l’attention des véritables enjeux de l’égalité de genre. Certains soutiennent que les changements linguistiques doivent être accompagnés de réformes sociales et économiques pour être véritablement efficaces.</p>\n<p>Malgré ces débats, de nombreuses études montrent que le langage influence la perception et les comportements. En ce sens, l’écriture inclusive pourrait jouer un rôle important dans la déconstruction des stéréotypes sexistes et la promotion de l’égalité. En rendant le langage plus inclusif, on peut espérer une évolution des mentalités vers une société plus juste et égalitaire.</p>\n<p>Ainsi, bien que l’écriture inclusive ne soit pas une solution miracle, elle représente un pas en avant vers la reconnaissance et le respect de toutes les identités de genre.</p>\n",
+    "options": [
+      "Rendrait notre cerveau inapte à mettre en valeur le genre féminin.",
+      "Écrête les effets d'exclusion et la sur visibilité des hommes.",
+      "Renforce la hiérarchie entre les deux catégories de sexe.",
+      "Renverse la règle selon laquelle le masculin l'emporte sur le féminin"
+    ],
+    "correctIndex": 2,
+    "explanation": "Le texte mentionne que l'utilisation du masculin comme neutre empêche les gens de penser à la diversité du genre et à la mixité, suggérant que cette pratique renforce la hiérarchie entre les sexes.",
+    "passage_html": "<p>L’écriture inclusive</p>\n<p>L’écriture inclusive, qui cherche à rendre le langage plus égalitaire en intégrant une représentation équilibrée des genres, est souvent proposée comme un moyen de lutter contre les discriminations de genre et les préjugés sexistes.</p>\n<p>En interrogeant les gens de façon ouverte pour étudier leurs représentations mentales lorsqu’on emploie le masculin neutre, on se rend compte qu’ils sont incapables de penser la diversité du genre et la mixité lorsqu’on utilise le masculin comme règle de neutralité.</p>\n<p>L’un des principaux arguments en faveur de l’écriture inclusive est qu’elle contribue à rendre visible les femmes et les personnes non-binaires dans des contextes où elles ont historiquement été effacées ou marginalisées. Par exemple, utiliser des termes comme “les étudiant-e-s” au lieu de “les étudiants” rend explicitement compte de la présence des femmes et des personnes non-binaires, encourageant ainsi une perception plus égalitaire.</p>\n<p>Cependant, l’écriture inclusive ne fait pas l’unanimité. Ses détracteurs estiment qu’elle pourrait détourner l’attention des véritables enjeux de l’égalité de genre. Certains soutiennent que les changements linguistiques doivent être accompagnés de réformes sociales et économiques pour être véritablement efficaces.</p>\n<p>Malgré ces débats, de nombreuses études montrent que le langage influence la perception et les comportements. En ce sens, l’écriture inclusive pourrait jouer un rôle important dans la déconstruction des stéréotypes sexistes et la promotion de l’égalité. En rendant le langage plus inclusif, on peut espérer une évolution des mentalités vers une société plus juste et égalitaire.</p>\n<p>Ainsi, bien que l’écriture inclusive ne soit pas une solution miracle, elle représente un pas en avant vers la reconnaissance et le respect de toutes les identités de genre.</p>\n",
+    "correct_index": 2,
+    "correct_text": "Renforce la hiérarchie entre les deux catégories de sexe."
+  },
+  {
+    "number": 34,
+    "prompt": "34.L’une des critiques principales de l’écriture inclusive mentionnée dans le texte…",
+    "passage": "L’écriture inclusive L’écriture inclusive, qui cherche à rendre le langage plus égalitaire en intégrant une représentation équilibrée des genres, est souvent proposée comme un moyen de lutter contre les discriminations de genre et les préjugés sexistes. En interrogeant les gens de façon ouverte pour étudier leurs représentations mentales lorsqu’on emploie le masculin neutre, on se rend compte qu’ils sont incapables de penser la diversité du genre et la mixité lorsqu’on utilise le masculin comme règle de neutralité. L’un des principaux arguments en faveur de l’écriture inclusive est qu’elle contribue à rendre visible les femmes et les personnes non-binaires dans des contextes où elles ont historiquement été effacées ou marginalisées. Par exemple, utiliser des termes comme “les étudiant-e-s” au lieu de “les étudiants” rend explicitement compte de la présence des femmes et des personnes non-binaires, encourageant ainsi une perception plus égalitaire. Cependant, l’écriture inclusive ne fait pas l’unanimité. Ses détracteurs estiment qu’elle pourrait détourner l’attention des véritables enjeux de l’égalité de genre. Certains soutiennent que les changements linguistiques doivent être accompagnés de réformes sociales et économiques pour être véritablement efficaces. Malgré ces débats, de nombreuses études montrent que le langage influence la perception et les comportements. En ce sens, l’écriture inclusive pourrait jouer un rôle important dans la déconstruction des stéréotypes sexistes et la promotion de l’égalité. En rendant le langage plus inclusif, on peut espérer une évolution des mentalités vers une société plus juste et égalitaire. Ainsi, bien que l’écriture inclusive ne soit pas une solution miracle, elle représente un pas en avant vers la reconnaissance et le respect de toutes les identités de genre.",
+    "passageHtml": "<p>L’écriture inclusive</p>\n<p>L’écriture inclusive, qui cherche à rendre le langage plus égalitaire en intégrant une représentation équilibrée des genres, est souvent proposée comme un moyen de lutter contre les discriminations de genre et les préjugés sexistes.</p>\n<p>En interrogeant les gens de façon ouverte pour étudier leurs représentations mentales lorsqu’on emploie le masculin neutre, on se rend compte qu’ils sont incapables de penser la diversité du genre et la mixité lorsqu’on utilise le masculin comme règle de neutralité.</p>\n<p>L’un des principaux arguments en faveur de l’écriture inclusive est qu’elle contribue à rendre visible les femmes et les personnes non-binaires dans des contextes où elles ont historiquement été effacées ou marginalisées. Par exemple, utiliser des termes comme “les étudiant-e-s” au lieu de “les étudiants” rend explicitement compte de la présence des femmes et des personnes non-binaires, encourageant ainsi une perception plus égalitaire.</p>\n<p>Cependant, l’écriture inclusive ne fait pas l’unanimité. Ses détracteurs estiment qu’elle pourrait détourner l’attention des véritables enjeux de l’égalité de genre. Certains soutiennent que les changements linguistiques doivent être accompagnés de réformes sociales et économiques pour être véritablement efficaces.</p>\n<p>Malgré ces débats, de nombreuses études montrent que le langage influence la perception et les comportements. En ce sens, l’écriture inclusive pourrait jouer un rôle important dans la déconstruction des stéréotypes sexistes et la promotion de l’égalité. En rendant le langage plus inclusif, on peut espérer une évolution des mentalités vers une société plus juste et égalitaire.</p>\n<p>Ainsi, bien que l’écriture inclusive ne soit pas une solution miracle, elle représente un pas en avant vers la reconnaissance et le respect de toutes les identités de genre.</p>\n",
+    "options": [
+      "Elle contrevient au système phonologique.",
+      "Elle fait diminuer nos stéréotypes discriminatoires.",
+      "Elle ne permet pas de refléter la diversité des genres.",
+      "Elle ne résout pas les problèmes sous-jacents liés à l'inégalité des genres."
+    ],
+    "correctIndex": 3,
+    "explanation": "Le texte souligne que bien que l'écriture inclusive soit bénéfique, elle ne résout pas les véritables problèmes d'inégalité de genre, lesquels nécessitent des réformes sociales et économiques.",
+    "passage_html": "<p>L’écriture inclusive</p>\n<p>L’écriture inclusive, qui cherche à rendre le langage plus égalitaire en intégrant une représentation équilibrée des genres, est souvent proposée comme un moyen de lutter contre les discriminations de genre et les préjugés sexistes.</p>\n<p>En interrogeant les gens de façon ouverte pour étudier leurs représentations mentales lorsqu’on emploie le masculin neutre, on se rend compte qu’ils sont incapables de penser la diversité du genre et la mixité lorsqu’on utilise le masculin comme règle de neutralité.</p>\n<p>L’un des principaux arguments en faveur de l’écriture inclusive est qu’elle contribue à rendre visible les femmes et les personnes non-binaires dans des contextes où elles ont historiquement été effacées ou marginalisées. Par exemple, utiliser des termes comme “les étudiant-e-s” au lieu de “les étudiants” rend explicitement compte de la présence des femmes et des personnes non-binaires, encourageant ainsi une perception plus égalitaire.</p>\n<p>Cependant, l’écriture inclusive ne fait pas l’unanimité. Ses détracteurs estiment qu’elle pourrait détourner l’attention des véritables enjeux de l’égalité de genre. Certains soutiennent que les changements linguistiques doivent être accompagnés de réformes sociales et économiques pour être véritablement efficaces.</p>\n<p>Malgré ces débats, de nombreuses études montrent que le langage influence la perception et les comportements. En ce sens, l’écriture inclusive pourrait jouer un rôle important dans la déconstruction des stéréotypes sexistes et la promotion de l’égalité. En rendant le langage plus inclusif, on peut espérer une évolution des mentalités vers une société plus juste et égalitaire.</p>\n<p>Ainsi, bien que l’écriture inclusive ne soit pas une solution miracle, elle représente un pas en avant vers la reconnaissance et le respect de toutes les identités de genre.</p>\n",
+    "correct_index": 3,
+    "correct_text": "Elle ne résout pas les problèmes sous-jacents liés à l'inégalité des genres."
+  },
+  {
+    "number": 35,
+    "prompt": "35.À travers cette correspondance, les maires et élu-es locaux…",
+    "passage": "À l’attention des responsables de partis et membres du Nouveau Front populaire, Nous, maires et élu-es locaux du Nouveau Front populaire, souhaitons vous écrire. Nous souhaitons vous faire part d’une colère profonde. Après l’immense espoir d’il y a quelques semaines, nous voyons monter aujourd’hui une exaspération massive de nos habitantes et habitants face à vos manquements. Voilà que l’inimaginable rêve de plus de justice et d’égalité, d’un projet d’apaisement et de bifurcation écologique, se heurte à vos chamailleries boutiquières. Et nous, face à eux, avons honte de trahir cet espoir ! Vous avez su vous rassembler pour la présidence de l’Assemblée nationale avec la candidature unique d’André Chassaigne. Le Macronisme moribond sauvé par un petit marchandage avec la droite cupide a pu prolonger son déni démocratique en bloquant l’accès au perchoir de la force politique arrivée en tête au soir du second tour des élections législatives. Si, demain, nous de la gauche, sommes gouvernés par la droite, sans même avoir trouvé un nom et un dispositif gouvernemental, votre responsabilité sera immense. (…) Oui, nous le savons, le sommet est haut et la pente est raide pour le Nouveau Front populaire. Gouverner n’est jamais chose aisée, surtout dans l’adversité. Les Françaises et les Français connaissent parfaitement la situation politique dans laquelle nous sommes placés. Ils l’ont choisie par leur vote contre le Rassemblement national (RN). Comment les Françaises et les Français pourraient comprendre que, confrontés au même défi, nous refusions à notre tour de sauter l’obstacle pour diriger. Au nom de quoi? D’une pureté programmatique entravée par une majorité relative ? D’un nom jeté en pâture qui ne cocherait pas toutes les cases ? À force de discuter sans fin sur la forme, nous allons toucher le fond ! (…) Comment, demain, regarderez-vous dans les yeux ces hommes et surtout ces femmes, pour qui la revalorisation du smic permettra de vivre un petit peu mieux ? Comment parlerez-vous à ces familles qui vont, dès septembre, être mises en difficulté par les courses de rentrée ?",
+    "passageHtml": "<p>À l’attention des responsables de partis et membres du Nouveau Front populaire,</p>\n<p>Nous, maires et élu-es locaux du Nouveau Front populaire, souhaitons vous écrire. Nous souhaitons vous faire part d’une colère profonde. Après l’immense espoir d’il y a quelques semaines, nous voyons monter aujourd’hui une exaspération massive de nos habitantes et habitants face à vos manquements. Voilà que l’inimaginable rêve de plus de justice et d’égalité, d’un projet d’apaisement et de bifurcation écologique, se heurte à vos chamailleries boutiquières. Et nous, face à eux, avons honte de trahir cet espoir !</p>\n<p>Vous avez su vous rassembler pour la présidence de l’Assemblée nationale avec la candidature unique d’André Chassaigne. Le Macronisme moribond sauvé par un petit marchandage avec la droite cupide a pu prolonger son déni démocratique en bloquant l’accès au perchoir de la force politique arrivée en tête au soir du second tour des élections législatives. Si, demain, nous de la gauche, sommes gouvernés par la droite, sans même avoir trouvé un nom et un dispositif gouvernemental, votre responsabilité sera immense. (…)</p>\n<p>Oui, nous le savons, le sommet est haut et la pente est raide pour le Nouveau Front populaire. Gouverner n’est jamais chose aisée, surtout dans l’adversité. Les Françaises et les Français connaissent parfaitement la situation politique dans laquelle nous sommes placés. Ils l’ont choisie par leur vote contre le Rassemblement national (RN). Comment les Françaises et les Français pourraient comprendre que, confrontés au même défi, nous refusions à notre tour de sauter l’obstacle pour diriger. Au nom de quoi? D’une pureté programmatique entravée par une majorité relative ? D’un nom jeté en pâture qui ne cocherait pas toutes les cases ? À force de discuter sans fin sur la forme, nous allons toucher le fond ! (…)</p>\n<p>Comment, demain, regarderez-vous dans les yeux ces hommes et surtout ces femmes, pour qui la revalorisation du smic permettra de vivre un petit peu mieux ? Comment parlerez-vous à ces familles qui vont, dès septembre, être mises en difficulté par les courses de rentrée ?</p>\n",
+    "options": [
+      "S'insurgent contre les chamailleries insignifiantes au sein du RN.",
+      "Font remonter la déception de leurs administrés.",
+      "Demandent à ce qu'un accent soit mis sur la justice et l'égalité.",
+      "S'insurgent contre l'ignorance des principes de la démocratie."
+    ],
+    "correctIndex": 1,
+    "explanation": "Les maires et élus locaux expriment leur déception face à l'attitude des responsables politiques et à la frustration croissante de leurs administrés, qui se heurtent à l'incapacité de la gauche à s'unir pour gouverner.",
+    "passage_html": "<p>À l’attention des responsables de partis et membres du Nouveau Front populaire,</p>\n<p>Nous, maires et élu-es locaux du Nouveau Front populaire, souhaitons vous écrire. Nous souhaitons vous faire part d’une colère profonde. Après l’immense espoir d’il y a quelques semaines, nous voyons monter aujourd’hui une exaspération massive de nos habitantes et habitants face à vos manquements. Voilà que l’inimaginable rêve de plus de justice et d’égalité, d’un projet d’apaisement et de bifurcation écologique, se heurte à vos chamailleries boutiquières. Et nous, face à eux, avons honte de trahir cet espoir !</p>\n<p>Vous avez su vous rassembler pour la présidence de l’Assemblée nationale avec la candidature unique d’André Chassaigne. Le Macronisme moribond sauvé par un petit marchandage avec la droite cupide a pu prolonger son déni démocratique en bloquant l’accès au perchoir de la force politique arrivée en tête au soir du second tour des élections législatives. Si, demain, nous de la gauche, sommes gouvernés par la droite, sans même avoir trouvé un nom et un dispositif gouvernemental, votre responsabilité sera immense. (…)</p>\n<p>Oui, nous le savons, le sommet est haut et la pente est raide pour le Nouveau Front populaire. Gouverner n’est jamais chose aisée, surtout dans l’adversité. Les Françaises et les Français connaissent parfaitement la situation politique dans laquelle nous sommes placés. Ils l’ont choisie par leur vote contre le Rassemblement national (RN). Comment les Françaises et les Français pourraient comprendre que, confrontés au même défi, nous refusions à notre tour de sauter l’obstacle pour diriger. Au nom de quoi? D’une pureté programmatique entravée par une majorité relative ? D’un nom jeté en pâture qui ne cocherait pas toutes les cases ? À force de discuter sans fin sur la forme, nous allons toucher le fond ! (…)</p>\n<p>Comment, demain, regarderez-vous dans les yeux ces hommes et surtout ces femmes, pour qui la revalorisation du smic permettra de vivre un petit peu mieux ? Comment parlerez-vous à ces familles qui vont, dès septembre, être mises en difficulté par les courses de rentrée ?</p>\n",
+    "correct_index": 1,
+    "correct_text": "Font remonter la déception de leurs administrés."
+  },
+  {
+    "number": 36,
+    "prompt": "36.Les dirigeants locaux du Nouveau Front Populaire sont révoltés par…",
+    "passage": "À l’attention des responsables de partis et membres du Nouveau Front populaire, Nous, maires et élu-es locaux du Nouveau Front populaire, souhaitons vous écrire. Nous souhaitons vous faire part d’une colère profonde. Après l’immense espoir d’il y a quelques semaines, nous voyons monter aujourd’hui une exaspération massive de nos habitantes et habitants face à vos manquements. Voilà que l’inimaginable rêve de plus de justice et d’égalité, d’un projet d’apaisement et de bifurcation écologique, se heurte à vos chamailleries boutiquières. Et nous, face à eux, avons honte de trahir cet espoir ! Vous avez su vous rassembler pour la présidence de l’Assemblée nationale avec la candidature unique d’André Chassaigne. Le Macronisme moribond sauvé par un petit marchandage avec la droite cupide a pu prolonger son déni démocratique en bloquant l’accès au perchoir de la force politique arrivée en tête au soir du second tour des élections législatives. Si, demain, nous de la gauche, sommes gouvernés par la droite, sans même avoir trouvé un nom et un dispositif gouvernemental, votre responsabilité sera immense. (…) Oui, nous le savons, le sommet est haut et la pente est raide pour le Nouveau Front populaire. Gouverner n’est jamais chose aisée, surtout dans l’adversité. Les Françaises et les Français connaissent parfaitement la situation politique dans laquelle nous sommes placés. Ils l’ont choisie par leur vote contre le Rassemblement national (RN). Comment les Françaises et les Français pourraient comprendre que, confrontés au même défi, nous refusions à notre tour de sauter l’obstacle pour diriger. Au nom de quoi? D’une pureté programmatique entravée par une majorité relative ? D’un nom jeté en pâture qui ne cocherait pas toutes les cases ? À force de discuter sans fin sur la forme, nous allons toucher le fond ! (…) Comment, demain, regarderez-vous dans les yeux ces hommes et surtout ces femmes, pour qui la revalorisation du smic permettra de vivre un petit peu mieux ? Comment parlerez-vous à ces familles qui vont, dès septembre, être mises en difficulté par les courses de rentrée ?",
+    "passageHtml": "<p>À l’attention des responsables de partis et membres du Nouveau Front populaire,</p>\n<p>Nous, maires et élu-es locaux du Nouveau Front populaire, souhaitons vous écrire. Nous souhaitons vous faire part d’une colère profonde. Après l’immense espoir d’il y a quelques semaines, nous voyons monter aujourd’hui une exaspération massive de nos habitantes et habitants face à vos manquements. Voilà que l’inimaginable rêve de plus de justice et d’égalité, d’un projet d’apaisement et de bifurcation écologique, se heurte à vos chamailleries boutiquières. Et nous, face à eux, avons honte de trahir cet espoir !</p>\n<p>Vous avez su vous rassembler pour la présidence de l’Assemblée nationale avec la candidature unique d’André Chassaigne. Le Macronisme moribond sauvé par un petit marchandage avec la droite cupide a pu prolonger son déni démocratique en bloquant l’accès au perchoir de la force politique arrivée en tête au soir du second tour des élections législatives. Si, demain, nous de la gauche, sommes gouvernés par la droite, sans même avoir trouvé un nom et un dispositif gouvernemental, votre responsabilité sera immense. (…)</p>\n<p>Oui, nous le savons, le sommet est haut et la pente est raide pour le Nouveau Front populaire. Gouverner n’est jamais chose aisée, surtout dans l’adversité. Les Françaises et les Français connaissent parfaitement la situation politique dans laquelle nous sommes placés. Ils l’ont choisie par leur vote contre le Rassemblement national (RN). Comment les Françaises et les Français pourraient comprendre que, confrontés au même défi, nous refusions à notre tour de sauter l’obstacle pour diriger. Au nom de quoi? D’une pureté programmatique entravée par une majorité relative ? D’un nom jeté en pâture qui ne cocherait pas toutes les cases ? À force de discuter sans fin sur la forme, nous allons toucher le fond ! (…)</p>\n<p>Comment, demain, regarderez-vous dans les yeux ces hommes et surtout ces femmes, pour qui la revalorisation du smic permettra de vivre un petit peu mieux ? Comment parlerez-vous à ces familles qui vont, dès septembre, être mises en difficulté par les courses de rentrée ?</p>\n",
+    "options": [
+      "L'adversité dont fait montre le Rassemblement National.",
+      "La mise en avant de la discrimination sous toutes ses formes.",
+      "La situation économique qui va de mal en pis dans les ménages Français.",
+      "L'incapacité des responsables de la gauche à s'entendre pour former un gouvernement."
+    ],
+    "correctIndex": 3,
+    "explanation": "Les dirigeants locaux du Nouveau Front Populaire expriment leur frustration face à l'incapacité des responsables de la gauche à se rassembler pour gouverner, ce qui a pour conséquence de favoriser la droite.",
+    "passage_html": "<p>À l’attention des responsables de partis et membres du Nouveau Front populaire,</p>\n<p>Nous, maires et élu-es locaux du Nouveau Front populaire, souhaitons vous écrire. Nous souhaitons vous faire part d’une colère profonde. Après l’immense espoir d’il y a quelques semaines, nous voyons monter aujourd’hui une exaspération massive de nos habitantes et habitants face à vos manquements. Voilà que l’inimaginable rêve de plus de justice et d’égalité, d’un projet d’apaisement et de bifurcation écologique, se heurte à vos chamailleries boutiquières. Et nous, face à eux, avons honte de trahir cet espoir !</p>\n<p>Vous avez su vous rassembler pour la présidence de l’Assemblée nationale avec la candidature unique d’André Chassaigne. Le Macronisme moribond sauvé par un petit marchandage avec la droite cupide a pu prolonger son déni démocratique en bloquant l’accès au perchoir de la force politique arrivée en tête au soir du second tour des élections législatives. Si, demain, nous de la gauche, sommes gouvernés par la droite, sans même avoir trouvé un nom et un dispositif gouvernemental, votre responsabilité sera immense. (…)</p>\n<p>Oui, nous le savons, le sommet est haut et la pente est raide pour le Nouveau Front populaire. Gouverner n’est jamais chose aisée, surtout dans l’adversité. Les Françaises et les Français connaissent parfaitement la situation politique dans laquelle nous sommes placés. Ils l’ont choisie par leur vote contre le Rassemblement national (RN). Comment les Françaises et les Français pourraient comprendre que, confrontés au même défi, nous refusions à notre tour de sauter l’obstacle pour diriger. Au nom de quoi? D’une pureté programmatique entravée par une majorité relative ? D’un nom jeté en pâture qui ne cocherait pas toutes les cases ? À force de discuter sans fin sur la forme, nous allons toucher le fond ! (…)</p>\n<p>Comment, demain, regarderez-vous dans les yeux ces hommes et surtout ces femmes, pour qui la revalorisation du smic permettra de vivre un petit peu mieux ? Comment parlerez-vous à ces familles qui vont, dès septembre, être mises en difficulté par les courses de rentrée ?</p>\n",
+    "correct_index": 3,
+    "correct_text": "L'incapacité des responsables de la gauche à s'entendre pour former un gouvernement."
+  },
+  {
+    "number": 37,
+    "prompt": "37.<< L'altruisme efficace >> dérive d’une doctrine selon laquelle…",
+    "passage": "L’histoire du long-termisme pourrait avoir débuté au début des années 2000, lorsque William MacAskill, alors étudiant à Oxford, découvre les écrits du philosophe australien Peter Singer. Ce dernier, passé lui aussi par Oxford, est un utilitariste qui considère que la valeur morale d’une action doit être jugée à l’aune de ses résultats et non de critères comme la justice sociale ou la quête d’égalité. Il estime également que les habitants des pays développés ont le devoir moral d’utiliser une partie de leur richesse pour réduire la pauvreté dans le monde, la distance ne les exonérant en aucun cas d’agir. Piqué par ses lectures, William MacAskill décide de reverser une partie de ses maigres revenus d’étudiant à de grandes causes et veut convaincre ses contemporains de faire de même. En 2015, devenu entre-temps le plus jeune professeur de l’histoire d’Oxford, il dessine les contours d’une nouvelle doctrine : <<< l'altruisme efficace >>. <<< L'altruisme efficace, c'est l'idée de rationaliser l'action philanthropique en calculant son efficacité ». Selon MacAskill, le calcul mathématique et la rationalité doivent guider le choix des actions à mener, et non l'empathie ou la compassion. (...) << Au départ, l'altruisme efficace se focalise sur des problèmes contemporains, la pauvreté ou la santé, puis les long-termistes réalisent que si le but est d'avoir le plus d'impact possible, il faut se concentrer sur les gens qui ne sont pas encore nés, qui sont potentiellement encore plus nombreux », explique Emile P. Torres, doctorant en philosophie à l'université de Hanovre et ancien long- termiste. (...) Il faut donc investir dans le développement d'intelligences artificielles <<< sûres », ainsi que dans la conquête spatiale. <<< Le problème, pointe Nikos Smyrnaios, c'est qu'en mettant la priorité sur ces risques à venir on s'extrait des enjeux politiques contemporains, les injustices sociales, la concentration de richesses inouïes. (...)",
+    "passageHtml": "<p>L’histoire du long-termisme pourrait avoir débuté au début des années 2000, lorsque William MacAskill, alors étudiant à Oxford, découvre les écrits du philosophe australien Peter Singer. Ce dernier, passé lui aussi par Oxford, est un utilitariste qui considère que la valeur morale d’une action doit être jugée à l’aune de ses résultats et non de critères comme la justice sociale ou la quête d’égalité. Il estime également que les habitants des pays développés ont le devoir moral d’utiliser une partie de leur richesse pour réduire la pauvreté dans le monde, la distance ne les exonérant en aucun cas d’agir.</p>\n<p>Piqué par ses lectures, William MacAskill décide de reverser une partie de ses maigres revenus d’étudiant à de grandes causes et veut convaincre ses contemporains de faire de même. En 2015, devenu entre-temps le plus jeune professeur de l’histoire d’Oxford, il dessine les contours d’une nouvelle doctrine : &lt;&lt;&lt; l'altruisme efficace &gt;&gt;.</p>\n<p>&lt;&lt;&lt; L'altruisme efficace, c'est l'idée de rationaliser l'action philanthropique en calculant son efficacité ». Selon MacAskill, le calcul mathématique et la rationalité doivent guider le choix des actions à mener, et non l'empathie ou la compassion. (...)\n\n&lt;&lt; Au départ, l'altruisme efficace se focalise sur des problèmes contemporains, la pauvreté ou la santé, puis les long-termistes réalisent que si le but est d'avoir le plus d'impact possible, il faut se concentrer sur les gens qui ne sont pas encore nés, qui sont potentiellement encore plus nombreux », explique Emile P. Torres, doctorant en philosophie à l'université de Hanovre et ancien long- termiste. (...)\n\nIl faut donc investir dans le développement d'intelligences artificielles &lt;&lt;&lt; sûres », ainsi que dans la conquête spatiale. &lt;&lt;&lt; Le problème, pointe Nikos Smyrnaios, c'est qu'en mettant la priorité sur ces risques à venir on s'extrait des enjeux politiques contemporains, les injustices sociales, la concentration de richesses inouïes. (...)\n\n</p>\n",
+    "options": [
+      "Il faut faire le plus grand bien en se laissant guider par l'intuition.",
+      "Les valeurs morales édictent la conduite et les moeurs appropriées pour être bon.",
+      "La justesse d'une action se mesure uniquement par les conséquences escomptées.",
+      "L'équité sociale dans la prise de décision des actions humanitaires est primordiale."
+    ],
+    "correctIndex": 2,
+    "explanation": "L'altruisme efficace repose sur l'idée que la valeur d'une action doit être mesurée en fonction de son efficacité à produire des résultats, plutôt que d'être guidée par des critères comme l'intuition ou la compassion, ce qui est en ligne avec l'utilitarisme de Peter Singer.",
+    "passage_html": "<p>L’histoire du long-termisme pourrait avoir débuté au début des années 2000, lorsque William MacAskill, alors étudiant à Oxford, découvre les écrits du philosophe australien Peter Singer. Ce dernier, passé lui aussi par Oxford, est un utilitariste qui considère que la valeur morale d’une action doit être jugée à l’aune de ses résultats et non de critères comme la justice sociale ou la quête d’égalité. Il estime également que les habitants des pays développés ont le devoir moral d’utiliser une partie de leur richesse pour réduire la pauvreté dans le monde, la distance ne les exonérant en aucun cas d’agir.</p>\n<p>Piqué par ses lectures, William MacAskill décide de reverser une partie de ses maigres revenus d’étudiant à de grandes causes et veut convaincre ses contemporains de faire de même. En 2015, devenu entre-temps le plus jeune professeur de l’histoire d’Oxford, il dessine les contours d’une nouvelle doctrine : &lt;&lt;&lt; l'altruisme efficace &gt;&gt;.</p>\n<p>&lt;&lt;&lt; L'altruisme efficace, c'est l'idée de rationaliser l'action philanthropique en calculant son efficacité ». Selon MacAskill, le calcul mathématique et la rationalité doivent guider le choix des actions à mener, et non l'empathie ou la compassion. (...)\n\n&lt;&lt; Au départ, l'altruisme efficace se focalise sur des problèmes contemporains, la pauvreté ou la santé, puis les long-termistes réalisent que si le but est d'avoir le plus d'impact possible, il faut se concentrer sur les gens qui ne sont pas encore nés, qui sont potentiellement encore plus nombreux », explique Emile P. Torres, doctorant en philosophie à l'université de Hanovre et ancien long- termiste. (...)\n\nIl faut donc investir dans le développement d'intelligences artificielles &lt;&lt;&lt; sûres », ainsi que dans la conquête spatiale. &lt;&lt;&lt; Le problème, pointe Nikos Smyrnaios, c'est qu'en mettant la priorité sur ces risques à venir on s'extrait des enjeux politiques contemporains, les injustices sociales, la concentration de richesses inouïes. (...)\n\n</p>\n",
+    "correct_index": 2,
+    "correct_text": "La justesse d'une action se mesure uniquement par les conséquences escomptées."
+  },
+  {
+    "number": 38,
+    "prompt": "38.Le long-termisme a pour danger…",
+    "passage": "L’histoire du long-termisme pourrait avoir débuté au début des années 2000, lorsque William MacAskill, alors étudiant à Oxford, découvre les écrits du philosophe australien Peter Singer. Ce dernier, passé lui aussi par Oxford, est un utilitariste qui considère que la valeur morale d’une action doit être jugée à l’aune de ses résultats et non de critères comme la justice sociale ou la quête d’égalité. Il estime également que les habitants des pays développés ont le devoir moral d’utiliser une partie de leur richesse pour réduire la pauvreté dans le monde, la distance ne les exonérant en aucun cas d’agir. Piqué par ses lectures, William MacAskill décide de reverser une partie de ses maigres revenus d’étudiant à de grandes causes et veut convaincre ses contemporains de faire de même. En 2015, devenu entre-temps le plus jeune professeur de l’histoire d’Oxford, il dessine les contours d’une nouvelle doctrine : <<< l'altruisme efficace >>. <<< L'altruisme efficace, c'est l'idée de rationaliser l'action philanthropique en calculant son efficacité ». Selon MacAskill, le calcul mathématique et la rationalité doivent guider le choix des actions à mener, et non l'empathie ou la compassion. (...) << Au départ, l'altruisme efficace se focalise sur des problèmes contemporains, la pauvreté ou la santé, puis les long-termistes réalisent que si le but est d'avoir le plus d'impact possible, il faut se concentrer sur les gens qui ne sont pas encore nés, qui sont potentiellement encore plus nombreux », explique Emile P. Torres, doctorant en philosophie à l'université de Hanovre et ancien long- termiste. (...) Il faut donc investir dans le développement d'intelligences artificielles <<< sûres », ainsi que dans la conquête spatiale. <<< Le problème, pointe Nikos Smyrnaios, c'est qu'en mettant la priorité sur ces risques à venir on s'extrait des enjeux politiques contemporains, les injustices sociales, la concentration de richesses inouïes. (...)",
+    "passageHtml": "<p>L’histoire du long-termisme pourrait avoir débuté au début des années 2000, lorsque William MacAskill, alors étudiant à Oxford, découvre les écrits du philosophe australien Peter Singer. Ce dernier, passé lui aussi par Oxford, est un utilitariste qui considère que la valeur morale d’une action doit être jugée à l’aune de ses résultats et non de critères comme la justice sociale ou la quête d’égalité. Il estime également que les habitants des pays développés ont le devoir moral d’utiliser une partie de leur richesse pour réduire la pauvreté dans le monde, la distance ne les exonérant en aucun cas d’agir.</p>\n<p>Piqué par ses lectures, William MacAskill décide de reverser une partie de ses maigres revenus d’étudiant à de grandes causes et veut convaincre ses contemporains de faire de même. En 2015, devenu entre-temps le plus jeune professeur de l’histoire d’Oxford, il dessine les contours d’une nouvelle doctrine : &lt;&lt;&lt; l'altruisme efficace &gt;&gt;.</p>\n<p>&lt;&lt;&lt; L'altruisme efficace, c'est l'idée de rationaliser l'action philanthropique en calculant son efficacité ». Selon MacAskill, le calcul mathématique et la rationalité doivent guider le choix des actions à mener, et non l'empathie ou la compassion. (...)\n\n&lt;&lt; Au départ, l'altruisme efficace se focalise sur des problèmes contemporains, la pauvreté ou la santé, puis les long-termistes réalisent que si le but est d'avoir le plus d'impact possible, il faut se concentrer sur les gens qui ne sont pas encore nés, qui sont potentiellement encore plus nombreux », explique Emile P. Torres, doctorant en philosophie à l'université de Hanovre et ancien long- termiste. (...)\n\nIl faut donc investir dans le développement d'intelligences artificielles &lt;&lt;&lt; sûres », ainsi que dans la conquête spatiale. &lt;&lt;&lt; Le problème, pointe Nikos Smyrnaios, c'est qu'en mettant la priorité sur ces risques à venir on s'extrait des enjeux politiques contemporains, les injustices sociales, la concentration de richesses inouïes. (...)\n\n</p>\n",
+    "options": [
+      "La dépriorisation des questions immédiates.",
+      "La contingence accordée aux actions humanitaires.",
+      "Le fait d'évoluer à contre-courant du transhumanisme.",
+      "Le fait que les générations futures deviennent une quantité dérisoire."
+    ],
+    "correctIndex": 0,
+    "explanation": "Le texte indique que le long-termisme, en mettant l'accent sur les risques futurs, risque de négliger les enjeux sociaux et politiques immédiats, tels que les injustices sociales et la concentration des richesses.",
+    "passage_html": "<p>L’histoire du long-termisme pourrait avoir débuté au début des années 2000, lorsque William MacAskill, alors étudiant à Oxford, découvre les écrits du philosophe australien Peter Singer. Ce dernier, passé lui aussi par Oxford, est un utilitariste qui considère que la valeur morale d’une action doit être jugée à l’aune de ses résultats et non de critères comme la justice sociale ou la quête d’égalité. Il estime également que les habitants des pays développés ont le devoir moral d’utiliser une partie de leur richesse pour réduire la pauvreté dans le monde, la distance ne les exonérant en aucun cas d’agir.</p>\n<p>Piqué par ses lectures, William MacAskill décide de reverser une partie de ses maigres revenus d’étudiant à de grandes causes et veut convaincre ses contemporains de faire de même. En 2015, devenu entre-temps le plus jeune professeur de l’histoire d’Oxford, il dessine les contours d’une nouvelle doctrine : &lt;&lt;&lt; l'altruisme efficace &gt;&gt;.</p>\n<p>&lt;&lt;&lt; L'altruisme efficace, c'est l'idée de rationaliser l'action philanthropique en calculant son efficacité ». Selon MacAskill, le calcul mathématique et la rationalité doivent guider le choix des actions à mener, et non l'empathie ou la compassion. (...)\n\n&lt;&lt; Au départ, l'altruisme efficace se focalise sur des problèmes contemporains, la pauvreté ou la santé, puis les long-termistes réalisent que si le but est d'avoir le plus d'impact possible, il faut se concentrer sur les gens qui ne sont pas encore nés, qui sont potentiellement encore plus nombreux », explique Emile P. Torres, doctorant en philosophie à l'université de Hanovre et ancien long- termiste. (...)\n\nIl faut donc investir dans le développement d'intelligences artificielles &lt;&lt;&lt; sûres », ainsi que dans la conquête spatiale. &lt;&lt;&lt; Le problème, pointe Nikos Smyrnaios, c'est qu'en mettant la priorité sur ces risques à venir on s'extrait des enjeux politiques contemporains, les injustices sociales, la concentration de richesses inouïes. (...)\n\n</p>\n",
+    "correct_index": 0,
+    "correct_text": "La dépriorisation des questions immédiates."
+  },
+  {
+    "number": 39,
+    "prompt": "39.Selon l’auteur…",
+    "passage": "On croyait la guerre à bout de souffle (…). Les armées régulières côtoient sur le terrain d’autres figures combattantes : l’insurgé, le mercenaire, le robot, le cyber. L’année 2014 a été largement rythmée par les commémorations de la Première Guerre mondiale. Celle-ci incarne un évènement majeur qui sonne l’entrée dans le XXe siècle, un siècle qui voit l’irruption de guerres que l’on qualifiera de << totales ». Ce type d'affrontements entre armées institutionnalisées contrôlées par les États mais aussi entre sociétés investies dans l'effort de guerre s'est progressivement étiolé. Depuis 1989, les statistiques montrent que le nombre de conflits armés interétatiques diminue par rapport aux conflits infra-étatiques ou aux conflits internes institutionnalisés. On assiste en réalité à l'émergence de deux phénomènes. D'une part, le fait guerrier ne se confond plus avec le fait militaire monopolisé par l'État. D'autre part, l'apparition de nouvelles façons plus insidieuses de faire la guerre entre les États. C'est la juxtaposition de ces deux mouvements qui caractérise la situation stratégique contemporaine. « L'État fait la guerre. La guerre fait l'État. » Cette célèbre expression du sociologue Charles Tilly met en relief la relation étroite entre construction des structures étatiques et recours à la force armée contre des puissances étrangères dans l'histoire Européenne. L'effort de guerre a toujours servi la construction des États, notamment via la conscription qui contribue à façonner la loyauté des citoyens. Aujourd'hui, cette modalité de penser et de faire la guerre a changé. Tout d'abord, de nombreux États délaissent l'armée de conscrits au profit d'une professionnalisation, voire d'une privatisation sous la forme d'un retour au mercenariat [...] Cette tendance entraîne un affaiblissement de la participation populaire aux pratiques guerrières.",
+    "passageHtml": "<p>On croyait la guerre à bout de souffle (…). Les armées régulières côtoient sur le terrain d’autres figures combattantes : l’insurgé, le mercenaire, le robot, le cyber. L’année 2014 a été largement rythmée par les commémorations de la Première Guerre mondiale. Celle-ci incarne un évènement majeur qui sonne l’entrée dans le XXe siècle, un siècle qui voit l’irruption de guerres que l’on qualifiera de &lt;&lt; totales ». Ce type d'affrontements entre armées institutionnalisées contrôlées par les États mais aussi entre sociétés investies dans l'effort de guerre s'est progressivement étiolé. Depuis 1989, les statistiques montrent que le nombre de conflits armés interétatiques diminue par rapport aux conflits infra-étatiques ou aux conflits internes institutionnalisés.\n\nOn assiste en réalité à l'émergence de deux phénomènes. D'une part, le fait guerrier ne se confond plus avec le fait militaire monopolisé par l'État. D'autre part, l'apparition de nouvelles façons plus insidieuses de faire la guerre entre les États. C'est la juxtaposition de ces deux mouvements qui caractérise la situation stratégique contemporaine. « L'État fait la guerre. La guerre fait l'État. »\n\nCette célèbre expression du sociologue Charles Tilly met en relief la relation étroite entre construction des structures étatiques et recours à la force armée contre des puissances étrangères dans l'histoire Européenne. L'effort de guerre a toujours servi la construction des États, notamment via la conscription qui contribue à façonner la loyauté des citoyens. Aujourd'hui, cette modalité de penser et de faire la guerre a changé. Tout d'abord, de nombreux États délaissent l'armée de conscrits au profit d'une professionnalisation, voire d'une privatisation sous la forme d'un retour au mercenariat [...] Cette tendance entraîne un affaiblissement de la participation populaire aux pratiques guerrières.\n\n</p>\n",
+    "options": [
+      "De nos jours, l'effort de guerre s'effiloche.",
+      "La guerre resurgit sous de nouveaux visages.",
+      "Les conflits infra-étatiques tendent à s'étioler.",
+      "L'aversion aux risques influence le rapport guerrier."
+    ],
+    "correctIndex": 1,
+    "explanation": "L'auteur met en évidence l'émergence de nouvelles formes de guerre, notamment l'infiltration de nouveaux acteurs tels que les insurgés, mercenaires, robots et cyber-combattants. Ce phénomène montre que la guerre ne se limite plus à un affrontement entre armées régulières, mais prend des formes inédites.",
+    "passage_html": "<p>On croyait la guerre à bout de souffle (…). Les armées régulières côtoient sur le terrain d’autres figures combattantes : l’insurgé, le mercenaire, le robot, le cyber. L’année 2014 a été largement rythmée par les commémorations de la Première Guerre mondiale. Celle-ci incarne un évènement majeur qui sonne l’entrée dans le XXe siècle, un siècle qui voit l’irruption de guerres que l’on qualifiera de &lt;&lt; totales ». Ce type d'affrontements entre armées institutionnalisées contrôlées par les États mais aussi entre sociétés investies dans l'effort de guerre s'est progressivement étiolé. Depuis 1989, les statistiques montrent que le nombre de conflits armés interétatiques diminue par rapport aux conflits infra-étatiques ou aux conflits internes institutionnalisés.\n\nOn assiste en réalité à l'émergence de deux phénomènes. D'une part, le fait guerrier ne se confond plus avec le fait militaire monopolisé par l'État. D'autre part, l'apparition de nouvelles façons plus insidieuses de faire la guerre entre les États. C'est la juxtaposition de ces deux mouvements qui caractérise la situation stratégique contemporaine. « L'État fait la guerre. La guerre fait l'État. »\n\nCette célèbre expression du sociologue Charles Tilly met en relief la relation étroite entre construction des structures étatiques et recours à la force armée contre des puissances étrangères dans l'histoire Européenne. L'effort de guerre a toujours servi la construction des États, notamment via la conscription qui contribue à façonner la loyauté des citoyens. Aujourd'hui, cette modalité de penser et de faire la guerre a changé. Tout d'abord, de nombreux États délaissent l'armée de conscrits au profit d'une professionnalisation, voire d'une privatisation sous la forme d'un retour au mercenariat [...] Cette tendance entraîne un affaiblissement de la participation populaire aux pratiques guerrières.\n\n</p>\n",
+    "correct_index": 1,
+    "correct_text": "La guerre resurgit sous de nouveaux visages."
+  },
+  {
+    "number": 40,
+    "prompt": "40.Il souligne également qu’à contrario des années précédentes…",
+    "passage": "On croyait la guerre à bout de souffle (…). Les armées régulières côtoient sur le terrain d’autres figures combattantes : l’insurgé, le mercenaire, le robot, le cyber. L’année 2014 a été largement rythmée par les commémorations de la Première Guerre mondiale. Celle-ci incarne un évènement majeur qui sonne l’entrée dans le XXe siècle, un siècle qui voit l’irruption de guerres que l’on qualifiera de << totales ». Ce type d'affrontements entre armées institutionnalisées contrôlées par les États mais aussi entre sociétés investies dans l'effort de guerre s'est progressivement étiolé. Depuis 1989, les statistiques montrent que le nombre de conflits armés interétatiques diminue par rapport aux conflits infra-étatiques ou aux conflits internes institutionnalisés. On assiste en réalité à l'émergence de deux phénomènes. D'une part, le fait guerrier ne se confond plus avec le fait militaire monopolisé par l'État. D'autre part, l'apparition de nouvelles façons plus insidieuses de faire la guerre entre les États. C'est la juxtaposition de ces deux mouvements qui caractérise la situation stratégique contemporaine. « L'État fait la guerre. La guerre fait l'État. » Cette célèbre expression du sociologue Charles Tilly met en relief la relation étroite entre construction des structures étatiques et recours à la force armée contre des puissances étrangères dans l'histoire Européenne. L'effort de guerre a toujours servi la construction des États, notamment via la conscription qui contribue à façonner la loyauté des citoyens. Aujourd'hui, cette modalité de penser et de faire la guerre a changé. Tout d'abord, de nombreux États délaissent l'armée de conscrits au profit d'une professionnalisation, voire d'une privatisation sous la forme d'un retour au mercenariat [...] Cette tendance entraîne un affaiblissement de la participation populaire aux pratiques guerrières.",
+    "passageHtml": "<p>On croyait la guerre à bout de souffle (…). Les armées régulières côtoient sur le terrain d’autres figures combattantes : l’insurgé, le mercenaire, le robot, le cyber. L’année 2014 a été largement rythmée par les commémorations de la Première Guerre mondiale. Celle-ci incarne un évènement majeur qui sonne l’entrée dans le XXe siècle, un siècle qui voit l’irruption de guerres que l’on qualifiera de &lt;&lt; totales ». Ce type d'affrontements entre armées institutionnalisées contrôlées par les États mais aussi entre sociétés investies dans l'effort de guerre s'est progressivement étiolé. Depuis 1989, les statistiques montrent que le nombre de conflits armés interétatiques diminue par rapport aux conflits infra-étatiques ou aux conflits internes institutionnalisés.\n\nOn assiste en réalité à l'émergence de deux phénomènes. D'une part, le fait guerrier ne se confond plus avec le fait militaire monopolisé par l'État. D'autre part, l'apparition de nouvelles façons plus insidieuses de faire la guerre entre les États. C'est la juxtaposition de ces deux mouvements qui caractérise la situation stratégique contemporaine. « L'État fait la guerre. La guerre fait l'État. »\n\nCette célèbre expression du sociologue Charles Tilly met en relief la relation étroite entre construction des structures étatiques et recours à la force armée contre des puissances étrangères dans l'histoire Européenne. L'effort de guerre a toujours servi la construction des États, notamment via la conscription qui contribue à façonner la loyauté des citoyens. Aujourd'hui, cette modalité de penser et de faire la guerre a changé. Tout d'abord, de nombreux États délaissent l'armée de conscrits au profit d'une professionnalisation, voire d'une privatisation sous la forme d'un retour au mercenariat [...] Cette tendance entraîne un affaiblissement de la participation populaire aux pratiques guerrières.\n\n</p>\n",
+    "options": [
+      "On note une réorientation des systèmes vers la production d'armes.",
+      "La mobilisation sociale subvient aux besoins militaires d'un état.",
+      "Des états de guerre s'insinuent dans les espaces sociaux.",
+      "On note une tendance à la désétatisation de la guerre."
+    ],
+    "correctIndex": 3,
+    "explanation": "L'auteur indique que de nombreux États délaissent l'armée de conscrits au profit de militaires professionnels ou de mercenaires, ce qui signifie un affaiblissement de la participation populaire à la guerre et une tendance à privatiser l'effort de guerre, autrement dit une désétatisation de la guerre.",
+    "passage_html": "<p>On croyait la guerre à bout de souffle (…). Les armées régulières côtoient sur le terrain d’autres figures combattantes : l’insurgé, le mercenaire, le robot, le cyber. L’année 2014 a été largement rythmée par les commémorations de la Première Guerre mondiale. Celle-ci incarne un évènement majeur qui sonne l’entrée dans le XXe siècle, un siècle qui voit l’irruption de guerres que l’on qualifiera de &lt;&lt; totales ». Ce type d'affrontements entre armées institutionnalisées contrôlées par les États mais aussi entre sociétés investies dans l'effort de guerre s'est progressivement étiolé. Depuis 1989, les statistiques montrent que le nombre de conflits armés interétatiques diminue par rapport aux conflits infra-étatiques ou aux conflits internes institutionnalisés.\n\nOn assiste en réalité à l'émergence de deux phénomènes. D'une part, le fait guerrier ne se confond plus avec le fait militaire monopolisé par l'État. D'autre part, l'apparition de nouvelles façons plus insidieuses de faire la guerre entre les États. C'est la juxtaposition de ces deux mouvements qui caractérise la situation stratégique contemporaine. « L'État fait la guerre. La guerre fait l'État. »\n\nCette célèbre expression du sociologue Charles Tilly met en relief la relation étroite entre construction des structures étatiques et recours à la force armée contre des puissances étrangères dans l'histoire Européenne. L'effort de guerre a toujours servi la construction des États, notamment via la conscription qui contribue à façonner la loyauté des citoyens. Aujourd'hui, cette modalité de penser et de faire la guerre a changé. Tout d'abord, de nombreux États délaissent l'armée de conscrits au profit d'une professionnalisation, voire d'une privatisation sous la forme d'un retour au mercenariat [...] Cette tendance entraîne un affaiblissement de la participation populaire aux pratiques guerrières.\n\n</p>\n",
+    "correct_index": 3,
+    "correct_text": "On note une tendance à la désétatisation de la guerre."
+  }
+]

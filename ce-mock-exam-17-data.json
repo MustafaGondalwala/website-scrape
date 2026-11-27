@@ -1,0 +1,682 @@
+[
+  {
+    "number": 1,
+    "prompt": "1.Ce document est…",
+    "passage": "Soirée 18h02 Bigfoot Junior Grand public FILM 19h44 Grizzly et les lemmings 6 à 8 ans ÉMISSION 20h02 Cette année-là Grand public ÉMISSION 21h02 De garde 24/7 Grand public DOCUMENTAIRE",
+    "passageHtml": "<p>Soirée</p>\n<p>18h02<br>\nBigfoot Junior<br>\nGrand public<br>\nFILM</p>\n<p>19h44<br>\nGrizzly et les lemmings<br>\n6 à 8 ans<br>\nÉMISSION</p>\n<p>20h02<br>\nCette année-là<br>\nGrand public<br>\nÉMISSION</p>\n<p>21h02<br>\nDe garde 24/7<br>\nGrand public<br>\nDOCUMENTAIRE</p>\n",
+    "options": [
+      "un ticket de caisse.",
+      "une petite annonce.",
+      "un programme télé.",
+      "un courrier d'invitation."
+    ],
+    "correctIndex": 2,
+    "explanation": "Le texte présente un horaire détaillant plusieurs programmes télévisés avec leurs titres, publics cibles et types de contenu (film, émission, documentaire), ce qui correspond à un programme télé.",
+    "passage_html": "<p>Soirée</p>\n<p>18h02<br>\nBigfoot Junior<br>\nGrand public<br>\nFILM</p>\n<p>19h44<br>\nGrizzly et les lemmings<br>\n6 à 8 ans<br>\nÉMISSION</p>\n<p>20h02<br>\nCette année-là<br>\nGrand public<br>\nÉMISSION</p>\n<p>21h02<br>\nDe garde 24/7<br>\nGrand public<br>\nDOCUMENTAIRE</p>\n",
+    "correct_index": 2,
+    "correct_text": "un programme télé."
+  },
+  {
+    "number": 2,
+    "prompt": "2.On peut lire cette information…",
+    "passage": "Confiture extra Fruits tropicaux Ingrédients: banane (20%), mangue (20%), maracudja (10%), sucre, pectine de fruits, acide citrique. Préparé en Guadeloupe par Exotic’food. À conserver au frais après ouverture.",
+    "passageHtml": "<p>Confiture extra<br>\nFruits tropicaux<br>\nIngrédients: banane (20%), mangue (20%), maracudja (10%), sucre, pectine de fruits, acide citrique.<br>\nPréparé en Guadeloupe par Exotic’food.<br>\nÀ conserver au frais après ouverture.</p>\n",
+    "options": [
+      "sur un livre pour enfants.",
+      "sur une porte de magasin.",
+      "sur un produit alimentaire.",
+      "sur une étiquette de vêtement."
+    ],
+    "correctIndex": 2,
+    "explanation": "This information is typically found on a food product label, as it lists ingredients, storage instructions, and origin, which are all standard details for food products like jam.",
+    "passage_html": "<p>Confiture extra<br>\nFruits tropicaux<br>\nIngrédients: banane (20%), mangue (20%), maracudja (10%), sucre, pectine de fruits, acide citrique.<br>\nPréparé en Guadeloupe par Exotic’food.<br>\nÀ conserver au frais après ouverture.</p>\n",
+    "correct_index": 2,
+    "correct_text": "sur un produit alimentaire."
+  },
+  {
+    "number": 3,
+    "prompt": "3.L’auteur de ce courriel…",
+    "passage": "De: c.squillacci@esa-tech.com À: Moi, 6 autres À toute l’équipe marketing, Je vous informe que, malgré le contexte économique actuel, la Direction maintient les objectifs de notre service. À ce jour, aucune suppression de poste n’est donc envisagée. Encore merci pour votre implication quotidienne! Ensemble, nous réussirons à passer cette période difficile. Bien à vous, Célia Squillacci Responsable Marketing",
+    "passageHtml": "<p>De: c.squillacci@esa-tech.com<br>\nÀ: Moi, 6 autres</p>\n<p>À toute l’équipe marketing,</p>\n<p>Je vous informe que, malgré le contexte économique actuel, la Direction maintient les objectifs de notre service. À ce jour, aucune suppression de poste n’est donc envisagée. Encore merci pour votre implication quotidienne! Ensemble, nous réussirons à passer cette période difficile.</p>\n<p>Bien à vous,<br>\nCélia Squillacci<br>\nResponsable Marketing</p>\n",
+    "options": [
+      "critique une décision.",
+      "propose une réunion.",
+      "rassure ses collègues.",
+      "annonce des changements."
+    ],
+    "correctIndex": 2,
+    "explanation": "The author reassures colleagues by confirming that no layoffs are planned despite the challenging economic situation, aiming to provide comfort and stability during uncertain times.",
+    "passage_html": "<p>De: c.squillacci@esa-tech.com<br>\nÀ: Moi, 6 autres</p>\n<p>À toute l’équipe marketing,</p>\n<p>Je vous informe que, malgré le contexte économique actuel, la Direction maintient les objectifs de notre service. À ce jour, aucune suppression de poste n’est donc envisagée. Encore merci pour votre implication quotidienne! Ensemble, nous réussirons à passer cette période difficile.</p>\n<p>Bien à vous,<br>\nCélia Squillacci<br>\nResponsable Marketing</p>\n",
+    "correct_index": 2,
+    "correct_text": "rassure ses collègues."
+  },
+  {
+    "number": 4,
+    "prompt": "4.Ce document annonce…",
+    "passage": "Mercredi 3 mars, la mairie de Cotonou a organisé une journée de sensibilisation et d’échanges sur les Objectifs du Développement Durable (ODD). Une visite guidée de l’exposition « La recherche au service du développement » a permis au public de comprendre le rôle de la recherche dans l’atteinte des ODD. L’exposition restera visible pendant trois semaines.",
+    "passageHtml": "<p>Mercredi 3 mars, la mairie de Cotonou a organisé une journée de sensibilisation et d’échanges sur les Objectifs du Développement Durable (ODD). Une visite guidée de l’exposition « La recherche au service du développement » a permis au public de comprendre le rôle de la recherche dans l’atteinte des ODD. L’exposition restera visible pendant trois semaines.</p>\n",
+    "options": [
+      "une performance artistique.",
+      "un changement de politique.",
+      "un bilan sur l'environnement.",
+      "une action de communication."
+    ],
+    "correctIndex": 3,
+    "explanation": "This document announces a communication action as it details an event organized to raise awareness and engage the public on the Sustainable Development Goals (SDGs), primarily through an exhibition.",
+    "passage_html": "<p>Mercredi 3 mars, la mairie de Cotonou a organisé une journée de sensibilisation et d’échanges sur les Objectifs du Développement Durable (ODD). Une visite guidée de l’exposition « La recherche au service du développement » a permis au public de comprendre le rôle de la recherche dans l’atteinte des ODD. L’exposition restera visible pendant trois semaines.</p>\n",
+    "correct_index": 3,
+    "correct_text": "une action de communication."
+  },
+  {
+    "number": 5,
+    "prompt": "5.L’entreprise NaturʼAliments…",
+    "passage": "Le Prix Santé Entrepreneurs valorise des actions originales pour la santé et le bien-être dans l’entreprise. Le dernier lauréat est l’entreprise familiale Natur’Aliments, qui réunit une fois par an ses salariés pour décider en commun de projets à mener, par exemple un jardin partagé sur le toit OU la construction d’une cantine autogérée.",
+    "passageHtml": "<p>Le Prix Santé Entrepreneurs valorise des actions originales pour la santé et le bien-être dans l’entreprise. Le dernier lauréat est l’entreprise familiale Natur’Aliments, qui réunit une fois par an ses salariés pour décider en commun de projets à mener, par exemple un jardin partagé sur le toit OU la construction d’une cantine autogérée.</p>\n",
+    "options": [
+      "a été récompensée pour ses initiatives.",
+      "a financé la reconversion de ses salariés.",
+      "a reçu un label qualité pour ses produits.",
+      "a créé un espace santé pour le personnel."
+    ],
+    "correctIndex": 0,
+    "explanation": "The company Natur'Aliments was recognized for its original initiatives that promote health and well-being within the company, as indicated by it receiving the Prix Santé Entrepreneurs.",
+    "passage_html": "<p>Le Prix Santé Entrepreneurs valorise des actions originales pour la santé et le bien-être dans l’entreprise. Le dernier lauréat est l’entreprise familiale Natur’Aliments, qui réunit une fois par an ses salariés pour décider en commun de projets à mener, par exemple un jardin partagé sur le toit OU la construction d’une cantine autogérée.</p>\n",
+    "correct_index": 0,
+    "correct_text": "a été récompensée pour ses initiatives."
+  },
+  {
+    "number": 6,
+    "prompt": "6.Dans ce roman, l’auteure décrit…",
+    "passage": "Les yeux rouges Une animatrice radio reçoit un message d’un admirateur sur Facebook. Elle ne répond pas, il insiste. C’est l’amorce d’un piège suffocant… Superbe récit sur les méfaits des réseaux sociaux. Myriam Leroy relate les discussions stériles, méchantes et agressives qui foisonnent sur Internet. Elle dénonce la misogynie, la violence, la haine que l’être humain est capable de développer. Myriam Leroy est journaliste et écrivain belge. Les yeux rouges est son deuxième roman.",
+    "passageHtml": "<p>Les yeux rouges<br>\n Une animatrice radio reçoit un message d’un admirateur sur Facebook. Elle ne répond pas, il insiste. C’est l’amorce d’un piège suffocant… Superbe récit sur les méfaits des réseaux sociaux. Myriam Leroy relate les discussions stériles, méchantes et agressives qui foisonnent sur Internet. Elle dénonce la misogynie, la violence, la haine que l’être humain est capable de développer.<br>\nMyriam Leroy est journaliste et écrivain belge. Les yeux rouges est son deuxième roman.</p>\n",
+    "options": [
+      "une histoire d'amour qui finit mal.",
+      "le travail quotidien d'une journaliste.",
+      "le sexisme dans le monde de la radio.",
+      "une situation de harcèlement numérique."
+    ],
+    "correctIndex": 3,
+    "explanation": "The novel focuses on the negative impact of social media, particularly highlighting harassment and aggression, which is why the correct answer is about digital harassment.",
+    "passage_html": "<p>Les yeux rouges<br>\n Une animatrice radio reçoit un message d’un admirateur sur Facebook. Elle ne répond pas, il insiste. C’est l’amorce d’un piège suffocant… Superbe récit sur les méfaits des réseaux sociaux. Myriam Leroy relate les discussions stériles, méchantes et agressives qui foisonnent sur Internet. Elle dénonce la misogynie, la violence, la haine que l’être humain est capable de développer.<br>\nMyriam Leroy est journaliste et écrivain belge. Les yeux rouges est son deuxième roman.</p>\n",
+    "correct_index": 3,
+    "correct_text": "une situation de harcèlement numérique."
+  },
+  {
+    "number": 7,
+    "prompt": "7.Cette association…",
+    "passage": "Qui sommes-nous ? L’association Bouqu’l propose un service gratuit de récupération de livres d’occasion qui seront valorisés par la revente sur Internet et le don aux bibliothèques associatives. Nous employons des personnes hébergées en centre d’urgence. L’idée est de les aider à rebondir grâce à ce nouveau job et de les accompagner vers une solution de logement autonome. Les postes proposés sont de deux types : • collecte: chauffeur, livreur ; • logistique: préparation des commandes. Votre appui est précieux !",
+    "passageHtml": "<p>Qui sommes-nous ?<br>\n L’association Bouqu’l propose un service gratuit de récupération de livres d’occasion qui seront valorisés par la revente sur Internet et le don aux bibliothèques associatives.</p>\n<p>Nous employons des personnes hébergées en centre d’urgence. L’idée est de les aider à rebondir grâce à ce nouveau job et de les accompagner vers une solution de logement autonome.</p>\n<p>Les postes proposés sont de deux types :<br>\n • collecte: chauffeur, livreur ;<br>\n • logistique: préparation des commandes.</p>\n<p>Votre appui est précieux !</p>\n",
+    "options": [
+      "donne une seconde vie aux livres usagés.",
+      "héberge des personnes en situation précaire.",
+      "distribue des livres aux familles à faible revenu.",
+      "forme des chômeurs au métier de bibliothécaire."
+    ],
+    "correctIndex": 0,
+    "explanation": "The association's mission is to recover used books and either resell them or donate them to libraries. This directly aligns with giving a second life to used books.",
+    "passage_html": "<p>Qui sommes-nous ?<br>\n L’association Bouqu’l propose un service gratuit de récupération de livres d’occasion qui seront valorisés par la revente sur Internet et le don aux bibliothèques associatives.</p>\n<p>Nous employons des personnes hébergées en centre d’urgence. L’idée est de les aider à rebondir grâce à ce nouveau job et de les accompagner vers une solution de logement autonome.</p>\n<p>Les postes proposés sont de deux types :<br>\n • collecte: chauffeur, livreur ;<br>\n • logistique: préparation des commandes.</p>\n<p>Votre appui est précieux !</p>\n",
+    "correct_index": 0,
+    "correct_text": "donne une seconde vie aux livres usagés."
+  },
+  {
+    "number": 8,
+    "prompt": "8.Vancouver et Toronto sont des ______ du Canada.",
+    "passage": "",
+    "passageHtml": "",
+    "options": [
+      "paie",
+      "villes",
+      "origines",
+      "nationalités"
+    ],
+    "correctIndex": 1,
+    "explanation": "Vancouver and Toronto are both cities in Canada, so the correct answer is \"villes.\"",
+    "passage_html": "",
+    "correct_index": 1,
+    "correct_text": "villes"
+  },
+  {
+    "number": 9,
+    "prompt": "9.Je suis très en retard, je vous demande ______",
+    "passage": "",
+    "passageHtml": "",
+    "options": [
+      "merci",
+      "désolé",
+      "pardon",
+      "excuses"
+    ],
+    "correctIndex": 2,
+    "explanation": "When apologizing for being late in French, the appropriate phrase is \"je vous demande pardon,\" which means \"I ask for your forgiveness.\"",
+    "passage_html": "",
+    "correct_index": 2,
+    "correct_text": "pardon"
+  },
+  {
+    "number": 10,
+    "prompt": "10.Sorti en 1998, Déserts est le premier film ______ par Malcom J. Reilly.",
+    "passage": "",
+    "passageHtml": "",
+    "options": [
+      "édité",
+      "publié",
+      "réalisé",
+      "procédé"
+    ],
+    "correctIndex": 2,
+    "explanation": "In the context of film, the verb \"réalisé\" is used to mean \"directed.\" A filmmaker has described a film as \" réalisant, \" meaning they directed it.",
+    "passage_html": "",
+    "correct_index": 2,
+    "correct_text": "réalisé"
+  },
+  {
+    "number": 11,
+    "prompt": "11.Bruder, le roman culte de Karlie Schwitz, ressort dans une nouvelle ______ en français.",
+    "passage": "",
+    "passageHtml": "",
+    "options": [
+      "traduction",
+      "translation",
+      "conversion",
+      "interprétation"
+    ],
+    "correctIndex": 0,
+    "explanation": "The correct answer is a. traduction, as \"traduction\" refers to the process of converting a text from one language to another.",
+    "passage_html": "",
+    "correct_index": 0,
+    "correct_text": "traduction"
+  },
+  {
+    "number": 12,
+    "prompt": "12.A quelle heure serais-tu ______ demain matin ?",
+    "passage": "",
+    "passageHtml": "",
+    "options": [
+      "adapté",
+      "concerné",
+      "accessible",
+      "disponible"
+    ],
+    "correctIndex": 3,
+    "explanation": "The correct answer is d. disponible. The word \"disponible\" means \"available\" and fits the context of asking when someone will be free for a meeting.",
+    "passage_html": "",
+    "correct_index": 3,
+    "correct_text": "disponible"
+  },
+  {
+    "number": 13,
+    "prompt": "13.Le Salon de l’hôtellerie est une formidable ______ de rencontrer des professionnels d’un secteur qui embauche.",
+    "passage": "",
+    "passageHtml": "",
+    "options": [
+      "alternative",
+      "éventualité",
+      "opportunité",
+      "circonstance"
+    ],
+    "correctIndex": 2,
+    "explanation": "The correct answer is c. opportunité. \"Opportunité\" means an opportunity, which fits well in the context of a professional event where you can meet people and make connections.",
+    "passage_html": "",
+    "correct_index": 2,
+    "correct_text": "opportunité"
+  },
+  {
+    "number": 14,
+    "prompt": "14.(1)",
+    "passage": "Bienvenue! En poursuivant votre (1) _______ sur notre site Web, VOUS acceptez l’utilisation de fichiers témoins (‹‹ cookies »). Le musée d’art contemporain de Montréal, sa fondation et ses partenaires se servent de ceux-ci afin de bonifier votre expérience de visite et de VOUS recommander des services adaptés, (2) _______ nos conditions d’utilisation.",
+    "passageHtml": "<p>Bienvenue!<br>\nEn poursuivant votre (1) _______ sur notre site Web, VOUS acceptez l’utilisation de fichiers témoins (‹‹ cookies »). Le musée d’art contemporain de Montréal, sa fondation et ses partenaires se servent de ceux-ci afin de bonifier votre expérience de visite et de VOUS recommander des services adaptés, (2) _______  nos conditions d’utilisation.</p>\n",
+    "options": [
+      "voyage",
+      "conduite",
+      "direction",
+      "navigation"
+    ],
+    "correctIndex": 3,
+    "explanation": "The correct answer is d. navigation. In the context of browsing a website, \"navigation\" refers to the act of moving through or exploring the site, which aligns with the sentence describing the use of cookies on the website.",
+    "passage_html": "<p>Bienvenue!<br>\nEn poursuivant votre (1) _______ sur notre site Web, VOUS acceptez l’utilisation de fichiers témoins (‹‹ cookies »). Le musée d’art contemporain de Montréal, sa fondation et ses partenaires se servent de ceux-ci afin de bonifier votre expérience de visite et de VOUS recommander des services adaptés, (2) _______  nos conditions d’utilisation.</p>\n",
+    "correct_index": 3,
+    "correct_text": "navigation"
+  },
+  {
+    "number": 15,
+    "prompt": "15.(2)",
+    "passage": "Bienvenue! En poursuivant votre (1) _______ sur notre site Web, VOUS acceptez l’utilisation de fichiers témoins (‹‹ cookies »). Le musée d’art contemporain de Montréal, sa fondation et ses partenaires se servent de ceux-ci afin de bonifier votre expérience de visite et de VOUS recommander des services adaptés, (2) _______ nos conditions d’utilisation.",
+    "passageHtml": "<p>Bienvenue!<br>\nEn poursuivant votre (1) _______ sur notre site Web, VOUS acceptez l’utilisation de fichiers témoins (‹‹ cookies »). Le musée d’art contemporain de Montréal, sa fondation et ses partenaires se servent de ceux-ci afin de bonifier votre expérience de visite et de VOUS recommander des services adaptés, (2) _______  nos conditions d’utilisation.</p>\n",
+    "options": [
+      "suite à",
+      "permis par",
+      "au besoin de",
+      "conformément à"
+    ],
+    "correctIndex": 3,
+    "explanation": "The correct answer is d. conformément à. This phrase means \"in accordance with\" or \"as per,\" which fits the context of agreeing to terms and conditions when continuing to use the website.",
+    "passage_html": "<p>Bienvenue!<br>\nEn poursuivant votre (1) _______ sur notre site Web, VOUS acceptez l’utilisation de fichiers témoins (‹‹ cookies »). Le musée d’art contemporain de Montréal, sa fondation et ses partenaires se servent de ceux-ci afin de bonifier votre expérience de visite et de VOUS recommander des services adaptés, (2) _______  nos conditions d’utilisation.</p>\n",
+    "correct_index": 3,
+    "correct_text": "conformément à"
+  },
+  {
+    "number": 16,
+    "prompt": "16.(1)",
+    "passage": "Les politiques en matière de visa reflètent les rapports de force. Les pays qui se regardent en chiens de faïence ont (1) ______ exiger un visa. Avec des résultats parfois paradoxaux. La frontière terrestre est fermée entre l’Algérie et le Maroc mais les (2) ______ des deux pays n’ont pas besoin de visa pour se rendre chez leur voisin…",
+    "passageHtml": "<p>Les politiques en matière de visa reflètent les rapports de force. Les pays qui se regardent en chiens de faïence ont (1) ______ exiger un visa. Avec des résultats parfois paradoxaux. La frontière terrestre est fermée entre l’Algérie et le Maroc mais les (2) ______ des deux pays n’ont pas besoin de visa pour se rendre chez leur voisin…</p>\n",
+    "options": [
+      "affaire à",
+      "vocation à",
+      "tendance à",
+      "autorisation à"
+    ],
+    "correctIndex": 2,
+    "explanation": "The correct answer is c. tendance à. This phrase means \"tend to\" or \"are inclined to,\" which makes sense in this context, where countries tend to impose visa requirements based on their relations.",
+    "passage_html": "<p>Les politiques en matière de visa reflètent les rapports de force. Les pays qui se regardent en chiens de faïence ont (1) ______ exiger un visa. Avec des résultats parfois paradoxaux. La frontière terrestre est fermée entre l’Algérie et le Maroc mais les (2) ______ des deux pays n’ont pas besoin de visa pour se rendre chez leur voisin…</p>\n",
+    "correct_index": 2,
+    "correct_text": "tendance à"
+  },
+  {
+    "number": 17,
+    "prompt": "17.(2)",
+    "passage": "Les politiques en matière de visa reflètent les rapports de force. Les pays qui se regardent en chiens de faïence ont (1) ______ exiger un visa. Avec des résultats parfois paradoxaux. La frontière terrestre est fermée entre l’Algérie et le Maroc mais les (2) ______ des deux pays n’ont pas besoin de visa pour se rendre chez leur voisin…",
+    "passageHtml": "<p>Les politiques en matière de visa reflètent les rapports de force. Les pays qui se regardent en chiens de faïence ont (1) ______ exiger un visa. Avec des résultats parfois paradoxaux. La frontière terrestre est fermée entre l’Algérie et le Maroc mais les (2) ______ des deux pays n’ont pas besoin de visa pour se rendre chez leur voisin…</p>\n",
+    "options": [
+      "visiteurs",
+      "détenteurs",
+      "immigrés",
+      "ressortissants"
+    ],
+    "correctIndex": 3,
+    "explanation": "The correct answer is d. ressortissants, which refers to nationals or citizens of a country. In this case, the nationals (or citizens) of Algeria and Morocco do not need a visa to travel to each other’s country despite the political tensions.",
+    "passage_html": "<p>Les politiques en matière de visa reflètent les rapports de force. Les pays qui se regardent en chiens de faïence ont (1) ______ exiger un visa. Avec des résultats parfois paradoxaux. La frontière terrestre est fermée entre l’Algérie et le Maroc mais les (2) ______ des deux pays n’ont pas besoin de visa pour se rendre chez leur voisin…</p>\n",
+    "correct_index": 3,
+    "correct_text": "ressortissants"
+  },
+  {
+    "number": 18,
+    "prompt": "18.Quel reportage parle d’un projet avec des enfants ?",
+    "passage": "Reportage 1 Du 16 septembre au 16 octobre se tient la nouvelle édition de « Nourrir Bruxelles », le festival de la transition alimentaire, écologique et sociale en région bruxelloise. Plus d’une centaine d’activités sont proposées sur un mois ! Reportage 2 La voiture est encore et toujours notre mode de transport privilégié. Il y en a presque six millions en Belgique, ce qui représente plus d’une voiture pour deux habitants. Pourquoi ne pas la partager ? Reportage 3 Le 10 octobre dernier, la marche #ClimateBrussels a une fois de plus démontré l’engagement des jeunes. Car ils étaient présents en nombre et parlaient d’une même voix, qu’ils soient francophones ou flamands. Reportage 4 Pollution, recyclage, sobriété énergétique, biodiversité… des sujets au cœur d’une expérimentation à Namur, où l’éducation au développement durable dans toutes les écoles a été mise en pratique.",
+    "passageHtml": "<p>Reportage 1<br>\nDu 16 septembre au 16 octobre se tient la nouvelle édition de « Nourrir Bruxelles », le festival de la transition alimentaire, écologique et sociale en région bruxelloise. Plus d’une centaine d’activités sont proposées sur un mois !</p>\n<p>Reportage 2<br>\nLa voiture est encore et toujours notre mode de transport privilégié. Il y en a presque six millions en Belgique, ce qui représente plus d’une voiture pour deux habitants. Pourquoi ne pas la partager ?</p>\n<p>Reportage 3<br>\nLe 10 octobre dernier, la marche #ClimateBrussels a une fois de plus démontré l’engagement des jeunes. Car ils étaient présents en nombre et parlaient d’une même voix, qu’ils soient francophones ou flamands.</p>\n<p>Reportage 4<br>\nPollution, recyclage, sobriété énergétique, biodiversité… des sujets au cœur d’une expérimentation à Namur, où l’éducation au développement durable dans toutes les écoles a été mise en pratique.</p>\n",
+    "options": [
+      "Reportage 1",
+      "Reportage 2",
+      "Reportage 3",
+      "Reportage 4"
+    ],
+    "correctIndex": 3,
+    "explanation": "The correct answer is d. Reportage 4. This report discusses an educational project in Namur related to sustainable development, which involves schools and children, making it the only report that explicitly mentions a project involving children.",
+    "passage_html": "<p>Reportage 1<br>\nDu 16 septembre au 16 octobre se tient la nouvelle édition de « Nourrir Bruxelles », le festival de la transition alimentaire, écologique et sociale en région bruxelloise. Plus d’une centaine d’activités sont proposées sur un mois !</p>\n<p>Reportage 2<br>\nLa voiture est encore et toujours notre mode de transport privilégié. Il y en a presque six millions en Belgique, ce qui représente plus d’une voiture pour deux habitants. Pourquoi ne pas la partager ?</p>\n<p>Reportage 3<br>\nLe 10 octobre dernier, la marche #ClimateBrussels a une fois de plus démontré l’engagement des jeunes. Car ils étaient présents en nombre et parlaient d’une même voix, qu’ils soient francophones ou flamands.</p>\n<p>Reportage 4<br>\nPollution, recyclage, sobriété énergétique, biodiversité… des sujets au cœur d’une expérimentation à Namur, où l’éducation au développement durable dans toutes les écoles a été mise en pratique.</p>\n",
+    "correct_index": 3,
+    "correct_text": "Reportage 4"
+  },
+  {
+    "number": 19,
+    "prompt": "19.Quel compte bancaire est accessible sous conditions de ressources ?",
+    "passage": "Compte bancaire 1 • Pour qui: toute personne physique (sans condition d’âge, de nationalité ou de résidence) • Frais d’ouverture: 5 €. Pas de versement initial minimum. • Retrait d’argent possible à tout moment et sans frais. • Rémunération de 1% net garantie par l’État. Compte bancaire 2 • Pour qui: toute personne physique ou morale. • Versements libres jusqu’à un plafond de 12 000 €. • Rémunération : 2% net exonérée d’impôts. • Possibilité de verser un ou plusieurs dons à l’une des 17 associations appartenant au domaine de l’économie sociale et solidaire. Compte bancaire 3 • Pour qui: toute personne physique dont le revenu est inférieur à une limite fixée par l’État. • Aucun frais d’ouverture. Versement initial minimum de 30 €. • Rémunération fixée réglementairement et garantie. • Retraits possibles à tout moment et sans frais, au guichet uniquement. Compte bancaire 4 • Pour qui: toute personne physique âgée de 12 à 25 ans. • Aucun frais d’ouverture. Versement initial minimum de 10 €. • Carte de retrait gratuite. Retraits possibles à tout moment et sans frais. • Durée: jusqu’au 31 décembre de l’année de votre 25e anniversaire.",
+    "passageHtml": "<p>Compte bancaire 1<br>\n • Pour qui: toute personne physique (sans condition d’âge, de nationalité ou de résidence)<br>\n • Frais d’ouverture: 5 €. Pas de versement initial minimum.<br>\n • Retrait d’argent possible à tout moment et sans frais.<br>\n • Rémunération de 1% net garantie par l’État.</p>\n<p>Compte bancaire 2<br>\n • Pour qui: toute personne physique ou morale.<br>\n • Versements libres jusqu’à un plafond de 12 000 €.<br>\n • Rémunération : 2% net exonérée d’impôts.<br>\n • Possibilité de verser un ou plusieurs dons à l’une des 17 associations appartenant au domaine de l’économie sociale et solidaire.</p>\n<p>Compte bancaire 3<br>\n • Pour qui: toute personne physique dont le revenu est inférieur à une limite fixée par l’État.<br>\n • Aucun frais d’ouverture. Versement initial minimum de 30 €.<br>\n • Rémunération fixée réglementairement et garantie.<br>\n • Retraits possibles à tout moment et sans frais, au guichet uniquement.</p>\n<p>Compte bancaire 4<br>\n • Pour qui: toute personne physique âgée de 12 à 25 ans.<br>\n • Aucun frais d’ouverture. Versement initial minimum de 10 €.<br>\n • Carte de retrait gratuite. Retraits possibles à tout moment et sans frais.<br>\n • Durée: jusqu’au 31 décembre de l’année de votre 25e anniversaire.</p>\n",
+    "options": [
+      "Compte bancaire 1",
+      "Compte bancaire 2",
+      "Compte bancaire 3",
+      "Compte bancaire 4"
+    ],
+    "correctIndex": 2,
+    "explanation": "The correct answer is c. Compte bancaire 3. This account is specifically for individuals whose income is below a certain limit set by the state, which means it is accessible under resource-based conditions.",
+    "passage_html": "<p>Compte bancaire 1<br>\n • Pour qui: toute personne physique (sans condition d’âge, de nationalité ou de résidence)<br>\n • Frais d’ouverture: 5 €. Pas de versement initial minimum.<br>\n • Retrait d’argent possible à tout moment et sans frais.<br>\n • Rémunération de 1% net garantie par l’État.</p>\n<p>Compte bancaire 2<br>\n • Pour qui: toute personne physique ou morale.<br>\n • Versements libres jusqu’à un plafond de 12 000 €.<br>\n • Rémunération : 2% net exonérée d’impôts.<br>\n • Possibilité de verser un ou plusieurs dons à l’une des 17 associations appartenant au domaine de l’économie sociale et solidaire.</p>\n<p>Compte bancaire 3<br>\n • Pour qui: toute personne physique dont le revenu est inférieur à une limite fixée par l’État.<br>\n • Aucun frais d’ouverture. Versement initial minimum de 30 €.<br>\n • Rémunération fixée réglementairement et garantie.<br>\n • Retraits possibles à tout moment et sans frais, au guichet uniquement.</p>\n<p>Compte bancaire 4<br>\n • Pour qui: toute personne physique âgée de 12 à 25 ans.<br>\n • Aucun frais d’ouverture. Versement initial minimum de 10 €.<br>\n • Carte de retrait gratuite. Retraits possibles à tout moment et sans frais.<br>\n • Durée: jusqu’au 31 décembre de l’année de votre 25e anniversaire.</p>\n",
+    "correct_index": 2,
+    "correct_text": "Compte bancaire 3"
+  },
+  {
+    "number": 20,
+    "prompt": "20.Quel parcours correspond à une reconversion professionnelle ?",
+    "passage": "Parcours professionnel 1 J’ai commencé dans un tout autre métier puisque je viens du monde de la petite enfance. Puis un jour j’ai dû poser de la faïence dans ma salle de bains, ça m’a plu et je me suis dit « pourquoi pas ? » J’ai demandé à faire un apprentissage dans l’entreprise où je suis aujourd’hui, et j’ai obtenu mon diplôme. Parcours professionnel 2 J’ai fait un apprentissage, c’est-à-dire qu’on varie entre école et entreprise. C’est vrai que je n’avais pas envie de faire des études longues, mais surtout le gros avantage c’est qu’on est payé comme un salarié normal. Ensuite, j’ai été embauché par les travaux publics, et depuis ce jour je ne regrette rien. Parcours professionnel 3 J’ai commencé l’apprentissage de la maçonnerie à 14 ans, et c’est quelque chose de motivant, de valorisant puisqu’à la fin du mois on a un salaire alors qu’on se forme. Et puis quand on tombe sur les bonnes personnes et c’est souvent le cas on apprend très vite et dans de bonnes conditions. Parcours professionnel 4 Je faisais de l’escalade dans un club, et un jour j’ai observé des artisans couvreurs sur un toit, et je me suis dit que je pourrais allier ma passion à un métier. J’ai passé mon diplôme en alternance. Et je confirme, j’ai retrouvé certains gestes de l’escalade, et les notions de sécurité, de solidarité.",
+    "passageHtml": "<p>Parcours professionnel 1<br>\n J’ai commencé dans un tout autre métier puisque je viens du monde de la petite enfance. Puis un jour j’ai dû poser de la faïence dans ma salle de bains, ça m’a plu et je me suis dit « pourquoi pas ? » J’ai demandé à faire un apprentissage dans l’entreprise où je suis aujourd’hui, et j’ai obtenu mon diplôme.</p>\n<p>Parcours professionnel 2<br>\n J’ai fait un apprentissage, c’est-à-dire qu’on varie entre école et entreprise. C’est vrai que je n’avais pas envie de faire des études longues, mais surtout le gros avantage c’est qu’on est payé comme un salarié normal. Ensuite, j’ai été embauché par les travaux publics, et depuis ce jour je ne regrette rien.</p>\n<p>Parcours professionnel 3<br>\n J’ai commencé l’apprentissage de la maçonnerie à 14 ans, et c’est quelque chose de motivant, de valorisant puisqu’à la fin du mois on a un salaire alors qu’on se forme. Et puis quand on tombe sur les bonnes personnes et c’est souvent le cas on apprend très vite et dans de bonnes conditions.</p>\n<p>Parcours professionnel 4<br>\n Je faisais de l’escalade dans un club, et un jour j’ai observé des artisans couvreurs sur un toit, et je me suis dit que je pourrais allier ma passion à un métier. J’ai passé mon diplôme en alternance. Et je confirme, j’ai retrouvé certains gestes de l’escalade, et les notions de sécurité, de solidarité.</p>\n",
+    "options": [
+      "Parcours professionnel 1",
+      "Parcours professionnel 2",
+      "Parcours professionnel 3",
+      "Parcours professionnel 4"
+    ],
+    "correctIndex": 0,
+    "explanation": "The correct answer is Parcours professionnel 1. This individual started in a different field (childcare) and later transitioned into a new profession (tile setting), which is a clear example of a career change or reconversion.",
+    "passage_html": "<p>Parcours professionnel 1<br>\n J’ai commencé dans un tout autre métier puisque je viens du monde de la petite enfance. Puis un jour j’ai dû poser de la faïence dans ma salle de bains, ça m’a plu et je me suis dit « pourquoi pas ? » J’ai demandé à faire un apprentissage dans l’entreprise où je suis aujourd’hui, et j’ai obtenu mon diplôme.</p>\n<p>Parcours professionnel 2<br>\n J’ai fait un apprentissage, c’est-à-dire qu’on varie entre école et entreprise. C’est vrai que je n’avais pas envie de faire des études longues, mais surtout le gros avantage c’est qu’on est payé comme un salarié normal. Ensuite, j’ai été embauché par les travaux publics, et depuis ce jour je ne regrette rien.</p>\n<p>Parcours professionnel 3<br>\n J’ai commencé l’apprentissage de la maçonnerie à 14 ans, et c’est quelque chose de motivant, de valorisant puisqu’à la fin du mois on a un salaire alors qu’on se forme. Et puis quand on tombe sur les bonnes personnes et c’est souvent le cas on apprend très vite et dans de bonnes conditions.</p>\n<p>Parcours professionnel 4<br>\n Je faisais de l’escalade dans un club, et un jour j’ai observé des artisans couvreurs sur un toit, et je me suis dit que je pourrais allier ma passion à un métier. J’ai passé mon diplôme en alternance. Et je confirme, j’ai retrouvé certains gestes de l’escalade, et les notions de sécurité, de solidarité.</p>\n",
+    "correct_index": 0,
+    "correct_text": "Parcours professionnel 1"
+  },
+  {
+    "number": 21,
+    "prompt": "21.Quelle critique évoque l’improvisation comme parti pris du réalisateur ?",
+    "passage": "Critique 1 En renouant avec ses origines maliennes, Abderrahmane Sissako livre un beau film consacré à la force du lien, malgré l’exil. Entre documentaire et fiction, politique et poésie, chaque nouveau plan naît du précédent et enrichit le suivant. Le film, qui s’ouvre et se clôt sur l’envoi d’une lettre, mêle avec brio l’écrit et l’image. Critique 2 Ponctué par des citations d’Aimé Césaire, La Vie sur terre saisit dans une attention extrême la vie quotidienne du petit village, Sokolo, dans lequel Sissako se fond dès son arrivée en quittant ses vêtements d’Européen et en enfourchant un vélo. C’est d’ailleurs ainsi qu’il croisera le chemin de Nana, personnage féminin par qui la fiction s’introduit. Critique 3 Que Sissako filme un arbre à l’horizon, un mur en torchis ocre ou évoque un soleil implacable, dévorant et désertfiant les terres, par les déplacements successifs d’hommes assis acculés contre une maison à mesure que l’ombre se consume, ses plans sont de toute beauté et riches de sens. La caméra interroge le passé, le présent, le futur du continent. Critique 4 Abderrahmane Sissako livre ici un film sur le déplacement, qu’il soit intérieur, géographique ou cinématographique. Sissako a tourné sans scénario, mû par le désir de saisir les opportunités offertes par le hasard, en laissant l’Afrique s’imposer à lui et impressionner la pellicule de sa lumière, de ses gestes, et de son rapport au temps.",
+    "passageHtml": "<p>Critique 1<br>\n En renouant avec ses origines maliennes, Abderrahmane Sissako livre un beau film consacré à la force du lien, malgré l’exil. Entre documentaire et fiction, politique et poésie, chaque nouveau plan naît du précédent et enrichit le suivant. Le film, qui s’ouvre et se clôt sur l’envoi d’une lettre, mêle avec brio l’écrit et l’image.</p>\n<p>Critique 2<br>\n Ponctué par des citations d’Aimé Césaire, La Vie sur terre saisit dans une attention extrême la vie quotidienne du petit village, Sokolo, dans lequel Sissako se fond dès son arrivée en quittant ses vêtements d’Européen et en enfourchant un vélo. C’est d’ailleurs ainsi qu’il croisera le chemin de Nana, personnage féminin par qui la fiction s’introduit.</p>\n<p>Critique 3<br>\n Que Sissako filme un arbre à l’horizon, un mur en torchis ocre ou évoque un soleil implacable, dévorant et désertfiant les terres, par les déplacements successifs d’hommes assis acculés contre une maison à mesure que l’ombre se consume, ses plans sont de toute beauté et riches de sens. La caméra interroge le passé, le présent, le futur du continent.</p>\n<p>Critique 4<br>\n Abderrahmane Sissako livre ici un film sur le déplacement, qu’il soit intérieur, géographique ou cinématographique. Sissako a tourné sans scénario, mû par le désir de saisir les opportunités offertes par le hasard, en laissant l’Afrique s’imposer à lui et impressionner la pellicule de sa lumière, de ses gestes, et de son rapport au temps.</p>\n",
+    "options": [
+      "Critique 1",
+      "Critique 2",
+      "Critique 3",
+      "Critique 4"
+    ],
+    "correctIndex": 3,
+    "explanation": "Critique 4 explicitly mentions that Sissako filmed without a script, driven by the desire to seize the opportunities offered by chance, which clearly suggests improvisation as a filmmaking approach.",
+    "passage_html": "<p>Critique 1<br>\n En renouant avec ses origines maliennes, Abderrahmane Sissako livre un beau film consacré à la force du lien, malgré l’exil. Entre documentaire et fiction, politique et poésie, chaque nouveau plan naît du précédent et enrichit le suivant. Le film, qui s’ouvre et se clôt sur l’envoi d’une lettre, mêle avec brio l’écrit et l’image.</p>\n<p>Critique 2<br>\n Ponctué par des citations d’Aimé Césaire, La Vie sur terre saisit dans une attention extrême la vie quotidienne du petit village, Sokolo, dans lequel Sissako se fond dès son arrivée en quittant ses vêtements d’Européen et en enfourchant un vélo. C’est d’ailleurs ainsi qu’il croisera le chemin de Nana, personnage féminin par qui la fiction s’introduit.</p>\n<p>Critique 3<br>\n Que Sissako filme un arbre à l’horizon, un mur en torchis ocre ou évoque un soleil implacable, dévorant et désertfiant les terres, par les déplacements successifs d’hommes assis acculés contre une maison à mesure que l’ombre se consume, ses plans sont de toute beauté et riches de sens. La caméra interroge le passé, le présent, le futur du continent.</p>\n<p>Critique 4<br>\n Abderrahmane Sissako livre ici un film sur le déplacement, qu’il soit intérieur, géographique ou cinématographique. Sissako a tourné sans scénario, mû par le désir de saisir les opportunités offertes par le hasard, en laissant l’Afrique s’imposer à lui et impressionner la pellicule de sa lumière, de ses gestes, et de son rapport au temps.</p>\n",
+    "correct_index": 3,
+    "correct_text": "Critique 4"
+  },
+  {
+    "number": 22,
+    "prompt": "22.Quel graphique correspond au commentaire suivant ?",
+    "passage": "Le climat dominant de Douala est de type tropical, avec une faible amplitude thermique : les températures moyennes varient de 2,5 degrés sur l’année. Février culmine à 26,9° C, tandis qu’août est le mois le plus frais avec 24,4° C.",
+    "passageHtml": "<p>Le climat dominant de Douala est de type tropical, avec une faible amplitude thermique : les températures moyennes varient de 2,5 degrés sur l’année. Février culmine à 26,9° C, tandis qu’août est le mois le plus frais avec 24,4° C.</p>\n",
+    "options": [
+      "Graphique 1",
+      "Graphique 2",
+      "Graphique 3",
+      "Graphique 4"
+    ],
+    "correctIndex": 1,
+    "explanation": "Le commentaire décrit un climat tropical avec une faible amplitude thermique, ce qui signifie que les températures restent relativement constantes tout au long de l'année, avec une légère variation. Février atteint son maximum à 26,9°C, tandis qu'août est le mois le plus frais avec 24,4°C. Un graphique qui montre une variation de température modérée (environ 2,5°C d'écart entre les mois les plus chauds et les plus frais) correspondrait à cette description, avec un pic en février et une température plus basse en août.",
+    "passage_html": "<p>Le climat dominant de Douala est de type tropical, avec une faible amplitude thermique : les températures moyennes varient de 2,5 degrés sur l’année. Février culmine à 26,9° C, tandis qu’août est le mois le plus frais avec 24,4° C.</p>\n",
+    "correct_index": 1,
+    "correct_text": "Graphique 2"
+  },
+  {
+    "number": 23,
+    "prompt": "23.Ce document donne…",
+    "passage": "Gouvernement du Canada Important Le voyageur est responsable de sa propre sécurité. Ne vous attendez pas à ce que les services médicaux soient les mêmes que ceux offerts au Canada, en particulier si vous vous rendez dans des zones éloignées des grands centres urbains ou dans des pays en développement. Eau/aliments La diarrhée du voyageur, très fréquente, se transmet par la consommation d’eau ou d’aliments contaminés. Le traitement le plus important est la réhydratation : buvez beaucoup de liquides et apportez des sels spécifiques. N’ingérez rien qui n’ait été bouilli ou cuit !",
+    "passageHtml": "<p>Gouvernement du Canada</p>\n<p>Important<br>\nLe voyageur est responsable de sa propre sécurité. Ne vous attendez pas à ce que les services médicaux soient les mêmes que ceux offerts au Canada, en particulier si vous vous rendez dans des zones éloignées des grands centres urbains ou dans des pays en développement.</p>\n<p>Eau/aliments</p>\n<p>La diarrhée du voyageur, très fréquente, se transmet par la consommation d’eau ou d’aliments contaminés. Le traitement le plus important est la réhydratation : buvez beaucoup de liquides et apportez des sels spécifiques. N’ingérez rien qui n’ait été bouilli ou cuit !</p>\n",
+    "options": [
+      "des conseils de santé aux futurs voyageurs.",
+      "le contact des hôpitaux canadiens à l'étranger.",
+      "des consignes aux voyageurs arrivant au Canada.",
+      "la liste des maladies tropicales les plus courantes."
+    ],
+    "correctIndex": 0,
+    "explanation": "Le texte fournit des recommandations sanitaires pour les voyageurs, en particulier sur la prévention de la diarrhée du voyageur et les bonnes pratiques à adopter lors des voyages à l'étranger, ce qui en fait des conseils de santé pour les futurs voyageurs.",
+    "passage_html": "<p>Gouvernement du Canada</p>\n<p>Important<br>\nLe voyageur est responsable de sa propre sécurité. Ne vous attendez pas à ce que les services médicaux soient les mêmes que ceux offerts au Canada, en particulier si vous vous rendez dans des zones éloignées des grands centres urbains ou dans des pays en développement.</p>\n<p>Eau/aliments</p>\n<p>La diarrhée du voyageur, très fréquente, se transmet par la consommation d’eau ou d’aliments contaminés. Le traitement le plus important est la réhydratation : buvez beaucoup de liquides et apportez des sels spécifiques. N’ingérez rien qui n’ait été bouilli ou cuit !</p>\n",
+    "correct_index": 0,
+    "correct_text": "des conseils de santé aux futurs voyageurs."
+  },
+  {
+    "number": 24,
+    "prompt": "24.Selon ce document,",
+    "passage": "Gouvernement du Canada Important Le voyageur est responsable de sa propre sécurité. Ne vous attendez pas à ce que les services médicaux soient les mêmes que ceux offerts au Canada, en particulier si vous vous rendez dans des zones éloignées des grands centres urbains ou dans des pays en développement. Eau/aliments La diarrhée du voyageur, très fréquente, se transmet par la consommation d’eau ou d’aliments contaminés. Le traitement le plus important est la réhydratation : buvez beaucoup de liquides et apportez des sels spécifiques. N’ingérez rien qui n’ait été bouilli ou cuit !",
+    "passageHtml": "<p>Gouvernement du Canada</p>\n<p>Important<br>\nLe voyageur est responsable de sa propre sécurité. Ne vous attendez pas à ce que les services médicaux soient les mêmes que ceux offerts au Canada, en particulier si vous vous rendez dans des zones éloignées des grands centres urbains ou dans des pays en développement.</p>\n<p>Eau/aliments</p>\n<p>La diarrhée du voyageur, très fréquente, se transmet par la consommation d’eau ou d’aliments contaminés. Le traitement le plus important est la réhydratation : buvez beaucoup de liquides et apportez des sels spécifiques. N’ingérez rien qui n’ait été bouilli ou cuit !</p>\n",
+    "options": [
+      "l'eau est le meilleur des médicaments.",
+      "le sel limite les contaminations alimentaires.",
+      "la consommation d'aliments crus est à proscrire.",
+      "la déshydratation est fréquente après un long vol."
+    ],
+    "correctIndex": 2,
+    "explanation": "Le document conseille de ne rien ingérer qui n'ait été bouilli ou cuit, ce qui implique que la consommation d'aliments crus est déconseillée afin d'éviter les risques de contamination.",
+    "passage_html": "<p>Gouvernement du Canada</p>\n<p>Important<br>\nLe voyageur est responsable de sa propre sécurité. Ne vous attendez pas à ce que les services médicaux soient les mêmes que ceux offerts au Canada, en particulier si vous vous rendez dans des zones éloignées des grands centres urbains ou dans des pays en développement.</p>\n<p>Eau/aliments</p>\n<p>La diarrhée du voyageur, très fréquente, se transmet par la consommation d’eau ou d’aliments contaminés. Le traitement le plus important est la réhydratation : buvez beaucoup de liquides et apportez des sels spécifiques. N’ingérez rien qui n’ait été bouilli ou cuit !</p>\n",
+    "correct_index": 2,
+    "correct_text": "la consommation d'aliments crus est à proscrire."
+  },
+  {
+    "number": 25,
+    "prompt": "25.Selon ce document,",
+    "passage": "Extrait du Guide d’admission à l’Université de Montréal (UdeM) Certains programmes exigent la réussite de cours préalables OU de l’expérience pertinente dans le domaine. D’autres ne sont pas offerts aux candidates ou candidats étrangers, c’est le cas de plusieurs formations du domaine de la santé. Pour être admissible, le candidat ou la candidate doit prouver que sa connaissance du français correspond aux exigences des études convoitées. L’UdeM a lancé un programme intensif de francisation universitaire. Afin de permettre aux talents de tous les pays de concrétiser leur projet, l’UdeM propose plusieurs avantages, dont des bourses et des aides pour trouver un emploi étudiant.",
+    "passageHtml": "<p>Extrait du Guide d’admission à l’Université de Montréal (UdeM)</p>\n<p>Certains programmes exigent la réussite de cours préalables OU de l’expérience pertinente dans le domaine. D’autres ne sont pas offerts aux candidates ou candidats étrangers, c’est le cas de plusieurs formations du domaine de la santé.</p>\n<p>Pour être admissible, le candidat ou la candidate doit prouver que sa connaissance du français correspond aux exigences des études convoitées. L’UdeM a lancé un programme intensif de francisation universitaire.</p>\n<p>Afin de permettre aux talents de tous les pays de concrétiser leur projet, l’UdeM propose plusieurs avantages, dont des bourses et des aides pour trouver un emploi étudiant.</p>\n",
+    "options": [
+      "certains programmes sont réservés aux étrangers.",
+      "l'expérience professionnelle est toujours nécessaire.",
+      "les critères de sélection varient selon les programmes.",
+      "les professionnels de la santé sont dispensés des formalités."
+    ],
+    "correctIndex": 2,
+    "explanation": "Le texte mentionne que certains programmes exigent de l'expérience pertinente dans le domaine, d'autres non, et certains programmes ne sont pas offerts aux candidats étrangers. Cela montre que les critères de sélection peuvent varier d'un programme à l'autre.",
+    "passage_html": "<p>Extrait du Guide d’admission à l’Université de Montréal (UdeM)</p>\n<p>Certains programmes exigent la réussite de cours préalables OU de l’expérience pertinente dans le domaine. D’autres ne sont pas offerts aux candidates ou candidats étrangers, c’est le cas de plusieurs formations du domaine de la santé.</p>\n<p>Pour être admissible, le candidat ou la candidate doit prouver que sa connaissance du français correspond aux exigences des études convoitées. L’UdeM a lancé un programme intensif de francisation universitaire.</p>\n<p>Afin de permettre aux talents de tous les pays de concrétiser leur projet, l’UdeM propose plusieurs avantages, dont des bourses et des aides pour trouver un emploi étudiant.</p>\n",
+    "correct_index": 2,
+    "correct_text": "les critères de sélection varient selon les programmes."
+  },
+  {
+    "number": 26,
+    "prompt": "26.Ce document précise…",
+    "passage": "Extrait du Guide d’admission à l’Université de Montréal (UdeM) Certains programmes exigent la réussite de cours préalables OU de l’expérience pertinente dans le domaine. D’autres ne sont pas offerts aux candidates ou candidats étrangers, c’est le cas de plusieurs formations du domaine de la santé. Pour être admissible, le candidat ou la candidate doit prouver que sa connaissance du français correspond aux exigences des études convoitées. L’UdeM a lancé un programme intensif de francisation universitaire. Afin de permettre aux talents de tous les pays de concrétiser leur projet, l’UdeM propose plusieurs avantages, dont des bourses et des aides pour trouver un emploi étudiant.",
+    "passageHtml": "<p>Extrait du Guide d’admission à l’Université de Montréal (UdeM)</p>\n<p>Certains programmes exigent la réussite de cours préalables OU de l’expérience pertinente dans le domaine. D’autres ne sont pas offerts aux candidates ou candidats étrangers, c’est le cas de plusieurs formations du domaine de la santé.</p>\n<p>Pour être admissible, le candidat ou la candidate doit prouver que sa connaissance du français correspond aux exigences des études convoitées. L’UdeM a lancé un programme intensif de francisation universitaire.</p>\n<p>Afin de permettre aux talents de tous les pays de concrétiser leur projet, l’UdeM propose plusieurs avantages, dont des bourses et des aides pour trouver un emploi étudiant.</p>\n",
+    "options": [
+      "que les candidatures doivent être rédigées en français.",
+      "que la maîtrise de la langue française est un prérequis.",
+      "que les étudiants étrangers ne peuvent travailler au Québec.",
+      "que l'université propose des bourses pour étudier à l'étranger."
+    ],
+    "correctIndex": 1,
+    "explanation": "Le document indique que pour être admissible, les candidats doivent prouver que leur connaissance du français correspond aux exigences des études qu'ils souhaitent poursuivre, ce qui fait de la maîtrise du français un prérequis.",
+    "passage_html": "<p>Extrait du Guide d’admission à l’Université de Montréal (UdeM)</p>\n<p>Certains programmes exigent la réussite de cours préalables OU de l’expérience pertinente dans le domaine. D’autres ne sont pas offerts aux candidates ou candidats étrangers, c’est le cas de plusieurs formations du domaine de la santé.</p>\n<p>Pour être admissible, le candidat ou la candidate doit prouver que sa connaissance du français correspond aux exigences des études convoitées. L’UdeM a lancé un programme intensif de francisation universitaire.</p>\n<p>Afin de permettre aux talents de tous les pays de concrétiser leur projet, l’UdeM propose plusieurs avantages, dont des bourses et des aides pour trouver un emploi étudiant.</p>\n",
+    "correct_index": 1,
+    "correct_text": "que la maîtrise de la langue française est un prérequis."
+  },
+  {
+    "number": 27,
+    "prompt": "27.L’initiative du ministère de la Santé a pour objectif…",
+    "passage": "TRANSPARENCE – SANTÉ Pour développer leurs produits, les entreprises de santé sont amenées à nouer des relations avec des experts, des journalistes et des acteurs publics. Cette complémentarité permet le progrès scientifique et thérapeutique, mais il faut que ces liens soient connus de tous et disponibles aisément. Pilotée par le ministère de la Santé, la base de données Transparence – Santé permet à chaque citoyen d’apprécier en toute objectivité la nature de ces relations, leur objet et les montants exacts concernés. Trois types sont distingués : • les conventions impliquent des obligations réciproques, par exemple l’intervention lors d’un congrès moyennant la prise en charge des frais de déplacement ; • les avantages recouvrent tout ce qui est alloué ou versé sans contrepartie ; • les rémunérations sont les sommes versées en contrepartie d’un travail ou d’une prestation. Les informations sont mises à jour deux fois par an par les entreprises. Leur déclaration fait foi.",
+    "passageHtml": "<p>TRANSPARENCE – SANTÉ</p>\n<p>Pour développer leurs produits, les entreprises de santé sont amenées à nouer des relations avec des experts, des journalistes et des acteurs publics. Cette complémentarité permet le progrès scientifique et thérapeutique, mais il faut que ces liens soient connus de tous et disponibles aisément. Pilotée par le ministère de la Santé, la base de données Transparence – Santé permet à chaque citoyen d’apprécier en toute objectivité la nature de ces relations, leur objet et les montants exacts concernés. Trois types sont distingués :</p>\n<p>• les conventions impliquent des obligations réciproques, par exemple l’intervention lors d’un congrès moyennant la prise en charge des frais de déplacement ;<br>\n• les avantages recouvrent tout ce qui est alloué ou versé sans contrepartie ;<br>\n• les rémunérations sont les sommes versées en contrepartie d’un travail ou d’une prestation.</p>\n<p>Les informations sont mises à jour deux fois par an par les entreprises. Leur déclaration fait foi.</p>\n",
+    "options": [
+      "de poursuivre en justice les auteurs de corruption.",
+      "de rendre publics les liens entre les acteurs de la santé.",
+      "de mettre un terme aux pratiques tarifaires abusives.",
+      "de clarifier ses relations avec les entreprises de santé."
+    ],
+    "correctIndex": 1,
+    "explanation": "Le texte indique que la base de données Transparence - Santé permet à chaque citoyen d'apprécier objectivement les liens entre les acteurs de la santé, leur nature et les montants exacts concernés, ce qui vise à rendre publics ces liens.",
+    "passage_html": "<p>TRANSPARENCE – SANTÉ</p>\n<p>Pour développer leurs produits, les entreprises de santé sont amenées à nouer des relations avec des experts, des journalistes et des acteurs publics. Cette complémentarité permet le progrès scientifique et thérapeutique, mais il faut que ces liens soient connus de tous et disponibles aisément. Pilotée par le ministère de la Santé, la base de données Transparence – Santé permet à chaque citoyen d’apprécier en toute objectivité la nature de ces relations, leur objet et les montants exacts concernés. Trois types sont distingués :</p>\n<p>• les conventions impliquent des obligations réciproques, par exemple l’intervention lors d’un congrès moyennant la prise en charge des frais de déplacement ;<br>\n• les avantages recouvrent tout ce qui est alloué ou versé sans contrepartie ;<br>\n• les rémunérations sont les sommes versées en contrepartie d’un travail ou d’une prestation.</p>\n<p>Les informations sont mises à jour deux fois par an par les entreprises. Leur déclaration fait foi.</p>\n",
+    "correct_index": 1,
+    "correct_text": "de rendre publics les liens entre les acteurs de la santé."
+  },
+  {
+    "number": 28,
+    "prompt": "28.D’après ce document, les entreprises de santé…",
+    "passage": "TRANSPARENCE – SANTÉ Pour développer leurs produits, les entreprises de santé sont amenées à nouer des relations avec des experts, des journalistes et des acteurs publics. Cette complémentarité permet le progrès scientifique et thérapeutique, mais il faut que ces liens soient connus de tous et disponibles aisément. Pilotée par le ministère de la Santé, la base de données Transparence – Santé permet à chaque citoyen d’apprécier en toute objectivité la nature de ces relations, leur objet et les montants exacts concernés. Trois types sont distingués : • les conventions impliquent des obligations réciproques, par exemple l’intervention lors d’un congrès moyennant la prise en charge des frais de déplacement ; • les avantages recouvrent tout ce qui est alloué ou versé sans contrepartie ; • les rémunérations sont les sommes versées en contrepartie d’un travail ou d’une prestation. Les informations sont mises à jour deux fois par an par les entreprises. Leur déclaration fait foi.",
+    "passageHtml": "<p>TRANSPARENCE – SANTÉ</p>\n<p>Pour développer leurs produits, les entreprises de santé sont amenées à nouer des relations avec des experts, des journalistes et des acteurs publics. Cette complémentarité permet le progrès scientifique et thérapeutique, mais il faut que ces liens soient connus de tous et disponibles aisément. Pilotée par le ministère de la Santé, la base de données Transparence – Santé permet à chaque citoyen d’apprécier en toute objectivité la nature de ces relations, leur objet et les montants exacts concernés. Trois types sont distingués :</p>\n<p>• les conventions impliquent des obligations réciproques, par exemple l’intervention lors d’un congrès moyennant la prise en charge des frais de déplacement ;<br>\n• les avantages recouvrent tout ce qui est alloué ou versé sans contrepartie ;<br>\n• les rémunérations sont les sommes versées en contrepartie d’un travail ou d’une prestation.</p>\n<p>Les informations sont mises à jour deux fois par an par les entreprises. Leur déclaration fait foi.</p>\n",
+    "options": [
+      "recourent abusivement à des compétences externes.",
+      "rechignent à publier les coûts réels de leurs produits.",
+      "ont une obligation de transparence sur leur situation financière.",
+      "alimentent à leur discrétion la base de données du ministère."
+    ],
+    "correctIndex": 2,
+    "explanation": "Le texte précise que les entreprises de santé doivent déclarer les informations relatives aux relations avec des experts, journalistes, et acteurs publics, et que ces informations sont mises à jour deux fois par an. Cela implique une obligation de transparence de leur part.",
+    "passage_html": "<p>TRANSPARENCE – SANTÉ</p>\n<p>Pour développer leurs produits, les entreprises de santé sont amenées à nouer des relations avec des experts, des journalistes et des acteurs publics. Cette complémentarité permet le progrès scientifique et thérapeutique, mais il faut que ces liens soient connus de tous et disponibles aisément. Pilotée par le ministère de la Santé, la base de données Transparence – Santé permet à chaque citoyen d’apprécier en toute objectivité la nature de ces relations, leur objet et les montants exacts concernés. Trois types sont distingués :</p>\n<p>• les conventions impliquent des obligations réciproques, par exemple l’intervention lors d’un congrès moyennant la prise en charge des frais de déplacement ;<br>\n• les avantages recouvrent tout ce qui est alloué ou versé sans contrepartie ;<br>\n• les rémunérations sont les sommes versées en contrepartie d’un travail ou d’une prestation.</p>\n<p>Les informations sont mises à jour deux fois par an par les entreprises. Leur déclaration fait foi.</p>\n",
+    "correct_index": 2,
+    "correct_text": "ont une obligation de transparence sur leur situation financière."
+  },
+  {
+    "number": 29,
+    "prompt": "29.Le projet AREC avait pour objectif…",
+    "passage": "Séminaire de restitution du projet AREC Ce projet de l’École supérieure des agricultures visait à accompagner les agriculteurs de la région Pays-de-la-Loire vers des pratiques plus respectueuses de l’environnement et à les communiquer auprès des consommateurs. Les équipes de recherche ont mené plusieurs actions : – intégration d’indicateurs de la biodiversité dans l’évaluation des impacts environnementaux ; – analyses sociologiques de la perception de la qualité des produits et des attentes des consommateurs ; – identification des modalités de communication pour valoriser les pratiques environnementales ; – étude de l’évolution agroécologique dans le cadre du changement climatique et impact sur la qualité des produits.",
+    "passageHtml": "<p>Séminaire de restitution du projet AREC</p>\n<p>Ce projet de l’École supérieure des agricultures visait à accompagner les agriculteurs de la région Pays-de-la-Loire vers des pratiques plus respectueuses de l’environnement et à les communiquer auprès des consommateurs. Les équipes de recherche ont mené plusieurs actions :<br>\n– intégration d’indicateurs de la biodiversité dans l’évaluation des impacts environnementaux ;<br>\n– analyses sociologiques de la perception de la qualité des produits et des attentes des consommateurs ;<br>\n– identification des modalités de communication pour valoriser les pratiques environnementales ;<br>\n– étude de l’évolution agroécologique dans le cadre du changement climatique et impact sur la qualité des produits.</p>\n",
+    "options": [
+      "de certifier << bio >> les agriculteurs les plus vertueux.",
+      "de mesurer les effets du dérèglement climatique.",
+      "de fédérer les acteurs du secteur agroécologique.",
+      "de fournir des outils pour la transition écologique."
+    ],
+    "correctIndex": 3,
+    "explanation": "Le projet AREC visait à accompagner les agriculteurs vers des pratiques plus respectueuses de l'environnement, ce qui implique la fourniture d'outils pour les aider dans la transition écologique.",
+    "passage_html": "<p>Séminaire de restitution du projet AREC</p>\n<p>Ce projet de l’École supérieure des agricultures visait à accompagner les agriculteurs de la région Pays-de-la-Loire vers des pratiques plus respectueuses de l’environnement et à les communiquer auprès des consommateurs. Les équipes de recherche ont mené plusieurs actions :<br>\n– intégration d’indicateurs de la biodiversité dans l’évaluation des impacts environnementaux ;<br>\n– analyses sociologiques de la perception de la qualité des produits et des attentes des consommateurs ;<br>\n– identification des modalités de communication pour valoriser les pratiques environnementales ;<br>\n– étude de l’évolution agroécologique dans le cadre du changement climatique et impact sur la qualité des produits.</p>\n",
+    "correct_index": 3,
+    "correct_text": "de fournir des outils pour la transition écologique."
+  },
+  {
+    "number": 30,
+    "prompt": "30.Il a notamment permis…",
+    "passage": "Séminaire de restitution du projet AREC Ce projet de l’École supérieure des agricultures visait à accompagner les agriculteurs de la région Pays-de-la-Loire vers des pratiques plus respectueuses de l’environnement et à les communiquer auprès des consommateurs. Les équipes de recherche ont mené plusieurs actions : – intégration d’indicateurs de la biodiversité dans l’évaluation des impacts environnementaux ; – analyses sociologiques de la perception de la qualité des produits et des attentes des consommateurs ; – identification des modalités de communication pour valoriser les pratiques environnementales ; – étude de l’évolution agroécologique dans le cadre du changement climatique et impact sur la qualité des produits.",
+    "passageHtml": "<p>Séminaire de restitution du projet AREC</p>\n<p>Ce projet de l’École supérieure des agricultures visait à accompagner les agriculteurs de la région Pays-de-la-Loire vers des pratiques plus respectueuses de l’environnement et à les communiquer auprès des consommateurs. Les équipes de recherche ont mené plusieurs actions :<br>\n– intégration d’indicateurs de la biodiversité dans l’évaluation des impacts environnementaux ;<br>\n– analyses sociologiques de la perception de la qualité des produits et des attentes des consommateurs ;<br>\n– identification des modalités de communication pour valoriser les pratiques environnementales ;<br>\n– étude de l’évolution agroécologique dans le cadre du changement climatique et impact sur la qualité des produits.</p>\n",
+    "options": [
+      "de développer des produits éco-responsables.",
+      "de définir les régions les plus exposées à la crise.",
+      "de comprendre le point de vue des consommateurs.",
+      "de renforcer la biodiversité dans les zones agricoles."
+    ],
+    "correctIndex": 2,
+    "explanation": "Le texte mentionne que l'une des actions menées dans le cadre du projet a été l'analyse sociologique de la perception des produits et des attentes des consommateurs, ce qui a permis de mieux comprendre leur point de vue.",
+    "passage_html": "<p>Séminaire de restitution du projet AREC</p>\n<p>Ce projet de l’École supérieure des agricultures visait à accompagner les agriculteurs de la région Pays-de-la-Loire vers des pratiques plus respectueuses de l’environnement et à les communiquer auprès des consommateurs. Les équipes de recherche ont mené plusieurs actions :<br>\n– intégration d’indicateurs de la biodiversité dans l’évaluation des impacts environnementaux ;<br>\n– analyses sociologiques de la perception de la qualité des produits et des attentes des consommateurs ;<br>\n– identification des modalités de communication pour valoriser les pratiques environnementales ;<br>\n– étude de l’évolution agroécologique dans le cadre du changement climatique et impact sur la qualité des produits.</p>\n",
+    "correct_index": 2,
+    "correct_text": "de comprendre le point de vue des consommateurs."
+  },
+  {
+    "number": 31,
+    "prompt": "31.Les auteurs de ce document…",
+    "passage": "Partout en France les actions locales se multiplient, démontrant la vigueur de la mobilisation pour l’abrogation des réformes lancées par le ministre Galtier depuis sa nomination : • refonte du lycée et du baccalauréat ; • loi relative à la réussite scolaire et à l’information sur l’orientation scolaire. Puis vint la refonte de la voie professionnelle, diminuant les horaires des enseignements généraux. Ainsi s’empilent des réformes qui poursuivent la casse du service public d’éducation. Les personnels de l’éducation, les familles et de nombreux(ses) élu(e)s refusent ces transformations radicales de notre école. Nous refusons aussi la remise en question de la liberté d’expression des personnels comme le prévoit l’article 1 de la loi Galtier. La CSE et le SNP Éducation considèrent qu’il faut tout mettre en œuvre pour empêcher le gouvernement de poursuivre sa politique, et appellent tous les personnels de l’Éducation nationale à se mettre en grève le jeudi 21 mai.",
+    "passageHtml": "<p>Partout en France les actions locales se multiplient, démontrant la vigueur de la mobilisation pour l’abrogation des réformes lancées par le ministre Galtier depuis sa nomination :</p>\n<p>• refonte du lycée et du baccalauréat ;<br>\n• loi relative à la réussite scolaire et à l’information sur l’orientation scolaire.</p>\n<p>Puis vint la refonte de la voie professionnelle, diminuant les horaires des enseignements généraux. Ainsi s’empilent des réformes qui poursuivent la casse du service public d’éducation. </p>\n<p>Les personnels de l’éducation, les familles et de nombreux(ses) élu(e)s refusent ces transformations radicales de notre école.</p>\n<p>Nous refusons aussi la remise en question de la liberté d’expression des personnels comme le prévoit l’article 1 de la loi Galtier. La CSE et le SNP Éducation considèrent qu’il faut tout mettre en œuvre pour empêcher le gouvernement de poursuivre sa politique, et appellent tous les personnels de l’Éducation nationale à se mettre en grève le jeudi 21 mai.</p>\n",
+    "options": [
+      "appellent à la grève générale en France.",
+      "invitent les autres syndicats à les rejoindre.",
+      "annoncent leurs revendications pour l'école.",
+      "alertent sur la destruction de l'Éducation nationale."
+    ],
+    "correctIndex": 3,
+    "explanation": "Les auteurs dénoncent plusieurs réformes de l'Éducation nationale qu'ils considèrent comme destructrices du service public d'éducation, ce qui correspond à l'alerte sur la \"destruction\" de l'Éducation nationale.",
+    "passage_html": "<p>Partout en France les actions locales se multiplient, démontrant la vigueur de la mobilisation pour l’abrogation des réformes lancées par le ministre Galtier depuis sa nomination :</p>\n<p>• refonte du lycée et du baccalauréat ;<br>\n• loi relative à la réussite scolaire et à l’information sur l’orientation scolaire.</p>\n<p>Puis vint la refonte de la voie professionnelle, diminuant les horaires des enseignements généraux. Ainsi s’empilent des réformes qui poursuivent la casse du service public d’éducation. </p>\n<p>Les personnels de l’éducation, les familles et de nombreux(ses) élu(e)s refusent ces transformations radicales de notre école.</p>\n<p>Nous refusons aussi la remise en question de la liberté d’expression des personnels comme le prévoit l’article 1 de la loi Galtier. La CSE et le SNP Éducation considèrent qu’il faut tout mettre en œuvre pour empêcher le gouvernement de poursuivre sa politique, et appellent tous les personnels de l’Éducation nationale à se mettre en grève le jeudi 21 mai.</p>\n",
+    "correct_index": 3,
+    "correct_text": "alertent sur la destruction de l'Éducation nationale."
+  },
+  {
+    "number": 32,
+    "prompt": "32.Ils dénoncent notamment…",
+    "passage": "Partout en France les actions locales se multiplient, démontrant la vigueur de la mobilisation pour l’abrogation des réformes lancées par le ministre Galtier depuis sa nomination : • refonte du lycée et du baccalauréat ; • loi relative à la réussite scolaire et à l’information sur l’orientation scolaire. Puis vint la refonte de la voie professionnelle, diminuant les horaires des enseignements généraux. Ainsi s’empilent des réformes qui poursuivent la casse du service public d’éducation. Les personnels de l’éducation, les familles et de nombreux(ses) élu(e)s refusent ces transformations radicales de notre école. Nous refusons aussi la remise en question de la liberté d’expression des personnels comme le prévoit l’article 1 de la loi Galtier. La CSE et le SNP Éducation considèrent qu’il faut tout mettre en œuvre pour empêcher le gouvernement de poursuivre sa politique, et appellent tous les personnels de l’Éducation nationale à se mettre en grève le jeudi 21 mai.",
+    "passageHtml": "<p>Partout en France les actions locales se multiplient, démontrant la vigueur de la mobilisation pour l’abrogation des réformes lancées par le ministre Galtier depuis sa nomination :</p>\n<p>• refonte du lycée et du baccalauréat ;<br>\n• loi relative à la réussite scolaire et à l’information sur l’orientation scolaire.</p>\n<p>Puis vint la refonte de la voie professionnelle, diminuant les horaires des enseignements généraux. Ainsi s’empilent des réformes qui poursuivent la casse du service public d’éducation. </p>\n<p>Les personnels de l’éducation, les familles et de nombreux(ses) élu(e)s refusent ces transformations radicales de notre école.</p>\n<p>Nous refusons aussi la remise en question de la liberté d’expression des personnels comme le prévoit l’article 1 de la loi Galtier. La CSE et le SNP Éducation considèrent qu’il faut tout mettre en œuvre pour empêcher le gouvernement de poursuivre sa politique, et appellent tous les personnels de l’Éducation nationale à se mettre en grève le jeudi 21 mai.</p>\n",
+    "options": [
+      "la mise au pas de la profession.",
+      "la vision court-termiste du ministre.",
+      "la dégradation des conditions de travail.",
+      "l'absence de concertation sur les réformes."
+    ],
+    "correctIndex": 0,
+    "explanation": "Les auteurs s'opposent notamment à la remise en question de la liberté d'expression des personnels, ce qui reflète l'idée de \"mise au pas\" de la profession, en particulier à travers l'article 1 de la loi Galtier.",
+    "passage_html": "<p>Partout en France les actions locales se multiplient, démontrant la vigueur de la mobilisation pour l’abrogation des réformes lancées par le ministre Galtier depuis sa nomination :</p>\n<p>• refonte du lycée et du baccalauréat ;<br>\n• loi relative à la réussite scolaire et à l’information sur l’orientation scolaire.</p>\n<p>Puis vint la refonte de la voie professionnelle, diminuant les horaires des enseignements généraux. Ainsi s’empilent des réformes qui poursuivent la casse du service public d’éducation. </p>\n<p>Les personnels de l’éducation, les familles et de nombreux(ses) élu(e)s refusent ces transformations radicales de notre école.</p>\n<p>Nous refusons aussi la remise en question de la liberté d’expression des personnels comme le prévoit l’article 1 de la loi Galtier. La CSE et le SNP Éducation considèrent qu’il faut tout mettre en œuvre pour empêcher le gouvernement de poursuivre sa politique, et appellent tous les personnels de l’Éducation nationale à se mettre en grève le jeudi 21 mai.</p>\n",
+    "correct_index": 0,
+    "correct_text": "la mise au pas de la profession."
+  },
+  {
+    "number": 33,
+    "prompt": "33.Selon cet article, la corruption…",
+    "passage": "En Côte d’Ivoire, des opérations << coup de poing >> dans les services publics “Le message, c’est attention à la fraude, attention au racket, l’État vous voit”, a déclaré la ministre en charge de la fonction publique. Selon l’ONG Transparency International, la Côte d’Ivoire a amélioré sa performance ces dernières années. Mais “la perception des Ivoiriens en matière de corruption s’est peu améliorée”, a reconnu la ministre. Propos étayés par une récente enquête réalisée par Afrobaromètre, selon laquelle un Ivoirien sur trois déclarait y avoir recours pour éviter des problèmes ou se faire délivrer des documents; et deux tiers avouaient craindre des représailles en cas de dénonciation. Plusieurs secteurs ont déjà été visés par des opérations visant à recueillir des preuves de corruption. La police et la gendarmerie sont dans le collimateur, notamment pour les pots-de-vin prélevés aux vendeurs de produits vivriers sur les routes de Côte d’Ivoire. “Ces pratiques ont un lien direct avec la vie chère !”, a martelé la ministre, alors que la population se plaint des prix des denrées alimentaires. L’éducation, la santé et la justice sont également suivies de près. À la suite de ces opérations, le commissaire du gouvernement a été saisi.",
+    "passageHtml": "<p>En Côte d’Ivoire, des opérations &lt;&lt; coup de poing &gt;&gt; dans les services publics</p>\n<p>“Le message, c’est attention à la fraude, attention au racket, l’État vous voit”, a déclaré la ministre en charge de la fonction publique.</p>\n<p>Selon l’ONG Transparency International, la Côte d’Ivoire a amélioré sa performance ces dernières années. Mais “la perception des Ivoiriens en matière de corruption s’est peu améliorée”, a reconnu la ministre. Propos étayés par une récente enquête réalisée par Afrobaromètre, selon laquelle un Ivoirien sur trois déclarait y avoir recours pour éviter des problèmes ou se faire délivrer des documents; et deux tiers avouaient craindre des représailles en cas de dénonciation.</p>\n<p>Plusieurs secteurs ont déjà été visés par des opérations visant à recueillir des preuves de corruption. La police et la gendarmerie sont dans le collimateur, notamment pour les pots-de-vin prélevés aux vendeurs de produits vivriers sur les routes de Côte d’Ivoire.</p>\n<p>“Ces pratiques ont un lien direct avec la vie chère !”, a martelé la ministre, alors que la population se plaint des prix des denrées alimentaires. L’éducation, la santé et la justice sont également suivies de près. À la suite de ces opérations, le commissaire du gouvernement a été saisi.</p>\n",
+    "options": [
+      "a dramatiquement augmenté depuis 10 ans.",
+      "fait chuter le prix des produits de consommation.",
+      "est systématiquement dénoncée par la population.",
+      "est notamment présente dans les forces de l'ordre."
+    ],
+    "correctIndex": 3,
+    "explanation": "L'article mentionne spécifiquement la présence de corruption dans les forces de l'ordre, notamment la police et la gendarmerie, pour les pots-de-vin prélevés sur les vendeurs de produits vivriers.",
+    "passage_html": "<p>En Côte d’Ivoire, des opérations &lt;&lt; coup de poing &gt;&gt; dans les services publics</p>\n<p>“Le message, c’est attention à la fraude, attention au racket, l’État vous voit”, a déclaré la ministre en charge de la fonction publique.</p>\n<p>Selon l’ONG Transparency International, la Côte d’Ivoire a amélioré sa performance ces dernières années. Mais “la perception des Ivoiriens en matière de corruption s’est peu améliorée”, a reconnu la ministre. Propos étayés par une récente enquête réalisée par Afrobaromètre, selon laquelle un Ivoirien sur trois déclarait y avoir recours pour éviter des problèmes ou se faire délivrer des documents; et deux tiers avouaient craindre des représailles en cas de dénonciation.</p>\n<p>Plusieurs secteurs ont déjà été visés par des opérations visant à recueillir des preuves de corruption. La police et la gendarmerie sont dans le collimateur, notamment pour les pots-de-vin prélevés aux vendeurs de produits vivriers sur les routes de Côte d’Ivoire.</p>\n<p>“Ces pratiques ont un lien direct avec la vie chère !”, a martelé la ministre, alors que la population se plaint des prix des denrées alimentaires. L’éducation, la santé et la justice sont également suivies de près. À la suite de ces opérations, le commissaire du gouvernement a été saisi.</p>\n",
+    "correct_index": 3,
+    "correct_text": "est notamment présente dans les forces de l'ordre."
+  },
+  {
+    "number": 34,
+    "prompt": "34.Les résultats des investigations…",
+    "passage": "En Côte d’Ivoire, des opérations << coup de poing >> dans les services publics “Le message, c’est attention à la fraude, attention au racket, l’État vous voit”, a déclaré la ministre en charge de la fonction publique. Selon l’ONG Transparency International, la Côte d’Ivoire a amélioré sa performance ces dernières années. Mais “la perception des Ivoiriens en matière de corruption s’est peu améliorée”, a reconnu la ministre. Propos étayés par une récente enquête réalisée par Afrobaromètre, selon laquelle un Ivoirien sur trois déclarait y avoir recours pour éviter des problèmes ou se faire délivrer des documents; et deux tiers avouaient craindre des représailles en cas de dénonciation. Plusieurs secteurs ont déjà été visés par des opérations visant à recueillir des preuves de corruption. La police et la gendarmerie sont dans le collimateur, notamment pour les pots-de-vin prélevés aux vendeurs de produits vivriers sur les routes de Côte d’Ivoire. “Ces pratiques ont un lien direct avec la vie chère !”, a martelé la ministre, alors que la population se plaint des prix des denrées alimentaires. L’éducation, la santé et la justice sont également suivies de près. À la suite de ces opérations, le commissaire du gouvernement a été saisi.",
+    "passageHtml": "<p>En Côte d’Ivoire, des opérations &lt;&lt; coup de poing &gt;&gt; dans les services publics</p>\n<p>“Le message, c’est attention à la fraude, attention au racket, l’État vous voit”, a déclaré la ministre en charge de la fonction publique.</p>\n<p>Selon l’ONG Transparency International, la Côte d’Ivoire a amélioré sa performance ces dernières années. Mais “la perception des Ivoiriens en matière de corruption s’est peu améliorée”, a reconnu la ministre. Propos étayés par une récente enquête réalisée par Afrobaromètre, selon laquelle un Ivoirien sur trois déclarait y avoir recours pour éviter des problèmes ou se faire délivrer des documents; et deux tiers avouaient craindre des représailles en cas de dénonciation.</p>\n<p>Plusieurs secteurs ont déjà été visés par des opérations visant à recueillir des preuves de corruption. La police et la gendarmerie sont dans le collimateur, notamment pour les pots-de-vin prélevés aux vendeurs de produits vivriers sur les routes de Côte d’Ivoire.</p>\n<p>“Ces pratiques ont un lien direct avec la vie chère !”, a martelé la ministre, alors que la population se plaint des prix des denrées alimentaires. L’éducation, la santé et la justice sont également suivies de près. À la suite de ces opérations, le commissaire du gouvernement a été saisi.</p>\n",
+    "options": [
+      "ont entraîné des représailles.",
+      "ont été transmis aux autorités.",
+      "ont donné lieu à des arrestations.",
+      "sont en cours d'analyse par des ONG."
+    ],
+    "correctIndex": 1,
+    "explanation": "Les résultats des investigations ont conduit à ce que le commissaire du gouvernement soit saisi, ce qui signifie que les résultats ont été transmis aux autorités compétentes.",
+    "passage_html": "<p>En Côte d’Ivoire, des opérations &lt;&lt; coup de poing &gt;&gt; dans les services publics</p>\n<p>“Le message, c’est attention à la fraude, attention au racket, l’État vous voit”, a déclaré la ministre en charge de la fonction publique.</p>\n<p>Selon l’ONG Transparency International, la Côte d’Ivoire a amélioré sa performance ces dernières années. Mais “la perception des Ivoiriens en matière de corruption s’est peu améliorée”, a reconnu la ministre. Propos étayés par une récente enquête réalisée par Afrobaromètre, selon laquelle un Ivoirien sur trois déclarait y avoir recours pour éviter des problèmes ou se faire délivrer des documents; et deux tiers avouaient craindre des représailles en cas de dénonciation.</p>\n<p>Plusieurs secteurs ont déjà été visés par des opérations visant à recueillir des preuves de corruption. La police et la gendarmerie sont dans le collimateur, notamment pour les pots-de-vin prélevés aux vendeurs de produits vivriers sur les routes de Côte d’Ivoire.</p>\n<p>“Ces pratiques ont un lien direct avec la vie chère !”, a martelé la ministre, alors que la population se plaint des prix des denrées alimentaires. L’éducation, la santé et la justice sont également suivies de près. À la suite de ces opérations, le commissaire du gouvernement a été saisi.</p>\n",
+    "correct_index": 1,
+    "correct_text": "ont été transmis aux autorités."
+  },
+  {
+    "number": 35,
+    "prompt": "35.D’après cet article,",
+    "passage": "Avouez que, ces dernières années, les envies de tout raser à la tractopelle ou de servir une descente du coude à certaines têtes à claques se sont multipliées. Ces émotions teintées de haine, parfois cultivées à l’échelle collective, devraient-elles nous inquiéter ? Pas nécessairement, répond la Dre Garibian, psychologue à Montréal, pour qui « les conditions de vie modernes font que nous sommes en situation de stress chronique, ce qui nous rend beaucoup plus intolérants et irritables ». À ses yeux, il faut tout d’abord accepter ce ressenti, car l’émotion réprimée pourrait provoquer d’autres ennuis de santé. Il faut cependant veiller aux conditions et aux conséquences de cette expression, qui peut causer des torts irréversibles en se tournant vers quelqu’un qui ne le mérite pas : « l’hostilité ouvre la porte au clivage et à la radicalisation ». L’énergie négative peut être évacuée grâce à la dépense sportive, très efficace, mais aussi l’écriture ou encore le dialogue avec des gens en qui on a confiance. Et se défouler sur les réseaux sociaux ? Mauvaise idée. << Il y a un risque de déshumanisation, et on s'expose aussi à l'effet d'entraînement », prévient la psychologue.",
+    "passageHtml": "<p>Avouez que, ces dernières années, les envies de tout raser à la tractopelle ou de servir une descente du coude à certaines têtes à claques se sont multipliées. Ces émotions teintées de haine, parfois cultivées à l’échelle collective, devraient-elles nous inquiéter ? Pas nécessairement, répond la Dre Garibian, psychologue à Montréal, pour qui « les conditions de vie modernes font que nous sommes en situation de stress chronique, ce qui nous rend beaucoup plus intolérants et irritables ». À ses yeux, il faut tout d’abord accepter ce ressenti, car l’émotion réprimée pourrait provoquer d’autres ennuis de santé. Il faut cependant veiller aux conditions et aux conséquences de cette expression, qui peut causer des torts irréversibles en se tournant vers quelqu’un qui ne le mérite pas : « l’hostilité ouvre la porte au clivage et à la radicalisation ».</p>\n<p>L’énergie négative peut être évacuée grâce à la dépense sportive, très efficace, mais aussi l’écriture ou encore le dialogue avec des gens en qui on a confiance. Et se défouler sur les réseaux sociaux ? Mauvaise idée.</p>\n<p>&lt;&lt; Il y a un risque de déshumanisation, et on s'expose aussi à l'effet d'entraînement », prévient la psychologue.\n\n</p>\n",
+    "options": [
+      "les émotions négatives sont liées au mode de vie.",
+      "l'humanité s'est construite dans la peur de l'autre.",
+      "les réseaux sociaux exacerbent les tensions sociales.",
+      "la société est de plus en plus intolérante à la différence."
+    ],
+    "correctIndex": 0,
+    "explanation": "La psychologue explique que les conditions de vie modernes créent un stress chronique, ce qui rend les individus plus intolérants et irritables, donc les émotions négatives sont directement liées au mode de vie actuel.",
+    "passage_html": "<p>Avouez que, ces dernières années, les envies de tout raser à la tractopelle ou de servir une descente du coude à certaines têtes à claques se sont multipliées. Ces émotions teintées de haine, parfois cultivées à l’échelle collective, devraient-elles nous inquiéter ? Pas nécessairement, répond la Dre Garibian, psychologue à Montréal, pour qui « les conditions de vie modernes font que nous sommes en situation de stress chronique, ce qui nous rend beaucoup plus intolérants et irritables ». À ses yeux, il faut tout d’abord accepter ce ressenti, car l’émotion réprimée pourrait provoquer d’autres ennuis de santé. Il faut cependant veiller aux conditions et aux conséquences de cette expression, qui peut causer des torts irréversibles en se tournant vers quelqu’un qui ne le mérite pas : « l’hostilité ouvre la porte au clivage et à la radicalisation ».</p>\n<p>L’énergie négative peut être évacuée grâce à la dépense sportive, très efficace, mais aussi l’écriture ou encore le dialogue avec des gens en qui on a confiance. Et se défouler sur les réseaux sociaux ? Mauvaise idée.</p>\n<p>&lt;&lt; Il y a un risque de déshumanisation, et on s'expose aussi à l'effet d'entraînement », prévient la psychologue.\n\n</p>\n",
+    "correct_index": 0,
+    "correct_text": "les émotions négatives sont liées au mode de vie."
+  },
+  {
+    "number": 36,
+    "prompt": "36.Selon la psychologue,",
+    "passage": "Avouez que, ces dernières années, les envies de tout raser à la tractopelle ou de servir une descente du coude à certaines têtes à claques se sont multipliées. Ces émotions teintées de haine, parfois cultivées à l’échelle collective, devraient-elles nous inquiéter ? Pas nécessairement, répond la Dre Garibian, psychologue à Montréal, pour qui « les conditions de vie modernes font que nous sommes en situation de stress chronique, ce qui nous rend beaucoup plus intolérants et irritables ». À ses yeux, il faut tout d’abord accepter ce ressenti, car l’émotion réprimée pourrait provoquer d’autres ennuis de santé. Il faut cependant veiller aux conditions et aux conséquences de cette expression, qui peut causer des torts irréversibles en se tournant vers quelqu’un qui ne le mérite pas : « l’hostilité ouvre la porte au clivage et à la radicalisation ». L’énergie négative peut être évacuée grâce à la dépense sportive, très efficace, mais aussi l’écriture ou encore le dialogue avec des gens en qui on a confiance. Et se défouler sur les réseaux sociaux ? Mauvaise idée. << Il y a un risque de déshumanisation, et on s'expose aussi à l'effet d'entraînement », prévient la psychologue.",
+    "passageHtml": "<p>Avouez que, ces dernières années, les envies de tout raser à la tractopelle ou de servir une descente du coude à certaines têtes à claques se sont multipliées. Ces émotions teintées de haine, parfois cultivées à l’échelle collective, devraient-elles nous inquiéter ? Pas nécessairement, répond la Dre Garibian, psychologue à Montréal, pour qui « les conditions de vie modernes font que nous sommes en situation de stress chronique, ce qui nous rend beaucoup plus intolérants et irritables ». À ses yeux, il faut tout d’abord accepter ce ressenti, car l’émotion réprimée pourrait provoquer d’autres ennuis de santé. Il faut cependant veiller aux conditions et aux conséquences de cette expression, qui peut causer des torts irréversibles en se tournant vers quelqu’un qui ne le mérite pas : « l’hostilité ouvre la porte au clivage et à la radicalisation ».</p>\n<p>L’énergie négative peut être évacuée grâce à la dépense sportive, très efficace, mais aussi l’écriture ou encore le dialogue avec des gens en qui on a confiance. Et se défouler sur les réseaux sociaux ? Mauvaise idée.</p>\n<p>&lt;&lt; Il y a un risque de déshumanisation, et on s'expose aussi à l'effet d'entraînement », prévient la psychologue.\n\n</p>\n",
+    "options": [
+      "déverser sa colère sur ses proches est naturel.",
+      "refouler nos émotions protège notre entourage.",
+      "identifier les personnalités toxiques est essentiel.",
+      "s'exprimer sans filtre peut nuire à autrui."
+    ],
+    "correctIndex": 3,
+    "explanation": "La psychologue avertit que l'expression d'une émotion négative sans contrôle (par exemple, de manière excessive ou inappropriée) peut entraîner des torts irréversibles envers des personnes qui ne le méritent pas.",
+    "passage_html": "<p>Avouez que, ces dernières années, les envies de tout raser à la tractopelle ou de servir une descente du coude à certaines têtes à claques se sont multipliées. Ces émotions teintées de haine, parfois cultivées à l’échelle collective, devraient-elles nous inquiéter ? Pas nécessairement, répond la Dre Garibian, psychologue à Montréal, pour qui « les conditions de vie modernes font que nous sommes en situation de stress chronique, ce qui nous rend beaucoup plus intolérants et irritables ». À ses yeux, il faut tout d’abord accepter ce ressenti, car l’émotion réprimée pourrait provoquer d’autres ennuis de santé. Il faut cependant veiller aux conditions et aux conséquences de cette expression, qui peut causer des torts irréversibles en se tournant vers quelqu’un qui ne le mérite pas : « l’hostilité ouvre la porte au clivage et à la radicalisation ».</p>\n<p>L’énergie négative peut être évacuée grâce à la dépense sportive, très efficace, mais aussi l’écriture ou encore le dialogue avec des gens en qui on a confiance. Et se défouler sur les réseaux sociaux ? Mauvaise idée.</p>\n<p>&lt;&lt; Il y a un risque de déshumanisation, et on s'expose aussi à l'effet d'entraînement », prévient la psychologue.\n\n</p>\n",
+    "correct_index": 3,
+    "correct_text": "s'exprimer sans filtre peut nuire à autrui."
+  },
+  {
+    "number": 37,
+    "prompt": "37.Selon cet article,",
+    "passage": "Pays du sourire, le Cambodge est un pays attachant, généreux et les Cambodgiens un peuple dont on ne peut qu’admirer l’optimisme et la résilience. Quand on évoque son nom, c’est l’image d’Angkor qui s’impose à nous, ses ruines monumentales qui ont inspiré tant de voyageurs, d’archéologues et d’artistes, ses danseuses suspendues, majestueuses. Côté face, la période des Khmers rouges (1975-1979) fut celle d’une horreur mortifère, d’une négation humaine qu’on ne sait pas comment dire ni guérir. Entre ces extrêmes d’histoire simplifiée, quelles grilles de lecture seraient à même de nous aider à déceler la complexité du pays, sans l’enfermer dans des boîtes conceptuelles ? Comment un peuple qui a pu produire des œuvres aussi sublimes en est-il venu à produire un tel cauchemar ? Et pourquoi a-t-il tant de difficultés à affronter son passé ? Il est, en effet, frappant de constater que les Cambodgiens se réfèrent en permanence au mythe prestigieux de l’Empire khmer disparu depuis 600 ans et occultent complètement l’histoire récente plus troublée, par peur ou gêne : protectorat français, occupation vietnamienne, présence des casques bleus… Quant à la réalité du Cambodge aujourd’hui, c’est celle d’un État assisté : la moitié du budget national est financée par l’aide internationale ; ce sont des écarts de richesse d’autant plus choquants qu’ils sont le résultat de passe-droits abusivement décernés à des milieux d’affaires débridés ; c’est un espace de concurrence entre d’encombrants voisins. C’est enfin une société obligée de fonctionner sur de nouvelles bases peu conformes à ses aspirations.",
+    "passageHtml": "<p>Pays du sourire, le Cambodge est un pays attachant, généreux et les Cambodgiens un peuple dont on ne peut qu’admirer l’optimisme et la résilience.<br>\nQuand on évoque son nom, c’est l’image d’Angkor qui s’impose à nous, ses ruines monumentales qui ont inspiré tant de voyageurs, d’archéologues et d’artistes, ses danseuses suspendues, majestueuses.</p>\n<p>Côté face, la période des Khmers rouges (1975-1979) fut celle d’une horreur mortifère, d’une négation humaine qu’on ne sait pas comment dire ni guérir.<br>\nEntre ces extrêmes d’histoire simplifiée, quelles grilles de lecture seraient à même de nous aider à déceler la complexité du pays, sans l’enfermer dans des boîtes conceptuelles ? Comment un peuple qui a pu produire des œuvres aussi sublimes en est-il venu à produire un tel cauchemar ? Et pourquoi a-t-il tant de difficultés à affronter son passé ?</p>\n<p>Il est, en effet, frappant de constater que les Cambodgiens se réfèrent en permanence au mythe prestigieux de l’Empire khmer disparu depuis 600 ans et occultent complètement l’histoire récente plus troublée, par peur ou gêne : protectorat français, occupation vietnamienne, présence des casques bleus…</p>\n<p>Quant à la réalité du Cambodge aujourd’hui, c’est celle d’un État assisté : la moitié du budget national est financée par l’aide internationale ; ce sont des écarts de richesse d’autant plus choquants qu’ils sont le résultat de passe-droits abusivement décernés à des milieux d’affaires débridés ; c’est un espace de concurrence entre d’encombrants voisins. C’est enfin une société obligée de fonctionner sur de nouvelles bases peu conformes à ses aspirations.</p>\n",
+    "options": [
+      "les Cambodgiens cultivent sciemment leur propre légende.",
+      "les historiens du Cambodge manquent de sources récentes.",
+      "les traditions cambodgiennes disparaissent inexorablement.",
+      "la documentation sur le Cambodge est empreinte d'idéologie."
+    ],
+    "correctIndex": 0,
+    "explanation": "L'article souligne que les Cambodgiens se réfèrent en permanence au mythe prestigieux de l'Empire khmer tout en occultant l'histoire récente plus troublée. Cela suggère que, pour diverses raisons, il y a une sorte de cultivation du passé glorieux de l'Empire khmer, tout en négligeant les événements plus récents et douloureux de leur histoire.",
+    "passage_html": "<p>Pays du sourire, le Cambodge est un pays attachant, généreux et les Cambodgiens un peuple dont on ne peut qu’admirer l’optimisme et la résilience.<br>\nQuand on évoque son nom, c’est l’image d’Angkor qui s’impose à nous, ses ruines monumentales qui ont inspiré tant de voyageurs, d’archéologues et d’artistes, ses danseuses suspendues, majestueuses.</p>\n<p>Côté face, la période des Khmers rouges (1975-1979) fut celle d’une horreur mortifère, d’une négation humaine qu’on ne sait pas comment dire ni guérir.<br>\nEntre ces extrêmes d’histoire simplifiée, quelles grilles de lecture seraient à même de nous aider à déceler la complexité du pays, sans l’enfermer dans des boîtes conceptuelles ? Comment un peuple qui a pu produire des œuvres aussi sublimes en est-il venu à produire un tel cauchemar ? Et pourquoi a-t-il tant de difficultés à affronter son passé ?</p>\n<p>Il est, en effet, frappant de constater que les Cambodgiens se réfèrent en permanence au mythe prestigieux de l’Empire khmer disparu depuis 600 ans et occultent complètement l’histoire récente plus troublée, par peur ou gêne : protectorat français, occupation vietnamienne, présence des casques bleus…</p>\n<p>Quant à la réalité du Cambodge aujourd’hui, c’est celle d’un État assisté : la moitié du budget national est financée par l’aide internationale ; ce sont des écarts de richesse d’autant plus choquants qu’ils sont le résultat de passe-droits abusivement décernés à des milieux d’affaires débridés ; c’est un espace de concurrence entre d’encombrants voisins. C’est enfin une société obligée de fonctionner sur de nouvelles bases peu conformes à ses aspirations.</p>\n",
+    "correct_index": 0,
+    "correct_text": "les Cambodgiens cultivent sciemment leur propre légende."
+  },
+  {
+    "number": 38,
+    "prompt": "38.L’auteur met en lumière…",
+    "passage": "Pays du sourire, le Cambodge est un pays attachant, généreux et les Cambodgiens un peuple dont on ne peut qu’admirer l’optimisme et la résilience. Quand on évoque son nom, c’est l’image d’Angkor qui s’impose à nous, ses ruines monumentales qui ont inspiré tant de voyageurs, d’archéologues et d’artistes, ses danseuses suspendues, majestueuses. Côté face, la période des Khmers rouges (1975-1979) fut celle d’une horreur mortifère, d’une négation humaine qu’on ne sait pas comment dire ni guérir. Entre ces extrêmes d’histoire simplifiée, quelles grilles de lecture seraient à même de nous aider à déceler la complexité du pays, sans l’enfermer dans des boîtes conceptuelles ? Comment un peuple qui a pu produire des œuvres aussi sublimes en est-il venu à produire un tel cauchemar ? Et pourquoi a-t-il tant de difficultés à affronter son passé ? Il est, en effet, frappant de constater que les Cambodgiens se réfèrent en permanence au mythe prestigieux de l’Empire khmer disparu depuis 600 ans et occultent complètement l’histoire récente plus troublée, par peur ou gêne : protectorat français, occupation vietnamienne, présence des casques bleus… Quant à la réalité du Cambodge aujourd’hui, c’est celle d’un État assisté : la moitié du budget national est financée par l’aide internationale ; ce sont des écarts de richesse d’autant plus choquants qu’ils sont le résultat de passe-droits abusivement décernés à des milieux d’affaires débridés ; c’est un espace de concurrence entre d’encombrants voisins. C’est enfin une société obligée de fonctionner sur de nouvelles bases peu conformes à ses aspirations.",
+    "passageHtml": "<p>Pays du sourire, le Cambodge est un pays attachant, généreux et les Cambodgiens un peuple dont on ne peut qu’admirer l’optimisme et la résilience.<br>\nQuand on évoque son nom, c’est l’image d’Angkor qui s’impose à nous, ses ruines monumentales qui ont inspiré tant de voyageurs, d’archéologues et d’artistes, ses danseuses suspendues, majestueuses.</p>\n<p>Côté face, la période des Khmers rouges (1975-1979) fut celle d’une horreur mortifère, d’une négation humaine qu’on ne sait pas comment dire ni guérir.<br>\nEntre ces extrêmes d’histoire simplifiée, quelles grilles de lecture seraient à même de nous aider à déceler la complexité du pays, sans l’enfermer dans des boîtes conceptuelles ? Comment un peuple qui a pu produire des œuvres aussi sublimes en est-il venu à produire un tel cauchemar ? Et pourquoi a-t-il tant de difficultés à affronter son passé ?</p>\n<p>Il est, en effet, frappant de constater que les Cambodgiens se réfèrent en permanence au mythe prestigieux de l’Empire khmer disparu depuis 600 ans et occultent complètement l’histoire récente plus troublée, par peur ou gêne : protectorat français, occupation vietnamienne, présence des casques bleus…</p>\n<p>Quant à la réalité du Cambodge aujourd’hui, c’est celle d’un État assisté : la moitié du budget national est financée par l’aide internationale ; ce sont des écarts de richesse d’autant plus choquants qu’ils sont le résultat de passe-droits abusivement décernés à des milieux d’affaires débridés ; c’est un espace de concurrence entre d’encombrants voisins. C’est enfin une société obligée de fonctionner sur de nouvelles bases peu conformes à ses aspirations.</p>\n",
+    "options": [
+      "l'influence culturelle des puissances voisines.",
+      "les paradoxes qui rendent le pays insaisissable.",
+      "la prédation de l'aide internationale par les élites.",
+      "la perte du capital sympathie dont jouissait le pays."
+    ],
+    "correctIndex": 1,
+    "explanation": "L'auteur souligne les paradoxes du Cambodge, tels que l'écart entre la grandeur historique et la réalité actuelle du pays, entre l'image d'Angkor et les horreurs des Khmers rouges, ainsi que la difficulté à affronter son passé. Ces paradoxes rendent le pays difficile à comprendre ou à définir, ce qui en fait un \"pays insaisissable.\"",
+    "passage_html": "<p>Pays du sourire, le Cambodge est un pays attachant, généreux et les Cambodgiens un peuple dont on ne peut qu’admirer l’optimisme et la résilience.<br>\nQuand on évoque son nom, c’est l’image d’Angkor qui s’impose à nous, ses ruines monumentales qui ont inspiré tant de voyageurs, d’archéologues et d’artistes, ses danseuses suspendues, majestueuses.</p>\n<p>Côté face, la période des Khmers rouges (1975-1979) fut celle d’une horreur mortifère, d’une négation humaine qu’on ne sait pas comment dire ni guérir.<br>\nEntre ces extrêmes d’histoire simplifiée, quelles grilles de lecture seraient à même de nous aider à déceler la complexité du pays, sans l’enfermer dans des boîtes conceptuelles ? Comment un peuple qui a pu produire des œuvres aussi sublimes en est-il venu à produire un tel cauchemar ? Et pourquoi a-t-il tant de difficultés à affronter son passé ?</p>\n<p>Il est, en effet, frappant de constater que les Cambodgiens se réfèrent en permanence au mythe prestigieux de l’Empire khmer disparu depuis 600 ans et occultent complètement l’histoire récente plus troublée, par peur ou gêne : protectorat français, occupation vietnamienne, présence des casques bleus…</p>\n<p>Quant à la réalité du Cambodge aujourd’hui, c’est celle d’un État assisté : la moitié du budget national est financée par l’aide internationale ; ce sont des écarts de richesse d’autant plus choquants qu’ils sont le résultat de passe-droits abusivement décernés à des milieux d’affaires débridés ; c’est un espace de concurrence entre d’encombrants voisins. C’est enfin une société obligée de fonctionner sur de nouvelles bases peu conformes à ses aspirations.</p>\n",
+    "correct_index": 1,
+    "correct_text": "les paradoxes qui rendent le pays insaisissable."
+  },
+  {
+    "number": 39,
+    "prompt": "39.Selon cet article, le Québec…",
+    "passage": "On aura beau actionner tous les recyclages, la société québécoise est et sera aux prises avec une pénurie de main-d’œuvre chronique aussi loin que l’on puisse voir dans l’avenir. La plupart des entreprises québécoises y font face présentement, et la situation n’est pas meilleure dans le secteur public. Il est inexact de prétendre que la situation est identique dans toutes les provinces du Canada. La différence se situe dans la croissance démographique attendue d’ici 2050 : par exemple, la population de l’Ontario, notre voisin et principal partenaire économique, totalisera 20 millions de personnes (+35 %), la nôtre, un peu moins de 10 millions. La proportion des 65 ans et plus croîtra progressivement pour totaliser 2,6 millions de Québécois. De quelle main-d’œuvre aurons-nous besoin alors pour offrir à ces aînés les services à domicile ou institutionnels exigés par leur situation ? Quelles sont les masses critiques de citoyens requises d’ici 2050 pour que chaque région demeure viable, dynamique et attrayante ? Comment retenir nos jeunes attirés par les promesses de nos puissants voisins ? Faisons aussi l’examen honnête des causes du départ massif des immigrants venus au Québec après les dix-huit premiers mois de leur arrivée, et la révision de nos systèmes d’accueil, y compris l’offre de francisation qui doit devenir, en quantité et en qualité, l’une de nos politiques les plus avancées. Le Québec doit conforter sa première richesse, sa richesse humaine. Le temps est donc venu de créer une commission d’enquête comme on l’a fait dans le passé, et avec succès, quand il nous a fallu éclairer notre avenir en matière d’éducation, de santé et de bien-être social, de politique linguistique, de relation entre les autochtones et certains services publics, de liberté syndicale, etc. Car si rien n’est entrepris, il faut craindre l’affadissement d’une société et l’effondrement de son modèle social.",
+    "passageHtml": "<p>On aura beau actionner tous les recyclages, la société québécoise est et sera aux prises avec une pénurie de main-d’œuvre chronique aussi loin que l’on puisse voir dans l’avenir.<br>\nLa plupart des entreprises québécoises y font face présentement, et la situation n’est pas meilleure dans le secteur public. Il est inexact de prétendre que la situation est identique dans toutes les provinces du Canada.</p>\n<p>La différence se situe dans la croissance démographique attendue d’ici 2050 :<br>\npar exemple, la population de l’Ontario, notre voisin et principal partenaire économique, totalisera 20 millions de personnes (+35 %), la nôtre, un peu moins de 10 millions. La proportion des 65 ans et plus croîtra progressivement pour totaliser 2,6 millions de Québécois.</p>\n<p>De quelle main-d’œuvre aurons-nous besoin alors pour offrir à ces aînés les services à domicile ou institutionnels exigés par leur situation ?<br>\nQuelles sont les masses critiques de citoyens requises d’ici 2050 pour que chaque région demeure viable, dynamique et attrayante ? Comment retenir nos jeunes attirés par les promesses de nos puissants voisins ?</p>\n<p>Faisons aussi l’examen honnête des causes du départ massif des immigrants venus au Québec après les dix-huit premiers mois de leur arrivée,<br>\net la révision de nos systèmes d’accueil, y compris l’offre de francisation qui doit devenir, en quantité et en qualité, l’une de nos politiques les plus avancées.</p>\n<p>Le Québec doit conforter sa première richesse, sa richesse humaine.<br>\nLe temps est donc venu de créer une commission d’enquête comme on l’a fait dans le passé, et avec succès, quand il nous a fallu éclairer notre avenir en matière d’éducation, de santé et de bien-être social, de politique linguistique, de relation entre les autochtones et certains services publics, de liberté syndicale, etc.</p>\n<p>Car si rien n’est entrepris, il faut craindre l’affadissement d’une société et l’effondrement de son modèle social.</p>\n",
+    "options": [
+      "connaît sa première véritable crise d'identité.",
+      "peine à retenir à long terme sa population immigrée.",
+      "possède la main-d'œuvre la plus vieillissante du Canada.",
+      "voit sa jeunesse enlisée dans les emplois précaires."
+    ],
+    "correctIndex": 1,
+    "explanation": "L'article évoque le départ massif des immigrants après leur arrivée au Québec, ce qui montre que le Québec peine à retenir sa population immigrée.",
+    "passage_html": "<p>On aura beau actionner tous les recyclages, la société québécoise est et sera aux prises avec une pénurie de main-d’œuvre chronique aussi loin que l’on puisse voir dans l’avenir.<br>\nLa plupart des entreprises québécoises y font face présentement, et la situation n’est pas meilleure dans le secteur public. Il est inexact de prétendre que la situation est identique dans toutes les provinces du Canada.</p>\n<p>La différence se situe dans la croissance démographique attendue d’ici 2050 :<br>\npar exemple, la population de l’Ontario, notre voisin et principal partenaire économique, totalisera 20 millions de personnes (+35 %), la nôtre, un peu moins de 10 millions. La proportion des 65 ans et plus croîtra progressivement pour totaliser 2,6 millions de Québécois.</p>\n<p>De quelle main-d’œuvre aurons-nous besoin alors pour offrir à ces aînés les services à domicile ou institutionnels exigés par leur situation ?<br>\nQuelles sont les masses critiques de citoyens requises d’ici 2050 pour que chaque région demeure viable, dynamique et attrayante ? Comment retenir nos jeunes attirés par les promesses de nos puissants voisins ?</p>\n<p>Faisons aussi l’examen honnête des causes du départ massif des immigrants venus au Québec après les dix-huit premiers mois de leur arrivée,<br>\net la révision de nos systèmes d’accueil, y compris l’offre de francisation qui doit devenir, en quantité et en qualité, l’une de nos politiques les plus avancées.</p>\n<p>Le Québec doit conforter sa première richesse, sa richesse humaine.<br>\nLe temps est donc venu de créer une commission d’enquête comme on l’a fait dans le passé, et avec succès, quand il nous a fallu éclairer notre avenir en matière d’éducation, de santé et de bien-être social, de politique linguistique, de relation entre les autochtones et certains services publics, de liberté syndicale, etc.</p>\n<p>Car si rien n’est entrepris, il faut craindre l’affadissement d’une société et l’effondrement de son modèle social.</p>\n",
+    "correct_index": 1,
+    "correct_text": "peine à retenir à long terme sa population immigrée."
+  },
+  {
+    "number": 40,
+    "prompt": "40.L’auteur de cet article préconise…",
+    "passage": "On aura beau actionner tous les recyclages, la société québécoise est et sera aux prises avec une pénurie de main-d’œuvre chronique aussi loin que l’on puisse voir dans l’avenir. La plupart des entreprises québécoises y font face présentement, et la situation n’est pas meilleure dans le secteur public. Il est inexact de prétendre que la situation est identique dans toutes les provinces du Canada. La différence se situe dans la croissance démographique attendue d’ici 2050 : par exemple, la population de l’Ontario, notre voisin et principal partenaire économique, totalisera 20 millions de personnes (+35 %), la nôtre, un peu moins de 10 millions. La proportion des 65 ans et plus croîtra progressivement pour totaliser 2,6 millions de Québécois. De quelle main-d’œuvre aurons-nous besoin alors pour offrir à ces aînés les services à domicile ou institutionnels exigés par leur situation ? Quelles sont les masses critiques de citoyens requises d’ici 2050 pour que chaque région demeure viable, dynamique et attrayante ? Comment retenir nos jeunes attirés par les promesses de nos puissants voisins ? Faisons aussi l’examen honnête des causes du départ massif des immigrants venus au Québec après les dix-huit premiers mois de leur arrivée, et la révision de nos systèmes d’accueil, y compris l’offre de francisation qui doit devenir, en quantité et en qualité, l’une de nos politiques les plus avancées. Le Québec doit conforter sa première richesse, sa richesse humaine. Le temps est donc venu de créer une commission d’enquête comme on l’a fait dans le passé, et avec succès, quand il nous a fallu éclairer notre avenir en matière d’éducation, de santé et de bien-être social, de politique linguistique, de relation entre les autochtones et certains services publics, de liberté syndicale, etc. Car si rien n’est entrepris, il faut craindre l’affadissement d’une société et l’effondrement de son modèle social.",
+    "passageHtml": "<p>On aura beau actionner tous les recyclages, la société québécoise est et sera aux prises avec une pénurie de main-d’œuvre chronique aussi loin que l’on puisse voir dans l’avenir.<br>\nLa plupart des entreprises québécoises y font face présentement, et la situation n’est pas meilleure dans le secteur public. Il est inexact de prétendre que la situation est identique dans toutes les provinces du Canada.</p>\n<p>La différence se situe dans la croissance démographique attendue d’ici 2050 :<br>\npar exemple, la population de l’Ontario, notre voisin et principal partenaire économique, totalisera 20 millions de personnes (+35 %), la nôtre, un peu moins de 10 millions. La proportion des 65 ans et plus croîtra progressivement pour totaliser 2,6 millions de Québécois.</p>\n<p>De quelle main-d’œuvre aurons-nous besoin alors pour offrir à ces aînés les services à domicile ou institutionnels exigés par leur situation ?<br>\nQuelles sont les masses critiques de citoyens requises d’ici 2050 pour que chaque région demeure viable, dynamique et attrayante ? Comment retenir nos jeunes attirés par les promesses de nos puissants voisins ?</p>\n<p>Faisons aussi l’examen honnête des causes du départ massif des immigrants venus au Québec après les dix-huit premiers mois de leur arrivée,<br>\net la révision de nos systèmes d’accueil, y compris l’offre de francisation qui doit devenir, en quantité et en qualité, l’une de nos politiques les plus avancées.</p>\n<p>Le Québec doit conforter sa première richesse, sa richesse humaine.<br>\nLe temps est donc venu de créer une commission d’enquête comme on l’a fait dans le passé, et avec succès, quand il nous a fallu éclairer notre avenir en matière d’éducation, de santé et de bien-être social, de politique linguistique, de relation entre les autochtones et certains services publics, de liberté syndicale, etc.</p>\n<p>Car si rien n’est entrepris, il faut craindre l’affadissement d’une société et l’effondrement de son modèle social.</p>\n",
+    "options": [
+      "de simplifier les procédures d'immigration.",
+      "de revaloriser l'emploi dans le service public.",
+      "de réduire la dépendance stratégique à l'Ontario.",
+      "de définir d'urgence une politique démographique."
+    ],
+    "correctIndex": 3,
+    "explanation": "L'auteur souligne les défis démographiques du Québec, comme la pénurie de main-d'œuvre et le vieillissement de la population, et appelle à des actions concrètes. Il propose la création d'une commission d'enquête pour orienter les politiques démographiques et des ressources humaines, soulignant l'urgence d'une approche stratégique.",
+    "passage_html": "<p>On aura beau actionner tous les recyclages, la société québécoise est et sera aux prises avec une pénurie de main-d’œuvre chronique aussi loin que l’on puisse voir dans l’avenir.<br>\nLa plupart des entreprises québécoises y font face présentement, et la situation n’est pas meilleure dans le secteur public. Il est inexact de prétendre que la situation est identique dans toutes les provinces du Canada.</p>\n<p>La différence se situe dans la croissance démographique attendue d’ici 2050 :<br>\npar exemple, la population de l’Ontario, notre voisin et principal partenaire économique, totalisera 20 millions de personnes (+35 %), la nôtre, un peu moins de 10 millions. La proportion des 65 ans et plus croîtra progressivement pour totaliser 2,6 millions de Québécois.</p>\n<p>De quelle main-d’œuvre aurons-nous besoin alors pour offrir à ces aînés les services à domicile ou institutionnels exigés par leur situation ?<br>\nQuelles sont les masses critiques de citoyens requises d’ici 2050 pour que chaque région demeure viable, dynamique et attrayante ? Comment retenir nos jeunes attirés par les promesses de nos puissants voisins ?</p>\n<p>Faisons aussi l’examen honnête des causes du départ massif des immigrants venus au Québec après les dix-huit premiers mois de leur arrivée,<br>\net la révision de nos systèmes d’accueil, y compris l’offre de francisation qui doit devenir, en quantité et en qualité, l’une de nos politiques les plus avancées.</p>\n<p>Le Québec doit conforter sa première richesse, sa richesse humaine.<br>\nLe temps est donc venu de créer une commission d’enquête comme on l’a fait dans le passé, et avec succès, quand il nous a fallu éclairer notre avenir en matière d’éducation, de santé et de bien-être social, de politique linguistique, de relation entre les autochtones et certains services publics, de liberté syndicale, etc.</p>\n<p>Car si rien n’est entrepris, il faut craindre l’affadissement d’une société et l’effondrement de son modèle social.</p>\n",
+    "correct_index": 3,
+    "correct_text": "de définir d'urgence une politique démographique."
+  }
+]

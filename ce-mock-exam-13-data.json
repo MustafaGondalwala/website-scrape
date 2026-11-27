@@ -1,0 +1,681 @@
+[
+  {
+    "number": 1,
+    "prompt": "1.Ce document est…",
+    "passage": "La bibliothèque est ouverte du mardi au samedi de 8h30 à 17h30 sans interruption et le dimanche de 8h30 à 13h30.",
+    "passageHtml": "<p>La bibliothèque est ouverte du mardi au samedi de 8h30 à 17h30 sans interruption et le dimanche de 8h30 à 13h30.</p>\n",
+    "options": [
+      "une carte de visite.",
+      "une petite annonce.",
+      "une note pour un ami.",
+      "une information sur des horaires."
+    ],
+    "correctIndex": 3,
+    "explanation": "Le document indique les heures d’ouverture d’un lieu public, ce qui correspond à une information sur les horaires.",
+    "passage_html": "<p>La bibliothèque est ouverte du mardi au samedi de 8h30 à 17h30 sans interruption et le dimanche de 8h30 à 13h30.</p>\n",
+    "correct_index": 3,
+    "correct_text": "une information sur des horaires."
+  },
+  {
+    "number": 2,
+    "prompt": "2.Ce document est…",
+    "passage": "La Kora Guet N’dar – Saint-Louis 8,500 F Entrée Accra de poisson Plat Yassa Poulet Riz blanc ou légumes sautés Dessert Salade de fruits",
+    "passageHtml": "<p>La Kora<br>\n Guet N’dar – Saint-Louis<br>\n 8,500 F</p>\n<p>Entrée<br>\n Accra de poisson</p>\n<p>Plat<br>\n Yassa Poulet<br>\n Riz blanc ou légumes sautés</p>\n<p>Dessert<br>\n Salade de fruits</p>\n",
+    "options": [
+      "Un plan de ville",
+      "Un menu de restaurant",
+      "Une lettre d'invitation",
+      "Une offre d'emploi"
+    ],
+    "correctIndex": 1,
+    "explanation": "Le document présente une entrée, un plat et un dessert avec un prix, ce qui correspond à un menu proposé par un restaurant.",
+    "passage_html": "<p>La Kora<br>\n Guet N’dar – Saint-Louis<br>\n 8,500 F</p>\n<p>Entrée<br>\n Accra de poisson</p>\n<p>Plat<br>\n Yassa Poulet<br>\n Riz blanc ou légumes sautés</p>\n<p>Dessert<br>\n Salade de fruits</p>\n",
+    "correct_index": 1,
+    "correct_text": "Un menu de restaurant"
+  },
+  {
+    "number": 3,
+    "prompt": "3.On peut trouver ce panneau",
+    "passage": "",
+    "passageHtml": "",
+    "options": [
+      "au bord d'une rivière",
+      "près d'un aéroport",
+      "dans une cuisine",
+      "à la piscine"
+    ],
+    "correctIndex": 0,
+    "explanation": "Un panneau indiquant un risque d'inondation est généralement placé dans des zones susceptibles d'être inondées, comme près des rivières ou des zones côtières.",
+    "passage_html": "",
+    "correct_index": 0,
+    "correct_text": "au bord d'une rivière"
+  },
+  {
+    "number": 4,
+    "prompt": "4.Ce document est",
+    "passage": "Une semaine de concerts et de fête à Vianden Pour sa 6º édition, Blues à gogo joue la carte de la diversité et vous invite à voyager avec Youssouf N’Diolo, Paul Walker, Amalia Reihnardt, Betty Smith et des dizaines d’artistes. Blues à gogo, c’est aussi des rencontres autour du blues, des expositions, des animations de rues et des stages. Association Coup d’bleu 83, rue du Sanatorium Parc Hauser 9425 Vianden, Luxembourg X Je souhaite en savoir plus: Nom: Prénom: Courriel: Tél. (facultatif):",
+    "passageHtml": "<p>Une semaine de concerts et de fête à Vianden</p>\n<p>Pour sa 6º édition, Blues à gogo joue la carte de la diversité et vous invite à voyager avec Youssouf N’Diolo, Paul Walker, Amalia Reihnardt, Betty Smith et des dizaines d’artistes.<br>\n Blues à gogo, c’est aussi des rencontres autour du blues, des expositions, des animations de rues et des stages.</p>\n<p>Association Coup d’bleu<br>\n 83, rue du Sanatorium<br>\n Parc Hauser<br>\n 9425 Vianden, Luxembourg</p>\n<p>X<br>\n Je souhaite en savoir plus:<br>\n Nom:<br>\n Prénom:<br>\n Courriel:<br>\n Tél. (facultatif):</p>\n",
+    "options": [
+      "une facture.",
+      "une publicité.",
+      "un carton d'invitation.",
+      "une fiche d'inscription."
+    ],
+    "correctIndex": 1,
+    "explanation": "Ce document présente un événement et invite les lecteurs à en savoir plus, ce qui correspond à une publicité pour l'événement.",
+    "passage_html": "<p>Une semaine de concerts et de fête à Vianden</p>\n<p>Pour sa 6º édition, Blues à gogo joue la carte de la diversité et vous invite à voyager avec Youssouf N’Diolo, Paul Walker, Amalia Reihnardt, Betty Smith et des dizaines d’artistes.<br>\n Blues à gogo, c’est aussi des rencontres autour du blues, des expositions, des animations de rues et des stages.</p>\n<p>Association Coup d’bleu<br>\n 83, rue du Sanatorium<br>\n Parc Hauser<br>\n 9425 Vianden, Luxembourg</p>\n<p>X<br>\n Je souhaite en savoir plus:<br>\n Nom:<br>\n Prénom:<br>\n Courriel:<br>\n Tél. (facultatif):</p>\n",
+    "correct_index": 1,
+    "correct_text": "une publicité."
+  },
+  {
+    "number": 5,
+    "prompt": "5.On peut trouver ce document",
+    "passage": "Tous les mardis et jeudis … 1 bouteille achetée 1 bouteille offerte !",
+    "passageHtml": "<p>Tous les mardis et jeudis …<br>\n1 bouteille achetée<br>\n 1 bouteille offerte !</p>\n",
+    "options": [
+      "dans un cinéma.",
+      "dans un musée.",
+      "dans un supermarché.",
+      "dans une bibliothèque."
+    ],
+    "correctIndex": 2,
+    "explanation": "Ce type de promotion, où une bouteille achetée donne droit à une bouteille gratuite, est typiquement associé à des offres que l'on trouve dans un supermarché.",
+    "passage_html": "<p>Tous les mardis et jeudis …<br>\n1 bouteille achetée<br>\n 1 bouteille offerte !</p>\n",
+    "correct_index": 2,
+    "correct_text": "dans un supermarché."
+  },
+  {
+    "number": 6,
+    "prompt": "6.L’auteur du document souhaite",
+    "passage": "L’Aquarium de Paris, la magie en famille ! 7,500 poissons, 3 millions de litres d’eau, animations, spectacles et cinéma Nous recherchons des Hôtes (ses) d’accueil H/F Vous accueillez les clients, vous les conseillez et les orientez. Vous êtes motivé(e), organisé(e) et vous avez le goût du commerce. Vous avez une bonne présentation et une expérience de l’accueil ou de la vente. Disponible immédiatement, temps plein ou temps partiel (week-end, jours fériés et vacances scolaires). Merci de déposer votre candidature à l’accueil de l’Aquarium.",
+    "passageHtml": "<p>L’Aquarium de Paris, la magie en famille !</p>\n<p>7,500 poissons, 3 millions de litres d’eau, animations, spectacles et cinéma</p>\n<p>Nous recherchons des Hôtes (ses) d’accueil H/F</p>\n<p>Vous accueillez les clients, vous les conseillez et les orientez.</p>\n<p>Vous êtes motivé(e), organisé(e) et vous avez le goût du commerce. Vous avez une bonne présentation et une expérience de l’accueil ou de la vente.</p>\n<p>Disponible immédiatement, temps plein ou temps partiel (week-end, jours fériés et vacances scolaires).</p>\n<p>Merci de déposer votre candidature à l’accueil de l’Aquarium.</p>\n",
+    "options": [
+      "recruter du personnel.",
+      "conseiller des touristes.",
+      "motiver son équipe.",
+      "vendre un produit."
+    ],
+    "correctIndex": 0,
+    "explanation": "Le document présente une annonce de recrutement pour des hôtes d'accueil à l'Aquarium de Paris.",
+    "passage_html": "<p>L’Aquarium de Paris, la magie en famille !</p>\n<p>7,500 poissons, 3 millions de litres d’eau, animations, spectacles et cinéma</p>\n<p>Nous recherchons des Hôtes (ses) d’accueil H/F</p>\n<p>Vous accueillez les clients, vous les conseillez et les orientez.</p>\n<p>Vous êtes motivé(e), organisé(e) et vous avez le goût du commerce. Vous avez une bonne présentation et une expérience de l’accueil ou de la vente.</p>\n<p>Disponible immédiatement, temps plein ou temps partiel (week-end, jours fériés et vacances scolaires).</p>\n<p>Merci de déposer votre candidature à l’accueil de l’Aquarium.</p>\n",
+    "correct_index": 0,
+    "correct_text": "recruter du personnel."
+  },
+  {
+    "number": 7,
+    "prompt": "7.Que fait la mairie de Montréal ?",
+    "passage": "RÉSERVEZ VOTRE COMPOSTEUR! Dans le cadre du programme de réduction des déchets, la mairie de Montréal distribue gratuitement des composteurs aux habitants qui en font la demande.",
+    "passageHtml": "<p>RÉSERVEZ VOTRE COMPOSTEUR!</p>\n<p> Dans le cadre du programme de réduction des déchets, la mairie de Montréal distribue gratuitement des composteurs aux habitants qui en font la demande.</p>\n",
+    "options": [
+      "Elle vend des composteurs.",
+      "Elle interdit le compostage.",
+      "Elle donne des composteurs gratuitement.",
+      "Elle recycle les déchets alimentaires."
+    ],
+    "correctIndex": 2,
+    "explanation": "Le texte précise clairement que la mairie \"distribue gratuitement des composteurs\", ce qui rend l’option C la bonne réponse.",
+    "passage_html": "<p>RÉSERVEZ VOTRE COMPOSTEUR!</p>\n<p> Dans le cadre du programme de réduction des déchets, la mairie de Montréal distribue gratuitement des composteurs aux habitants qui en font la demande.</p>\n",
+    "correct_index": 2,
+    "correct_text": "Elle donne des composteurs gratuitement."
+  },
+  {
+    "number": 8,
+    "prompt": "8.Les projets ______ par le gouvernement devront respecter des critères stricts.",
+    "passage": "",
+    "passageHtml": "",
+    "options": [
+      "financés",
+      "financé",
+      "financier",
+      "finance"
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "passage_html": "",
+    "correct_index": 0,
+    "correct_text": "financés"
+  },
+  {
+    "number": 9,
+    "prompt": "9.Ce processus nécessite une _____ de toutes les parties prenantes.",
+    "passage": "",
+    "passageHtml": "",
+    "options": [
+      "collaborer",
+      "collaborateur",
+      "collaboratif",
+      "collaboration"
+    ],
+    "correctIndex": 3,
+    "explanation": "",
+    "passage_html": "",
+    "correct_index": 3,
+    "correct_text": "collaboration"
+  },
+  {
+    "number": 10,
+    "prompt": "10.La crise financière a eu un impact _____ sur l’économie mondiale.",
+    "passage": "",
+    "passageHtml": "",
+    "options": [
+      "profond",
+      "profonde",
+      "profondément",
+      "profondement"
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "passage_html": "",
+    "correct_index": 0,
+    "correct_text": "profond"
+  },
+  {
+    "number": 11,
+    "prompt": "11.Ils ont organisé une rencontre _____ les acteurs majeurs du secteur.",
+    "passage": "",
+    "passageHtml": "",
+    "options": [
+      "entre",
+      "parmi",
+      "contre",
+      "jusqu'à"
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "passage_html": "",
+    "correct_index": 0,
+    "correct_text": "entre"
+  },
+  {
+    "number": 12,
+    "prompt": "12.Le développement de l’infrastructure est crucial pour la croissance économique _____.",
+    "passage": "",
+    "passageHtml": "",
+    "options": [
+      "durable",
+      "durabilité",
+      "durables",
+      "durablement"
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "passage_html": "",
+    "correct_index": 0,
+    "correct_text": "durable"
+  },
+  {
+    "number": 13,
+    "prompt": "13.L’ _____ des ressources naturelles doit être gérée de manière responsable.",
+    "passage": "",
+    "passageHtml": "",
+    "options": [
+      "exploiter",
+      "exploitation",
+      "exploitée"
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "passage_html": "",
+    "correct_index": 1,
+    "correct_text": "exploitation"
+  },
+  {
+    "number": 14,
+    "prompt": "14.(1)",
+    "passage": "Le télétravail est devenu une pratique courante dans de nombreuses entreprises. Grâce aux nouvelles technologies, les employés peuvent travailler depuis leur domicile tout en restant connectés avec leurs collègues et leur hiérarchie. Cette transition a permis d’améliorer la (1) ______ de nombreux travailleurs, en leur offrant plus de flexibilité et en réduisant leur temps de déplacement. Cependant, le télétravail présente aussi des défis. Certains employés se sentent isolés et ont du mal à séparer leur vie professionnelle et personnelle. De plus, le manque d’interactions directes peut nuire à la (2) ______ au sein des équipes, rendant la collaboration plus difficile.",
+    "passageHtml": "<p>Le télétravail est devenu une pratique courante dans de nombreuses entreprises. Grâce aux nouvelles technologies, les employés peuvent travailler depuis leur domicile tout en restant connectés avec leurs collègues et leur hiérarchie. Cette transition a permis d’améliorer la (1) ______ de nombreux travailleurs, en leur offrant plus de flexibilité et en réduisant leur temps de déplacement. </p>\n<p>Cependant, le télétravail présente aussi des défis. Certains employés se sentent isolés et ont du mal à séparer leur vie professionnelle et personnelle. De plus, le manque d’interactions directes peut nuire à la (2) ______ au sein des équipes, rendant la collaboration plus difficile.</p>\n",
+    "options": [
+      "concentration",
+      "productivité",
+      "pollution",
+      "température"
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "passage_html": "<p>Le télétravail est devenu une pratique courante dans de nombreuses entreprises. Grâce aux nouvelles technologies, les employés peuvent travailler depuis leur domicile tout en restant connectés avec leurs collègues et leur hiérarchie. Cette transition a permis d’améliorer la (1) ______ de nombreux travailleurs, en leur offrant plus de flexibilité et en réduisant leur temps de déplacement. </p>\n<p>Cependant, le télétravail présente aussi des défis. Certains employés se sentent isolés et ont du mal à séparer leur vie professionnelle et personnelle. De plus, le manque d’interactions directes peut nuire à la (2) ______ au sein des équipes, rendant la collaboration plus difficile.</p>\n",
+    "correct_index": 1,
+    "correct_text": "productivité"
+  },
+  {
+    "number": 15,
+    "prompt": "15.(2)",
+    "passage": "Le télétravail est devenu une pratique courante dans de nombreuses entreprises. Grâce aux nouvelles technologies, les employés peuvent travailler depuis leur domicile tout en restant connectés avec leurs collègues et leur hiérarchie. Cette transition a permis d’améliorer la (1) ______ de nombreux travailleurs, en leur offrant plus de flexibilité et en réduisant leur temps de déplacement. Cependant, le télétravail présente aussi des défis. Certains employés se sentent isolés et ont du mal à séparer leur vie professionnelle et personnelle. De plus, le manque d’interactions directes peut nuire à la (2) ______ au sein des équipes, rendant la collaboration plus difficile.",
+    "passageHtml": "<p>Le télétravail est devenu une pratique courante dans de nombreuses entreprises. Grâce aux nouvelles technologies, les employés peuvent travailler depuis leur domicile tout en restant connectés avec leurs collègues et leur hiérarchie. Cette transition a permis d’améliorer la (1) ______ de nombreux travailleurs, en leur offrant plus de flexibilité et en réduisant leur temps de déplacement. </p>\n<p>Cependant, le télétravail présente aussi des défis. Certains employés se sentent isolés et ont du mal à séparer leur vie professionnelle et personnelle. De plus, le manque d’interactions directes peut nuire à la (2) ______ au sein des équipes, rendant la collaboration plus difficile.</p>\n",
+    "options": [
+      "performance",
+      "confiance",
+      "communication",
+      "vitesse"
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "passage_html": "<p>Le télétravail est devenu une pratique courante dans de nombreuses entreprises. Grâce aux nouvelles technologies, les employés peuvent travailler depuis leur domicile tout en restant connectés avec leurs collègues et leur hiérarchie. Cette transition a permis d’améliorer la (1) ______ de nombreux travailleurs, en leur offrant plus de flexibilité et en réduisant leur temps de déplacement. </p>\n<p>Cependant, le télétravail présente aussi des défis. Certains employés se sentent isolés et ont du mal à séparer leur vie professionnelle et personnelle. De plus, le manque d’interactions directes peut nuire à la (2) ______ au sein des équipes, rendant la collaboration plus difficile.</p>\n",
+    "correct_index": 2,
+    "correct_text": "communication"
+  },
+  {
+    "number": 16,
+    "prompt": "16.(1)",
+    "passage": "L’intelligence artificielle (IA) est de plus en plus présente dans notre vie quotidienne. Elle est utilisée dans de nombreux domaines, comme la santé, l’éducation et les transports. Par exemple, certains hôpitaux utilisent l’IA pour analyser des examens médicaux et aider au diagnostic des (1) ______ . Toutefois, cette technologie soulève aussi des questions éthiques. Certains craignent que l’automatisation de certaines tâches entraîne une diminution du nombre d’emplois disponibles. D’autres s’interrogent sur la protection des données personnelles et l’utilisation des (2) ______ à des fins commerciales.",
+    "passageHtml": "<p>L’intelligence artificielle (IA) est de plus en plus présente dans notre vie quotidienne. Elle est utilisée dans de nombreux domaines, comme la santé, l’éducation et les transports. Par exemple, certains hôpitaux utilisent l’IA pour analyser des examens médicaux et aider au diagnostic des (1) ______ .</p>\n<p>Toutefois, cette technologie soulève aussi des questions éthiques. Certains craignent que l’automatisation de certaines tâches entraîne une diminution du nombre d’emplois disponibles. D’autres s’interrogent sur la protection des données personnelles et l’utilisation des (2) ______ à des fins commerciales.</p>\n",
+    "options": [
+      "maladies",
+      "voitures",
+      "bâtiments",
+      "paysages"
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "passage_html": "<p>L’intelligence artificielle (IA) est de plus en plus présente dans notre vie quotidienne. Elle est utilisée dans de nombreux domaines, comme la santé, l’éducation et les transports. Par exemple, certains hôpitaux utilisent l’IA pour analyser des examens médicaux et aider au diagnostic des (1) ______ .</p>\n<p>Toutefois, cette technologie soulève aussi des questions éthiques. Certains craignent que l’automatisation de certaines tâches entraîne une diminution du nombre d’emplois disponibles. D’autres s’interrogent sur la protection des données personnelles et l’utilisation des (2) ______ à des fins commerciales.</p>\n",
+    "correct_index": 0,
+    "correct_text": "maladies"
+  },
+  {
+    "number": 17,
+    "prompt": "17.(2)",
+    "passage": "L’intelligence artificielle (IA) est de plus en plus présente dans notre vie quotidienne. Elle est utilisée dans de nombreux domaines, comme la santé, l’éducation et les transports. Par exemple, certains hôpitaux utilisent l’IA pour analyser des examens médicaux et aider au diagnostic des (1) ______ . Toutefois, cette technologie soulève aussi des questions éthiques. Certains craignent que l’automatisation de certaines tâches entraîne une diminution du nombre d’emplois disponibles. D’autres s’interrogent sur la protection des données personnelles et l’utilisation des (2) ______ à des fins commerciales.",
+    "passageHtml": "<p>L’intelligence artificielle (IA) est de plus en plus présente dans notre vie quotidienne. Elle est utilisée dans de nombreux domaines, comme la santé, l’éducation et les transports. Par exemple, certains hôpitaux utilisent l’IA pour analyser des examens médicaux et aider au diagnostic des (1) ______ .</p>\n<p>Toutefois, cette technologie soulève aussi des questions éthiques. Certains craignent que l’automatisation de certaines tâches entraîne une diminution du nombre d’emplois disponibles. D’autres s’interrogent sur la protection des données personnelles et l’utilisation des (2) ______ à des fins commerciales.</p>\n",
+    "options": [
+      "voitures",
+      "robots",
+      "informations",
+      "couleurs"
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "passage_html": "<p>L’intelligence artificielle (IA) est de plus en plus présente dans notre vie quotidienne. Elle est utilisée dans de nombreux domaines, comme la santé, l’éducation et les transports. Par exemple, certains hôpitaux utilisent l’IA pour analyser des examens médicaux et aider au diagnostic des (1) ______ .</p>\n<p>Toutefois, cette technologie soulève aussi des questions éthiques. Certains craignent que l’automatisation de certaines tâches entraîne une diminution du nombre d’emplois disponibles. D’autres s’interrogent sur la protection des données personnelles et l’utilisation des (2) ______ à des fins commerciales.</p>\n",
+    "correct_index": 2,
+    "correct_text": "informations"
+  },
+  {
+    "number": 18,
+    "prompt": "18.Quelle visite ne pouvez-vous pas faire avec des enfants ?",
+    "passage": "Visite 1 Venez découvrir notre association avec l’animation << vélo Mandala >> de 15h30 à 17h30. Fabriquée avec du plastique recyclé, cette bicyclette est une œuvre d’art surprenante et drôle. Réservation par téléphone ou par internet. Visite 2 Le Malonat, un quartier de pêcheurs… Visites commentées du lundi au vendredi et exposition de photographie gratuite ouverte tous les jours de la semaine. Nous vous invitons à découvrir les plus belles rues du Vieux-Nice. Visite 3 La gare de Nice-Ville vous invite à découvrir la beauté des paysages de la région. Montez dans un train spécialement décoré et profitez d’un trajet commenté du département. Inscription obligatoire au minimum une semaine avant le trajet. Visite 4 Venez visiter la Tour Saint-François, l’un des plus beaux monuments de Nice. Réservée aux adultes, cette visite vous permettra de découvrir l’histoire de la ville. Vous pourrez également avoir une vue magnifique sur l’ensemble de la ville. Nous vous attendons !",
+    "passageHtml": "<p>Visite 1<br>\n Venez découvrir notre association avec l’animation &lt;&lt; vélo Mandala &gt;&gt; de 15h30 à 17h30. Fabriquée avec du plastique recyclé, cette bicyclette est une œuvre d’art surprenante et drôle. Réservation par téléphone ou par internet.</p>\n<p>Visite 2<br>\n Le Malonat, un quartier de pêcheurs… Visites commentées du lundi au vendredi et exposition de photographie gratuite ouverte tous les jours de la semaine. Nous vous invitons à découvrir les plus belles rues du Vieux-Nice.</p>\n<p>Visite 3<br>\n La gare de Nice-Ville vous invite à découvrir la beauté des paysages de la région. Montez dans un train spécialement décoré et profitez d’un trajet commenté du département. Inscription obligatoire au minimum une semaine avant le trajet.</p>\n<p>Visite 4<br>\n Venez visiter la Tour Saint-François, l’un des plus beaux monuments de Nice. Réservée aux adultes, cette visite vous permettra de découvrir l’histoire de la ville. Vous pourrez également avoir une vue magnifique sur l’ensemble de la ville. Nous vous attendons !</p>\n",
+    "options": [
+      "Visite 1",
+      "Visite 2",
+      "Visite 3",
+      "Visite 4"
+    ],
+    "correctIndex": 3,
+    "explanation": "car elle est réservée aux adultes",
+    "passage_html": "<p>Visite 1<br>\n Venez découvrir notre association avec l’animation &lt;&lt; vélo Mandala &gt;&gt; de 15h30 à 17h30. Fabriquée avec du plastique recyclé, cette bicyclette est une œuvre d’art surprenante et drôle. Réservation par téléphone ou par internet.</p>\n<p>Visite 2<br>\n Le Malonat, un quartier de pêcheurs… Visites commentées du lundi au vendredi et exposition de photographie gratuite ouverte tous les jours de la semaine. Nous vous invitons à découvrir les plus belles rues du Vieux-Nice.</p>\n<p>Visite 3<br>\n La gare de Nice-Ville vous invite à découvrir la beauté des paysages de la région. Montez dans un train spécialement décoré et profitez d’un trajet commenté du département. Inscription obligatoire au minimum une semaine avant le trajet.</p>\n<p>Visite 4<br>\n Venez visiter la Tour Saint-François, l’un des plus beaux monuments de Nice. Réservée aux adultes, cette visite vous permettra de découvrir l’histoire de la ville. Vous pourrez également avoir une vue magnifique sur l’ensemble de la ville. Nous vous attendons !</p>\n",
+    "correct_index": 3,
+    "correct_text": "Visite 4"
+  },
+  {
+    "number": 19,
+    "prompt": "19.Quel récit de vie parle de lutte contre la violence ?",
+    "passage": "Récit 1 Mandela Kuet, qui croit fermement au pouvoir du perfectionnement personnel, a mis sur pied un organisme à l’intention des jeunes à risque qui veulent éviter de rejoindre des gangs. De plus, il s’est associé à un militant autochtone pour tisser des liens entre les communautés de nouveaux arrivants et autochtones de Winnipeg. Récit 2 Le violoniste renommé Moshe Hammer a fondé The Hammer Band, un organisme de bienfaisance à but non lucratif de Toronto qui offre des cours de violon gratuits aux enfants vivant dans des communautés défavorisées. Son objectif ? Aider les enfants à mener une vie positive grâce au pouvoir de la musique. Récit 3 Feng Jiang, professeur à l’Université de la Colombie-Britannique et originaire de Chine, s’est donné pour mission de remplacer les plastiques par des matériaux biodégradables, et son travail avec la Première Nation des Wet’suwet’en pourrait contribuer à la prospérité économique des Premières Nations de la province. Ce projet permettra de créer des emplois tout en œuvrant pour la planète. Récit 4 Moins d’une semaine après son arrivée au Canada, Dilruba Hussaini, âgée de 23 ans et originaire d’Afghanistan, a commencé à travailler dans l’un des nombreux établissements de soins palliatifs de la province de Terre-Neuve-et-Labrador, qui est souvent à la recherche d’employés. Soulagement pour le centre médical, opportunité pour la jeune femme. Tout le monde y gagne.",
+    "passageHtml": "<p>Récit 1<br>\n Mandela Kuet, qui croit fermement au pouvoir du perfectionnement personnel, a mis sur pied un organisme à l’intention des jeunes à risque qui veulent éviter de rejoindre des gangs. De plus, il s’est associé à un militant autochtone pour tisser des liens entre les communautés de nouveaux arrivants et autochtones de Winnipeg.</p>\n<p>Récit 2<br>\n Le violoniste renommé Moshe Hammer a fondé The Hammer Band, un organisme de bienfaisance à but non lucratif de Toronto qui offre des cours de violon gratuits aux enfants vivant dans des communautés défavorisées. Son objectif ? Aider les enfants à mener une vie positive grâce au pouvoir de la musique.</p>\n<p>Récit 3<br>\n Feng Jiang, professeur à l’Université de la Colombie-Britannique et originaire de Chine, s’est donné pour mission de remplacer les plastiques par des matériaux biodégradables, et son travail avec la Première Nation des Wet’suwet’en pourrait contribuer à la prospérité économique des Premières Nations de la province. Ce projet permettra de créer des emplois tout en œuvrant pour la planète.</p>\n<p>Récit 4<br>\n Moins d’une semaine après son arrivée au Canada, Dilruba Hussaini, âgée de 23 ans et originaire d’Afghanistan, a commencé à travailler dans l’un des nombreux établissements de soins palliatifs de la province de Terre-Neuve-et-Labrador, qui est souvent à la recherche d’employés. Soulagement pour le centre médical, opportunité pour la jeune femme. Tout le monde y gagne.</p>\n",
+    "options": [
+      "Récit 1",
+      "Récit 2",
+      "Récit 3",
+      "Récit 4"
+    ],
+    "correctIndex": 0,
+    "explanation": "puisque Mandela Kuet travaille à éviter que des jeunes rejoignent des gangs, ce qui touche directement à la lutte contre la violence.",
+    "passage_html": "<p>Récit 1<br>\n Mandela Kuet, qui croit fermement au pouvoir du perfectionnement personnel, a mis sur pied un organisme à l’intention des jeunes à risque qui veulent éviter de rejoindre des gangs. De plus, il s’est associé à un militant autochtone pour tisser des liens entre les communautés de nouveaux arrivants et autochtones de Winnipeg.</p>\n<p>Récit 2<br>\n Le violoniste renommé Moshe Hammer a fondé The Hammer Band, un organisme de bienfaisance à but non lucratif de Toronto qui offre des cours de violon gratuits aux enfants vivant dans des communautés défavorisées. Son objectif ? Aider les enfants à mener une vie positive grâce au pouvoir de la musique.</p>\n<p>Récit 3<br>\n Feng Jiang, professeur à l’Université de la Colombie-Britannique et originaire de Chine, s’est donné pour mission de remplacer les plastiques par des matériaux biodégradables, et son travail avec la Première Nation des Wet’suwet’en pourrait contribuer à la prospérité économique des Premières Nations de la province. Ce projet permettra de créer des emplois tout en œuvrant pour la planète.</p>\n<p>Récit 4<br>\n Moins d’une semaine après son arrivée au Canada, Dilruba Hussaini, âgée de 23 ans et originaire d’Afghanistan, a commencé à travailler dans l’un des nombreux établissements de soins palliatifs de la province de Terre-Neuve-et-Labrador, qui est souvent à la recherche d’employés. Soulagement pour le centre médical, opportunité pour la jeune femme. Tout le monde y gagne.</p>\n",
+    "correct_index": 0,
+    "correct_text": "Récit 1"
+  },
+  {
+    "number": 20,
+    "prompt": "20.D’après ces textes, quelle maladie peut gêner le sommeil ?",
+    "passage": "Maladie 1 (Grippe) :La grippe touche principalement le système respiratoire et provoque des symptômes tels que la fièvre, les frissons, les courbatures et la fatigue. Elle ne mentionne pas spécifiquement de troubles du sommeil. Maladie 2 (Coqueluche) :Bien que la coqueluche provoque une toux sévère pouvant durer plusieurs semaines, le texte ne mentionne pas explicitement de troubles du sommeil, même si la toux peut indirectement perturber le sommeil. Maladie 3 (Covid-19) :Les symptômes de la Covid-19, tels que la fièvre, les maux de tête et la fatigue, peuvent affecter le sommeil de manière indirecte, mais le texte ne signale pas les troubles du sommeil comme un symptôme fréquent. Maladie 4 (Asthme) :L’asthme provoque des symptômes comme des sifflements respiratoires, de la toux et un essoufflement, qui peuvent survenir la nuit et entraîner des perturbations du sommeil en raison de difficultés respiratoires.",
+    "passageHtml": "<p data-start=\"43\" data-end=\"279\"><strong data-start=\"43\" data-end=\"67\">Maladie 1 (Grippe) :</strong><br data-start=\"67\" data-end=\"70\">La grippe touche principalement le système respiratoire et provoque des symptômes tels que la fièvre, les frissons, les courbatures et la fatigue. Elle ne mentionne pas spécifiquement de troubles du sommeil.</p>\n<p data-start=\"281\" data-end=\"516\"><strong data-start=\"281\" data-end=\"309\">Maladie 2 (Coqueluche) :</strong><br data-start=\"309\" data-end=\"312\">Bien que la coqueluche provoque une toux sévère pouvant durer plusieurs semaines, le texte ne mentionne pas explicitement de troubles du sommeil, même si la toux peut indirectement perturber le sommeil.</p>\n<p data-start=\"518\" data-end=\"761\"><strong data-start=\"518\" data-end=\"544\">Maladie 3 (Covid-19) :</strong><br data-start=\"544\" data-end=\"547\">Les symptômes de la Covid-19, tels que la fièvre, les maux de tête et la fatigue, peuvent affecter le sommeil de manière indirecte, mais le texte ne signale pas les troubles du sommeil comme un symptôme fréquent.</p>\n<p data-start=\"763\" data-end=\"1001\" data-is-last-node=\"\" data-is-only-node=\"\"><strong data-start=\"763\" data-end=\"787\">Maladie 4 (Asthme) :</strong><br data-start=\"787\" data-end=\"790\">L’asthme provoque des symptômes comme des sifflements respiratoires, de la toux et un essoufflement, qui peuvent survenir la nuit et entraîner des perturbations du sommeil en raison de difficultés respiratoires.</p>\n",
+    "options": [
+      "Maladie 1 (La grippe)",
+      "Maladie 2 (La coqueluche)",
+      "Maladie 3 (La Covid-19)",
+      "Maladie 4 (L'asthme)"
+    ],
+    "correctIndex": 3,
+    "explanation": "La maladie qui peut gêner le sommeil est l'asthme (Maladie 4), car ses symptômes, comme la toux et la difficulté à respirer, peuvent survenir la nuit et perturber le sommeil.",
+    "passage_html": "<p data-start=\"43\" data-end=\"279\"><strong data-start=\"43\" data-end=\"67\">Maladie 1 (Grippe) :</strong><br data-start=\"67\" data-end=\"70\">La grippe touche principalement le système respiratoire et provoque des symptômes tels que la fièvre, les frissons, les courbatures et la fatigue. Elle ne mentionne pas spécifiquement de troubles du sommeil.</p>\n<p data-start=\"281\" data-end=\"516\"><strong data-start=\"281\" data-end=\"309\">Maladie 2 (Coqueluche) :</strong><br data-start=\"309\" data-end=\"312\">Bien que la coqueluche provoque une toux sévère pouvant durer plusieurs semaines, le texte ne mentionne pas explicitement de troubles du sommeil, même si la toux peut indirectement perturber le sommeil.</p>\n<p data-start=\"518\" data-end=\"761\"><strong data-start=\"518\" data-end=\"544\">Maladie 3 (Covid-19) :</strong><br data-start=\"544\" data-end=\"547\">Les symptômes de la Covid-19, tels que la fièvre, les maux de tête et la fatigue, peuvent affecter le sommeil de manière indirecte, mais le texte ne signale pas les troubles du sommeil comme un symptôme fréquent.</p>\n<p data-start=\"763\" data-end=\"1001\" data-is-last-node=\"\" data-is-only-node=\"\"><strong data-start=\"763\" data-end=\"787\">Maladie 4 (Asthme) :</strong><br data-start=\"787\" data-end=\"790\">L’asthme provoque des symptômes comme des sifflements respiratoires, de la toux et un essoufflement, qui peuvent survenir la nuit et entraîner des perturbations du sommeil en raison de difficultés respiratoires.</p>\n",
+    "correct_index": 3,
+    "correct_text": "Maladie 4 (L'asthme)"
+  },
+  {
+    "number": 21,
+    "prompt": "21.Quelle annonce propose de s’occuper de jeunes enfants l’après-midi ?",
+    "passage": "Annonce 1 Vend superbe doudoune pour homme taille XXL, couleur jaune moutarde. Très bon état. Presque pas porté. Pas d’envoi ni paiement en ligne, uniquement en liquide et remise en main propre. Annonce 2 JF 19 ans, sérieuse, motivée et dynamique. Propose garde d’enfants, sortie d’école, préparation et prise des repas, accompagnement aux devoirs et dans les déplacements. 10 €/heure pour un enfant. Tarif à discuter pour plusieurs enfants. Annonce 3 Vend lot de petites voitures et de petits camions. Comme neuf. Jouets parfaits pour vos enfants, adaptés pour des enfants de 4 à 6 ans. Si nous les reculons, ils avancent tout seuls. Annonce 4 Dame anglaise parfaitement bilingue propose des cours d’anglais pour tous niveaux. Adaptation au niveau et aux centres d’intérêt de l’enfant. Cours à mon domicile ou en ligne. 20 €/heure. Me contacter par e-mail.",
+    "passageHtml": "<p>Annonce 1<br>\n Vend superbe doudoune pour homme taille XXL, couleur jaune moutarde. Très bon état. Presque pas porté. Pas d’envoi ni paiement en ligne, uniquement en liquide et remise en main propre.</p>\n<p>Annonce 2<br>\n JF 19 ans, sérieuse, motivée et dynamique. Propose garde d’enfants, sortie d’école, préparation et prise des repas, accompagnement aux devoirs et dans les déplacements. 10 €/heure pour un enfant. Tarif à discuter pour plusieurs enfants.</p>\n<p>Annonce 3<br>\n Vend lot de petites voitures et de petits camions. Comme neuf. Jouets parfaits pour vos enfants, adaptés pour des enfants de 4 à 6 ans. Si nous les reculons, ils avancent tout seuls.</p>\n<p>Annonce 4<br>\n Dame anglaise parfaitement bilingue propose des cours d’anglais pour tous niveaux. Adaptation au niveau et aux centres d’intérêt de l’enfant. Cours à mon domicile ou en ligne. 20 €/heure. Me contacter par e-mail.</p>\n",
+    "options": [
+      "Annonce 1",
+      "Annonce 2",
+      "Annonce 3",
+      "Annonce 4"
+    ],
+    "correctIndex": 1,
+    "explanation": "L’annonce 2 est celle d’une jeune femme de 19 ans qui propose de garder des enfants, notamment pour la sortie d’école, la préparation des repas, l’accompagnement aux devoirs et aux déplacements, ce qui se passe typiquement l’après-midi.",
+    "passage_html": "<p>Annonce 1<br>\n Vend superbe doudoune pour homme taille XXL, couleur jaune moutarde. Très bon état. Presque pas porté. Pas d’envoi ni paiement en ligne, uniquement en liquide et remise en main propre.</p>\n<p>Annonce 2<br>\n JF 19 ans, sérieuse, motivée et dynamique. Propose garde d’enfants, sortie d’école, préparation et prise des repas, accompagnement aux devoirs et dans les déplacements. 10 €/heure pour un enfant. Tarif à discuter pour plusieurs enfants.</p>\n<p>Annonce 3<br>\n Vend lot de petites voitures et de petits camions. Comme neuf. Jouets parfaits pour vos enfants, adaptés pour des enfants de 4 à 6 ans. Si nous les reculons, ils avancent tout seuls.</p>\n<p>Annonce 4<br>\n Dame anglaise parfaitement bilingue propose des cours d’anglais pour tous niveaux. Adaptation au niveau et aux centres d’intérêt de l’enfant. Cours à mon domicile ou en ligne. 20 €/heure. Me contacter par e-mail.</p>\n",
+    "correct_index": 1,
+    "correct_text": "Annonce 2"
+  },
+  {
+    "number": 22,
+    "prompt": "22.Quel graphique correspond au commentaire suivant ?",
+    "passage": "“Selon nos prévisions, la proportion d’immigrants au sein de la population canadienne devrait recommencer à augmenter sous peu, pour atteindre près d’un tiers de la population totale d’ici à 2050.”",
+    "passageHtml": "<p>“Selon nos prévisions, la proportion d’immigrants au sein de la population canadienne devrait recommencer à augmenter sous peu, pour atteindre près d’un tiers de la population totale d’ici à 2050.”</p>\n",
+    "options": [
+      "Graphique 1",
+      "Graphique 2",
+      "Graphique 3",
+      "Graphique 4"
+    ],
+    "correctIndex": 3,
+    "explanation": "",
+    "passage_html": "<p>“Selon nos prévisions, la proportion d’immigrants au sein de la population canadienne devrait recommencer à augmenter sous peu, pour atteindre près d’un tiers de la population totale d’ici à 2050.”</p>\n",
+    "correct_index": 3,
+    "correct_text": "Graphique 4"
+  },
+  {
+    "number": 23,
+    "prompt": "23.À quoi sert ce document ?",
+    "passage": "Pour obtenir un visa de travail, le demandeur doit soumettre un dossier comprenant une offre d’emploi valide, un contrat de travail signé, et des justificatifs d’expérience professionnelle. Certains pays exigent également un certificat médical et un casier judiciaire vierge. Les délais de traitement varient selon les pays et peuvent aller de quelques semaines à plusieurs mois. Une fois le visa approuvé, le travailleur reçoit un permis de séjour et peut exercer légalement son emploi. En cas de non-respect des conditions, le visa peut être révoqué et l’expulsion du territoire peut être prononcée. Il est donc essentiel de bien lire les conditions avant d’entamer la procédure.",
+    "passageHtml": "<p>Pour obtenir un visa de travail, le demandeur doit soumettre un dossier comprenant une offre d’emploi valide, un contrat de travail signé, et des justificatifs d’expérience professionnelle. Certains pays exigent également un certificat médical et un casier judiciaire vierge. Les délais de traitement varient selon les pays et peuvent aller de quelques semaines à plusieurs mois. Une fois le visa approuvé, le travailleur reçoit un permis de séjour et peut exercer légalement son emploi. En cas de non-respect des conditions, le visa peut être révoqué et l’expulsion du territoire peut être prononcée. Il est donc essentiel de bien lire les conditions avant d’entamer la procédure.</p>\n",
+    "options": [
+      "À expliquer les étapes pour obtenir un visa de travail.",
+      "À informer sur les opportunités d'emploi.",
+      "À définir les obligations d'un employeur.",
+      "À décrire les règles de sécurité au travail."
+    ],
+    "correctIndex": 0,
+    "explanation": "Le texte explique comment obtenir un visa de travail.",
+    "passage_html": "<p>Pour obtenir un visa de travail, le demandeur doit soumettre un dossier comprenant une offre d’emploi valide, un contrat de travail signé, et des justificatifs d’expérience professionnelle. Certains pays exigent également un certificat médical et un casier judiciaire vierge. Les délais de traitement varient selon les pays et peuvent aller de quelques semaines à plusieurs mois. Une fois le visa approuvé, le travailleur reçoit un permis de séjour et peut exercer légalement son emploi. En cas de non-respect des conditions, le visa peut être révoqué et l’expulsion du territoire peut être prononcée. Il est donc essentiel de bien lire les conditions avant d’entamer la procédure.</p>\n",
+    "correct_index": 0,
+    "correct_text": "À expliquer les étapes pour obtenir un visa de travail."
+  },
+  {
+    "number": 24,
+    "prompt": "24.Quel document est souvent exigé pour obtenir un visa de travail ?",
+    "passage": "Pour obtenir un visa de travail, le demandeur doit soumettre un dossier comprenant une offre d’emploi valide, un contrat de travail signé, et des justificatifs d’expérience professionnelle. Certains pays exigent également un certificat médical et un casier judiciaire vierge. Les délais de traitement varient selon les pays et peuvent aller de quelques semaines à plusieurs mois. Une fois le visa approuvé, le travailleur reçoit un permis de séjour et peut exercer légalement son emploi. En cas de non-respect des conditions, le visa peut être révoqué et l’expulsion du territoire peut être prononcée. Il est donc essentiel de bien lire les conditions avant d’entamer la procédure.",
+    "passageHtml": "<p>Pour obtenir un visa de travail, le demandeur doit soumettre un dossier comprenant une offre d’emploi valide, un contrat de travail signé, et des justificatifs d’expérience professionnelle. Certains pays exigent également un certificat médical et un casier judiciaire vierge. Les délais de traitement varient selon les pays et peuvent aller de quelques semaines à plusieurs mois. Une fois le visa approuvé, le travailleur reçoit un permis de séjour et peut exercer légalement son emploi. En cas de non-respect des conditions, le visa peut être révoqué et l’expulsion du territoire peut être prononcée. Il est donc essentiel de bien lire les conditions avant d’entamer la procédure.</p>\n",
+    "options": [
+      "Un contrat de travail signé.",
+      "Une carte d'étudiant.",
+      "Un permis de conduire.",
+      "Une attestation de stage."
+    ],
+    "correctIndex": 0,
+    "explanation": "Un contrat de travail signé est souvent exigé pour obtenir un visa de travail.",
+    "passage_html": "<p>Pour obtenir un visa de travail, le demandeur doit soumettre un dossier comprenant une offre d’emploi valide, un contrat de travail signé, et des justificatifs d’expérience professionnelle. Certains pays exigent également un certificat médical et un casier judiciaire vierge. Les délais de traitement varient selon les pays et peuvent aller de quelques semaines à plusieurs mois. Une fois le visa approuvé, le travailleur reçoit un permis de séjour et peut exercer légalement son emploi. En cas de non-respect des conditions, le visa peut être révoqué et l’expulsion du territoire peut être prononcée. Il est donc essentiel de bien lire les conditions avant d’entamer la procédure.</p>\n",
+    "correct_index": 0,
+    "correct_text": "Un contrat de travail signé."
+  },
+  {
+    "number": 25,
+    "prompt": "25.Quel est le but de ce document ?",
+    "passage": "Le télétravail est encadré par des règles précises afin de garantir à la fois la productivité et le bien-être des employés. Les entreprises doivent définir des critères clairs sur les horaires de travail, les objectifs à atteindre et les outils à utiliser. Il est souvent exigé que le salarié dispose d’un espace de travail adapté et d’une connexion internet stable. L’entreprise peut également fournir du matériel comme un ordinateur portable ou une chaise ergonomique. Le salarié est tenu de respecter les règles de confidentialité, notamment lorsqu’il traite des données sensibles. Les réunions et points de suivi sont organisés régulièrement pour maintenir une bonne communication. En cas de non-respect des consignes, l’employeur peut exiger un retour en présentiel ou mettre fin au télétravail.",
+    "passageHtml": "<p> Le télétravail est encadré par des règles précises afin de garantir à la fois la productivité et le bien-être des employés. Les entreprises doivent définir des critères clairs sur les horaires de travail, les objectifs à atteindre et les outils à utiliser. Il est souvent exigé que le salarié dispose d’un espace de travail adapté et d’une connexion internet stable. L’entreprise peut également fournir du matériel comme un ordinateur portable ou une chaise ergonomique. Le salarié est tenu de respecter les règles de confidentialité, notamment lorsqu’il traite des données sensibles. Les réunions et points de suivi sont organisés régulièrement pour maintenir une bonne communication. En cas de non-respect des consignes, l’employeur peut exiger un retour en présentiel ou mettre fin au télétravail.</p>\n",
+    "options": [
+      "Encadrer la pratique du télétravail.",
+      "Expliquer comment obtenir une promotion.",
+      "Définir les conditions d'un congé parental.",
+      "Informer sur les risques liés au travail en usine."
+    ],
+    "correctIndex": 0,
+    "explanation": "Le document décrit les règles et les conditions nécessaires pour pratiquer le télétravail de manière efficace et respectueuse, comme les horaires de travail, l'espace de travail adapté, et la communication régulière.",
+    "passage_html": "<p> Le télétravail est encadré par des règles précises afin de garantir à la fois la productivité et le bien-être des employés. Les entreprises doivent définir des critères clairs sur les horaires de travail, les objectifs à atteindre et les outils à utiliser. Il est souvent exigé que le salarié dispose d’un espace de travail adapté et d’une connexion internet stable. L’entreprise peut également fournir du matériel comme un ordinateur portable ou une chaise ergonomique. Le salarié est tenu de respecter les règles de confidentialité, notamment lorsqu’il traite des données sensibles. Les réunions et points de suivi sont organisés régulièrement pour maintenir une bonne communication. En cas de non-respect des consignes, l’employeur peut exiger un retour en présentiel ou mettre fin au télétravail.</p>\n",
+    "correct_index": 0,
+    "correct_text": "Encadrer la pratique du télétravail."
+  },
+  {
+    "number": 26,
+    "prompt": "26.Quel élément est important pour le télétravail ?",
+    "passage": "Le télétravail est encadré par des règles précises afin de garantir à la fois la productivité et le bien-être des employés. Les entreprises doivent définir des critères clairs sur les horaires de travail, les objectifs à atteindre et les outils à utiliser. Il est souvent exigé que le salarié dispose d’un espace de travail adapté et d’une connexion internet stable. L’entreprise peut également fournir du matériel comme un ordinateur portable ou une chaise ergonomique. Le salarié est tenu de respecter les règles de confidentialité, notamment lorsqu’il traite des données sensibles. Les réunions et points de suivi sont organisés régulièrement pour maintenir une bonne communication. En cas de non-respect des consignes, l’employeur peut exiger un retour en présentiel ou mettre fin au télétravail.",
+    "passageHtml": "<p> Le télétravail est encadré par des règles précises afin de garantir à la fois la productivité et le bien-être des employés. Les entreprises doivent définir des critères clairs sur les horaires de travail, les objectifs à atteindre et les outils à utiliser. Il est souvent exigé que le salarié dispose d’un espace de travail adapté et d’une connexion internet stable. L’entreprise peut également fournir du matériel comme un ordinateur portable ou une chaise ergonomique. Le salarié est tenu de respecter les règles de confidentialité, notamment lorsqu’il traite des données sensibles. Les réunions et points de suivi sont organisés régulièrement pour maintenir une bonne communication. En cas de non-respect des consignes, l’employeur peut exiger un retour en présentiel ou mettre fin au télétravail.</p>\n",
+    "options": [
+      "Une voiture de fonction.",
+      "Une connexion internet stable.",
+      "Une carte de transport.",
+      "Un uniforme professionnel."
+    ],
+    "correctIndex": 1,
+    "explanation": "Le texte précise que pour le télétravail, il est essentiel d'avoir une connexion internet stable, afin de garantir la productivité et la bonne communication.",
+    "passage_html": "<p> Le télétravail est encadré par des règles précises afin de garantir à la fois la productivité et le bien-être des employés. Les entreprises doivent définir des critères clairs sur les horaires de travail, les objectifs à atteindre et les outils à utiliser. Il est souvent exigé que le salarié dispose d’un espace de travail adapté et d’une connexion internet stable. L’entreprise peut également fournir du matériel comme un ordinateur portable ou une chaise ergonomique. Le salarié est tenu de respecter les règles de confidentialité, notamment lorsqu’il traite des données sensibles. Les réunions et points de suivi sont organisés régulièrement pour maintenir une bonne communication. En cas de non-respect des consignes, l’employeur peut exiger un retour en présentiel ou mettre fin au télétravail.</p>\n",
+    "correct_index": 1,
+    "correct_text": "Une connexion internet stable."
+  },
+  {
+    "number": 27,
+    "prompt": "27.À quoi sert ce document ?",
+    "passage": "Lorsqu’un employé engage des frais professionnels pour le compte de son entreprise, il peut demander un remboursement sous certaines conditions. Il doit fournir des justificatifs tels que des factures ou des reçus, et respecter le plafond fixé par l’entreprise. Les dépenses doivent être directement liées à l’activité professionnelle, comme les déplacements, les repas d’affaires ou l’achat de matériel. Un formulaire de demande de remboursement doit être complété et soumis au service financier. Le délai de traitement varie selon l’entreprise, mais il est généralement de quelques jours à quelques semaines. En cas d’erreur ou de fraude, la demande peut être refusée et des sanctions peuvent être appliquées.",
+    "passageHtml": "<p>Lorsqu’un employé engage des frais professionnels pour le compte de son entreprise, il peut demander un remboursement sous certaines conditions. Il doit fournir des justificatifs tels que des factures ou des reçus, et respecter le plafond fixé par l’entreprise. Les dépenses doivent être directement liées à l’activité professionnelle, comme les déplacements, les repas d’affaires ou l’achat de matériel. Un formulaire de demande de remboursement doit être complété et soumis au service financier. Le délai de traitement varie selon l’entreprise, mais il est généralement de quelques jours à quelques semaines. En cas d’erreur ou de fraude, la demande peut être refusée et des sanctions peuvent être appliquées.</p>\n",
+    "options": [
+      "À expliquer comment se faire rembourser des frais professionnels.",
+      "À fixer le salaire des employés.",
+      "À déterminer les conditions d'un licenciement.",
+      "À organiser les congés annuels."
+    ],
+    "correctIndex": 0,
+    "explanation": "Le document détaille le processus de remboursement des frais professionnels, y compris les conditions, les justificatifs à fournir, et les démarches à suivre.",
+    "passage_html": "<p>Lorsqu’un employé engage des frais professionnels pour le compte de son entreprise, il peut demander un remboursement sous certaines conditions. Il doit fournir des justificatifs tels que des factures ou des reçus, et respecter le plafond fixé par l’entreprise. Les dépenses doivent être directement liées à l’activité professionnelle, comme les déplacements, les repas d’affaires ou l’achat de matériel. Un formulaire de demande de remboursement doit être complété et soumis au service financier. Le délai de traitement varie selon l’entreprise, mais il est généralement de quelques jours à quelques semaines. En cas d’erreur ou de fraude, la demande peut être refusée et des sanctions peuvent être appliquées.</p>\n",
+    "correct_index": 0,
+    "correct_text": "À expliquer comment se faire rembourser des frais professionnels."
+  },
+  {
+    "number": 28,
+    "prompt": "28.Quel document est souvent nécessaire pour obtenir un remboursement ?",
+    "passage": "Lorsqu’un employé engage des frais professionnels pour le compte de son entreprise, il peut demander un remboursement sous certaines conditions. Il doit fournir des justificatifs tels que des factures ou des reçus, et respecter le plafond fixé par l’entreprise. Les dépenses doivent être directement liées à l’activité professionnelle, comme les déplacements, les repas d’affaires ou l’achat de matériel. Un formulaire de demande de remboursement doit être complété et soumis au service financier. Le délai de traitement varie selon l’entreprise, mais il est généralement de quelques jours à quelques semaines. En cas d’erreur ou de fraude, la demande peut être refusée et des sanctions peuvent être appliquées.",
+    "passageHtml": "<p>Lorsqu’un employé engage des frais professionnels pour le compte de son entreprise, il peut demander un remboursement sous certaines conditions. Il doit fournir des justificatifs tels que des factures ou des reçus, et respecter le plafond fixé par l’entreprise. Les dépenses doivent être directement liées à l’activité professionnelle, comme les déplacements, les repas d’affaires ou l’achat de matériel. Un formulaire de demande de remboursement doit être complété et soumis au service financier. Le délai de traitement varie selon l’entreprise, mais il est généralement de quelques jours à quelques semaines. En cas d’erreur ou de fraude, la demande peut être refusée et des sanctions peuvent être appliquées.</p>\n",
+    "options": [
+      "Une carte de visite.",
+      "Une facture ou un reçu.",
+      "Un ticket de métro.",
+      "Un CV mis à jour."
+    ],
+    "correctIndex": 1,
+    "explanation": "Le document précise que les justificatifs requis pour demander un remboursement comprennent des factures ou des reçus, afin de prouver les dépenses professionnelles engagées.",
+    "passage_html": "<p>Lorsqu’un employé engage des frais professionnels pour le compte de son entreprise, il peut demander un remboursement sous certaines conditions. Il doit fournir des justificatifs tels que des factures ou des reçus, et respecter le plafond fixé par l’entreprise. Les dépenses doivent être directement liées à l’activité professionnelle, comme les déplacements, les repas d’affaires ou l’achat de matériel. Un formulaire de demande de remboursement doit être complété et soumis au service financier. Le délai de traitement varie selon l’entreprise, mais il est généralement de quelques jours à quelques semaines. En cas d’erreur ou de fraude, la demande peut être refusée et des sanctions peuvent être appliquées.</p>\n",
+    "correct_index": 1,
+    "correct_text": "Une facture ou un reçu."
+  },
+  {
+    "number": 29,
+    "prompt": "29.À quoi sert ce document ?",
+    "passage": "Pour s’inscrire dans une salle de sport, il est nécessaire de remplir un formulaire d’adhésion et de fournir une pièce d’identité. Certains établissements exigent également un certificat médical attestant que l’adhérent est apte à pratiquer une activité physique. L’abonnement peut être mensuel ou annuel, avec différentes formules adaptées aux besoins des clients. Il est important de lire attentivement les conditions générales, notamment en ce qui concerne la résiliation ou la suspension de l’abonnement. Certaines salles proposent des réductions pour les étudiants ou les abonnements familiaux. Enfin, le respect du règlement intérieur est obligatoire pour garantir la sécurité et le confort de tous les membres.",
+    "passageHtml": "<p>Pour s’inscrire dans une salle de sport, il est nécessaire de remplir un formulaire d’adhésion et de fournir une pièce d’identité. Certains établissements exigent également un certificat médical attestant que l’adhérent est apte à pratiquer une activité physique. L’abonnement peut être mensuel ou annuel, avec différentes formules adaptées aux besoins des clients. Il est important de lire attentivement les conditions générales, notamment en ce qui concerne la résiliation ou la suspension de l’abonnement. Certaines salles proposent des réductions pour les étudiants ou les abonnements familiaux. Enfin, le respect du règlement intérieur est obligatoire pour garantir la sécurité et le confort de tous les membres.</p>\n",
+    "options": [
+      "À expliquer les conditions d'adhésion à une salle de sport.",
+      "À informer sur les compétitions sportives.",
+      "À donner des conseils pour améliorer ses performances.",
+      "À établir un programme d'entraînement personnalisé."
+    ],
+    "correctIndex": 0,
+    "explanation": "Le document décrit les étapes et conditions nécessaires pour s'inscrire dans une salle de sport, comme les formulaires à remplir, les pièces justificatives à fournir, et les types d'abonnement disponibles.",
+    "passage_html": "<p>Pour s’inscrire dans une salle de sport, il est nécessaire de remplir un formulaire d’adhésion et de fournir une pièce d’identité. Certains établissements exigent également un certificat médical attestant que l’adhérent est apte à pratiquer une activité physique. L’abonnement peut être mensuel ou annuel, avec différentes formules adaptées aux besoins des clients. Il est important de lire attentivement les conditions générales, notamment en ce qui concerne la résiliation ou la suspension de l’abonnement. Certaines salles proposent des réductions pour les étudiants ou les abonnements familiaux. Enfin, le respect du règlement intérieur est obligatoire pour garantir la sécurité et le confort de tous les membres.</p>\n",
+    "correct_index": 0,
+    "correct_text": "À expliquer les conditions d'adhésion à une salle de sport."
+  },
+  {
+    "number": 30,
+    "prompt": "30.Quel document peut être exigé pour s’inscrire ?",
+    "passage": "Pour s’inscrire dans une salle de sport, il est nécessaire de remplir un formulaire d’adhésion et de fournir une pièce d’identité. Certains établissements exigent également un certificat médical attestant que l’adhérent est apte à pratiquer une activité physique. L’abonnement peut être mensuel ou annuel, avec différentes formules adaptées aux besoins des clients. Il est important de lire attentivement les conditions générales, notamment en ce qui concerne la résiliation ou la suspension de l’abonnement. Certaines salles proposent des réductions pour les étudiants ou les abonnements familiaux. Enfin, le respect du règlement intérieur est obligatoire pour garantir la sécurité et le confort de tous les membres.",
+    "passageHtml": "<p>Pour s’inscrire dans une salle de sport, il est nécessaire de remplir un formulaire d’adhésion et de fournir une pièce d’identité. Certains établissements exigent également un certificat médical attestant que l’adhérent est apte à pratiquer une activité physique. L’abonnement peut être mensuel ou annuel, avec différentes formules adaptées aux besoins des clients. Il est important de lire attentivement les conditions générales, notamment en ce qui concerne la résiliation ou la suspension de l’abonnement. Certaines salles proposent des réductions pour les étudiants ou les abonnements familiaux. Enfin, le respect du règlement intérieur est obligatoire pour garantir la sécurité et le confort de tous les membres.</p>\n",
+    "options": [
+      "Un permis de conduire.",
+      "Une attestation d'assurance.",
+      "Un certificat médical.",
+      "Un diplôme en sport."
+    ],
+    "correctIndex": 2,
+    "explanation": "Le texte indique que certaines salles de sport peuvent exiger un certificat médical attestant que l'adhérent est apte à pratiquer une activité physique avant de s'inscrire.",
+    "passage_html": "<p>Pour s’inscrire dans une salle de sport, il est nécessaire de remplir un formulaire d’adhésion et de fournir une pièce d’identité. Certains établissements exigent également un certificat médical attestant que l’adhérent est apte à pratiquer une activité physique. L’abonnement peut être mensuel ou annuel, avec différentes formules adaptées aux besoins des clients. Il est important de lire attentivement les conditions générales, notamment en ce qui concerne la résiliation ou la suspension de l’abonnement. Certaines salles proposent des réductions pour les étudiants ou les abonnements familiaux. Enfin, le respect du règlement intérieur est obligatoire pour garantir la sécurité et le confort de tous les membres.</p>\n",
+    "correct_index": 2,
+    "correct_text": "Un certificat médical."
+  },
+  {
+    "number": 31,
+    "prompt": "31.Que décrit ce texte ?",
+    "passage": "Le renouvellement d’un passeport nécessite la présentation de l’ancien passeport, une photo récente et un justificatif de domicile. La demande doit être déposée auprès des autorités compétentes et peut prendre plusieurs semaines. Il est recommandé d’anticiper la procédure afin d’éviter tout désagrément, notamment en cas de voyage imminent. Certains pays exigent également que le passeport soit valide plusieurs mois après la date d’entrée sur leur territoire. En cas de perte ou de vol du passeport, une déclaration auprès des autorités locales et la fourniture de documents supplémentaires peuvent être nécessaires. Il est aussi possible, dans certains pays, de suivre l’avancement de sa demande en ligne afin de mieux organiser ses déplacements. Les frais de renouvellement varient selon les pays et les types de passeports demandés, comme les passeports biométriques ou express. Pour les mineurs, la présence d’un représentant légal et la présentation d’un document attestant de l’autorité parentale sont souvent exigées.",
+    "passageHtml": "<p>Le renouvellement d’un passeport nécessite la présentation de l’ancien passeport, une photo récente et un justificatif de domicile. La demande doit être déposée auprès des autorités compétentes et peut prendre plusieurs semaines. Il est recommandé d’anticiper la procédure afin d’éviter tout désagrément, notamment en cas de voyage imminent. Certains pays exigent également que le passeport soit valide plusieurs mois après la date d’entrée sur leur territoire. En cas de perte ou de vol du passeport, une déclaration auprès des autorités locales et la fourniture de documents supplémentaires peuvent être nécessaires.</p>\n<p>Il est aussi possible, dans certains pays, de suivre l’avancement de sa demande en ligne afin de mieux organiser ses déplacements. Les frais de renouvellement varient selon les pays et les types de passeports demandés, comme les passeports biométriques ou express. Pour les mineurs, la présence d’un représentant légal et la présentation d’un document attestant de l’autorité parentale sont souvent exigées.</p>\n",
+    "options": [
+      "La procédure pour obtenir un visa.",
+      "Les étapes du renouvellement d'un passeport.",
+      "La réservation d'un billet d'avion.",
+      "Les conditions pour ouvrir un compte bancaire."
+    ],
+    "correctIndex": 1,
+    "explanation": "Le texte explique en détail les démarches à suivre pour renouveler un passeport, y compris les documents nécessaires et le temps de traitement.",
+    "passage_html": "<p>Le renouvellement d’un passeport nécessite la présentation de l’ancien passeport, une photo récente et un justificatif de domicile. La demande doit être déposée auprès des autorités compétentes et peut prendre plusieurs semaines. Il est recommandé d’anticiper la procédure afin d’éviter tout désagrément, notamment en cas de voyage imminent. Certains pays exigent également que le passeport soit valide plusieurs mois après la date d’entrée sur leur territoire. En cas de perte ou de vol du passeport, une déclaration auprès des autorités locales et la fourniture de documents supplémentaires peuvent être nécessaires.</p>\n<p>Il est aussi possible, dans certains pays, de suivre l’avancement de sa demande en ligne afin de mieux organiser ses déplacements. Les frais de renouvellement varient selon les pays et les types de passeports demandés, comme les passeports biométriques ou express. Pour les mineurs, la présence d’un représentant légal et la présentation d’un document attestant de l’autorité parentale sont souvent exigées.</p>\n",
+    "correct_index": 1,
+    "correct_text": "Les étapes du renouvellement d'un passeport."
+  },
+  {
+    "number": 32,
+    "prompt": "32.Quel document est obligatoire pour le renouvellement ?",
+    "passage": "Le renouvellement d’un passeport nécessite la présentation de l’ancien passeport, une photo récente et un justificatif de domicile. La demande doit être déposée auprès des autorités compétentes et peut prendre plusieurs semaines. Il est recommandé d’anticiper la procédure afin d’éviter tout désagrément, notamment en cas de voyage imminent. Certains pays exigent également que le passeport soit valide plusieurs mois après la date d’entrée sur leur territoire. En cas de perte ou de vol du passeport, une déclaration auprès des autorités locales et la fourniture de documents supplémentaires peuvent être nécessaires. Il est aussi possible, dans certains pays, de suivre l’avancement de sa demande en ligne afin de mieux organiser ses déplacements. Les frais de renouvellement varient selon les pays et les types de passeports demandés, comme les passeports biométriques ou express. Pour les mineurs, la présence d’un représentant légal et la présentation d’un document attestant de l’autorité parentale sont souvent exigées.",
+    "passageHtml": "<p>Le renouvellement d’un passeport nécessite la présentation de l’ancien passeport, une photo récente et un justificatif de domicile. La demande doit être déposée auprès des autorités compétentes et peut prendre plusieurs semaines. Il est recommandé d’anticiper la procédure afin d’éviter tout désagrément, notamment en cas de voyage imminent. Certains pays exigent également que le passeport soit valide plusieurs mois après la date d’entrée sur leur territoire. En cas de perte ou de vol du passeport, une déclaration auprès des autorités locales et la fourniture de documents supplémentaires peuvent être nécessaires.</p>\n<p>Il est aussi possible, dans certains pays, de suivre l’avancement de sa demande en ligne afin de mieux organiser ses déplacements. Les frais de renouvellement varient selon les pays et les types de passeports demandés, comme les passeports biométriques ou express. Pour les mineurs, la présence d’un représentant légal et la présentation d’un document attestant de l’autorité parentale sont souvent exigées.</p>\n",
+    "options": [
+      "Un permis de conduire.",
+      "Un justificatif de domicile.",
+      "Un ticket de transport.",
+      "Une carte bancaire."
+    ],
+    "correctIndex": 1,
+    "explanation": "Le texte mentionne que pour renouveler un passeport, un justificatif de domicile est l'un des documents nécessaires, en plus de l'ancien passeport et d'une photo récente.",
+    "passage_html": "<p>Le renouvellement d’un passeport nécessite la présentation de l’ancien passeport, une photo récente et un justificatif de domicile. La demande doit être déposée auprès des autorités compétentes et peut prendre plusieurs semaines. Il est recommandé d’anticiper la procédure afin d’éviter tout désagrément, notamment en cas de voyage imminent. Certains pays exigent également que le passeport soit valide plusieurs mois après la date d’entrée sur leur territoire. En cas de perte ou de vol du passeport, une déclaration auprès des autorités locales et la fourniture de documents supplémentaires peuvent être nécessaires.</p>\n<p>Il est aussi possible, dans certains pays, de suivre l’avancement de sa demande en ligne afin de mieux organiser ses déplacements. Les frais de renouvellement varient selon les pays et les types de passeports demandés, comme les passeports biométriques ou express. Pour les mineurs, la présence d’un représentant légal et la présentation d’un document attestant de l’autorité parentale sont souvent exigées.</p>\n",
+    "correct_index": 1,
+    "correct_text": "Un justificatif de domicile."
+  },
+  {
+    "number": 33,
+    "prompt": "33.Quel thème correspond à cet article ?",
+    "passage": "Face aux enjeux environnementaux, le tourisme durable gagne en popularité. De plus en plus de voyageurs privilégient des destinations respectueuses de la nature et des populations locales. L’écotourisme permet de découvrir des paysages exceptionnels tout en minimisant son empreinte écologique. Certains hôtels adoptent des pratiques responsables, comme l’utilisation d’énergies renouvelables et la réduction des déchets plastiques. De plus, de nombreuses agences de voyage proposent désormais des circuits axés sur la protection de la biodiversité et le respect des traditions locales. Les gouvernements mettent en place des réglementations pour préserver les sites touristiques menacés par la surfréquentation. Malgré ces avancées, le tourisme de masse reste dominant, notamment dans les grandes villes et les stations balnéaires. Les infrastructures touristiques doivent évoluer pour répondre à cette nouvelle demande tout en limitant leur impact sur l’environnement. Sensibiliser les voyageurs à l’impact de leurs choix est essentiel pour encourager des pratiques plus durables. À long terme, la transition vers un tourisme plus respectueux pourrait non seulement protéger les écosystèmes fragiles, mais aussi favoriser un développement économique local plus équitable.",
+    "passageHtml": "<p>Face aux enjeux environnementaux, le tourisme durable gagne en popularité. De plus en plus de voyageurs privilégient des destinations respectueuses de la nature et des populations locales. L’écotourisme permet de découvrir des paysages exceptionnels tout en minimisant son empreinte écologique. Certains hôtels adoptent des pratiques responsables, comme l’utilisation d’énergies renouvelables et la réduction des déchets plastiques. De plus, de nombreuses agences de voyage proposent désormais des circuits axés sur la protection de la biodiversité et le respect des traditions locales. Les gouvernements mettent en place des réglementations pour préserver les sites touristiques menacés par la surfréquentation.</p>\n<p>Malgré ces avancées, le tourisme de masse reste dominant, notamment dans les grandes villes et les stations balnéaires. Les infrastructures touristiques doivent évoluer pour répondre à cette nouvelle demande tout en limitant leur impact sur l’environnement. Sensibiliser les voyageurs à l’impact de leurs choix est essentiel pour encourager des pratiques plus durables. À long terme, la transition vers un tourisme plus respectueux pourrait non seulement protéger les écosystèmes fragiles, mais aussi favoriser un développement économique local plus équitable.</p>\n",
+    "options": [
+      "Le développement du tourisme durable.",
+      "L'histoire des premières agences de voyage.",
+      "Les destinations les plus fréquentées du monde.",
+      "Les hôtels les plus luxueux."
+    ],
+    "correctIndex": 0,
+    "explanation": "L'article traite principalement de l'essor du tourisme durable et de ses avantages environnementaux et sociaux, notamment à travers des pratiques respectueuses de la nature et des populations locales.",
+    "passage_html": "<p>Face aux enjeux environnementaux, le tourisme durable gagne en popularité. De plus en plus de voyageurs privilégient des destinations respectueuses de la nature et des populations locales. L’écotourisme permet de découvrir des paysages exceptionnels tout en minimisant son empreinte écologique. Certains hôtels adoptent des pratiques responsables, comme l’utilisation d’énergies renouvelables et la réduction des déchets plastiques. De plus, de nombreuses agences de voyage proposent désormais des circuits axés sur la protection de la biodiversité et le respect des traditions locales. Les gouvernements mettent en place des réglementations pour préserver les sites touristiques menacés par la surfréquentation.</p>\n<p>Malgré ces avancées, le tourisme de masse reste dominant, notamment dans les grandes villes et les stations balnéaires. Les infrastructures touristiques doivent évoluer pour répondre à cette nouvelle demande tout en limitant leur impact sur l’environnement. Sensibiliser les voyageurs à l’impact de leurs choix est essentiel pour encourager des pratiques plus durables. À long terme, la transition vers un tourisme plus respectueux pourrait non seulement protéger les écosystèmes fragiles, mais aussi favoriser un développement économique local plus équitable.</p>\n",
+    "correct_index": 0,
+    "correct_text": "Le développement du tourisme durable."
+  },
+  {
+    "number": 34,
+    "prompt": "34.Quelle mesure adoptent certains hôtels pour être plus responsables ?",
+    "passage": "Face aux enjeux environnementaux, le tourisme durable gagne en popularité. De plus en plus de voyageurs privilégient des destinations respectueuses de la nature et des populations locales. L’écotourisme permet de découvrir des paysages exceptionnels tout en minimisant son empreinte écologique. Certains hôtels adoptent des pratiques responsables, comme l’utilisation d’énergies renouvelables et la réduction des déchets plastiques. De plus, de nombreuses agences de voyage proposent désormais des circuits axés sur la protection de la biodiversité et le respect des traditions locales. Les gouvernements mettent en place des réglementations pour préserver les sites touristiques menacés par la surfréquentation. Malgré ces avancées, le tourisme de masse reste dominant, notamment dans les grandes villes et les stations balnéaires. Les infrastructures touristiques doivent évoluer pour répondre à cette nouvelle demande tout en limitant leur impact sur l’environnement. Sensibiliser les voyageurs à l’impact de leurs choix est essentiel pour encourager des pratiques plus durables. À long terme, la transition vers un tourisme plus respectueux pourrait non seulement protéger les écosystèmes fragiles, mais aussi favoriser un développement économique local plus équitable.",
+    "passageHtml": "<p>Face aux enjeux environnementaux, le tourisme durable gagne en popularité. De plus en plus de voyageurs privilégient des destinations respectueuses de la nature et des populations locales. L’écotourisme permet de découvrir des paysages exceptionnels tout en minimisant son empreinte écologique. Certains hôtels adoptent des pratiques responsables, comme l’utilisation d’énergies renouvelables et la réduction des déchets plastiques. De plus, de nombreuses agences de voyage proposent désormais des circuits axés sur la protection de la biodiversité et le respect des traditions locales. Les gouvernements mettent en place des réglementations pour préserver les sites touristiques menacés par la surfréquentation.</p>\n<p>Malgré ces avancées, le tourisme de masse reste dominant, notamment dans les grandes villes et les stations balnéaires. Les infrastructures touristiques doivent évoluer pour répondre à cette nouvelle demande tout en limitant leur impact sur l’environnement. Sensibiliser les voyageurs à l’impact de leurs choix est essentiel pour encourager des pratiques plus durables. À long terme, la transition vers un tourisme plus respectueux pourrait non seulement protéger les écosystèmes fragiles, mais aussi favoriser un développement économique local plus équitable.</p>\n",
+    "options": [
+      "L'utilisation d'énergies renouvelables.",
+      "La suppression des piscines.",
+      "L'augmentation des tarifs.",
+      "La limitation du nombre de clients."
+    ],
+    "correctIndex": 0,
+    "explanation": "Le texte mentionne que certains hôtels adoptent des pratiques responsables, telles que l'utilisation d'énergies renouvelables et la réduction des déchets plastiques, pour réduire leur impact environnemental.",
+    "passage_html": "<p>Face aux enjeux environnementaux, le tourisme durable gagne en popularité. De plus en plus de voyageurs privilégient des destinations respectueuses de la nature et des populations locales. L’écotourisme permet de découvrir des paysages exceptionnels tout en minimisant son empreinte écologique. Certains hôtels adoptent des pratiques responsables, comme l’utilisation d’énergies renouvelables et la réduction des déchets plastiques. De plus, de nombreuses agences de voyage proposent désormais des circuits axés sur la protection de la biodiversité et le respect des traditions locales. Les gouvernements mettent en place des réglementations pour préserver les sites touristiques menacés par la surfréquentation.</p>\n<p>Malgré ces avancées, le tourisme de masse reste dominant, notamment dans les grandes villes et les stations balnéaires. Les infrastructures touristiques doivent évoluer pour répondre à cette nouvelle demande tout en limitant leur impact sur l’environnement. Sensibiliser les voyageurs à l’impact de leurs choix est essentiel pour encourager des pratiques plus durables. À long terme, la transition vers un tourisme plus respectueux pourrait non seulement protéger les écosystèmes fragiles, mais aussi favoriser un développement économique local plus équitable.</p>\n",
+    "correct_index": 0,
+    "correct_text": "L'utilisation d'énergies renouvelables."
+  },
+  {
+    "number": 35,
+    "prompt": "35.Quel est l’objectif de cet article ?",
+    "passage": "Les réseaux sociaux sont devenus une source d’information incontournable pour de nombreuses personnes. Ils permettent de partager des actualités en temps réel, mais posent également des problèmes de désinformation. Les fake news se propagent rapidement et influencent l’opinion publique sur des sujets sensibles. Certaines plateformes ont mis en place des algorithmes pour limiter la diffusion de contenus trompeurs. Cependant, ces mesures ne sont pas toujours suffisantes pour endiguer la désinformation, qui continue de se répandre à grande échelle. Les utilisateurs sont encouragés à vérifier leurs sources avant de relayer une information. Malgré cela, beaucoup partagent des contenus sans en vérifier la véracité, contribuant ainsi à la diffusion d’informations erronées. Les influenceurs et personnalités publiques jouent un rôle majeur dans la formation de l’opinion, car leurs publications sont largement suivies et reprises. De plus, certaines campagnes de désinformation sont orchestrées de manière intentionnelle pour manipuler les opinions sur des sujets politiques, économiques ou sociaux. Les gouvernements réfléchissent à des lois pour mieux encadrer la responsabilité des plateformes numériques. Dans un monde ultra-connecté, l’éducation aux médias est essentielle pour développer un esprit critique face aux informations circulant en ligne. Apprendre à distinguer une source fiable d’une source douteuse est devenu une compétence indispensable. À long terme, une meilleure sensibilisation des internautes et une réglementation adaptée pourraient contribuer à réduire l’impact négatif des réseaux sociaux sur l’opinion publique.",
+    "passageHtml": "<p>Les réseaux sociaux sont devenus une source d’information incontournable pour de nombreuses personnes. Ils permettent de partager des actualités en temps réel, mais posent également des problèmes de désinformation. Les fake news se propagent rapidement et influencent l’opinion publique sur des sujets sensibles. Certaines plateformes ont mis en place des algorithmes pour limiter la diffusion de contenus trompeurs. Cependant, ces mesures ne sont pas toujours suffisantes pour endiguer la désinformation, qui continue de se répandre à grande échelle.</p>\n<p>Les utilisateurs sont encouragés à vérifier leurs sources avant de relayer une information. Malgré cela, beaucoup partagent des contenus sans en vérifier la véracité, contribuant ainsi à la diffusion d’informations erronées. Les influenceurs et personnalités publiques jouent un rôle majeur dans la formation de l’opinion, car leurs publications sont largement suivies et reprises. De plus, certaines campagnes de désinformation sont orchestrées de manière intentionnelle pour manipuler les opinions sur des sujets politiques, économiques ou sociaux.</p>\n<p>Les gouvernements réfléchissent à des lois pour mieux encadrer la responsabilité des plateformes numériques. Dans un monde ultra-connecté, l’éducation aux médias est essentielle pour développer un esprit critique face aux informations circulant en ligne. Apprendre à distinguer une source fiable d’une source douteuse est devenu une compétence indispensable. À long terme, une meilleure sensibilisation des internautes et une réglementation adaptée pourraient contribuer à réduire l’impact négatif des réseaux sociaux sur l’opinion publique.</p>\n",
+    "options": [
+      "Promouvoir une nouvelle application mobile.",
+      "Interdire l'accès aux réseaux sociaux.",
+      "Présenter les célébrités les plus influentes.",
+      "Expliquer l'impact des réseaux sociaux sur l'opinion publique."
+    ],
+    "correctIndex": 3,
+    "explanation": "L'article se concentre sur les effets des réseaux sociaux sur l'opinion publique, notamment la désinformation, les fake news, et l'importance de l'éducation aux médias.",
+    "passage_html": "<p>Les réseaux sociaux sont devenus une source d’information incontournable pour de nombreuses personnes. Ils permettent de partager des actualités en temps réel, mais posent également des problèmes de désinformation. Les fake news se propagent rapidement et influencent l’opinion publique sur des sujets sensibles. Certaines plateformes ont mis en place des algorithmes pour limiter la diffusion de contenus trompeurs. Cependant, ces mesures ne sont pas toujours suffisantes pour endiguer la désinformation, qui continue de se répandre à grande échelle.</p>\n<p>Les utilisateurs sont encouragés à vérifier leurs sources avant de relayer une information. Malgré cela, beaucoup partagent des contenus sans en vérifier la véracité, contribuant ainsi à la diffusion d’informations erronées. Les influenceurs et personnalités publiques jouent un rôle majeur dans la formation de l’opinion, car leurs publications sont largement suivies et reprises. De plus, certaines campagnes de désinformation sont orchestrées de manière intentionnelle pour manipuler les opinions sur des sujets politiques, économiques ou sociaux.</p>\n<p>Les gouvernements réfléchissent à des lois pour mieux encadrer la responsabilité des plateformes numériques. Dans un monde ultra-connecté, l’éducation aux médias est essentielle pour développer un esprit critique face aux informations circulant en ligne. Apprendre à distinguer une source fiable d’une source douteuse est devenu une compétence indispensable. À long terme, une meilleure sensibilisation des internautes et une réglementation adaptée pourraient contribuer à réduire l’impact négatif des réseaux sociaux sur l’opinion publique.</p>\n",
+    "correct_index": 3,
+    "correct_text": "Expliquer l'impact des réseaux sociaux sur l'opinion publique."
+  },
+  {
+    "number": 36,
+    "prompt": "36.Quel est l’un des risques liés aux réseaux sociaux ?",
+    "passage": "Les réseaux sociaux sont devenus une source d’information incontournable pour de nombreuses personnes. Ils permettent de partager des actualités en temps réel, mais posent également des problèmes de désinformation. Les fake news se propagent rapidement et influencent l’opinion publique sur des sujets sensibles. Certaines plateformes ont mis en place des algorithmes pour limiter la diffusion de contenus trompeurs. Cependant, ces mesures ne sont pas toujours suffisantes pour endiguer la désinformation, qui continue de se répandre à grande échelle. Les utilisateurs sont encouragés à vérifier leurs sources avant de relayer une information. Malgré cela, beaucoup partagent des contenus sans en vérifier la véracité, contribuant ainsi à la diffusion d’informations erronées. Les influenceurs et personnalités publiques jouent un rôle majeur dans la formation de l’opinion, car leurs publications sont largement suivies et reprises. De plus, certaines campagnes de désinformation sont orchestrées de manière intentionnelle pour manipuler les opinions sur des sujets politiques, économiques ou sociaux. Les gouvernements réfléchissent à des lois pour mieux encadrer la responsabilité des plateformes numériques. Dans un monde ultra-connecté, l’éducation aux médias est essentielle pour développer un esprit critique face aux informations circulant en ligne. Apprendre à distinguer une source fiable d’une source douteuse est devenu une compétence indispensable. À long terme, une meilleure sensibilisation des internautes et une réglementation adaptée pourraient contribuer à réduire l’impact négatif des réseaux sociaux sur l’opinion publique.",
+    "passageHtml": "<p>Les réseaux sociaux sont devenus une source d’information incontournable pour de nombreuses personnes. Ils permettent de partager des actualités en temps réel, mais posent également des problèmes de désinformation. Les fake news se propagent rapidement et influencent l’opinion publique sur des sujets sensibles. Certaines plateformes ont mis en place des algorithmes pour limiter la diffusion de contenus trompeurs. Cependant, ces mesures ne sont pas toujours suffisantes pour endiguer la désinformation, qui continue de se répandre à grande échelle.</p>\n<p>Les utilisateurs sont encouragés à vérifier leurs sources avant de relayer une information. Malgré cela, beaucoup partagent des contenus sans en vérifier la véracité, contribuant ainsi à la diffusion d’informations erronées. Les influenceurs et personnalités publiques jouent un rôle majeur dans la formation de l’opinion, car leurs publications sont largement suivies et reprises. De plus, certaines campagnes de désinformation sont orchestrées de manière intentionnelle pour manipuler les opinions sur des sujets politiques, économiques ou sociaux.</p>\n<p>Les gouvernements réfléchissent à des lois pour mieux encadrer la responsabilité des plateformes numériques. Dans un monde ultra-connecté, l’éducation aux médias est essentielle pour développer un esprit critique face aux informations circulant en ligne. Apprendre à distinguer une source fiable d’une source douteuse est devenu une compétence indispensable. À long terme, une meilleure sensibilisation des internautes et une réglementation adaptée pourraient contribuer à réduire l’impact négatif des réseaux sociaux sur l’opinion publique.</p>\n",
+    "options": [
+      "L'augmentation du prix des abonnements.",
+      "La propagation des fake news.",
+      "La disparition des médias traditionnels.",
+      "L'absence de vidéos en ligne."
+    ],
+    "correctIndex": 1,
+    "explanation": "L'article met en évidence la propagation rapide des fake news sur les réseaux sociaux, qui constitue un risque majeur pour l'opinion publique.",
+    "passage_html": "<p>Les réseaux sociaux sont devenus une source d’information incontournable pour de nombreuses personnes. Ils permettent de partager des actualités en temps réel, mais posent également des problèmes de désinformation. Les fake news se propagent rapidement et influencent l’opinion publique sur des sujets sensibles. Certaines plateformes ont mis en place des algorithmes pour limiter la diffusion de contenus trompeurs. Cependant, ces mesures ne sont pas toujours suffisantes pour endiguer la désinformation, qui continue de se répandre à grande échelle.</p>\n<p>Les utilisateurs sont encouragés à vérifier leurs sources avant de relayer une information. Malgré cela, beaucoup partagent des contenus sans en vérifier la véracité, contribuant ainsi à la diffusion d’informations erronées. Les influenceurs et personnalités publiques jouent un rôle majeur dans la formation de l’opinion, car leurs publications sont largement suivies et reprises. De plus, certaines campagnes de désinformation sont orchestrées de manière intentionnelle pour manipuler les opinions sur des sujets politiques, économiques ou sociaux.</p>\n<p>Les gouvernements réfléchissent à des lois pour mieux encadrer la responsabilité des plateformes numériques. Dans un monde ultra-connecté, l’éducation aux médias est essentielle pour développer un esprit critique face aux informations circulant en ligne. Apprendre à distinguer une source fiable d’une source douteuse est devenu une compétence indispensable. À long terme, une meilleure sensibilisation des internautes et une réglementation adaptée pourraient contribuer à réduire l’impact négatif des réseaux sociaux sur l’opinion publique.</p>\n",
+    "correct_index": 1,
+    "correct_text": "La propagation des fake news."
+  },
+  {
+    "number": 37,
+    "prompt": "37.Quel est l’objectif principal de cet article ?",
+    "passage": "Les Jeux Olympiques sont bien plus qu’un événement sportif, ils représentent une opportunité économique majeure pour les villes hôtes. L’organisation de cette compétition attire des millions de visiteurs, stimule le secteur du tourisme et génère d’importants revenus pour les commerces locaux. Cependant, la construction des infrastructures, comme les stades et les villages olympiques, implique des investissements colossaux. Dans certains cas, ces installations deviennent inutilisées après les Jeux, entraînant des coûts d’entretien élevés pour les municipalités. Malgré ces défis, les Jeux Olympiques contribuent à moderniser les transports et à améliorer l’image de la ville organisatrice à l’international. Certains pays voient également cet événement comme un moyen d’attirer des investisseurs étrangers. Toutefois, des critiques émergent sur l’augmentation du coût de la vie pour les habitants et les risques de déplacements forcés liés aux travaux d’aménagement. La question de la rentabilité des Jeux reste donc un sujet de débat parmi les économistes et les gouvernements.",
+    "passageHtml": "<p>Les Jeux Olympiques sont bien plus qu’un événement sportif, ils représentent une opportunité économique majeure pour les villes hôtes. L’organisation de cette compétition attire des millions de visiteurs, stimule le secteur du tourisme et génère d’importants revenus pour les commerces locaux. Cependant, la construction des infrastructures, comme les stades et les villages olympiques, implique des investissements colossaux. Dans certains cas, ces installations deviennent inutilisées après les Jeux, entraînant des coûts d’entretien élevés pour les municipalités.</p>\n<p>Malgré ces défis, les Jeux Olympiques contribuent à moderniser les transports et à améliorer l’image de la ville organisatrice à l’international. Certains pays voient également cet événement comme un moyen d’attirer des investisseurs étrangers. Toutefois, des critiques émergent sur l’augmentation du coût de la vie pour les habitants et les risques de déplacements forcés liés aux travaux d’aménagement. La question de la rentabilité des Jeux reste donc un sujet de débat parmi les économistes et les gouvernements.</p>\n",
+    "options": [
+      "Expliquer l'histoire des premiers Jeux Olympiques.",
+      "Décrire les différentes disciplines olympiques.",
+      "Présenter l'impact économique des Jeux Olympiques.",
+      "Comparer les Jeux Olympiques d'été et d'hiver."
+    ],
+    "correctIndex": 2,
+    "explanation": "L'article se concentre sur les effets économiques des Jeux Olympiques, notamment les bénéfices et les défis financiers pour les villes hôtes.",
+    "passage_html": "<p>Les Jeux Olympiques sont bien plus qu’un événement sportif, ils représentent une opportunité économique majeure pour les villes hôtes. L’organisation de cette compétition attire des millions de visiteurs, stimule le secteur du tourisme et génère d’importants revenus pour les commerces locaux. Cependant, la construction des infrastructures, comme les stades et les villages olympiques, implique des investissements colossaux. Dans certains cas, ces installations deviennent inutilisées après les Jeux, entraînant des coûts d’entretien élevés pour les municipalités.</p>\n<p>Malgré ces défis, les Jeux Olympiques contribuent à moderniser les transports et à améliorer l’image de la ville organisatrice à l’international. Certains pays voient également cet événement comme un moyen d’attirer des investisseurs étrangers. Toutefois, des critiques émergent sur l’augmentation du coût de la vie pour les habitants et les risques de déplacements forcés liés aux travaux d’aménagement. La question de la rentabilité des Jeux reste donc un sujet de débat parmi les économistes et les gouvernements.</p>\n",
+    "correct_index": 2,
+    "correct_text": "Présenter l'impact économique des Jeux Olympiques."
+  },
+  {
+    "number": 38,
+    "prompt": "38.Quel est l’un des risques économiques liés aux Jeux Olympiques ?",
+    "passage": "Les Jeux Olympiques sont bien plus qu’un événement sportif, ils représentent une opportunité économique majeure pour les villes hôtes. L’organisation de cette compétition attire des millions de visiteurs, stimule le secteur du tourisme et génère d’importants revenus pour les commerces locaux. Cependant, la construction des infrastructures, comme les stades et les villages olympiques, implique des investissements colossaux. Dans certains cas, ces installations deviennent inutilisées après les Jeux, entraînant des coûts d’entretien élevés pour les municipalités. Malgré ces défis, les Jeux Olympiques contribuent à moderniser les transports et à améliorer l’image de la ville organisatrice à l’international. Certains pays voient également cet événement comme un moyen d’attirer des investisseurs étrangers. Toutefois, des critiques émergent sur l’augmentation du coût de la vie pour les habitants et les risques de déplacements forcés liés aux travaux d’aménagement. La question de la rentabilité des Jeux reste donc un sujet de débat parmi les économistes et les gouvernements.",
+    "passageHtml": "<p>Les Jeux Olympiques sont bien plus qu’un événement sportif, ils représentent une opportunité économique majeure pour les villes hôtes. L’organisation de cette compétition attire des millions de visiteurs, stimule le secteur du tourisme et génère d’importants revenus pour les commerces locaux. Cependant, la construction des infrastructures, comme les stades et les villages olympiques, implique des investissements colossaux. Dans certains cas, ces installations deviennent inutilisées après les Jeux, entraînant des coûts d’entretien élevés pour les municipalités.</p>\n<p>Malgré ces défis, les Jeux Olympiques contribuent à moderniser les transports et à améliorer l’image de la ville organisatrice à l’international. Certains pays voient également cet événement comme un moyen d’attirer des investisseurs étrangers. Toutefois, des critiques émergent sur l’augmentation du coût de la vie pour les habitants et les risques de déplacements forcés liés aux travaux d’aménagement. La question de la rentabilité des Jeux reste donc un sujet de débat parmi les économistes et les gouvernements.</p>\n",
+    "options": [
+      "La fermeture des hôtels pendant l'événement.",
+      "La construction d'infrastructures coûteuses.",
+      "La suppression des compétitions les plus populaires.",
+      "L'interdiction des sponsors privés."
+    ],
+    "correctIndex": 1,
+    "explanation": "Le texte mentionne que la construction des infrastructures nécessaires pour les Jeux Olympiques, comme les stades et les villages olympiques, représente un investissement colossal, ce qui peut constituer un risque économique si ces installations deviennent inutilisées après l'événement.",
+    "passage_html": "<p>Les Jeux Olympiques sont bien plus qu’un événement sportif, ils représentent une opportunité économique majeure pour les villes hôtes. L’organisation de cette compétition attire des millions de visiteurs, stimule le secteur du tourisme et génère d’importants revenus pour les commerces locaux. Cependant, la construction des infrastructures, comme les stades et les villages olympiques, implique des investissements colossaux. Dans certains cas, ces installations deviennent inutilisées après les Jeux, entraînant des coûts d’entretien élevés pour les municipalités.</p>\n<p>Malgré ces défis, les Jeux Olympiques contribuent à moderniser les transports et à améliorer l’image de la ville organisatrice à l’international. Certains pays voient également cet événement comme un moyen d’attirer des investisseurs étrangers. Toutefois, des critiques émergent sur l’augmentation du coût de la vie pour les habitants et les risques de déplacements forcés liés aux travaux d’aménagement. La question de la rentabilité des Jeux reste donc un sujet de débat parmi les économistes et les gouvernements.</p>\n",
+    "correct_index": 1,
+    "correct_text": "La construction d'infrastructures coûteuses."
+  },
+  {
+    "number": 39,
+    "prompt": "39.De quoi traite principalement cet article ?",
+    "passage": "Avec l’avènement des plateformes de streaming comme Netflix et Disney+, l’industrie du cinéma a dû s’adapter à de nouveaux défis. De nombreux spectateurs préfèrent regarder des films depuis chez eux, ce qui a réduit la fréquentation des salles de cinéma. Pour attirer à nouveau le public, les studios investissent dans des expériences immersives comme les projections en 4DX et IMAX. Malgré ces efforts, certaines salles ont dû fermer, incapables de rivaliser avec l’offre de contenu à la demande. Les plateformes de streaming offrent aux réalisateurs une plus grande liberté artistique en leur permettant de produire des films sans passer par les circuits traditionnels. De plus, elles facilitent l’accès à des productions internationales, élargissant ainsi les choix pour les spectateurs. Toutefois, certains critiques estiment que la diversité des films diminue, car les algorithmes privilégient les contenus les plus populaires. Le débat sur l’avenir du cinéma reste donc ouvert entre les défenseurs du grand écran et ceux qui privilégient le confort du streaming.",
+    "passageHtml": "<p>Avec l’avènement des plateformes de streaming comme Netflix et Disney+, l’industrie du cinéma a dû s’adapter à de nouveaux défis. De nombreux spectateurs préfèrent regarder des films depuis chez eux, ce qui a réduit la fréquentation des salles de cinéma. Pour attirer à nouveau le public, les studios investissent dans des expériences immersives comme les projections en 4DX et IMAX. Malgré ces efforts, certaines salles ont dû fermer, incapables de rivaliser avec l’offre de contenu à la demande.</p>\n<p>Les plateformes de streaming offrent aux réalisateurs une plus grande liberté artistique en leur permettant de produire des films sans passer par les circuits traditionnels. De plus, elles facilitent l’accès à des productions internationales, élargissant ainsi les choix pour les spectateurs. Toutefois, certains critiques estiment que la diversité des films diminue, car les algorithmes privilégient les contenus les plus populaires. Le débat sur l’avenir du cinéma reste donc ouvert entre les défenseurs du grand écran et ceux qui privilégient le confort du streaming.</p>\n",
+    "options": [
+      "L'évolution du cinéma muet.",
+      "La place des effets spéciaux dans les productions modernes.",
+      "L'influence du streaming sur l'industrie du cinéma.",
+      "L'importance des festivals de films."
+    ],
+    "correctIndex": 2,
+    "explanation": "L'article se concentre sur l'impact des plateformes de streaming sur l'industrie du cinéma, en mettant en lumière les défis pour les salles de cinéma et les changements dans les productions cinématographiques.",
+    "passage_html": "<p>Avec l’avènement des plateformes de streaming comme Netflix et Disney+, l’industrie du cinéma a dû s’adapter à de nouveaux défis. De nombreux spectateurs préfèrent regarder des films depuis chez eux, ce qui a réduit la fréquentation des salles de cinéma. Pour attirer à nouveau le public, les studios investissent dans des expériences immersives comme les projections en 4DX et IMAX. Malgré ces efforts, certaines salles ont dû fermer, incapables de rivaliser avec l’offre de contenu à la demande.</p>\n<p>Les plateformes de streaming offrent aux réalisateurs une plus grande liberté artistique en leur permettant de produire des films sans passer par les circuits traditionnels. De plus, elles facilitent l’accès à des productions internationales, élargissant ainsi les choix pour les spectateurs. Toutefois, certains critiques estiment que la diversité des films diminue, car les algorithmes privilégient les contenus les plus populaires. Le débat sur l’avenir du cinéma reste donc ouvert entre les défenseurs du grand écran et ceux qui privilégient le confort du streaming.</p>\n",
+    "correct_index": 2,
+    "correct_text": "L'influence du streaming sur l'industrie du cinéma."
+  },
+  {
+    "number": 40,
+    "prompt": "40.Quel impact le streaming a-t-il eu sur les salles de cinéma ?",
+    "passage": "Avec l’avènement des plateformes de streaming comme Netflix et Disney+, l’industrie du cinéma a dû s’adapter à de nouveaux défis. De nombreux spectateurs préfèrent regarder des films depuis chez eux, ce qui a réduit la fréquentation des salles de cinéma. Pour attirer à nouveau le public, les studios investissent dans des expériences immersives comme les projections en 4DX et IMAX. Malgré ces efforts, certaines salles ont dû fermer, incapables de rivaliser avec l’offre de contenu à la demande. Les plateformes de streaming offrent aux réalisateurs une plus grande liberté artistique en leur permettant de produire des films sans passer par les circuits traditionnels. De plus, elles facilitent l’accès à des productions internationales, élargissant ainsi les choix pour les spectateurs. Toutefois, certains critiques estiment que la diversité des films diminue, car les algorithmes privilégient les contenus les plus populaires. Le débat sur l’avenir du cinéma reste donc ouvert entre les défenseurs du grand écran et ceux qui privilégient le confort du streaming.",
+    "passageHtml": "<p>Avec l’avènement des plateformes de streaming comme Netflix et Disney+, l’industrie du cinéma a dû s’adapter à de nouveaux défis. De nombreux spectateurs préfèrent regarder des films depuis chez eux, ce qui a réduit la fréquentation des salles de cinéma. Pour attirer à nouveau le public, les studios investissent dans des expériences immersives comme les projections en 4DX et IMAX. Malgré ces efforts, certaines salles ont dû fermer, incapables de rivaliser avec l’offre de contenu à la demande.</p>\n<p>Les plateformes de streaming offrent aux réalisateurs une plus grande liberté artistique en leur permettant de produire des films sans passer par les circuits traditionnels. De plus, elles facilitent l’accès à des productions internationales, élargissant ainsi les choix pour les spectateurs. Toutefois, certains critiques estiment que la diversité des films diminue, car les algorithmes privilégient les contenus les plus populaires. Le débat sur l’avenir du cinéma reste donc ouvert entre les défenseurs du grand écran et ceux qui privilégient le confort du streaming.</p>\n",
+    "options": [
+      "La disparition des films en version originale.",
+      "La fermeture de certaines salles de cinéma.",
+      "L'interdiction des projections en IMAX.",
+      "La réduction du nombre de réalisateurs indépendants."
+    ],
+    "correctIndex": 1,
+    "explanation": "Le texte mentionne que certaines salles de cinéma ont dû fermer car elles n'ont pas pu rivaliser avec l'offre de contenu à la demande proposée par les plateformes de streaming.",
+    "passage_html": "<p>Avec l’avènement des plateformes de streaming comme Netflix et Disney+, l’industrie du cinéma a dû s’adapter à de nouveaux défis. De nombreux spectateurs préfèrent regarder des films depuis chez eux, ce qui a réduit la fréquentation des salles de cinéma. Pour attirer à nouveau le public, les studios investissent dans des expériences immersives comme les projections en 4DX et IMAX. Malgré ces efforts, certaines salles ont dû fermer, incapables de rivaliser avec l’offre de contenu à la demande.</p>\n<p>Les plateformes de streaming offrent aux réalisateurs une plus grande liberté artistique en leur permettant de produire des films sans passer par les circuits traditionnels. De plus, elles facilitent l’accès à des productions internationales, élargissant ainsi les choix pour les spectateurs. Toutefois, certains critiques estiment que la diversité des films diminue, car les algorithmes privilégient les contenus les plus populaires. Le débat sur l’avenir du cinéma reste donc ouvert entre les défenseurs du grand écran et ceux qui privilégient le confort du streaming.</p>\n",
+    "correct_index": 1,
+    "correct_text": "La fermeture de certaines salles de cinéma."
+  }
+]

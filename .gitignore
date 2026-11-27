@@ -1,0 +1,23 @@
+# Python
+venv/
+__pycache__/
+*.py[cod]
+.Python
+
+# Browser profiles (Cloudflare / login sessions)
+.chrome-tef-profile/
+.chrome-2026-profile/
+.chrome-*/
+
+# Scraper temp work
+**/_work/
+*.log
+
+# Oversized PDFs (GitHub limit 100 MB) — keep locally, do not push
+premium-plan/4-expression-orale/section-a.pdf
+premium-plan/4-expression-orale/section-b.pdf
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/

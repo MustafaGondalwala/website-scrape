@@ -1,0 +1,682 @@
+[
+  {
+    "number": 1,
+    "prompt": "1.Dans ce document :",
+    "passage": "PRIX CHOC Promotion exceptionnelle: Du premier au sept novembre, profitez d’une remise extraordinaire sur les tablettes de chocolat! 1 tablette achetée: 5€90 2 tablettes achetées: -10% sur la deuxième tablette 3 tablettes achetées: -20% sur le total",
+    "passageHtml": "<p>PRIX CHOC</p>\n<p> Promotion exceptionnelle:<br>\n Du premier au sept novembre, profitez d’une remise extraordinaire sur les tablettes de chocolat!</p>\n<p>1 tablette achetée:<br>\n 5€90</p>\n<p>2 tablettes achetées:<br>\n -10% sur la deuxième tablette</p>\n<p>3 tablettes achetées:<br>\n -20% sur le total</p>\n",
+    "options": [
+      "la promotion dure sept jours.",
+      "les trois remises sont identiques.",
+      "la promotion concerne les bonbons au chocolat.",
+      "la remise n'a pas de date de fin."
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "passage_html": "<p>PRIX CHOC</p>\n<p> Promotion exceptionnelle:<br>\n Du premier au sept novembre, profitez d’une remise extraordinaire sur les tablettes de chocolat!</p>\n<p>1 tablette achetée:<br>\n 5€90</p>\n<p>2 tablettes achetées:<br>\n -10% sur la deuxième tablette</p>\n<p>3 tablettes achetées:<br>\n -20% sur le total</p>\n",
+    "correct_index": 0,
+    "correct_text": "la promotion dure sept jours."
+  },
+  {
+    "number": 2,
+    "prompt": "2.Dans ce document, on demande",
+    "passage": "En raison du tournage d’une série pour la télévision, votre rue sera bloquée à partir de 19h00 demain soir. Merci de déplacer votre véhicule avant cette heure s’il est garé dans la rue. Nous nous excusons des dérangements que cela peut occasionner.",
+    "passageHtml": "<p>En raison du tournage d’une série pour la télévision, votre rue sera bloquée à partir de 19h00 demain soir. Merci de déplacer votre véhicule avant cette heure s’il est garé dans la rue.</p>\n<p>Nous nous excusons des dérangements que cela peut occasionner.</p>\n",
+    "options": [
+      "de ne pas circuler durant la journée.",
+      "de venir participer au tournage d'un film.",
+      "d'éviter de faire trop de bruit après 19 heures.",
+      "de ne pas laisser sa voiture stationnée dans la rue."
+    ],
+    "correctIndex": 3,
+    "explanation": "On demande aux gens de déplacer leur véhicule avant 19h00 parce que la rue sera bloquée pour le tournage d'une série.",
+    "passage_html": "<p>En raison du tournage d’une série pour la télévision, votre rue sera bloquée à partir de 19h00 demain soir. Merci de déplacer votre véhicule avant cette heure s’il est garé dans la rue.</p>\n<p>Nous nous excusons des dérangements que cela peut occasionner.</p>\n",
+    "correct_index": 3,
+    "correct_text": "de ne pas laisser sa voiture stationnée dans la rue."
+  },
+  {
+    "number": 3,
+    "prompt": "3.Ce document s’adresse :",
+    "passage": "Qui accueille vos clients quand votre secrétaire part déposer le courrier ? AVEC LE SERVICE COLLECTE, C’EST LA POSTE QUI VIENT CHERCHER VOTRE COURRIER ! Confiez à La Poste la collecte de votre courrier pour vous consacrer à l’essentiel: vos clients. Parce que les besoins de votre entreprise en matière de courrier sont spécifiques, La Poste a conçu des services pour en simplifier la gestion. Pour en savoir plus, composez le: 0820 80 2001",
+    "passageHtml": "<p>Qui accueille vos clients quand votre secrétaire part déposer le courrier ?</p>\n<p>AVEC LE SERVICE COLLECTE, C’EST LA POSTE QUI VIENT CHERCHER VOTRE COURRIER !</p>\n<p>Confiez à La Poste la collecte de votre courrier pour vous consacrer à l’essentiel: vos clients.</p>\n<p>Parce que les besoins de votre entreprise en matière de courrier sont spécifiques, La Poste a conçu des services pour en simplifier la gestion.</p>\n<p>Pour en savoir plus, composez le: 0820 80 2001</p>\n",
+    "options": [
+      "aux collectionneurs de timbres.",
+      "au personnel de La Poste.",
+      "aux chefs d'entreprise.",
+      "aux secrétaires."
+    ],
+    "correctIndex": 2,
+    "explanation": "Le document parle de simplifier la gestion du courrier pour permettre aux entreprises de se concentrer sur leurs clients. Il s'adresse donc aux chefs d'entreprise, pas aux secrétaires ou employés de La Poste.",
+    "passage_html": "<p>Qui accueille vos clients quand votre secrétaire part déposer le courrier ?</p>\n<p>AVEC LE SERVICE COLLECTE, C’EST LA POSTE QUI VIENT CHERCHER VOTRE COURRIER !</p>\n<p>Confiez à La Poste la collecte de votre courrier pour vous consacrer à l’essentiel: vos clients.</p>\n<p>Parce que les besoins de votre entreprise en matière de courrier sont spécifiques, La Poste a conçu des services pour en simplifier la gestion.</p>\n<p>Pour en savoir plus, composez le: 0820 80 2001</p>\n",
+    "correct_index": 2,
+    "correct_text": "aux chefs d'entreprise."
+  },
+  {
+    "number": 4,
+    "prompt": "4.Si on laisse ses coordonnées, on peut :",
+    "passage": "Une semaine de concerts et de fête à Vianden Pour sa 6º édition, Blues à gogo joue la carte de la diversité et vous invite à voyager avec Youssouf N’Diolo, Paul Walker, Amalia Reihnardt, Betty Smith et des dizaines d’artistes. Blues à gogo, c’est aussi des rencontres autour du blues, des expositions, des animations de rues et des stages. Association Coup d’bleu 83, rue du Sanatorium Parc Hauser 9425 Vianden, Luxembourg Je souhaite en savoir plus: Nom: Prénom: Courriel: Tél. (facultatif):",
+    "passageHtml": "<p>Une semaine de concerts et de fête à Vianden</p>\n<p>Pour sa 6º édition, Blues à gogo joue la carte de la diversité et vous invite à voyager avec Youssouf N’Diolo, Paul Walker, Amalia Reihnardt, Betty Smith et des dizaines d’artistes.</p>\n<p>Blues à gogo, c’est aussi des rencontres autour du blues, des expositions, des animations de rues et des stages.</p>\n<p>Association Coup d’bleu<br>\n 83, rue du Sanatorium Parc Hauser 9425 Vianden, Luxembourg</p>\n<p>Je souhaite en savoir plus:<br>\n Nom:<br>\n Prénom:<br>\n Courriel:<br>\n Tél. (facultatif):</p>\n",
+    "options": [
+      "rencontrer les artistes.",
+      "obtenir des informations.",
+      "recevoir des places de concert.",
+      "participer gratuitement au festival."
+    ],
+    "correctIndex": 1,
+    "explanation": "Le formulaire à la fin du document permet aux gens de laisser leurs coordonnées s’ils souhaitent \"en savoir plus\". Cela signifie qu’on peut obtenir des informations, pas forcément des billets ou une rencontre avec les artistes.",
+    "passage_html": "<p>Une semaine de concerts et de fête à Vianden</p>\n<p>Pour sa 6º édition, Blues à gogo joue la carte de la diversité et vous invite à voyager avec Youssouf N’Diolo, Paul Walker, Amalia Reihnardt, Betty Smith et des dizaines d’artistes.</p>\n<p>Blues à gogo, c’est aussi des rencontres autour du blues, des expositions, des animations de rues et des stages.</p>\n<p>Association Coup d’bleu<br>\n 83, rue du Sanatorium Parc Hauser 9425 Vianden, Luxembourg</p>\n<p>Je souhaite en savoir plus:<br>\n Nom:<br>\n Prénom:<br>\n Courriel:<br>\n Tél. (facultatif):</p>\n",
+    "correct_index": 1,
+    "correct_text": "obtenir des informations."
+  },
+  {
+    "number": 5,
+    "prompt": "5.Ce document est :",
+    "passage": "Qui accueille vos clients quand votre secrétaire part déposer le courrier ? AVEC LE SERVICE COLLECTE, C’EST LA POSTE QUI VIENT CHERCHER VOTRE COURRIER ! Confiez à La Poste la collecte de votre courrier pour vous consacrer à l’essentiel: vos clients. Parce que les besoins de votre entreprise en matière de courrier sont spécifiques, La Poste a conçu des services pour en simplifier la gestion. Pour en savoir plus, composez le: 0820 80 2001",
+    "passageHtml": "<p>Qui accueille vos clients quand votre secrétaire part déposer le courrier ?</p>\n<p>AVEC LE SERVICE COLLECTE, C’EST LA POSTE QUI VIENT CHERCHER VOTRE COURRIER !</p>\n<p>Confiez à La Poste la collecte de votre courrier pour vous consacrer à l’essentiel: vos clients.</p>\n<p>Parce que les besoins de votre entreprise en matière de courrier sont spécifiques, La Poste a conçu des services pour en simplifier la gestion.</p>\n<p>Pour en savoir plus, composez le: 0820 80 2001</p>\n",
+    "options": [
+      "un courrier d'invitation.",
+      "une lettre de réclamation.",
+      "une annonce publicitaire.",
+      "un compte-rendu de réunion."
+    ],
+    "correctIndex": 2,
+    "explanation": "Le document fait la promotion d’un service offert par La Poste pour collecter le courrier des entreprises. Il vise à convaincre le lecteur d’utiliser ce service, donc c’est bien une annonce publicitaire.",
+    "passage_html": "<p>Qui accueille vos clients quand votre secrétaire part déposer le courrier ?</p>\n<p>AVEC LE SERVICE COLLECTE, C’EST LA POSTE QUI VIENT CHERCHER VOTRE COURRIER !</p>\n<p>Confiez à La Poste la collecte de votre courrier pour vous consacrer à l’essentiel: vos clients.</p>\n<p>Parce que les besoins de votre entreprise en matière de courrier sont spécifiques, La Poste a conçu des services pour en simplifier la gestion.</p>\n<p>Pour en savoir plus, composez le: 0820 80 2001</p>\n",
+    "correct_index": 2,
+    "correct_text": "une annonce publicitaire."
+  },
+  {
+    "number": 6,
+    "prompt": "6.Ce document est :",
+    "passage": "En raison du tournage d’une série pour la télévision, votre rue sera bloquée à partir de 19h00 demain soir. Merci de déplacer votre véhicule avant cette heure s’il est garé dans la rue. Nous nous excusons des dérangements que cela peut occasionner.",
+    "passageHtml": "<p>En raison du tournage d’une série pour la télévision, votre rue sera bloquée à partir de 19h00 demain soir. Merci de déplacer votre véhicule avant cette heure s’il est garé dans la rue.</p>\n<p>Nous nous excusons des dérangements que cela peut occasionner.</p>\n",
+    "options": [
+      "un mot amical.",
+      "une note publique.",
+      "une consigne de sécurité.",
+      "une publicité pour la télé."
+    ],
+    "correctIndex": 1,
+    "explanation": "Ce document informe les habitants d’un blocage de rue pour un tournage télé, avec une demande claire de déplacer leur voiture. C’est donc une note publique, destinée à prévenir les résidents.",
+    "passage_html": "<p>En raison du tournage d’une série pour la télévision, votre rue sera bloquée à partir de 19h00 demain soir. Merci de déplacer votre véhicule avant cette heure s’il est garé dans la rue.</p>\n<p>Nous nous excusons des dérangements que cela peut occasionner.</p>\n",
+    "correct_index": 1,
+    "correct_text": "une note publique."
+  },
+  {
+    "number": 7,
+    "prompt": "7.L’événement se passera :",
+    "passage": "Monsieur et Madame Merad recevront pour leurs filles Olivia et Martine Samedi 5 août à partir de 21h à la salle des fêtes de Laval 3, Place de la Mairie. R.S.V.P 41 rue Saint Denis – H2W 2M5 Montréal, Québec 514-187-3254",
+    "passageHtml": "<p>Monsieur et Madame Merad recevront pour leurs filles</p>\n<p>Olivia et Martine</p>\n<p>Samedi 5 août à partir de 21h à la salle des fêtes de Laval 3, Place de la Mairie.</p>\n<p>R.S.V.P 41 rue Saint Denis – H2W 2M5 Montréal, Québec 514-187-3254</p>\n",
+    "options": [
+      "dans un restaurant.",
+      "chez Olivia et Martine.",
+      "sur une place publique.",
+      "dans une salle municipale."
+    ],
+    "correctIndex": 3,
+    "explanation": "L'événement est spécifiquement mentionné comme se déroulant \"à la salle des fêtes de Laval\". Les salles des fêtes sont souvent des lieux municipaux, donc la réponse correcte est D. dans une salle municipale.",
+    "passage_html": "<p>Monsieur et Madame Merad recevront pour leurs filles</p>\n<p>Olivia et Martine</p>\n<p>Samedi 5 août à partir de 21h à la salle des fêtes de Laval 3, Place de la Mairie.</p>\n<p>R.S.V.P 41 rue Saint Denis – H2W 2M5 Montréal, Québec 514-187-3254</p>\n",
+    "correct_index": 3,
+    "correct_text": "dans une salle municipale."
+  },
+  {
+    "number": 8,
+    "prompt": "8._____ aux lois de la République, la loi sur la bioéthique sera soumise à des discussions approfondies par le Parlement, mais aussi par un collectif citoyen.",
+    "passage": "",
+    "passageHtml": "",
+    "options": [
+      "Semblables",
+      "En conséquence",
+      "Grâce à",
+      "Conformément"
+    ],
+    "correctIndex": 3,
+    "explanation": "",
+    "passage_html": "",
+    "correct_index": 3,
+    "correct_text": "Conformément"
+  },
+  {
+    "number": 9,
+    "prompt": "9.J’ai toujours abhorré les pseudosciences, et surtout leurs créateurs, mais il est vrai que _____ me fascinent par leur absurdité.",
+    "passage": "",
+    "passageHtml": "",
+    "options": [
+      "quelques",
+      "quelqu'un",
+      "aucun",
+      "d'aucun"
+    ],
+    "correctIndex": 3,
+    "explanation": "",
+    "passage_html": "",
+    "correct_index": 3,
+    "correct_text": "d'aucun"
+  },
+  {
+    "number": 10,
+    "prompt": "10.Bouleversés par cet événement tragique, nous vous adressons nos plus sincères ______.",
+    "passage": "",
+    "passageHtml": "",
+    "options": [
+      "compassions",
+      "sympathies",
+      "consolations",
+      "condoléances"
+    ],
+    "correctIndex": 3,
+    "explanation": "",
+    "passage_html": "",
+    "correct_index": 3,
+    "correct_text": "condoléances"
+  },
+  {
+    "number": 11,
+    "prompt": "11.La police estime à _____ milliers le nombre de manifestants.",
+    "passage": "",
+    "passageHtml": "",
+    "options": [
+      "quelques",
+      "beaucoup de",
+      "certains",
+      "de multiple"
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "passage_html": "",
+    "correct_index": 0,
+    "correct_text": "quelques"
+  },
+  {
+    "number": 12,
+    "prompt": "12.La crise liée au Covid-19 n’a fait qu’accentuer _____ : en effet, ceux n’ayant pas accès à internet se sentent de plus en plus exclus de la vie sociale et économique.",
+    "passage": "",
+    "passageHtml": "",
+    "options": [
+      "la facture numérique",
+      "l'isolement numérique",
+      "le saint-internet",
+      "la séparation digitale"
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "passage_html": "",
+    "correct_index": 1,
+    "correct_text": "l'isolement numérique"
+  },
+  {
+    "number": 13,
+    "prompt": "13.Le gouvernement souhaite tirer les leçons de la crise financière, mais il doit cependant connaître tous _____ de celle-ci pour faire des propositions concrètes pour les entreprises.",
+    "passage": "",
+    "passageHtml": "",
+    "options": [
+      "les conséquences",
+      "les objectifs",
+      "les fondements",
+      "les tenants et aboutissants"
+    ],
+    "correctIndex": 3,
+    "explanation": "",
+    "passage_html": "",
+    "correct_index": 3,
+    "correct_text": "les tenants et aboutissants"
+  },
+  {
+    "number": 14,
+    "prompt": "14.(1)",
+    "passage": "À l’Île-du-Prince-Édouard, les professionnels de l’immobilier s’inquiètent de la hausse des prix, qui (1) _____ l’achat d’une première maison de plus en plus difficile. En effet, les maisons unifamiliales abordables sont rares. Les acheteurs se tournent de plus en plus vers des options moins chères qui permettent, malgré tout, de devenir (2) _____.",
+    "passageHtml": "<p> À l’Île-du-Prince-Édouard, les professionnels de l’immobilier s’inquiètent de la hausse des prix, qui (1) _____ l’achat d’une première maison de plus en plus difficile. En effet, les maisons unifamiliales abordables sont rares. Les acheteurs se tournent de plus en plus vers des options moins chères qui permettent, malgré tout, de devenir (2) _____.</p>\n",
+    "options": [
+      "fait",
+      "devient",
+      "permet",
+      "rend"
+    ],
+    "correctIndex": 3,
+    "explanation": "",
+    "passage_html": "<p> À l’Île-du-Prince-Édouard, les professionnels de l’immobilier s’inquiètent de la hausse des prix, qui (1) _____ l’achat d’une première maison de plus en plus difficile. En effet, les maisons unifamiliales abordables sont rares. Les acheteurs se tournent de plus en plus vers des options moins chères qui permettent, malgré tout, de devenir (2) _____.</p>\n",
+    "correct_index": 3,
+    "correct_text": "rend"
+  },
+  {
+    "number": 15,
+    "prompt": "15.(2)",
+    "passage": "À l’Île-du-Prince-Édouard, les professionnels de l’immobilier s’inquiètent de la hausse des prix, qui (1) _____ l’achat d’une première maison de plus en plus difficile. En effet, les maisons unifamiliales abordables sont rares. Les acheteurs se tournent de plus en plus vers des options moins chères qui permettent, malgré tout, de devenir (2) _____.",
+    "passageHtml": "<p> À l’Île-du-Prince-Édouard, les professionnels de l’immobilier s’inquiètent de la hausse des prix, qui (1) _____ l’achat d’une première maison de plus en plus difficile. En effet, les maisons unifamiliales abordables sont rares. Les acheteurs se tournent de plus en plus vers des options moins chères qui permettent, malgré tout, de devenir (2) _____.</p>\n",
+    "options": [
+      "locataire",
+      "propriétaire",
+      "bailleur",
+      "colocataire"
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "passage_html": "<p> À l’Île-du-Prince-Édouard, les professionnels de l’immobilier s’inquiètent de la hausse des prix, qui (1) _____ l’achat d’une première maison de plus en plus difficile. En effet, les maisons unifamiliales abordables sont rares. Les acheteurs se tournent de plus en plus vers des options moins chères qui permettent, malgré tout, de devenir (2) _____.</p>\n",
+    "correct_index": 1,
+    "correct_text": "propriétaire"
+  },
+  {
+    "number": 16,
+    "prompt": "16.(1)",
+    "passage": "Le point d’ironie Depuis longtemps, ceux qui manient les mots réclament des signes de ponctuation exprimant l’ironie et (1) _____, concepts très proches. Mais il s’est révélé difficile de prévenir les lecteurs que le sens de certaines phrases allait (2) _____ de ce qui était écrit, ou même qu’il s’agissait d’une signification opposée.",
+    "passageHtml": "<p>Le point d’ironie</p>\n<p> Depuis longtemps, ceux qui manient les mots réclament des signes de ponctuation exprimant l’ironie et (1) _____, concepts très proches. Mais il s’est révélé difficile de prévenir les lecteurs que le sens de certaines phrases allait (2) _____ de ce qui était écrit, ou même qu’il s’agissait d’une signification opposée.</p>\n",
+    "options": [
+      "l'ignorance",
+      "le sarcasme",
+      "la subtilité",
+      "le tragique"
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "passage_html": "<p>Le point d’ironie</p>\n<p> Depuis longtemps, ceux qui manient les mots réclament des signes de ponctuation exprimant l’ironie et (1) _____, concepts très proches. Mais il s’est révélé difficile de prévenir les lecteurs que le sens de certaines phrases allait (2) _____ de ce qui était écrit, ou même qu’il s’agissait d’une signification opposée.</p>\n",
+    "correct_index": 1,
+    "correct_text": "le sarcasme"
+  },
+  {
+    "number": 17,
+    "prompt": "17.(2)",
+    "passage": "Le point d’ironie Depuis longtemps, ceux qui manient les mots réclament des signes de ponctuation exprimant l’ironie et (1) _____ , concepts très proches. Mais il s’est révélé difficile de prévenir les lecteurs que le sens de certaines phrases allait (2) _____ de ce qui était écrit, ou même qu’il s’agissait d’une signification opposée.",
+    "passageHtml": "<p> Le point d’ironie</p>\n<p> Depuis longtemps, ceux qui manient les mots réclament des signes de ponctuation exprimant l’ironie et (1) _____ , concepts très proches. Mais il s’est révélé difficile de prévenir les lecteurs que le sens de certaines phrases allait (2) _____ de ce qui était écrit, ou même qu’il s’agissait d’une signification opposée.</p>\n",
+    "options": [
+      "au-delà",
+      "plus loin",
+      "contrairement",
+      "dans le sens"
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "passage_html": "<p> Le point d’ironie</p>\n<p> Depuis longtemps, ceux qui manient les mots réclament des signes de ponctuation exprimant l’ironie et (1) _____ , concepts très proches. Mais il s’est révélé difficile de prévenir les lecteurs que le sens de certaines phrases allait (2) _____ de ce qui était écrit, ou même qu’il s’agissait d’une signification opposée.</p>\n",
+    "correct_index": 2,
+    "correct_text": "contrairement"
+  },
+  {
+    "number": 18,
+    "prompt": "18.À quelle offre d’emploi ne peut-on pas postuler électroniquement ?",
+    "passage": "Offre 1 Rejoignez notre équipe en tant que développeur spécialisé en IA. Concevez et implémentez des algorithmes d’apprentissage automatique pour résoudre des problèmes complexes. Maîtrise de Python requise. Salaire compétitif, équipe dynamique et flexibilité au niveau du télétravail. Candidatures acceptées par e-mail uniquement. Offre 2 À ce poste, vous aidez nos clients à trouver les produits dont ils ont besoin. De plus, vous êtes responsable de l’organisation des rayons et vous assurez un environnement propre et accueillant. Esprit d’équipe et bon sens de l’organisation appréciés. Venez déposer votre CV directement auprès d’un responsable en magasin. Offre 3 Rejoignez notre centre de soins de santé. Nous offrons un soutien essentiel et de la compassion à nos patients et à leur famille. Licence en soins infirmiers et expérience dans le domaine médical essentiels. CV et lettre de motivation à envoyer avant la fin du mois. Offre 4 Rejoignez notre équipe de nettoyage ! Assurez la propreté des locaux et des espaces communs. Aucune expérience nécessaire, formation fournie. Postes à temps plein et temps partiel disponibles. Contactez-nous par téléphone pour plus d’informations, nous serons ravis d’échanger avec vous.",
+    "passageHtml": "<p>Offre 1<br>\n Rejoignez notre équipe en tant que développeur spécialisé en IA. Concevez et implémentez des algorithmes d’apprentissage automatique pour résoudre des problèmes complexes. Maîtrise de Python requise. Salaire compétitif, équipe dynamique et flexibilité au niveau du télétravail. Candidatures acceptées par e-mail uniquement.</p>\n<p>Offre 2<br>\n À ce poste, vous aidez nos clients à trouver les produits dont ils ont besoin. De plus, vous êtes responsable de l’organisation des rayons et vous assurez un environnement propre et accueillant. Esprit d’équipe et bon sens de l’organisation appréciés. Venez déposer votre CV directement auprès d’un responsable en magasin.</p>\n<p>Offre 3<br>\n Rejoignez notre centre de soins de santé. Nous offrons un soutien essentiel et de la compassion à nos patients et à leur famille. Licence en soins infirmiers et expérience dans le domaine médical essentiels. CV et lettre de motivation à envoyer avant la fin du mois.</p>\n<p>Offre 4<br>\n Rejoignez notre équipe de nettoyage ! Assurez la propreté des locaux et des espaces communs. Aucune expérience nécessaire, formation fournie. Postes à temps plein et temps partiel disponibles. Contactez-nous par téléphone pour plus d’informations, nous serons ravis d’échanger avec vous.</p>\n",
+    "options": [
+      "Offre 1",
+      "Offre 2",
+      "Offre 3",
+      "Offre 4"
+    ],
+    "correctIndex": 1,
+    "explanation": "Tu ne peux pas postuler en ligne à l'offre 2, car elle demande de déposer ton CV directement en magasin. Les autres offres permettent un contact par e-mail ou téléphone, donc elles peuvent se faire électroniquement.",
+    "passage_html": "<p>Offre 1<br>\n Rejoignez notre équipe en tant que développeur spécialisé en IA. Concevez et implémentez des algorithmes d’apprentissage automatique pour résoudre des problèmes complexes. Maîtrise de Python requise. Salaire compétitif, équipe dynamique et flexibilité au niveau du télétravail. Candidatures acceptées par e-mail uniquement.</p>\n<p>Offre 2<br>\n À ce poste, vous aidez nos clients à trouver les produits dont ils ont besoin. De plus, vous êtes responsable de l’organisation des rayons et vous assurez un environnement propre et accueillant. Esprit d’équipe et bon sens de l’organisation appréciés. Venez déposer votre CV directement auprès d’un responsable en magasin.</p>\n<p>Offre 3<br>\n Rejoignez notre centre de soins de santé. Nous offrons un soutien essentiel et de la compassion à nos patients et à leur famille. Licence en soins infirmiers et expérience dans le domaine médical essentiels. CV et lettre de motivation à envoyer avant la fin du mois.</p>\n<p>Offre 4<br>\n Rejoignez notre équipe de nettoyage ! Assurez la propreté des locaux et des espaces communs. Aucune expérience nécessaire, formation fournie. Postes à temps plein et temps partiel disponibles. Contactez-nous par téléphone pour plus d’informations, nous serons ravis d’échanger avec vous.</p>\n",
+    "correct_index": 1,
+    "correct_text": "Offre 2"
+  },
+  {
+    "number": 19,
+    "prompt": "19.Quel extrait fait référence à des éléments religieux ?",
+    "passage": "Extrait 1 Le palais épiscopal était un vaste et bel hôtel bâti en pierre au commencement du siècle dernier par monseigneur Henri Puget […]. Ce palais était un vrai logis seigneurial. Tout y avait grand air, les appartements de l’évêque, les salons, les chambres, la cour d’honneur, fort large, avec promenoirs à arcades, selon l’ancienne mode florentine, les jardins plantés de magnifiques arbres. Extrait 2 Il y a bientôt un an que Fantine, Dahlia, Zéphine et Favourite nous demandent de leur faire une surprise. Nous la leur avons promise solennellement. Elles nous en parlent toujours, à moi surtout. […] Nos belles me disent sans cesse : Tholomyès, quand accoucheras-tu de ta surprise ? […] Le moment me semble venu. Extrait 3 Une heure environ avant le coucher du soleil, un homme qui voyageait à pied entrait dans la petite ville de Digne. Les rares habitants qui se trouvaient en ce moment à leurs fenêtres ou sur le seuil de leurs maisons regardaient ce voyageur avec une sorte d’inquiétude. Il était difficile de rencontrer un passant d’un aspect plus misérable. Extrait 4 Il prenait ses repas toujours seul, avec un livre ouvert devant lui où il lisait. Il avait une petite bibliothèque bien faite. Il aimait les livres; les livres sont des amis froids et sûrs. […] Depuis qu’il était à Montreuil-sur-mer, on remarquait que d’année en année son langage devenait plus poli, plus choisi et plus doux.",
+    "passageHtml": "<p>Extrait 1<br>\n Le palais épiscopal était un vaste et bel hôtel bâti en pierre au commencement du siècle dernier par monseigneur Henri Puget […]. Ce palais était un vrai logis seigneurial. Tout y avait grand air, les appartements de l’évêque, les salons, les chambres, la cour d’honneur, fort large, avec promenoirs à arcades, selon l’ancienne mode florentine, les jardins plantés de magnifiques arbres.</p>\n<p>Extrait 2<br>\n Il y a bientôt un an que Fantine, Dahlia, Zéphine et Favourite nous demandent de leur faire une surprise. Nous la leur avons promise solennellement. Elles nous en parlent toujours, à moi surtout. […] Nos belles me disent sans cesse : Tholomyès, quand accoucheras-tu de ta surprise ? […] Le moment me semble venu.</p>\n<p>Extrait 3<br>\n Une heure environ avant le coucher du soleil, un homme qui voyageait à pied entrait dans la petite ville de Digne. Les rares habitants qui se trouvaient en ce moment à leurs fenêtres ou sur le seuil de leurs maisons regardaient ce voyageur avec une sorte d’inquiétude. Il était difficile de rencontrer un passant d’un aspect plus misérable.</p>\n<p>Extrait 4<br>\n Il prenait ses repas toujours seul, avec un livre ouvert devant lui où il lisait. Il avait une petite bibliothèque bien faite. Il aimait les livres; les livres sont des amis froids et sûrs. […] Depuis qu’il était à Montreuil-sur-mer, on remarquait que d’année en année son langage devenait plus poli, plus choisi et plus doux.</p>\n",
+    "options": [
+      "Extrait 1",
+      "Extrait 2",
+      "Extrait 3",
+      "Extrait 4"
+    ],
+    "correctIndex": 0,
+    "explanation": "L'extrait 1 mentionne un \"palais épiscopal\" et un \"évêque\", des éléments clairement liés à la religion.",
+    "passage_html": "<p>Extrait 1<br>\n Le palais épiscopal était un vaste et bel hôtel bâti en pierre au commencement du siècle dernier par monseigneur Henri Puget […]. Ce palais était un vrai logis seigneurial. Tout y avait grand air, les appartements de l’évêque, les salons, les chambres, la cour d’honneur, fort large, avec promenoirs à arcades, selon l’ancienne mode florentine, les jardins plantés de magnifiques arbres.</p>\n<p>Extrait 2<br>\n Il y a bientôt un an que Fantine, Dahlia, Zéphine et Favourite nous demandent de leur faire une surprise. Nous la leur avons promise solennellement. Elles nous en parlent toujours, à moi surtout. […] Nos belles me disent sans cesse : Tholomyès, quand accoucheras-tu de ta surprise ? […] Le moment me semble venu.</p>\n<p>Extrait 3<br>\n Une heure environ avant le coucher du soleil, un homme qui voyageait à pied entrait dans la petite ville de Digne. Les rares habitants qui se trouvaient en ce moment à leurs fenêtres ou sur le seuil de leurs maisons regardaient ce voyageur avec une sorte d’inquiétude. Il était difficile de rencontrer un passant d’un aspect plus misérable.</p>\n<p>Extrait 4<br>\n Il prenait ses repas toujours seul, avec un livre ouvert devant lui où il lisait. Il avait une petite bibliothèque bien faite. Il aimait les livres; les livres sont des amis froids et sûrs. […] Depuis qu’il était à Montreuil-sur-mer, on remarquait que d’année en année son langage devenait plus poli, plus choisi et plus doux.</p>\n",
+    "correct_index": 0,
+    "correct_text": "Extrait 1"
+  },
+  {
+    "number": 20,
+    "prompt": "20.Laquelle de ces spécialités n’est pas consommée toute l’année ?",
+    "passage": "Spécialité 1 La poutine, c’est un plat emblématique au Québec. Il s’agit de frites sur lesquelles on ajoute du « fromage en crotte » (en petites boulettes) fondu, le tout nappé de sauce brune. De nombreux restos revisite ce plat populaire avec des produits de qualité : crevettes, canard ou homard ! Spécialité 2 Comme aux États-Unis, le burger fait presque figure de plat national. Le choix de la viande est primordial. Le top est celui élaboré avec du bœuf de l’Alberta. Pour dévorer un bon burger, il faut aller dans les vrais restos et les pubs, qui servent d’excellentes viandes tendres et fraîches. Spécialité 3 La tire, une tradition typiquement québécoise. À la sortie de l’hiver, les citadins se retrouvent pour célébrer « la fête au Sucre ». Le sirop d’érable est chauffé, puis étalé sur la neige qui le fige presque instantanément. On y ajoute un bâtonnet et ça donne une super sucette ! Spécialité 4 Le clamato est un étonnant jus de tomate relevé de bouillon de palourde (dont on sent à peine le goût) et d’épices, qui entre surtout dans la composition du César, cousin canadien du bloody mary. Interdit aux mineurs, et à consommer avec modération, il vous réchauffera et vous fera plaisir.",
+    "passageHtml": "<p>Spécialité 1<br>\n La poutine, c’est un plat emblématique au Québec. Il s’agit de frites sur lesquelles on ajoute du « fromage en crotte » (en petites boulettes) fondu, le tout nappé de sauce brune. De nombreux restos revisite ce plat populaire avec des produits de qualité : crevettes, canard ou homard !</p>\n<p>Spécialité 2<br>\n Comme aux États-Unis, le burger fait presque figure de plat national. Le choix de la viande est primordial. Le top est celui élaboré avec du bœuf de l’Alberta. Pour dévorer un bon burger, il faut aller dans les vrais restos et les pubs, qui servent d’excellentes viandes tendres et fraîches.</p>\n<p>Spécialité 3<br>\n La tire, une tradition typiquement québécoise. À la sortie de l’hiver, les citadins se retrouvent pour célébrer « la fête au Sucre ». Le sirop d’érable est chauffé, puis étalé sur la neige qui le fige presque instantanément. On y ajoute un bâtonnet et ça donne une super sucette !</p>\n<p>Spécialité 4<br>\n Le clamato est un étonnant jus de tomate relevé de bouillon de palourde (dont on sent à peine le goût) et d’épices, qui entre surtout dans la composition du César, cousin canadien du bloody mary. Interdit aux mineurs, et à consommer avec modération, il vous réchauffera et vous fera plaisir.</p>\n",
+    "options": [
+      "Spécialité 1",
+      "Spécialité 2",
+      "Spécialité 3",
+      "Spécialité 4"
+    ],
+    "correctIndex": 2,
+    "explanation": "La tire est consommée principalement à la sortie de l'hiver, lors de la fête au sucre, donc elle n'est pas disponible toute l'année.",
+    "passage_html": "<p>Spécialité 1<br>\n La poutine, c’est un plat emblématique au Québec. Il s’agit de frites sur lesquelles on ajoute du « fromage en crotte » (en petites boulettes) fondu, le tout nappé de sauce brune. De nombreux restos revisite ce plat populaire avec des produits de qualité : crevettes, canard ou homard !</p>\n<p>Spécialité 2<br>\n Comme aux États-Unis, le burger fait presque figure de plat national. Le choix de la viande est primordial. Le top est celui élaboré avec du bœuf de l’Alberta. Pour dévorer un bon burger, il faut aller dans les vrais restos et les pubs, qui servent d’excellentes viandes tendres et fraîches.</p>\n<p>Spécialité 3<br>\n La tire, une tradition typiquement québécoise. À la sortie de l’hiver, les citadins se retrouvent pour célébrer « la fête au Sucre ». Le sirop d’érable est chauffé, puis étalé sur la neige qui le fige presque instantanément. On y ajoute un bâtonnet et ça donne une super sucette !</p>\n<p>Spécialité 4<br>\n Le clamato est un étonnant jus de tomate relevé de bouillon de palourde (dont on sent à peine le goût) et d’épices, qui entre surtout dans la composition du César, cousin canadien du bloody mary. Interdit aux mineurs, et à consommer avec modération, il vous réchauffera et vous fera plaisir.</p>\n",
+    "correct_index": 2,
+    "correct_text": "Spécialité 3"
+  },
+  {
+    "number": 21,
+    "prompt": "21.Laquelle de ces formations peut permettre de devenir avocat ?",
+    "passage": "Formation 1 Ce nouveau cursus proposé par notre université se donne pour objectif de dispenser une formation initiale de base dans les différents champs disciplinaires du droit afin de permettre à l’étudiant de construire un projet professionnel débouchant sur le choix d’une spécialisation Master en. Formation 2 Cette formation a pour but de fournir aux étudiants des connaissances solides en mathématiques pures et appliquées tout en gardant un contact étroit avec les disciplines voisines (informatique et physique). La formation vise aussi à assurer une connaissance du monde professionnel et socio-économique. Formation 3 S’engager dans une LAS permet de se constituer un dossier solide afin de postuler en médecine et dans d’autres filières médicales. Chaque étudiant peut postuler deux fois pendant sa licence. Des capacités d’accueil par filière médicale sont réservées à chaque type de LAS, selon les parcours et le niveau. Formation 4 Ce parcours d’études propose à tous les bacheliers des enseignements de littérature française, de littérature comparée et de francophonie, de linguistique et stylistique françaises, de langue et littérature latines et grecques. L’objectif est de former des spécialistes de l’écrit, de l’analyse des textes et des documents.",
+    "passageHtml": "<p>Formation 1<br>\n Ce nouveau cursus proposé par notre université se donne pour objectif de dispenser une formation initiale de base dans les différents champs disciplinaires du droit afin de permettre à l’étudiant de construire un projet professionnel débouchant sur le choix d’une spécialisation Master en.</p>\n<p>Formation 2<br>\n Cette formation a pour but de fournir aux étudiants des connaissances solides en mathématiques pures et appliquées tout en gardant un contact étroit avec les disciplines voisines (informatique et physique). La formation vise aussi à assurer une connaissance du monde professionnel et socio-économique.</p>\n<p>Formation 3<br>\n S’engager dans une LAS permet de se constituer un dossier solide afin de postuler en médecine et dans d’autres filières médicales. Chaque étudiant peut postuler deux fois pendant sa licence. Des capacités d’accueil par filière médicale sont réservées à chaque type de LAS, selon les parcours et le niveau.</p>\n<p>Formation 4<br>\n Ce parcours d’études propose à tous les bacheliers des enseignements de littérature française, de littérature comparée et de francophonie, de linguistique et stylistique françaises, de langue et littérature latines et grecques. L’objectif est de former des spécialistes de l’écrit, de l’analyse des textes et des documents.</p>\n",
+    "options": [
+      "Formation 1",
+      "Formation 2",
+      "Formation 3",
+      "Formation 4"
+    ],
+    "correctIndex": 0,
+    "explanation": "La formation 1 est en droit, et permet de se spécialiser dans un Master, ce qui est le parcours typique pour devenir avocat.",
+    "passage_html": "<p>Formation 1<br>\n Ce nouveau cursus proposé par notre université se donne pour objectif de dispenser une formation initiale de base dans les différents champs disciplinaires du droit afin de permettre à l’étudiant de construire un projet professionnel débouchant sur le choix d’une spécialisation Master en.</p>\n<p>Formation 2<br>\n Cette formation a pour but de fournir aux étudiants des connaissances solides en mathématiques pures et appliquées tout en gardant un contact étroit avec les disciplines voisines (informatique et physique). La formation vise aussi à assurer une connaissance du monde professionnel et socio-économique.</p>\n<p>Formation 3<br>\n S’engager dans une LAS permet de se constituer un dossier solide afin de postuler en médecine et dans d’autres filières médicales. Chaque étudiant peut postuler deux fois pendant sa licence. Des capacités d’accueil par filière médicale sont réservées à chaque type de LAS, selon les parcours et le niveau.</p>\n<p>Formation 4<br>\n Ce parcours d’études propose à tous les bacheliers des enseignements de littérature française, de littérature comparée et de francophonie, de linguistique et stylistique françaises, de langue et littérature latines et grecques. L’objectif est de former des spécialistes de l’écrit, de l’analyse des textes et des documents.</p>\n",
+    "correct_index": 0,
+    "correct_text": "Formation 1"
+  },
+  {
+    "number": 22,
+    "prompt": "22.Quel graphique correspond au commentaire suivant ?",
+    "passage": "La refonte de notre plateforme numérique va bon train. Il semble cependant qu’un léger retard ait été pris quant à la rédaction d’outils promotionnels, qui est en-deçà des autres indicateurs.",
+    "passageHtml": "<p>La refonte de notre plateforme numérique va bon train. Il semble cependant qu’un léger retard ait été pris quant à la rédaction d’outils promotionnels, qui est en-deçà des autres indicateurs.</p>\n",
+    "options": [
+      "Graphique 1",
+      "Graphique 2",
+      "Graphique 3",
+      "Graphique 4"
+    ],
+    "correctIndex": 3,
+    "explanation": "",
+    "passage_html": "<p>La refonte de notre plateforme numérique va bon train. Il semble cependant qu’un léger retard ait été pris quant à la rédaction d’outils promotionnels, qui est en-deçà des autres indicateurs.</p>\n",
+    "correct_index": 3,
+    "correct_text": "Graphique 4"
+  },
+  {
+    "number": 23,
+    "prompt": "23.D’après l’article, on peut conclure que la Solideo est financée par …",
+    "passage": "La Solideo est un établissement public dont la mission revient à réaliser et superviser la construction des structures pérennes liées aux prochains Jeux olympiques et paralympiques en France. Par structures pérennes, nous entendons les équipements rénovés ou construits dédiés aux entraînements des sportifs et aux compétitions, mais aussi les ponts, les passerelles, ou encore les nouveaux quartiers de logements neufs sortis de terre pour les athlètes et qui seront laissés en héritage aux populations après la compétition. Nous sommes par ailleurs maître d’ouvrage sur certaines opérations de construction. Nos ambitions se fondent sur trois piliers: la promotion des TPE, PME et structures de l’économie sociale et solidaire, la mise en place de chantiers de construction socialement exemplaires, et l’insertion professionnelle.",
+    "passageHtml": "<p>La Solideo est un établissement public dont la mission revient à réaliser et superviser la construction des structures pérennes liées aux prochains Jeux olympiques et paralympiques en France. Par structures pérennes, nous entendons les équipements rénovés ou construits dédiés aux entraînements des sportifs et aux compétitions, mais aussi les ponts, les passerelles, ou encore les nouveaux quartiers de logements neufs sortis de terre pour les athlètes et qui seront laissés en héritage aux populations après la compétition. Nous sommes par ailleurs maître d’ouvrage sur certaines opérations de construction.</p>\n<p>Nos ambitions se fondent sur trois piliers: la promotion des TPE, PME et structures de l’économie sociale et solidaire, la mise en place de chantiers de construction socialement exemplaires, et l’insertion professionnelle.</p>\n",
+    "options": [
+      "le Comité Olympique.",
+      "l'État français.",
+      "l'économie solidaire.",
+      "des investisseurs privés."
+    ],
+    "correctIndex": 1,
+    "explanation": "L'article ne mentionne pas directement un financement privé ou du Comité Olympique, mais plutôt l'établissement public Solideo, ce qui suggère que son financement provient de l'État français, donc l'option B est correcte.",
+    "passage_html": "<p>La Solideo est un établissement public dont la mission revient à réaliser et superviser la construction des structures pérennes liées aux prochains Jeux olympiques et paralympiques en France. Par structures pérennes, nous entendons les équipements rénovés ou construits dédiés aux entraînements des sportifs et aux compétitions, mais aussi les ponts, les passerelles, ou encore les nouveaux quartiers de logements neufs sortis de terre pour les athlètes et qui seront laissés en héritage aux populations après la compétition. Nous sommes par ailleurs maître d’ouvrage sur certaines opérations de construction.</p>\n<p>Nos ambitions se fondent sur trois piliers: la promotion des TPE, PME et structures de l’économie sociale et solidaire, la mise en place de chantiers de construction socialement exemplaires, et l’insertion professionnelle.</p>\n",
+    "correct_index": 1,
+    "correct_text": "l'État français."
+  },
+  {
+    "number": 24,
+    "prompt": "24.Après les Jeux olympiques et paralympiques",
+    "passage": "La Solideo est un établissement public dont la mission revient à réaliser et superviser la construction des structures pérennes liées aux prochains Jeux olympiques et paralympiques en France. Par structures pérennes, nous entendons les équipements rénovés ou construits dédiés aux entraînements des sportifs et aux compétitions, mais aussi les ponts, les passerelles, ou encore les nouveaux quartiers de logements neufs sortis de terre pour les athlètes et qui seront laissés en héritage aux populations après la compétition. Nous sommes par ailleurs maître d’ouvrage sur certaines opérations de construction. Nos ambitions se fondent sur trois piliers: la promotion des TPE, PME et structures de l’économie sociale et solidaire, la mise en place de chantiers de construction socialement exemplaires, et l’insertion professionnelle.",
+    "passageHtml": "<p>La Solideo est un établissement public dont la mission revient à réaliser et superviser la construction des structures pérennes liées aux prochains Jeux olympiques et paralympiques en France. Par structures pérennes, nous entendons les équipements rénovés ou construits dédiés aux entraînements des sportifs et aux compétitions, mais aussi les ponts, les passerelles, ou encore les nouveaux quartiers de logements neufs sortis de terre pour les athlètes et qui seront laissés en héritage aux populations après la compétition. Nous sommes par ailleurs maître d’ouvrage sur certaines opérations de construction.</p>\n<p>Nos ambitions se fondent sur trois piliers: la promotion des TPE, PME et structures de l’économie sociale et solidaire, la mise en place de chantiers de construction socialement exemplaires, et l’insertion professionnelle.</p>\n",
+    "options": [
+      "la Solideo sera démantelée de manière définitive.",
+      "les chantiers continueront pour favoriser la solidarité.",
+      "le Comité olympique pourra disposer des structures.",
+      "les constructions seront réutilisées par les citoyens."
+    ],
+    "correctIndex": 3,
+    "explanation": "L'article précise que les structures construites (comme les logements et équipements) seront laissées en héritage aux populations après la compétition, ce qui signifie qu'elles seront réutilisées par les citoyens. Donc, la réponse correcte est l'option D.",
+    "passage_html": "<p>La Solideo est un établissement public dont la mission revient à réaliser et superviser la construction des structures pérennes liées aux prochains Jeux olympiques et paralympiques en France. Par structures pérennes, nous entendons les équipements rénovés ou construits dédiés aux entraînements des sportifs et aux compétitions, mais aussi les ponts, les passerelles, ou encore les nouveaux quartiers de logements neufs sortis de terre pour les athlètes et qui seront laissés en héritage aux populations après la compétition. Nous sommes par ailleurs maître d’ouvrage sur certaines opérations de construction.</p>\n<p>Nos ambitions se fondent sur trois piliers: la promotion des TPE, PME et structures de l’économie sociale et solidaire, la mise en place de chantiers de construction socialement exemplaires, et l’insertion professionnelle.</p>\n",
+    "correct_index": 3,
+    "correct_text": "les constructions seront réutilisées par les citoyens."
+  },
+  {
+    "number": 25,
+    "prompt": "25.Les auteurs de ce document…",
+    "passage": "À votre demande, les services de la DRAC ont pu constater la possibilité de déplacer le logo de l’ENSCI, réalisé en céramique et actuellement fixé sur le mur principal du hall de l’ancien bâtiment de l’école. Ce logo, commandé dans le cadre du dispositif 1% artistique, avait pour fonction de marquer l’identité de l’école. Sa présence dans ce bâtiment qui n’abrite plus les activités de l’ENSCI n’a aujourd’hui plus lieu d’être. Votre volonté d’installer ce logo dans les nouveaux locaux de l’ENSCI apparaît légitime, à la condition que cette installation n’interfère pas avec l’œuvre de Felice V., également réalisée dans le cadre du 1% et qui se prolonge partiellement dans le hall d’accueil.",
+    "passageHtml": "<p>À votre demande, les services de la DRAC ont pu constater la possibilité de déplacer le logo de l’ENSCI, réalisé en céramique et actuellement fixé sur le mur principal du hall de l’ancien bâtiment de l’école. Ce logo, commandé dans le cadre du dispositif 1% artistique, avait pour fonction de marquer l’identité de l’école. Sa présence dans ce bâtiment qui n’abrite plus les activités de l’ENSCI n’a aujourd’hui plus lieu d’être. Votre volonté d’installer ce logo dans les nouveaux locaux de l’ENSCI apparaît légitime, à la condition que cette installation n’interfère pas avec l’œuvre de Felice V., également réalisée dans le cadre du 1% et qui se prolonge partiellement dans le hall d’accueil.</p>\n",
+    "options": [
+      "accèdent à une requête.",
+      "rechignent à statuer.",
+      "récusent une demande.",
+      "règlent un litige."
+    ],
+    "correctIndex": 0,
+    "explanation": "Le texte indique que les services de la DRAC ont constaté la possibilité de déplacer le logo, ce qui suggère qu'ils acceptent en principe cette demande (à condition que l'installation respecte certaines conditions, comme ne pas interférer avec l'œuvre de Felice V.). Ils n'ont pas refusé ou hésité à statuer, donc ils \"accèdent\" à la requête.",
+    "passage_html": "<p>À votre demande, les services de la DRAC ont pu constater la possibilité de déplacer le logo de l’ENSCI, réalisé en céramique et actuellement fixé sur le mur principal du hall de l’ancien bâtiment de l’école. Ce logo, commandé dans le cadre du dispositif 1% artistique, avait pour fonction de marquer l’identité de l’école. Sa présence dans ce bâtiment qui n’abrite plus les activités de l’ENSCI n’a aujourd’hui plus lieu d’être. Votre volonté d’installer ce logo dans les nouveaux locaux de l’ENSCI apparaît légitime, à la condition que cette installation n’interfère pas avec l’œuvre de Felice V., également réalisée dans le cadre du 1% et qui se prolonge partiellement dans le hall d’accueil.</p>\n",
+    "correct_index": 0,
+    "correct_text": "accèdent à une requête."
+  },
+  {
+    "number": 26,
+    "prompt": "26.On peut déduire que l’objet d’art dont il est question dans ce document est …",
+    "passage": "À votre demande, les services de la DRAC ont pu constater la possibilité de déplacer le logo de l’ENSCI, réalisé en céramique et actuellement fixé sur le mur principal du hall de l’ancien bâtiment de l’école. Ce logo, commandé dans le cadre du dispositif 1% artistique, avait pour fonction de marquer l’identité de l’école. Sa présence dans ce bâtiment qui n’abrite plus les activités de l’ENSCI n’a aujourd’hui plus lieu d’être. Votre volonté d’installer ce logo dans les nouveaux locaux de l’ENSCI apparaît légitime, à la condition que cette installation n’interfère pas avec l’œuvre de Felice V., également réalisée dans le cadre du 1% et qui se prolonge partiellement dans le hall d’accueil.",
+    "passageHtml": "<p>À votre demande, les services de la DRAC ont pu constater la possibilité de déplacer le logo de l’ENSCI, réalisé en céramique et actuellement fixé sur le mur principal du hall de l’ancien bâtiment de l’école. Ce logo, commandé dans le cadre du dispositif 1% artistique, avait pour fonction de marquer l’identité de l’école. Sa présence dans ce bâtiment qui n’abrite plus les activités de l’ENSCI n’a aujourd’hui plus lieu d’être. Votre volonté d’installer ce logo dans les nouveaux locaux de l’ENSCI apparaît légitime, à la condition que cette installation n’interfère pas avec l’œuvre de Felice V., également réalisée dans le cadre du 1% et qui se prolonge partiellement dans le hall d’accueil.</p>\n",
+    "options": [
+      "une peinture.",
+      "un bâtiment.",
+      "une sculpture.",
+      "un objet immatériel."
+    ],
+    "correctIndex": 2,
+    "explanation": "Le texte décrit le logo comme étant \"réalisé en céramique\", ce qui implique qu'il s'agit d'une œuvre physique en trois dimensions. La céramique est un matériau utilisé pour créer des sculptures, pas des peintures ou des objets immatériels. Par conséquent, cet objet d'art est une sculpture.",
+    "passage_html": "<p>À votre demande, les services de la DRAC ont pu constater la possibilité de déplacer le logo de l’ENSCI, réalisé en céramique et actuellement fixé sur le mur principal du hall de l’ancien bâtiment de l’école. Ce logo, commandé dans le cadre du dispositif 1% artistique, avait pour fonction de marquer l’identité de l’école. Sa présence dans ce bâtiment qui n’abrite plus les activités de l’ENSCI n’a aujourd’hui plus lieu d’être. Votre volonté d’installer ce logo dans les nouveaux locaux de l’ENSCI apparaît légitime, à la condition que cette installation n’interfère pas avec l’œuvre de Felice V., également réalisée dans le cadre du 1% et qui se prolonge partiellement dans le hall d’accueil.</p>\n",
+    "correct_index": 2,
+    "correct_text": "une sculpture."
+  },
+  {
+    "number": 27,
+    "prompt": "27.Ce document a été délivré par des…",
+    "passage": "Récépissé de déclaration de main-courante Ce jour, Mme Castro Valérie, demeurant à Nouméa, a effectué une déclaration de main-courante inscrite au registre sous le numéro 205836 relative aux faits suivants : différends entre époux/concubins. Les << faits », tels que précisés dans le présent récépissé, sont strictement indicatifs et ne préjugent en aucune manière des qualifications qui pourraient être retenues dans l'hypothèse d'instances judiciaires. Si la version des faits exprimée dans le texte de cette main-courante s'avérait être erronée, le recours à un arbitrage faisant autorité serait requis. Est rappelé également qu'aux termes de l'arrêté autorisant la création dans les commissariats de police d'un traitement automatisé du registre de main-courante, la délivrance ultérieure d'un extrait de déclaration est subordonnée à l'accord de l'autorité judiciaire.",
+    "passageHtml": "<p>Récépissé de déclaration de main-courante</p>\n<p>Ce jour, Mme Castro Valérie, demeurant à Nouméa, a effectué une déclaration de main-courante inscrite au registre sous le numéro 205836 relative aux faits suivants : différends entre époux/concubins.</p>\n<p>Les &lt;&lt; faits », tels que précisés dans le présent récépissé, sont strictement indicatifs et ne préjugent en aucune manière des qualifications qui pourraient être retenues dans l'hypothèse d'instances judiciaires.\n\nSi la version des faits exprimée dans le texte de cette main-courante s'avérait être erronée, le recours à un arbitrage faisant autorité serait requis.\n\nEst rappelé également qu'aux termes de l'arrêté autorisant la création dans les commissariats de police d'un traitement automatisé du registre de main-courante, la délivrance ultérieure d'un extrait de déclaration est subordonnée à l'accord de l'autorité judiciaire.\n\n</p>\n",
+    "options": [
+      "gardiens de la paix.",
+      "magistrats.",
+      "officiers militaires.",
+      "autorités judiciaires."
+    ],
+    "correctIndex": 3,
+    "explanation": "Le document mentionne que l'extrait de déclaration est soumis à l'accord de l'autorité judiciaire, ce qui indique que les autorités judiciaires sont responsables de sa délivrance.",
+    "passage_html": "<p>Récépissé de déclaration de main-courante</p>\n<p>Ce jour, Mme Castro Valérie, demeurant à Nouméa, a effectué une déclaration de main-courante inscrite au registre sous le numéro 205836 relative aux faits suivants : différends entre époux/concubins.</p>\n<p>Les &lt;&lt; faits », tels que précisés dans le présent récépissé, sont strictement indicatifs et ne préjugent en aucune manière des qualifications qui pourraient être retenues dans l'hypothèse d'instances judiciaires.\n\nSi la version des faits exprimée dans le texte de cette main-courante s'avérait être erronée, le recours à un arbitrage faisant autorité serait requis.\n\nEst rappelé également qu'aux termes de l'arrêté autorisant la création dans les commissariats de police d'un traitement automatisé du registre de main-courante, la délivrance ultérieure d'un extrait de déclaration est subordonnée à l'accord de l'autorité judiciaire.\n\n</p>\n",
+    "correct_index": 3,
+    "correct_text": "autorités judiciaires."
+  },
+  {
+    "number": 28,
+    "prompt": "28.Le document précise…",
+    "passage": "Récépissé de déclaration de main-courante Ce jour, Mme Castro Valérie, demeurant à Nouméa, a effectué une déclaration de main-courante inscrite au registre sous le numéro 205836 relative aux faits suivants : différends entre époux/concubins. Les << faits », tels que précisés dans le présent récépissé, sont strictement indicatifs et ne préjugent en aucune manière des qualifications qui pourraient être retenues dans l'hypothèse d'instances judiciaires. Si la version des faits exprimée dans le texte de cette main-courante s'avérait être erronée, le recours à un arbitrage faisant autorité serait requis. Est rappelé également qu'aux termes de l'arrêté autorisant la création dans les commissariats de police d'un traitement automatisé du registre de main-courante, la délivrance ultérieure d'un extrait de déclaration est subordonnée à l'accord de l'autorité judiciaire.",
+    "passageHtml": "<p>Récépissé de déclaration de main-courante</p>\n<p>Ce jour, Mme Castro Valérie, demeurant à Nouméa, a effectué une déclaration de main-courante inscrite au registre sous le numéro 205836 relative aux faits suivants : différends entre époux/concubins.</p>\n<p>Les &lt;&lt; faits », tels que précisés dans le présent récépissé, sont strictement indicatifs et ne préjugent en aucune manière des qualifications qui pourraient être retenues dans l'hypothèse d'instances judiciaires.\n\nSi la version des faits exprimée dans le texte de cette main-courante s'avérait être erronée, le recours à un arbitrage faisant autorité serait requis.\n\nEst rappelé également qu'aux termes de l'arrêté autorisant la création dans les commissariats de police d'un traitement automatisé du registre de main-courante, la délivrance ultérieure d'un extrait de déclaration est subordonnée à l'accord de l'autorité judiciaire.\n\n</p>\n",
+    "options": [
+      "que cette main-courante a été déclarée de manière automatisée.",
+      "que la déclarante a rapporté des faits de violence conjugale.",
+      "qu'une médiation est possible pour corriger certains propos erronés.",
+      "que son contenu n'équivaut pas à un dépôt de plainte."
+    ],
+    "correctIndex": 2,
+    "explanation": "Le document précise que les faits rapportés ne préjugent pas des qualifications légales et ne constituent pas un dépôt de plainte, mais une déclaration de main-courante.",
+    "passage_html": "<p>Récépissé de déclaration de main-courante</p>\n<p>Ce jour, Mme Castro Valérie, demeurant à Nouméa, a effectué une déclaration de main-courante inscrite au registre sous le numéro 205836 relative aux faits suivants : différends entre époux/concubins.</p>\n<p>Les &lt;&lt; faits », tels que précisés dans le présent récépissé, sont strictement indicatifs et ne préjugent en aucune manière des qualifications qui pourraient être retenues dans l'hypothèse d'instances judiciaires.\n\nSi la version des faits exprimée dans le texte de cette main-courante s'avérait être erronée, le recours à un arbitrage faisant autorité serait requis.\n\nEst rappelé également qu'aux termes de l'arrêté autorisant la création dans les commissariats de police d'un traitement automatisé du registre de main-courante, la délivrance ultérieure d'un extrait de déclaration est subordonnée à l'accord de l'autorité judiciaire.\n\n</p>\n",
+    "correct_index": 2,
+    "correct_text": "qu'une médiation est possible pour corriger certains propos erronés."
+  },
+  {
+    "number": 29,
+    "prompt": "29.Cette clause de contrat est une clause…",
+    "passage": "Le prestataire s’interdira de divulguer toute information, document, donnée ou concept, dont il pourra avoir connaissance à l’occasion du présent contrat. Pour l’application de la présente clause, le prestataire répond de ses salariés comme de lui-même. Le prestataire, toutefois, ne saurait être tenu pour responsable si les éléments divulgués étaient dans le domaine public à la date de la divulgation, ou s’il en avait déjà connaissance antérieurement à la date de signature du présent contrat, ou s’il les obtenait de tiers par des moyens légitimes. Tout manquement de l’une ou l’autre des parties aux obligations qu’elle a en charge, aux termes des articles ci-dessus, entraînera, si bon semble au créancier de l’obligation inexécutée, la résiliation de plein droit au présent contrat, quinze jours après mise en demeure d’exécuter par lettre recommandée avec accusé de réception demeurée sans effet, sans préjudice de tous dommages et intérêts.",
+    "passageHtml": "<p> Le prestataire s’interdira de divulguer toute information, document, donnée ou concept, dont il pourra avoir connaissance à l’occasion du présent contrat. Pour l’application de la présente clause, le prestataire répond de ses salariés comme de lui-même. Le prestataire, toutefois, ne saurait être tenu pour responsable si les éléments divulgués étaient dans le domaine public à la date de la divulgation, ou s’il en avait déjà connaissance antérieurement à la date de signature du présent contrat, ou s’il les obtenait de tiers par des moyens légitimes.</p>\n<p>Tout manquement de l’une ou l’autre des parties aux obligations qu’elle a en charge, aux termes des articles ci-dessus, entraînera, si bon semble au créancier de l’obligation inexécutée, la résiliation de plein droit au présent contrat, quinze jours après mise en demeure d’exécuter par lettre recommandée avec accusé de réception demeurée sans effet, sans préjudice de tous dommages et intérêts.</p>\n",
+    "options": [
+      "de non-concurrence.",
+      "de cession.",
+      "de confidentialité.",
+      "de responsabilité financière."
+    ],
+    "correctIndex": 2,
+    "explanation": "La clause spécifie que le prestataire doit garder les informations confidentielles, ce qui est typique d'une clause de confidentialité. Elle interdit la divulgation de certaines informations et précise les exceptions à cette règle.",
+    "passage_html": "<p> Le prestataire s’interdira de divulguer toute information, document, donnée ou concept, dont il pourra avoir connaissance à l’occasion du présent contrat. Pour l’application de la présente clause, le prestataire répond de ses salariés comme de lui-même. Le prestataire, toutefois, ne saurait être tenu pour responsable si les éléments divulgués étaient dans le domaine public à la date de la divulgation, ou s’il en avait déjà connaissance antérieurement à la date de signature du présent contrat, ou s’il les obtenait de tiers par des moyens légitimes.</p>\n<p>Tout manquement de l’une ou l’autre des parties aux obligations qu’elle a en charge, aux termes des articles ci-dessus, entraînera, si bon semble au créancier de l’obligation inexécutée, la résiliation de plein droit au présent contrat, quinze jours après mise en demeure d’exécuter par lettre recommandée avec accusé de réception demeurée sans effet, sans préjudice de tous dommages et intérêts.</p>\n",
+    "correct_index": 2,
+    "correct_text": "de confidentialité."
+  },
+  {
+    "number": 30,
+    "prompt": "30.Les signataires du contrat peuvent y mettre fin si…",
+    "passage": "Le prestataire s’interdira de divulguer toute information, document, donnée ou concept, dont il pourra avoir connaissance à l’occasion du présent contrat. Pour l’application de la présente clause, le prestataire répond de ses salariés comme de lui-même. Le prestataire, toutefois, ne saurait être tenu pour responsable si les éléments divulgués étaient dans le domaine public à la date de la divulgation, ou s’il en avait déjà connaissance antérieurement à la date de signature du présent contrat, ou s’il les obtenait de tiers par des moyens légitimes. Tout manquement de l’une ou l’autre des parties aux obligations qu’elle a en charge, aux termes des articles ci-dessus, entraînera, si bon semble au créancier de l’obligation inexécutée, la résiliation de plein droit au présent contrat, quinze jours après mise en demeure d’exécuter par lettre recommandée avec accusé de réception demeurée sans effet, sans préjudice de tous dommages et intérêts.",
+    "passageHtml": "<p>Le prestataire s’interdira de divulguer toute information, document, donnée ou concept, dont il pourra avoir connaissance à l’occasion du présent contrat. Pour l’application de la présente clause, le prestataire répond de ses salariés comme de lui-même. Le prestataire, toutefois, ne saurait être tenu pour responsable si les éléments divulgués étaient dans le domaine public à la date de la divulgation, ou s’il en avait déjà connaissance antérieurement à la date de signature du présent contrat, ou s’il les obtenait de tiers par des moyens légitimes.</p>\n<p>Tout manquement de l’une ou l’autre des parties aux obligations qu’elle a en charge, aux termes des articles ci-dessus, entraînera, si bon semble au créancier de l’obligation inexécutée, la résiliation de plein droit au présent contrat, quinze jours après mise en demeure d’exécuter par lettre recommandée avec accusé de réception demeurée sans effet, sans préjudice de tous dommages et intérêts.</p>\n",
+    "options": [
+      "une faute intervient dans les deux semaines suivant la signature.",
+      "l'un des signataires reçoit des informations de la part d'un tiers.",
+      "l'un des signataires viole une des clauses incluses dans le contrat.",
+      "un courrier informent l'un d'eux de dédommagements à verser à l'autre."
+    ],
+    "correctIndex": 2,
+    "explanation": "La clause mentionne que le contrat peut être résilié si l'une des parties ne respecte pas ses obligations contractuelles, après une mise en demeure sans effet. Cela permet la résiliation du contrat en cas de manquement.",
+    "passage_html": "<p>Le prestataire s’interdira de divulguer toute information, document, donnée ou concept, dont il pourra avoir connaissance à l’occasion du présent contrat. Pour l’application de la présente clause, le prestataire répond de ses salariés comme de lui-même. Le prestataire, toutefois, ne saurait être tenu pour responsable si les éléments divulgués étaient dans le domaine public à la date de la divulgation, ou s’il en avait déjà connaissance antérieurement à la date de signature du présent contrat, ou s’il les obtenait de tiers par des moyens légitimes.</p>\n<p>Tout manquement de l’une ou l’autre des parties aux obligations qu’elle a en charge, aux termes des articles ci-dessus, entraînera, si bon semble au créancier de l’obligation inexécutée, la résiliation de plein droit au présent contrat, quinze jours après mise en demeure d’exécuter par lettre recommandée avec accusé de réception demeurée sans effet, sans préjudice de tous dommages et intérêts.</p>\n",
+    "correct_index": 2,
+    "correct_text": "l'un des signataires viole une des clauses incluses dans le contrat."
+  },
+  {
+    "number": 31,
+    "prompt": "31.Cet article a pour thème :",
+    "passage": "Le quartier de la Gaité-Montparnasse poursuit sa transformation. La tour Montparnasse et la gare vont subir d’importantes rénovations et de nouvelles enseignes vont s’installer d’ici 2020. Il devrait y avoir également des logements, un centre commercial, une bibliothèque, une crèche, etc. À terme, ce projet doit permettre la création de 500 à 700 emplois. À cet égard, la ville de Paris prévoit la présentation des métiers aux demandeurs d’emploi, aux jeunes et aux séniors en orientation professionnelle, la mise en place de formations préalables au recrutement. Il s’agit de mettre en place des actions concrètes pour favoriser les recrutements locaux.",
+    "passageHtml": "<p>Le quartier de la Gaité-Montparnasse poursuit sa transformation. La tour Montparnasse et la gare vont subir d’importantes rénovations et de nouvelles enseignes vont s’installer d’ici 2020. Il devrait y avoir également des logements, un centre commercial, une bibliothèque, une crèche, etc. À terme, ce projet doit permettre la création de 500 à 700 emplois. À cet égard, la ville de Paris prévoit la présentation des métiers aux demandeurs d’emploi, aux jeunes et aux séniors en orientation professionnelle, la mise en place de formations préalables au recrutement. Il s’agit de mettre en place des actions concrètes pour favoriser les recrutements locaux.</p>\n",
+    "options": [
+      "la lutte contre le chômage.",
+      "la modernisation d'un espace parisien.",
+      "la création d'un centre culturel pour toute la famille.",
+      "l'ouverture d'un centre de recherche d'emplois."
+    ],
+    "correctIndex": 1,
+    "explanation": "L'article décrit la transformation du quartier de la Gaité-Montparnasse avec la rénovation de la tour Montparnasse et de la gare, ainsi que l'ajout de nouveaux équipements. Cela correspond à la modernisation d'un espace urbain à Paris.",
+    "passage_html": "<p>Le quartier de la Gaité-Montparnasse poursuit sa transformation. La tour Montparnasse et la gare vont subir d’importantes rénovations et de nouvelles enseignes vont s’installer d’ici 2020. Il devrait y avoir également des logements, un centre commercial, une bibliothèque, une crèche, etc. À terme, ce projet doit permettre la création de 500 à 700 emplois. À cet égard, la ville de Paris prévoit la présentation des métiers aux demandeurs d’emploi, aux jeunes et aux séniors en orientation professionnelle, la mise en place de formations préalables au recrutement. Il s’agit de mettre en place des actions concrètes pour favoriser les recrutements locaux.</p>\n",
+    "correct_index": 1,
+    "correct_text": "la modernisation d'un espace parisien."
+  },
+  {
+    "number": 32,
+    "prompt": "32.Ce projet vise :",
+    "passage": "Le quartier de la Gaité-Montparnasse poursuit sa transformation. La tour Montparnasse et la gare vont subir d’importantes rénovations et de nouvelles enseignes vont s’installer d’ici 2020. Il devrait y avoir également des logements, un centre commercial, une bibliothèque, une crèche, etc. À terme, ce projet doit permettre la création de 500 à 700 emplois. À cet égard, la ville de Paris prévoit la présentation des métiers aux demandeurs d’emploi, aux jeunes et aux séniors en orientation professionnelle, la mise en place de formations préalables au recrutement. Il s’agit de mettre en place des actions concrètes pour favoriser les recrutements locaux.",
+    "passageHtml": "<p>Le quartier de la Gaité-Montparnasse poursuit sa transformation. La tour Montparnasse et la gare vont subir d’importantes rénovations et de nouvelles enseignes vont s’installer d’ici 2020. Il devrait y avoir également des logements, un centre commercial, une bibliothèque, une crèche, etc. À terme, ce projet doit permettre la création de 500 à 700 emplois. À cet égard, la ville de Paris prévoit la présentation des métiers aux demandeurs d’emploi, aux jeunes et aux séniors en orientation professionnelle, la mise en place de formations préalables au recrutement. Il s’agit de mettre en place des actions concrètes pour favoriser les recrutements locaux.</p>\n",
+    "options": [
+      "à l'amélioration des transports.",
+      "au développement d'un lieu de vie pour tous.",
+      "à développer l'accueil touristique.",
+      "à la diminution du chômage à long terme."
+    ],
+    "correctIndex": 1,
+    "explanation": "Le projet vise à créer un espace de vie avec des logements, un centre commercial, une bibliothèque, etc., en plus des emplois créés. L'objectif est de rendre le quartier plus fonctionnel et accueillant pour tous ses habitants.",
+    "passage_html": "<p>Le quartier de la Gaité-Montparnasse poursuit sa transformation. La tour Montparnasse et la gare vont subir d’importantes rénovations et de nouvelles enseignes vont s’installer d’ici 2020. Il devrait y avoir également des logements, un centre commercial, une bibliothèque, une crèche, etc. À terme, ce projet doit permettre la création de 500 à 700 emplois. À cet égard, la ville de Paris prévoit la présentation des métiers aux demandeurs d’emploi, aux jeunes et aux séniors en orientation professionnelle, la mise en place de formations préalables au recrutement. Il s’agit de mettre en place des actions concrètes pour favoriser les recrutements locaux.</p>\n",
+    "correct_index": 1,
+    "correct_text": "au développement d'un lieu de vie pour tous."
+  },
+  {
+    "number": 33,
+    "prompt": "33.Cet article traite …",
+    "passage": "En Tunisie, le taekwondo se défend bien. Malika, 36 ans, essuie les perles de sueur sur son front après un enchaînement de coups de pied. Elle est devenue adepte de l’art martial coréen en accompagnant ses deux enfants. <<< C'était difficile au départ mais je m'améliore », souffle-t-elle. La Fédération tunisienne de taekwondo (FTT) dit compter 30 000 licenciés dans plus de 500 clubs. Ces dernières années, elle a œuvré à démocratiser ce sport qui, par la rigueur et la préparation mentale requises, donne un cadre aux jeunes. Les meilleurs pourront passer professionnels ou enseigner, une aubaine dans un pays où le chômage règne. Et personne ne s'y trompe : le taekwondo plaît particulièrement dans les quartiers populaires et les régions reculées. « Son développement aide réellement les classes défavorisées », affirme le président de la FTT, qui estime que l'État devrait octroyer plus de moyens. Même si, au début, il nécessite peu de dépenses, une fois que l'on atteint un haut niveau, il faut financer les voyages pour les compétitions. A côté de Malika, les filles s'entraînent avec les hommes. « Aux championnats, nous sommes mélangés, alors ici aussi! Et tout le monde trouve ça normal », lance Chaïima, 17 ans, les yeux tournés vers les prochains Jeux olympiques.",
+    "passageHtml": "<p>En Tunisie, le taekwondo se défend bien.</p>\n<p>Malika, 36 ans, essuie les perles de sueur sur son front après un enchaînement de coups de pied. Elle est devenue adepte de l’art martial coréen en accompagnant ses deux enfants. &lt;&lt;&lt; C'était difficile au départ mais je m'améliore », souffle-t-elle.\n\nLa Fédération tunisienne de taekwondo (FTT) dit compter 30 000 licenciés dans plus de 500 clubs. Ces dernières années, elle a œuvré à démocratiser ce sport qui, par la rigueur et la préparation mentale requises, donne un cadre aux jeunes. Les meilleurs pourront passer professionnels ou enseigner, une aubaine dans un pays où le chômage règne.\n\nEt personne ne s'y trompe : le taekwondo plaît particulièrement dans les quartiers populaires et les régions reculées. « Son développement aide réellement les classes défavorisées », affirme le président de la FTT, qui estime que l'État devrait octroyer plus de moyens. Même si, au début, il nécessite peu de dépenses, une fois que l'on atteint un haut niveau, il faut financer les voyages pour les compétitions.\n\nA côté de Malika, les filles s'entraînent avec les hommes. « Aux championnats, nous sommes mélangés, alors ici aussi! Et tout le monde trouve ça normal », lance Chaïima, 17 ans, les yeux tournés vers les prochains Jeux olympiques.\n\n</p>\n",
+    "options": [
+      "D'une nouvelle forme de lutte sociale.",
+      "De l'engouement national pour un sport.",
+      "D'un art martial tunisien qui s'exporte bien.",
+      "De la difficulté à faire connaître le Taekwondo."
+    ],
+    "correctIndex": 1,
+    "explanation": "L'article met en lumière la popularité croissante du taekwondo en Tunisie, avec un nombre élevé de licenciés et de clubs. Il souligne comment ce sport se développe dans tout le pays, notamment dans les quartiers populaires et les régions reculées, ce qui témoigne de l'engouement national pour cette discipline.",
+    "passage_html": "<p>En Tunisie, le taekwondo se défend bien.</p>\n<p>Malika, 36 ans, essuie les perles de sueur sur son front après un enchaînement de coups de pied. Elle est devenue adepte de l’art martial coréen en accompagnant ses deux enfants. &lt;&lt;&lt; C'était difficile au départ mais je m'améliore », souffle-t-elle.\n\nLa Fédération tunisienne de taekwondo (FTT) dit compter 30 000 licenciés dans plus de 500 clubs. Ces dernières années, elle a œuvré à démocratiser ce sport qui, par la rigueur et la préparation mentale requises, donne un cadre aux jeunes. Les meilleurs pourront passer professionnels ou enseigner, une aubaine dans un pays où le chômage règne.\n\nEt personne ne s'y trompe : le taekwondo plaît particulièrement dans les quartiers populaires et les régions reculées. « Son développement aide réellement les classes défavorisées », affirme le président de la FTT, qui estime que l'État devrait octroyer plus de moyens. Même si, au début, il nécessite peu de dépenses, une fois que l'on atteint un haut niveau, il faut financer les voyages pour les compétitions.\n\nA côté de Malika, les filles s'entraînent avec les hommes. « Aux championnats, nous sommes mélangés, alors ici aussi! Et tout le monde trouve ça normal », lance Chaïima, 17 ans, les yeux tournés vers les prochains Jeux olympiques.\n\n</p>\n",
+    "correct_index": 1,
+    "correct_text": "De l'engouement national pour un sport."
+  },
+  {
+    "number": 34,
+    "prompt": "34.Selon cet article, le taekwondo",
+    "passage": "En Tunisie, le taekwondo se défend bien. Malika, 36 ans, essuie les perles de sueur sur son front après un enchaînement de coups de pied. Elle est devenue adepte de l’art martial coréen en accompagnant ses deux enfants. <<< C'était difficile au départ mais je m'améliore », souffle-t-elle. La Fédération tunisienne de taekwondo (FTT) dit compter 30 000 licenciés dans plus de 500 clubs. Ces dernières années, elle a œuvré à démocratiser ce sport qui, par la rigueur et la préparation mentale requises, donne un cadre aux jeunes. Les meilleurs pourront passer professionnels ou enseigner, une aubaine dans un pays où le chômage règne. Et personne ne s'y trompe : le taekwondo plaît particulièrement dans les quartiers populaires et les régions reculées. « Son développement aide réellement les classes défavorisées », affirme le président de la FTT, qui estime que l'État devrait octroyer plus de moyens. Même si, au début, il nécessite peu de dépenses, une fois que l'on atteint un haut niveau, il faut financer les voyages pour les compétitions. A côté de Malika, les filles s'entraînent avec les hommes. « Aux championnats, nous sommes mélangés, alors ici aussi! Et tout le monde trouve ça normal », lance Chaïima, 17 ans, les yeux tournés vers les prochains Jeux olympiques.",
+    "passageHtml": "<p>En Tunisie, le taekwondo se défend bien.</p>\n<p>Malika, 36 ans, essuie les perles de sueur sur son front après un enchaînement de coups de pied. Elle est devenue adepte de l’art martial coréen en accompagnant ses deux enfants. &lt;&lt;&lt; C'était difficile au départ mais je m'améliore », souffle-t-elle.\n\nLa Fédération tunisienne de taekwondo (FTT) dit compter 30 000 licenciés dans plus de 500 clubs. Ces dernières années, elle a œuvré à démocratiser ce sport qui, par la rigueur et la préparation mentale requises, donne un cadre aux jeunes. Les meilleurs pourront passer professionnels ou enseigner, une aubaine dans un pays où le chômage règne.\n\nEt personne ne s'y trompe : le taekwondo plaît particulièrement dans les quartiers populaires et les régions reculées. « Son développement aide réellement les classes défavorisées », affirme le président de la FTT, qui estime que l'État devrait octroyer plus de moyens. Même si, au début, il nécessite peu de dépenses, une fois que l'on atteint un haut niveau, il faut financer les voyages pour les compétitions.\n\nA côté de Malika, les filles s'entraînent avec les hommes. « Aux championnats, nous sommes mélangés, alors ici aussi! Et tout le monde trouve ça normal », lance Chaïima, 17 ans, les yeux tournés vers les prochains Jeux olympiques.\n\n</p>\n",
+    "options": [
+      "Possède une vraie vocation sociale.",
+      "Aide à résoudre les conflits familiaux.",
+      "Permet de gagner beaucoup d'argent.",
+      "Bénéficie de financements considérables."
+    ],
+    "correctIndex": 0,
+    "explanation": "L'article insiste sur le rôle social du taekwondo, notamment dans les quartiers populaires et les régions défavorisées. Il offre aux jeunes une structure et une opportunité de développement personnel, tout en réduisant les effets du chômage en Tunisie. Il s'agit donc d'un sport qui a une réelle vocation sociale.",
+    "passage_html": "<p>En Tunisie, le taekwondo se défend bien.</p>\n<p>Malika, 36 ans, essuie les perles de sueur sur son front après un enchaînement de coups de pied. Elle est devenue adepte de l’art martial coréen en accompagnant ses deux enfants. &lt;&lt;&lt; C'était difficile au départ mais je m'améliore », souffle-t-elle.\n\nLa Fédération tunisienne de taekwondo (FTT) dit compter 30 000 licenciés dans plus de 500 clubs. Ces dernières années, elle a œuvré à démocratiser ce sport qui, par la rigueur et la préparation mentale requises, donne un cadre aux jeunes. Les meilleurs pourront passer professionnels ou enseigner, une aubaine dans un pays où le chômage règne.\n\nEt personne ne s'y trompe : le taekwondo plaît particulièrement dans les quartiers populaires et les régions reculées. « Son développement aide réellement les classes défavorisées », affirme le président de la FTT, qui estime que l'État devrait octroyer plus de moyens. Même si, au début, il nécessite peu de dépenses, une fois que l'on atteint un haut niveau, il faut financer les voyages pour les compétitions.\n\nA côté de Malika, les filles s'entraînent avec les hommes. « Aux championnats, nous sommes mélangés, alors ici aussi! Et tout le monde trouve ça normal », lance Chaïima, 17 ans, les yeux tournés vers les prochains Jeux olympiques.\n\n</p>\n",
+    "correct_index": 0,
+    "correct_text": "Possède une vraie vocation sociale."
+  },
+  {
+    "number": 35,
+    "prompt": "35.Cet article décrit une proposition visant …",
+    "passage": "Jean-Luc Droissart rappelle que dans plusieurs secteurs économiques tels que l’Horeca et la construction, plus de 200 000 emplois restent vacants alors qu’il y a plein de main-d’œuvre disponible et qui ne demande qu’une chose : sortir de l’économie souterraine et contribuer aux cotisations sociales. Le ministre écologiste propose que les sans-papiers qui vivent en Belgique puissent postuler et, à terme, être régularisés. Questionné sur la faisabilité d’une telle proposition, il explique que l’accord de gouvernement prévoit déjà une adaptation de la réglementation en termes de permis de séjour unique afin de répondre aux besoins du marché du travail. Selon lui, la moitié des sans-papiers de Belgique pourraient être concernés. Le parti libéral flamand n’a pas tardé à réagir par la voix de son président. “Les trafiquants d’êtres humains doivent se frotter les mains. Ils peuvent attirer des gens ici en leur offrant la perspective que leur séjour illégal finira par être récompensé. C’est ainsi que l’on créera un appel d’air et que le système de l’asile sera submergé.” Il se dit, en revanche, preneur d’un débat sur la migration légale. Le président des libéraux francophones a, quant à lui, renvoyé au problème du chômage structurel. “Je suis certain que les demandeurs d’emploi wallons, bruxellois et flamands pourraient y prétendre et même y être un peu plus contraints, au risque de sanctions. Le travail des sans-papiers détourne l’attention du chômage”, a-t-il twitté. Horeca: acronyme désignant le secteur d’activités de l’hôtellerie, de la restauration et des cafés.",
+    "passageHtml": "<p>Jean-Luc Droissart rappelle que dans plusieurs secteurs économiques tels que l’Horeca et la construction, plus de 200 000 emplois restent vacants alors qu’il y a plein de main-d’œuvre disponible et qui ne demande qu’une chose : sortir de l’économie souterraine et contribuer aux cotisations sociales. Le ministre écologiste propose que les sans-papiers qui vivent en Belgique puissent postuler et, à terme, être régularisés. Questionné sur la faisabilité d’une telle proposition, il explique que l’accord de gouvernement prévoit déjà une adaptation de la réglementation en termes de permis de séjour unique afin de répondre aux besoins du marché du travail. Selon lui, la moitié des sans-papiers de Belgique pourraient être concernés.</p>\n<p>Le parti libéral flamand n’a pas tardé à réagir par la voix de son président. “Les trafiquants d’êtres humains doivent se frotter les mains. Ils peuvent attirer des gens ici en leur offrant la perspective que leur séjour illégal finira par être récompensé. C’est ainsi que l’on créera un appel d’air et que le système de l’asile sera submergé.” Il se dit, en revanche, preneur d’un débat sur la migration légale. Le président des libéraux francophones a, quant à lui, renvoyé au problème du chômage structurel. “Je suis certain que les demandeurs d’emploi wallons, bruxellois et flamands pourraient y prétendre et même y être un peu plus contraints, au risque de sanctions. Le travail des sans-papiers détourne l’attention du chômage”, a-t-il twitté.</p>\n<p>Horeca: acronyme désignant le secteur d’activités de l’hôtellerie, de la restauration et des cafés.</p>\n",
+    "options": [
+      "À régulariser les sans-papiers salariés en noir.",
+      "À assurer à terme le financement des retraites.",
+      "À combler la pénurie chronique de main-d'œuvre.",
+      "À faciliter l'emploi des réfugiés politiques qualifiés."
+    ],
+    "correctIndex": 0,
+    "explanation": "L'article présente la proposition de Jean-Luc Droissart visant à permettre aux sans-papiers de travailler dans des secteurs où il y a une pénurie de main-d'œuvre et d'être régularisés en conséquence, ce qui touche à la régularisation des sans-papiers qui travaillent de manière illégale (en noir).",
+    "passage_html": "<p>Jean-Luc Droissart rappelle que dans plusieurs secteurs économiques tels que l’Horeca et la construction, plus de 200 000 emplois restent vacants alors qu’il y a plein de main-d’œuvre disponible et qui ne demande qu’une chose : sortir de l’économie souterraine et contribuer aux cotisations sociales. Le ministre écologiste propose que les sans-papiers qui vivent en Belgique puissent postuler et, à terme, être régularisés. Questionné sur la faisabilité d’une telle proposition, il explique que l’accord de gouvernement prévoit déjà une adaptation de la réglementation en termes de permis de séjour unique afin de répondre aux besoins du marché du travail. Selon lui, la moitié des sans-papiers de Belgique pourraient être concernés.</p>\n<p>Le parti libéral flamand n’a pas tardé à réagir par la voix de son président. “Les trafiquants d’êtres humains doivent se frotter les mains. Ils peuvent attirer des gens ici en leur offrant la perspective que leur séjour illégal finira par être récompensé. C’est ainsi que l’on créera un appel d’air et que le système de l’asile sera submergé.” Il se dit, en revanche, preneur d’un débat sur la migration légale. Le président des libéraux francophones a, quant à lui, renvoyé au problème du chômage structurel. “Je suis certain que les demandeurs d’emploi wallons, bruxellois et flamands pourraient y prétendre et même y être un peu plus contraints, au risque de sanctions. Le travail des sans-papiers détourne l’attention du chômage”, a-t-il twitté.</p>\n<p>Horeca: acronyme désignant le secteur d’activités de l’hôtellerie, de la restauration et des cafés.</p>\n",
+    "correct_index": 0,
+    "correct_text": "À régulariser les sans-papiers salariés en noir."
+  },
+  {
+    "number": 36,
+    "prompt": "36.L’opposition affirme …",
+    "passage": "Jean-Luc Droissart rappelle que dans plusieurs secteurs économiques tels que l’Horeca et la construction, plus de 200 000 emplois restent vacants alors qu’il y a plein de main-d’œuvre disponible et qui ne demande qu’une chose : sortir de l’économie souterraine et contribuer aux cotisations sociales. Le ministre écologiste propose que les sans-papiers qui vivent en Belgique puissent postuler et, à terme, être régularisés. Questionné sur la faisabilité d’une telle proposition, il explique que l’accord de gouvernement prévoit déjà une adaptation de la réglementation en termes de permis de séjour unique afin de répondre aux besoins du marché du travail. Selon lui, la moitié des sans-papiers de Belgique pourraient être concernés. Le parti libéral flamand n’a pas tardé à réagir par la voix de son président. “Les trafiquants d’êtres humains doivent se frotter les mains. Ils peuvent attirer des gens ici en leur offrant la perspective que leur séjour illégal finira par être récompensé. C’est ainsi que l’on créera un appel d’air et que le système de l’asile sera submergé.” Il se dit, en revanche, preneur d’un débat sur la migration légale. Le président des libéraux francophones a, quant à lui, renvoyé au problème du chômage structurel. “Je suis certain que les demandeurs d’emploi wallons, bruxellois et flamands pourraient y prétendre et même y être un peu plus contraints, au risque de sanctions. Le travail des sans-papiers détourne l’attention du chômage”, a-t-il twitté. Horeca: acronyme désignant le secteur d’activités de l’hôtellerie, de la restauration et des cafés.",
+    "passageHtml": "<p>Jean-Luc Droissart rappelle que dans plusieurs secteurs économiques tels que l’Horeca et la construction, plus de 200 000 emplois restent vacants alors qu’il y a plein de main-d’œuvre disponible et qui ne demande qu’une chose : sortir de l’économie souterraine et contribuer aux cotisations sociales. Le ministre écologiste propose que les sans-papiers qui vivent en Belgique puissent postuler et, à terme, être régularisés. Questionné sur la faisabilité d’une telle proposition, il explique que l’accord de gouvernement prévoit déjà une adaptation de la réglementation en termes de permis de séjour unique afin de répondre aux besoins du marché du travail. Selon lui, la moitié des sans-papiers de Belgique pourraient être concernés.</p>\n<p>Le parti libéral flamand n’a pas tardé à réagir par la voix de son président. “Les trafiquants d’êtres humains doivent se frotter les mains. Ils peuvent attirer des gens ici en leur offrant la perspective que leur séjour illégal finira par être récompensé. C’est ainsi que l’on créera un appel d’air et que le système de l’asile sera submergé.” Il se dit, en revanche, preneur d’un débat sur la migration légale. Le président des libéraux francophones a, quant à lui, renvoyé au problème du chômage structurel. “Je suis certain que les demandeurs d’emploi wallons, bruxellois et flamands pourraient y prétendre et même y être un peu plus contraints, au risque de sanctions. Le travail des sans-papiers détourne l’attention du chômage”, a-t-il twitté.</p>\n<p>Horeca: acronyme désignant le secteur d’activités de l’hôtellerie, de la restauration et des cafés.</p>\n",
+    "options": [
+      "Que l'immigration illégale serait encouragée de fait.",
+      "Que les lieux d'accueil des réfugiés sont déjà saturés.",
+      "Que les sans-papiers faussent les chiffres du chômage.",
+      "Que les travailleurs belges sont prioritaires selon la loi."
+    ],
+    "correctIndex": 0,
+    "explanation": "L'opposition, représentée par le président du parti libéral flamand, soutient que cette proposition encouragerait l'immigration illégale, car elle offrirait un moyen pour les sans-papiers de régulariser leur statut, incitant ainsi potentiellement plus de personnes à entrer illégalement en Belgique.",
+    "passage_html": "<p>Jean-Luc Droissart rappelle que dans plusieurs secteurs économiques tels que l’Horeca et la construction, plus de 200 000 emplois restent vacants alors qu’il y a plein de main-d’œuvre disponible et qui ne demande qu’une chose : sortir de l’économie souterraine et contribuer aux cotisations sociales. Le ministre écologiste propose que les sans-papiers qui vivent en Belgique puissent postuler et, à terme, être régularisés. Questionné sur la faisabilité d’une telle proposition, il explique que l’accord de gouvernement prévoit déjà une adaptation de la réglementation en termes de permis de séjour unique afin de répondre aux besoins du marché du travail. Selon lui, la moitié des sans-papiers de Belgique pourraient être concernés.</p>\n<p>Le parti libéral flamand n’a pas tardé à réagir par la voix de son président. “Les trafiquants d’êtres humains doivent se frotter les mains. Ils peuvent attirer des gens ici en leur offrant la perspective que leur séjour illégal finira par être récompensé. C’est ainsi que l’on créera un appel d’air et que le système de l’asile sera submergé.” Il se dit, en revanche, preneur d’un débat sur la migration légale. Le président des libéraux francophones a, quant à lui, renvoyé au problème du chômage structurel. “Je suis certain que les demandeurs d’emploi wallons, bruxellois et flamands pourraient y prétendre et même y être un peu plus contraints, au risque de sanctions. Le travail des sans-papiers détourne l’attention du chômage”, a-t-il twitté.</p>\n<p>Horeca: acronyme désignant le secteur d’activités de l’hôtellerie, de la restauration et des cafés.</p>\n",
+    "correct_index": 0,
+    "correct_text": "Que l'immigration illégale serait encouragée de fait."
+  },
+  {
+    "number": 37,
+    "prompt": "37.Selon cet article, la corruption…",
+    "passage": "En Côte d’Ivoire, des opérations “coup de poing” dans les services publics Le message, c’est attention à la fraude, attention au racket, l’État vous voit », a déclaré la ministre en charge de la fonction publique. Selon l’ONG Transparency International, la Côte d’Ivoire a amélioré sa performance ces dernières années. Mais « la perception des Ivoiriens en matière de corruption s’est peu améliorée », a reconnu la ministre. Propos étayés par une récente enquête réalisée par Afrobaromètre, selon laquelle un Ivoirien sur trois déclarait y avoir recours pour éviter des problèmes ou se faire délivrer des documents; et deux tiers avovaient craindre des représailles en cas de dénonciation. Plusieurs secteurs ont déjà été visés par des opérations visant à recueillir des preuves de corruption. La police et la gendarmerie sont dans le collimateur, notamment pour les pots-de-vin prélevés aux vendeurs de produits vivriers sur les routes de Côte d’Ivoire. « Ces pratiques ont un lien direct avec la vie chère ! », a martelé la ministre, alors que la population se plaint des prix des denrées alimentaires. L’éducation, la santé et la justice sont également suivies de près. À la suite de ces opérations, le commissaire du gouvernement a été saisi.",
+    "passageHtml": "<p>En Côte d’Ivoire, des opérations “coup de poing” dans les services publics</p>\n<p>Le message, c’est attention à la fraude, attention au racket, l’État vous voit », a déclaré la ministre en charge de la fonction publique.</p>\n<p>Selon l’ONG Transparency International, la Côte d’Ivoire a amélioré sa performance ces dernières années. Mais « la perception des Ivoiriens en matière de corruption s’est peu améliorée », a reconnu la ministre. Propos étayés par une récente enquête réalisée par Afrobaromètre, selon laquelle un Ivoirien sur trois déclarait y avoir recours pour éviter des problèmes ou se faire délivrer des documents; et deux tiers avovaient craindre des représailles en cas de dénonciation.</p>\n<p>Plusieurs secteurs ont déjà été visés par des opérations visant à recueillir des preuves de corruption. La police et la gendarmerie sont dans le collimateur, notamment pour les pots-de-vin prélevés aux vendeurs de produits vivriers sur les routes de Côte d’Ivoire. « Ces pratiques ont un lien direct avec la vie chère ! », a martelé la ministre, alors que la population se plaint des prix des denrées alimentaires. L’éducation, la santé et la justice sont également suivies de près. À la suite de ces opérations, le commissaire du gouvernement a été saisi.</p>\n",
+    "options": [
+      "a dramatiquement augmenté depuis 10 ans.",
+      "fait chuter le prix des produits de consommation.",
+      "est systématiquement dénoncée par la population.",
+      "est notamment présente dans les forces de l'ordre."
+    ],
+    "correctIndex": 3,
+    "explanation": "L'article met en évidence que la corruption est particulièrement présente dans les forces de l'ordre, comme la police et la gendarmerie, où des pots-de-vin sont prélevés. Ce phénomène est un problème notable dans ces secteurs.",
+    "passage_html": "<p>En Côte d’Ivoire, des opérations “coup de poing” dans les services publics</p>\n<p>Le message, c’est attention à la fraude, attention au racket, l’État vous voit », a déclaré la ministre en charge de la fonction publique.</p>\n<p>Selon l’ONG Transparency International, la Côte d’Ivoire a amélioré sa performance ces dernières années. Mais « la perception des Ivoiriens en matière de corruption s’est peu améliorée », a reconnu la ministre. Propos étayés par une récente enquête réalisée par Afrobaromètre, selon laquelle un Ivoirien sur trois déclarait y avoir recours pour éviter des problèmes ou se faire délivrer des documents; et deux tiers avovaient craindre des représailles en cas de dénonciation.</p>\n<p>Plusieurs secteurs ont déjà été visés par des opérations visant à recueillir des preuves de corruption. La police et la gendarmerie sont dans le collimateur, notamment pour les pots-de-vin prélevés aux vendeurs de produits vivriers sur les routes de Côte d’Ivoire. « Ces pratiques ont un lien direct avec la vie chère ! », a martelé la ministre, alors que la population se plaint des prix des denrées alimentaires. L’éducation, la santé et la justice sont également suivies de près. À la suite de ces opérations, le commissaire du gouvernement a été saisi.</p>\n",
+    "correct_index": 3,
+    "correct_text": "est notamment présente dans les forces de l'ordre."
+  },
+  {
+    "number": 38,
+    "prompt": "38.Les résultats des investigations…",
+    "passage": "En Côte d’Ivoire, des opérations “coup de poing” dans les services publics Le message, c’est attention à la fraude, attention au racket, l’État vous voit », a déclaré la ministre en charge de la fonction publique. Selon l’ONG Transparency International, la Côte d’Ivoire a amélioré sa performance ces dernières années. Mais « la perception des Ivoiriens en matière de corruption s’est peu améliorée », a reconnu la ministre. Propos étayés par une récente enquête réalisée par Afrobaromètre, selon laquelle un Ivoirien sur trois déclarait y avoir recours pour éviter des problèmes ou se faire délivrer des documents; et deux tiers avovaient craindre des représailles en cas de dénonciation. Plusieurs secteurs ont déjà été visés par des opérations visant à recueillir des preuves de corruption. La police et la gendarmerie sont dans le collimateur, notamment pour les pots-de-vin prélevés aux vendeurs de produits vivriers sur les routes de Côte d’Ivoire. « Ces pratiques ont un lien direct avec la vie chère ! », a martelé la ministre, alors que la population se plaint des prix des denrées alimentaires. L’éducation, la santé et la justice sont également suivies de près. À la suite de ces opérations, le commissaire du gouvernement a été saisi.",
+    "passageHtml": "<p>En Côte d’Ivoire, des opérations “coup de poing” dans les services publics</p>\n<p>Le message, c’est attention à la fraude, attention au racket, l’État vous voit », a déclaré la ministre en charge de la fonction publique.</p>\n<p>Selon l’ONG Transparency International, la Côte d’Ivoire a amélioré sa performance ces dernières années. Mais « la perception des Ivoiriens en matière de corruption s’est peu améliorée », a reconnu la ministre. Propos étayés par une récente enquête réalisée par Afrobaromètre, selon laquelle un Ivoirien sur trois déclarait y avoir recours pour éviter des problèmes ou se faire délivrer des documents; et deux tiers avovaient craindre des représailles en cas de dénonciation.</p>\n<p>Plusieurs secteurs ont déjà été visés par des opérations visant à recueillir des preuves de corruption. La police et la gendarmerie sont dans le collimateur, notamment pour les pots-de-vin prélevés aux vendeurs de produits vivriers sur les routes de Côte d’Ivoire. « Ces pratiques ont un lien direct avec la vie chère ! », a martelé la ministre, alors que la population se plaint des prix des denrées alimentaires. L’éducation, la santé et la justice sont également suivies de près. À la suite de ces opérations, le commissaire du gouvernement a été saisi.</p>\n",
+    "options": [
+      "ont entraîné des représailles.",
+      "ont été transmis aux autorités.",
+      "ont donné lieu à des arrestations.",
+      "sont en cours d'analyse par des ONG."
+    ],
+    "correctIndex": 1,
+    "explanation": "Selon l'article, les résultats des enquêtes sur la corruption ont été transmis aux autorités compétentes, notamment au commissaire du gouvernement, ce qui suggère une action formelle des autorités sur la question.",
+    "passage_html": "<p>En Côte d’Ivoire, des opérations “coup de poing” dans les services publics</p>\n<p>Le message, c’est attention à la fraude, attention au racket, l’État vous voit », a déclaré la ministre en charge de la fonction publique.</p>\n<p>Selon l’ONG Transparency International, la Côte d’Ivoire a amélioré sa performance ces dernières années. Mais « la perception des Ivoiriens en matière de corruption s’est peu améliorée », a reconnu la ministre. Propos étayés par une récente enquête réalisée par Afrobaromètre, selon laquelle un Ivoirien sur trois déclarait y avoir recours pour éviter des problèmes ou se faire délivrer des documents; et deux tiers avovaient craindre des représailles en cas de dénonciation.</p>\n<p>Plusieurs secteurs ont déjà été visés par des opérations visant à recueillir des preuves de corruption. La police et la gendarmerie sont dans le collimateur, notamment pour les pots-de-vin prélevés aux vendeurs de produits vivriers sur les routes de Côte d’Ivoire. « Ces pratiques ont un lien direct avec la vie chère ! », a martelé la ministre, alors que la population se plaint des prix des denrées alimentaires. L’éducation, la santé et la justice sont également suivies de près. À la suite de ces opérations, le commissaire du gouvernement a été saisi.</p>\n",
+    "correct_index": 1,
+    "correct_text": "ont été transmis aux autorités."
+  },
+  {
+    "number": 39,
+    "prompt": "39.D’après cet article, …",
+    "passage": "Avouez que, ces dernières années, les envies de tout raser à la tractopelle ou de servir une descente du coude à certaines têtes à claques se sont multipliées. Ces émotions teintées de haine, parfois cultivées à l’échelle collective, devraient-elles nous inquiéter ? Pas nécessairement, répond la Dre Garibian, psychologue à Montréal, pour qui « les conditions de vie modernes font que nous sommes en situation de stress chronique, ce qui nous rend beaucoup plus intolérants et irritables ». À ses yeux, il faut tout d’abord accepter ce ressenti, car l’émotion réprimée pourrait provoquer d’autres ennuis de santé. Il faut cependant veiller aux conditions et aux conséquences de cette expression, qui peut causer des torts irréversibles en se tournant vers quelqu’un qui ne le mérite pas : « l’hostilité ouvre la porte au clivage et à la radicalisation ». L’énergie négative peut être évacuée grâce à la dépense sportive, très efficace, mais aussi l’écriture ou encore le dialogue avec des gens en qui on a confiance. Et se défouler sur les réseaux sociaux ? Mauvaise idée. « Il y a un risque de déshumanisation, et on s’expose aussi à l’effet d’entraînement », prévient la psychologue.",
+    "passageHtml": "<p>Avouez que, ces dernières années, les envies de tout raser à la tractopelle ou de servir une descente du coude à certaines têtes à claques se sont multipliées. Ces émotions teintées de haine, parfois cultivées à l’échelle collective, devraient-elles nous inquiéter ? Pas nécessairement, répond la Dre Garibian, psychologue à Montréal, pour qui « les conditions de vie modernes font que nous sommes en situation de stress chronique, ce qui nous rend beaucoup plus intolérants et irritables ». À ses yeux, il faut tout d’abord accepter ce ressenti, car l’émotion réprimée pourrait provoquer d’autres ennuis de santé. Il faut cependant veiller aux conditions et aux conséquences de cette expression, qui peut causer des torts irréversibles en se tournant vers quelqu’un qui ne le mérite pas : « l’hostilité ouvre la porte au clivage et à la radicalisation ». L’énergie négative peut être évacuée grâce à la dépense sportive, très efficace, mais aussi l’écriture ou encore le dialogue avec des gens en qui on a confiance. Et se défouler sur les réseaux sociaux ? Mauvaise idée. « Il y a un risque de déshumanisation, et on s’expose aussi à l’effet d’entraînement », prévient la psychologue.</p>\n",
+    "options": [
+      "les émotions négatives sont liées au mode de vie.",
+      "l'humanité s'est construite dans la peur de l'autre.",
+      "les réseaux sociaux exacerbent les tensions sociales.",
+      "la société est de plus en plus intolérante à la différence."
+    ],
+    "correctIndex": 0,
+    "explanation": "L'article explique que le stress chronique, induit par les conditions de vie modernes, est à l'origine de l'intolérance et de l'irritabilité croissantes, qui génèrent des émotions négatives.",
+    "passage_html": "<p>Avouez que, ces dernières années, les envies de tout raser à la tractopelle ou de servir une descente du coude à certaines têtes à claques se sont multipliées. Ces émotions teintées de haine, parfois cultivées à l’échelle collective, devraient-elles nous inquiéter ? Pas nécessairement, répond la Dre Garibian, psychologue à Montréal, pour qui « les conditions de vie modernes font que nous sommes en situation de stress chronique, ce qui nous rend beaucoup plus intolérants et irritables ». À ses yeux, il faut tout d’abord accepter ce ressenti, car l’émotion réprimée pourrait provoquer d’autres ennuis de santé. Il faut cependant veiller aux conditions et aux conséquences de cette expression, qui peut causer des torts irréversibles en se tournant vers quelqu’un qui ne le mérite pas : « l’hostilité ouvre la porte au clivage et à la radicalisation ». L’énergie négative peut être évacuée grâce à la dépense sportive, très efficace, mais aussi l’écriture ou encore le dialogue avec des gens en qui on a confiance. Et se défouler sur les réseaux sociaux ? Mauvaise idée. « Il y a un risque de déshumanisation, et on s’expose aussi à l’effet d’entraînement », prévient la psychologue.</p>\n",
+    "correct_index": 0,
+    "correct_text": "les émotions négatives sont liées au mode de vie."
+  },
+  {
+    "number": 40,
+    "prompt": "40.Selon la psychologue, …",
+    "passage": "Avouez que, ces dernières années, les envies de tout raser à la tractopelle ou de servir une descente du coude à certaines têtes à claques se sont multipliées. Ces émotions teintées de haine, parfois cultivées à l’échelle collective, devraient-elles nous inquiéter ? Pas nécessairement, répond la Dre Garibian, psychologue à Montréal, pour qui « les conditions de vie modernes font que nous sommes en situation de stress chronique, ce qui nous rend beaucoup plus intolérants et irritables ». À ses yeux, il faut tout d’abord accepter ce ressenti, car l’émotion réprimée pourrait provoquer d’autres ennuis de santé. Il faut cependant veiller aux conditions et aux conséquences de cette expression, qui peut causer des torts irréversibles en se tournant vers quelqu’un qui ne le mérite pas : « l’hostilité ouvre la porte au clivage et à la radicalisation ». L’énergie négative peut être évacuée grâce à la dépense sportive, très efficace, mais aussi l’écriture ou encore le dialogue avec des gens en qui on a confiance. Et se défouler sur les réseaux sociaux ? Mauvaise idée. « Il y a un risque de déshumanisation, et on s’expose aussi à l’effet d’entraînement », prévient la psychologue.",
+    "passageHtml": "<p>Avouez que, ces dernières années, les envies de tout raser à la tractopelle ou de servir une descente du coude à certaines têtes à claques se sont multipliées. Ces émotions teintées de haine, parfois cultivées à l’échelle collective, devraient-elles nous inquiéter ? Pas nécessairement, répond la Dre Garibian, psychologue à Montréal, pour qui « les conditions de vie modernes font que nous sommes en situation de stress chronique, ce qui nous rend beaucoup plus intolérants et irritables ». À ses yeux, il faut tout d’abord accepter ce ressenti, car l’émotion réprimée pourrait provoquer d’autres ennuis de santé. Il faut cependant veiller aux conditions et aux conséquences de cette expression, qui peut causer des torts irréversibles en se tournant vers quelqu’un qui ne le mérite pas : « l’hostilité ouvre la porte au clivage et à la radicalisation ». L’énergie négative peut être évacuée grâce à la dépense sportive, très efficace, mais aussi l’écriture ou encore le dialogue avec des gens en qui on a confiance. Et se défouler sur les réseaux sociaux ? Mauvaise idée. « Il y a un risque de déshumanisation, et on s’expose aussi à l’effet d’entraînement », prévient la psychologue.</p>\n",
+    "options": [
+      "déverser sa colère sur ses proches est naturel.",
+      "refouler nos émotions protège notre entourage.",
+      "identifier les personnalités toxiques est essentiel.",
+      "s'exprimer sans filtre peut nuire à autrui."
+    ],
+    "correctIndex": 3,
+    "explanation": "La psychologue conseille de ne pas laisser libre cours à des émotions négatives de manière incontrôlée, car cela pourrait causer des torts, notamment en s'attaquant à des personnes qui ne méritent pas cette hostilité.",
+    "passage_html": "<p>Avouez que, ces dernières années, les envies de tout raser à la tractopelle ou de servir une descente du coude à certaines têtes à claques se sont multipliées. Ces émotions teintées de haine, parfois cultivées à l’échelle collective, devraient-elles nous inquiéter ? Pas nécessairement, répond la Dre Garibian, psychologue à Montréal, pour qui « les conditions de vie modernes font que nous sommes en situation de stress chronique, ce qui nous rend beaucoup plus intolérants et irritables ». À ses yeux, il faut tout d’abord accepter ce ressenti, car l’émotion réprimée pourrait provoquer d’autres ennuis de santé. Il faut cependant veiller aux conditions et aux conséquences de cette expression, qui peut causer des torts irréversibles en se tournant vers quelqu’un qui ne le mérite pas : « l’hostilité ouvre la porte au clivage et à la radicalisation ». L’énergie négative peut être évacuée grâce à la dépense sportive, très efficace, mais aussi l’écriture ou encore le dialogue avec des gens en qui on a confiance. Et se défouler sur les réseaux sociaux ? Mauvaise idée. « Il y a un risque de déshumanisation, et on s’expose aussi à l’effet d’entraînement », prévient la psychologue.</p>\n",
+    "correct_index": 3,
+    "correct_text": "s'exprimer sans filtre peut nuire à autrui."
+  }
+]

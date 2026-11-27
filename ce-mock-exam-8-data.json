@@ -1,0 +1,682 @@
+[
+  {
+    "number": 1,
+    "prompt": "1.Ce document est…",
+    "passage": "06 21 34 59 28 archi@info.entreprise.fr Richard Durand Architecte Contractant www.urbanisme.prise.fr 12 Rue de la Liberté. 4508 Paris",
+    "passageHtml": "<p>06 21 34 59 28<br>\n archi@info.entreprise.fr<br>\n Richard Durand<br>\n Architecte Contractant<br>\n www.urbanisme.prise.fr<br>\n 12 Rue de la Liberté. 4508 Paris</p>\n",
+    "options": [
+      "Une offre d'emploi.",
+      "Une carte d'abonnement.",
+      "Une carte de visite.",
+      "Une carte postale."
+    ],
+    "correctIndex": 2,
+    "explanation": "The document includes contact details (phone number, email, website, and address) along with a job title (\"Architecte Contractant\"), which is typical of a business card, rather than an offer of employment or subscription card.",
+    "passage_html": "<p>06 21 34 59 28<br>\n archi@info.entreprise.fr<br>\n Richard Durand<br>\n Architecte Contractant<br>\n www.urbanisme.prise.fr<br>\n 12 Rue de la Liberté. 4508 Paris</p>\n",
+    "correct_index": 2,
+    "correct_text": "Une carte de visite."
+  },
+  {
+    "number": 2,
+    "prompt": "2.Où se trouve l’auteur de ce message ?",
+    "passage": "Salut Steph, Juste pour te dire que le prix des épinards a augmenté, donc on n’en aura pas assez. Que faire?",
+    "passageHtml": "<p>Salut Steph,<br>\n Juste pour te dire que le prix des épinards a augmenté, donc on n’en aura pas assez.<br>\n Que faire?</p>\n",
+    "options": [
+      "Dans une boulangerie.",
+      "Dans une brocante.",
+      "Chez le primeur.",
+      "Dans un café."
+    ],
+    "correctIndex": 2,
+    "explanation": "L'auteur mentionne spécifiquement le prix des épinards, un produit que l'on trouve généralement chez le primeur, qui vend des fruits et légumes.",
+    "passage_html": "<p>Salut Steph,<br>\n Juste pour te dire que le prix des épinards a augmenté, donc on n’en aura pas assez.<br>\n Que faire?</p>\n",
+    "correct_index": 2,
+    "correct_text": "Chez le primeur."
+  },
+  {
+    "number": 3,
+    "prompt": "3.Ce document est…",
+    "passage": "ÉTABLISSEMENT LES BONNES SAVEURS Nous recherchons deux chefs cuisiniers pour rejoindre notre équipe. Si vous êtes intéressé, envoyez votre CV par courriel à l’adresse Lesbonnessaveurs.Indo.Ville.fr",
+    "passageHtml": "<p>ÉTABLISSEMENT LES BONNES SAVEURS</p>\n<p>Nous recherchons deux chefs cuisiniers pour rejoindre notre équipe. Si vous êtes intéressé, envoyez votre CV par courriel à l’adresse Lesbonnessaveurs.Indo.Ville.fr</p>\n",
+    "options": [
+      "Une offre d'emploi.",
+      "Un avis de formation.",
+      "Une offre commerciale.",
+      "Une annonce publicitaire."
+    ],
+    "correctIndex": 0,
+    "explanation": "Le texte mentionne la recherche de chefs cuisiniers et demande l'envoi d'un CV, ce qui correspond à une offre d'emploi.",
+    "passage_html": "<p>ÉTABLISSEMENT LES BONNES SAVEURS</p>\n<p>Nous recherchons deux chefs cuisiniers pour rejoindre notre équipe. Si vous êtes intéressé, envoyez votre CV par courriel à l’adresse Lesbonnessaveurs.Indo.Ville.fr</p>\n",
+    "correct_index": 0,
+    "correct_text": "Une offre d'emploi."
+  },
+  {
+    "number": 4,
+    "prompt": "4.Ce document annonce…",
+    "passage": "Vivez l’adrénaline ! Apprenez le parapente avec nos experts et découvrez les cieux. Accessible à tous, avoir 18 ans ou plus. Nombre de places limité. Inscription au 09 78 56 34",
+    "passageHtml": "<p>Vivez l’adrénaline !</p>\n<p>Apprenez le parapente avec nos experts et découvrez les cieux. Accessible à tous, avoir 18 ans ou plus.</p>\n<p>Nombre de places limité. Inscription au 09 78 56 34</p>\n",
+    "options": [
+      "Une sortie en plein air.",
+      "Un cours de saut en parachute.",
+      "Une initiation au parapente.",
+      "Une compétition de parapente."
+    ],
+    "correctIndex": 2,
+    "explanation": "Le texte mentionne spécifiquement l'apprentissage du parapente avec des experts, ce qui annonce une initiation au parapente.",
+    "passage_html": "<p>Vivez l’adrénaline !</p>\n<p>Apprenez le parapente avec nos experts et découvrez les cieux. Accessible à tous, avoir 18 ans ou plus.</p>\n<p>Nombre de places limité. Inscription au 09 78 56 34</p>\n",
+    "correct_index": 2,
+    "correct_text": "Une initiation au parapente."
+  },
+  {
+    "number": 5,
+    "prompt": "5.L’auteur de ce courriel l’a écrit pour …",
+    "passage": "Haute importance remi_startor@gcom.net 3 autres destinataires Haute importance Chers collègues, Je souhaite vous informer que notre collègue Jean Martin Arsène prendra bientôt un nouveau chemin, après de nombreuses années d’engagement. Son travail exemplaire et son dévouement ont grandement contribué à notre succès et ont marqué notre équipe. Nous le remercions chaleureusement pour tout ce qu’il a apporté et lui souhaitons le meilleur pour ses projets futurs. Cordialement, Marie Okol Chef de département Informatique.",
+    "passageHtml": "<p>Haute importance</p>\n<p>remi_startor@gcom.net<br>\n 3 autres destinataires</p>\n<p>Haute importance</p>\n<p>Chers collègues,</p>\n<p>Je souhaite vous informer que notre collègue Jean Martin Arsène prendra bientôt un nouveau chemin, après de nombreuses années d’engagement. Son travail exemplaire et son dévouement ont grandement contribué à notre succès et ont marqué notre équipe. Nous le remercions chaleureusement pour tout ce qu’il a apporté et lui souhaitons le meilleur pour ses projets futurs.</p>\n<p>Cordialement,<br>\n Marie Okol<br>\n Chef de département Informatique.</p>\n",
+    "options": [
+      "Annoncer une démission.",
+      "Remercier un agent.",
+      "Féliciter un agent.",
+      "Annoncer un départ."
+    ],
+    "correctIndex": 3,
+    "explanation": "L'auteur informe ses collègues que Jean Martin Arsène prendra un \"nouveau chemin\" et évoque son départ après de nombreuses années de travail. Ce message est donc destiné à annoncer un départ.",
+    "passage_html": "<p>Haute importance</p>\n<p>remi_startor@gcom.net<br>\n 3 autres destinataires</p>\n<p>Haute importance</p>\n<p>Chers collègues,</p>\n<p>Je souhaite vous informer que notre collègue Jean Martin Arsène prendra bientôt un nouveau chemin, après de nombreuses années d’engagement. Son travail exemplaire et son dévouement ont grandement contribué à notre succès et ont marqué notre équipe. Nous le remercions chaleureusement pour tout ce qu’il a apporté et lui souhaitons le meilleur pour ses projets futurs.</p>\n<p>Cordialement,<br>\n Marie Okol<br>\n Chef de département Informatique.</p>\n",
+    "correct_index": 3,
+    "correct_text": "Annoncer un départ."
+  },
+  {
+    "number": 6,
+    "prompt": "6.Les personnes recherchées sont…",
+    "passage": "Initiative Rejoignez notre service d’écoute téléphonique pour offrir une oreille attentive à ceux qui ressentent la solitude. Engagez-vous à apporter du réconfort et à créer des liens par des échanges chaleureux. Quelques heures de votre temps peuvent illuminer la journée de ceux qui en ont besoin. Ensemble, faisons la différence en offrant soutien et compassion depuis chez nous. Contact : +335634 23 11 45",
+    "passageHtml": "<p>Initiative</p>\n<p>Rejoignez notre service d’écoute téléphonique pour offrir une oreille attentive à ceux qui ressentent la solitude. Engagez-vous à apporter du réconfort et à créer des liens par des échanges chaleureux. Quelques heures de votre temps peuvent illuminer la journée de ceux qui en ont besoin. Ensemble, faisons la différence en offrant soutien et compassion depuis chez nous.</p>\n<p>Contact : +335634 23 11 45</p>\n",
+    "options": [
+      "Des personnes en quête de réconfort.",
+      "Des professionnels en communication.",
+      "Des écoutants bénévoles.",
+      "Des personnes solitaires."
+    ],
+    "correctIndex": 2,
+    "explanation": "Le texte invite à rejoindre un service d'écoute téléphonique et précise que quelques heures de temps peuvent être consacrées à offrir du réconfort et de la compassion. Ainsi, il s'agit d'écoutants bénévoles.",
+    "passage_html": "<p>Initiative</p>\n<p>Rejoignez notre service d’écoute téléphonique pour offrir une oreille attentive à ceux qui ressentent la solitude. Engagez-vous à apporter du réconfort et à créer des liens par des échanges chaleureux. Quelques heures de votre temps peuvent illuminer la journée de ceux qui en ont besoin. Ensemble, faisons la différence en offrant soutien et compassion depuis chez nous.</p>\n<p>Contact : +335634 23 11 45</p>\n",
+    "correct_index": 2,
+    "correct_text": "Des écoutants bénévoles."
+  },
+  {
+    "number": 7,
+    "prompt": "7.Qu’est-ce que l’hôpital propose ?",
+    "passage": "Télémédecine à votre service ! Consultez nos médecins depuis chez vous, sans déplacement ! Notre hôpital propose des rendez-vous en ligne pour répondre à vos besoins de santé rapidement et en toute sécurité. Diagnostic, suivi, et conseils personnalisés sont accessibles en quelques clics. Prenez soin de vous, où que vous soyez !",
+    "passageHtml": "<p>Télémédecine à votre service !</p>\n<p>Consultez nos médecins depuis chez vous, sans déplacement ! Notre hôpital propose des rendez-vous en ligne pour répondre à vos besoins de santé rapidement et en toute sécurité. Diagnostic, suivi, et conseils personnalisés sont accessibles en quelques clics.</p>\n<p>Prenez soin de vous, où que vous soyez !</p>\n",
+    "options": [
+      "Des rendez-vous médicaux gratuits.",
+      "Des visites médicales à distance.",
+      "Un suivi médical obligatoire à l'hôpital.",
+      "Des conseils médicaux en ligne."
+    ],
+    "correctIndex": 1,
+    "explanation": "Le texte parle de consultations médicales en ligne, c'est-à-dire des visites à distance, ce qui correspond à l'option b.",
+    "passage_html": "<p>Télémédecine à votre service !</p>\n<p>Consultez nos médecins depuis chez vous, sans déplacement ! Notre hôpital propose des rendez-vous en ligne pour répondre à vos besoins de santé rapidement et en toute sécurité. Diagnostic, suivi, et conseils personnalisés sont accessibles en quelques clics.</p>\n<p>Prenez soin de vous, où que vous soyez !</p>\n",
+    "correct_index": 1,
+    "correct_text": "Des visites médicales à distance."
+  },
+  {
+    "number": 8,
+    "prompt": "8.Je n’arrive pas toujours à _______ sa pensee.",
+    "passage": "",
+    "passageHtml": "",
+    "options": [
+      "Contempler",
+      "Élucidateur",
+      "Convenir",
+      "Intervenir"
+    ],
+    "correctIndex": 0,
+    "explanation": "La phrase complète serait : \"Je n'arrive pas toujours à contempler sa pensée.\" Cela signifie que la personne a du mal à saisir ou à comprendre pleinement la pensée de l'autre.",
+    "passage_html": "",
+    "correct_index": 0,
+    "correct_text": "Contempler"
+  },
+  {
+    "number": 9,
+    "prompt": "9.Je crains que cela ne _______ pas du gouvernement.",
+    "passage": "",
+    "passageHtml": "",
+    "options": [
+      "Vient",
+      "Viendra",
+      "Venait",
+      "Vienne"
+    ],
+    "correctIndex": 3,
+    "explanation": "Le bon choix est d. Vienne, car la phrase utilise le subjonctif, qui est nécessaire après \"je crains que\" pour exprimer une crainte ou une incertitude. La forme correcte du verbe est \"vienne\" au subjonctif présent.",
+    "passage_html": "",
+    "correct_index": 3,
+    "correct_text": "Vienne"
+  },
+  {
+    "number": 10,
+    "prompt": "10.Cet élève a fait de _______ efforts au second trimestre, lui permettant d’être récompensé.",
+    "passage": "",
+    "passageHtml": "",
+    "options": [
+      "Blâmables",
+      "Des raids",
+      "Louables",
+      "Répréhensibles"
+    ],
+    "correctIndex": 2,
+    "explanation": "Le bon choix est c. Louables, car \"louables\" signifie \"qui mérite des louanges ou de l'admiration\", ce qui est approprié pour décrire des efforts récompensés. Les autres options, telles que \"blâmables\" (qui mérite des reproches) et \"répréhensibles\" (qui peut être désapprouvé), ne conviennent pas dans ce contexte.",
+    "passage_html": "",
+    "correct_index": 2,
+    "correct_text": "Louables"
+  },
+  {
+    "number": 11,
+    "prompt": "11._______, il semble que les travaux avancent plus rapidement que prévu, ce qui permettra probablement de terminer le projet avant la date limite.",
+    "passage": "",
+    "passageHtml": "",
+    "options": [
+      "Étant donné",
+      "Effectivement",
+      "Selon que",
+      "Malgré que"
+    ],
+    "correctIndex": 1,
+    "explanation": "Le bon choix est b. Effectivement. Cette réponse convient ici, car \"effectivement\" signifie \"en réalité\", ce qui indique une confirmation de la situation décrite. \n\n- \"Étant donné\" aurait pu convenir si l'on parlait d'un facteur causant l'avancement des travaux, mais ce n'est pas ce que cette phrase transmet.\n- \"Selon que\" et \"malgré que\" sont grammaticalement incorrects dans ce contexte.",
+    "passage_html": "",
+    "correct_index": 1,
+    "correct_text": "Effectivement"
+  },
+  {
+    "number": 12,
+    "prompt": "12.Il ne faut pas vendre la peau de l’ours avant de _______",
+    "passage": "",
+    "passageHtml": "",
+    "options": [
+      "Le croire tué",
+      "L'être tué",
+      "L'avoir tué",
+      "L'entendre tué"
+    ],
+    "correctIndex": 2,
+    "explanation": "Le bon choix est c. L'avoir tué. Cette expression complète \"Il ne faut pas vendre la peau de l'ours avant de l'avoir tué\" signifie qu'il ne faut pas se réjouir trop tôt d'un succès ou d'un résultat avant qu'il ne soit réellement atteint. \"L'avoir tué\" est la construction correcte pour exprimer que l'action doit être accomplie avant de pouvoir en profiter.\n\n Les autres propositions sont incorrectes grammaticalement ou ne conviennent pas au sens de l'expression.",
+    "passage_html": "",
+    "correct_index": 2,
+    "correct_text": "L'avoir tué"
+  },
+  {
+    "number": 13,
+    "prompt": "13.Il _______ que tu n’aies pas remarqué ce détail qui pourrait faire toute la différence.",
+    "passage": "",
+    "passageHtml": "",
+    "options": [
+      "Se souvient.",
+      "Se raconte.",
+      "Se peut.",
+      "Se sait."
+    ],
+    "correctIndex": 2,
+    "explanation": "Le bon choix est c. Se peut. L'expression correcte est \"Il se peut que\", utilisée pour indiquer une possibilité ou une probabilité. Elle est suivie du subjonctif, ce qui est le cas ici avec \"n'aies pas remarqué\".\n Les autres options ne sont pas grammaticalement correctes dans ce contexte.",
+    "passage_html": "",
+    "correct_index": 2,
+    "correct_text": "Se peut."
+  },
+  {
+    "number": 14,
+    "prompt": "14.(1)",
+    "passage": "L’industrialisation offre l’opportunité de diversifier l’économie sénégalaise (1) _______, dépendante des secteurs primaire et tertiaire. En créant des industries manufacturières, le pays peut réduire sa vulnérabilité aux (2) _______ des prix des matières premières, créant ainsi une base économique plus stable et résiliente.",
+    "passageHtml": "<p> L’industrialisation offre l’opportunité de diversifier l’économie sénégalaise (1) _______, dépendante des secteurs primaire et tertiaire. En créant des industries manufacturières, le pays peut réduire sa vulnérabilité aux (2) _______ des prix des matières premières, créant ainsi une base économique plus stable et résiliente.</p>\n",
+    "options": [
+      "Dernièrement",
+      "Modernement",
+      "Récemment",
+      "Historiquement"
+    ],
+    "correctIndex": 3,
+    "explanation": "Cela signifie que l'économie sénégalaise a été traditionnellement, ou depuis longtemps, dépendante de ces secteurs, et l'industrialisation permet de changer cette dépendance.",
+    "passage_html": "<p> L’industrialisation offre l’opportunité de diversifier l’économie sénégalaise (1) _______, dépendante des secteurs primaire et tertiaire. En créant des industries manufacturières, le pays peut réduire sa vulnérabilité aux (2) _______ des prix des matières premières, créant ainsi une base économique plus stable et résiliente.</p>\n",
+    "correct_index": 3,
+    "correct_text": "Historiquement"
+  },
+  {
+    "number": 15,
+    "prompt": "15.(2)",
+    "passage": "L’industrialisation offre l’opportunité de diversifier l’économie sénégalaise (1) _______, dépendante des secteurs primaire et tertiaire. En créant des industries manufacturières, le pays peut réduire sa vulnérabilité aux (2) _______ des prix des matières premières, créant ainsi une base économique plus stable et résiliente.",
+    "passageHtml": "<p>L’industrialisation offre l’opportunité de diversifier l’économie sénégalaise (1) _______, dépendante des secteurs primaire et tertiaire. En créant des industries manufacturières, le pays peut réduire sa vulnérabilité aux (2) _______ des prix des matières premières, créant ainsi une base économique plus stable et résiliente.</p>\n",
+    "options": [
+      "Stabilités",
+      "Constances",
+      "Fluctuations",
+      "Inflation"
+    ],
+    "correctIndex": 2,
+    "explanation": "Le mot \"fluctuations\" est le bon choix ici, car il décrit les variations ou changements imprévisibles des prix des matières premières, un phénomène auquel le pays peut être vulnérable sans diversification industrielle.",
+    "passage_html": "<p>L’industrialisation offre l’opportunité de diversifier l’économie sénégalaise (1) _______, dépendante des secteurs primaire et tertiaire. En créant des industries manufacturières, le pays peut réduire sa vulnérabilité aux (2) _______ des prix des matières premières, créant ainsi une base économique plus stable et résiliente.</p>\n",
+    "correct_index": 2,
+    "correct_text": "Fluctuations"
+  },
+  {
+    "number": 16,
+    "prompt": "16.(1)",
+    "passage": "Le (1) _______ de l’aquaculture vient répondre à la demande en poisson de la part des consommateurs. Celle-ci ne fait qu’augmenter depuis les années 60, à un rythme deux fois plus rapide que l’augmentation de la population humaine. Nous sommes (2) _______ plus nombreux, mais nous sommes surtout plus gourmands.",
+    "passageHtml": "<p>Le (1) _______ de l’aquaculture vient répondre à la demande en poisson de la part des consommateurs. Celle-ci ne fait qu’augmenter depuis les années 60, à un rythme deux fois plus rapide que l’augmentation de la population humaine. Nous sommes (2) _______ plus nombreux, mais nous sommes surtout plus gourmands.</p>\n",
+    "options": [
+      "Développement",
+      "Renforcement",
+      "Déclin",
+      "Augmentation"
+    ],
+    "correctIndex": 3,
+    "explanation": "Le terme \"augmentation\" est approprié ici, car il est en harmonie avec le contexte, qui parle de l'accroissement de la demande en poisson en parallèle avec l'augmentation de la population humaine.",
+    "passage_html": "<p>Le (1) _______ de l’aquaculture vient répondre à la demande en poisson de la part des consommateurs. Celle-ci ne fait qu’augmenter depuis les années 60, à un rythme deux fois plus rapide que l’augmentation de la population humaine. Nous sommes (2) _______ plus nombreux, mais nous sommes surtout plus gourmands.</p>\n",
+    "correct_index": 3,
+    "correct_text": "Augmentation"
+  },
+  {
+    "number": 17,
+    "prompt": "17.(2)",
+    "passage": "Le (1) _______ de l’aquaculture vient répondre à la demande en poisson de la part des consommateurs. Celle-ci ne fait qu’augmenter depuis les années 60, à un rythme deux fois plus rapide que l’augmentation de la population humaine. Nous sommes (2) _______ plus nombreux, mais nous sommes surtout plus gourmands.",
+    "passageHtml": "<p>Le (1) _______ de l’aquaculture vient répondre à la demande en poisson de la part des consommateurs. Celle-ci ne fait qu’augmenter depuis les années 60, à un rythme deux fois plus rapide que l’augmentation de la population humaine. Nous sommes (2) _______ plus nombreux, mais nous sommes surtout plus gourmands.</p>\n",
+    "options": [
+      "Malgré",
+      "Certes",
+      "Donc",
+      "Ainsi"
+    ],
+    "correctIndex": 1,
+    "explanation": "La phrase complète serait donc :\n\"Nous sommes certes plus nombreux, mais nous sommes surtout plus gourmands.\"\nCela signifie que la population mondiale augmente, mais surtout la consommation de poisson par individu.",
+    "passage_html": "<p>Le (1) _______ de l’aquaculture vient répondre à la demande en poisson de la part des consommateurs. Celle-ci ne fait qu’augmenter depuis les années 60, à un rythme deux fois plus rapide que l’augmentation de la population humaine. Nous sommes (2) _______ plus nombreux, mais nous sommes surtout plus gourmands.</p>\n",
+    "correct_index": 1,
+    "correct_text": "Certes"
+  },
+  {
+    "number": 18,
+    "prompt": "18.Quel artiste fait preuve d’une certaine singularité dans ses œuvres ?",
+    "passage": "Artiste 1 Les œuvres de cet artiste manquent cruellement d’originalité, s’enlisant dans des clichés sans intérêt. Vulgaire dans ses choix esthétiques, il recycle des idées déjà vues, sans profondeur ni véritable sens. Le résultat manque d’impact et laisse indifférent. Artiste 2 Les œuvres de cet artiste se caractérisent par des tons sombres et des scènes dépouillées. Bien que techniquement maîtrisées, elles manquent de variation émotionnelle, laissant une impression répétitive. L’ambiance générale reste lourde, mais sans véritable impact mémorable sur le spectateur. Artiste 3 Cet artiste, surtout célèbre pour ses donations, semble davantage marqué par son engagement philanthropique que par la profondeur de son art. Si ses œuvres restent correctes, elles ne laissent pas une empreinte artistique marquante, son véritable impact se situant ailleurs. Artiste 4 Cet artiste se démarque par une vision unique qui transcende les conventions. Ses œuvres, empreintes de contrastes saisissants et de nuances subtiles, dévoilent une sensibilité rare. À travers chaque pièce, il impose une identité artistique reconnaissable et profondément personnelle.",
+    "passageHtml": "<p>Artiste 1<br>\n Les œuvres de cet artiste manquent cruellement d’originalité, s’enlisant dans des clichés sans intérêt. Vulgaire dans ses choix esthétiques, il recycle des idées déjà vues, sans profondeur ni véritable sens. Le résultat manque d’impact et laisse indifférent.</p>\n<p>Artiste 2<br>\n Les œuvres de cet artiste se caractérisent par des tons sombres et des scènes dépouillées. Bien que techniquement maîtrisées, elles manquent de variation émotionnelle, laissant une impression répétitive. L’ambiance générale reste lourde, mais sans véritable impact mémorable sur le spectateur.</p>\n<p>Artiste 3<br>\n Cet artiste, surtout célèbre pour ses donations, semble davantage marqué par son engagement philanthropique que par la profondeur de son art. Si ses œuvres restent correctes, elles ne laissent pas une empreinte artistique marquante, son véritable impact se situant ailleurs.</p>\n<p>Artiste 4<br>\n Cet artiste se démarque par une vision unique qui transcende les conventions. Ses œuvres, empreintes de contrastes saisissants et de nuances subtiles, dévoilent une sensibilité rare. À travers chaque pièce, il impose une identité artistique reconnaissable et profondément personnelle.</p>\n",
+    "options": [
+      "Artiste 1",
+      "Artiste 2",
+      "Artiste 3",
+      "Artiste 4"
+    ],
+    "correctIndex": 3,
+    "explanation": "L'artiste 4 est décrit comme ayant une \"vision unique\" et une identité artistique \"reconnaissable et profondément personnelle\", ce qui fait ressortir une singularité dans ses œuvres. Les autres artistes, en revanche, sont critiqués pour un manque d'originalité ou d'impact.",
+    "passage_html": "<p>Artiste 1<br>\n Les œuvres de cet artiste manquent cruellement d’originalité, s’enlisant dans des clichés sans intérêt. Vulgaire dans ses choix esthétiques, il recycle des idées déjà vues, sans profondeur ni véritable sens. Le résultat manque d’impact et laisse indifférent.</p>\n<p>Artiste 2<br>\n Les œuvres de cet artiste se caractérisent par des tons sombres et des scènes dépouillées. Bien que techniquement maîtrisées, elles manquent de variation émotionnelle, laissant une impression répétitive. L’ambiance générale reste lourde, mais sans véritable impact mémorable sur le spectateur.</p>\n<p>Artiste 3<br>\n Cet artiste, surtout célèbre pour ses donations, semble davantage marqué par son engagement philanthropique que par la profondeur de son art. Si ses œuvres restent correctes, elles ne laissent pas une empreinte artistique marquante, son véritable impact se situant ailleurs.</p>\n<p>Artiste 4<br>\n Cet artiste se démarque par une vision unique qui transcende les conventions. Ses œuvres, empreintes de contrastes saisissants et de nuances subtiles, dévoilent une sensibilité rare. À travers chaque pièce, il impose une identité artistique reconnaissable et profondément personnelle.</p>\n",
+    "correct_index": 3,
+    "correct_text": "Artiste 4"
+  },
+  {
+    "number": 19,
+    "prompt": "19.Quel professionnel a appris son métier sur le terrain ?",
+    "passage": "Professionnel 1 Julie, graphiste depuis cinq ans, a acquis ses compétences dans une prestigieuse école spécialisée. Elle y a acquis des compétences en design, typographie et logiciels professionnels, lui permettant aujourd’hui de créer des visuels créatifs et percutants pour diverses entreprises et agences de communication. Professionnel 2 Sophie, mécanicienne automobile depuis vingt ans, maîtrise parfaitement son métier. Au fil des années, elle a rencontré et résolu une multitude de problèmes techniques. Ses collègues la consultent souvent pour son expertise et sa capacité à diagnostiquer rapidement les pannes les plus complexes. Professionnel 3 Luc, électricien depuis dix ans, a développé son savoir-faire en travaillant sur des chantiers. Il a appris à installer des systèmes électriques complexes grâce à l’expérience acquise et aux conseils des ouvriers chevronnés avec qui il collaborait régulièrement. Aujourd’hui, il est reconnu pour son efficacité et sa précision dans les projets les plus exigeants. Professionnel 4 Thomas, jeune charpentier, débute dans le métier et manque encore d’aisance avec les outils et techniques. Il espère progresser en travaillant sur le terrain, aux côtés de ses collègues plus expérimentés, observant et participant activement aux projets pour acquérir les compétences nécessaires au fil du temps.",
+    "passageHtml": "<p>Professionnel 1<br>\n Julie, graphiste depuis cinq ans, a acquis ses compétences dans une prestigieuse école spécialisée. Elle y a acquis des compétences en design, typographie et logiciels professionnels, lui permettant aujourd’hui de créer des visuels créatifs et percutants pour diverses entreprises et agences de communication.</p>\n<p>Professionnel 2<br>\n Sophie, mécanicienne automobile depuis vingt ans, maîtrise parfaitement son métier. Au fil des années, elle a rencontré et résolu une multitude de problèmes techniques. Ses collègues la consultent souvent pour son expertise et sa capacité à diagnostiquer rapidement les pannes les plus complexes.</p>\n<p>Professionnel 3<br>\n Luc, électricien depuis dix ans, a développé son savoir-faire en travaillant sur des chantiers. Il a appris à installer des systèmes électriques complexes grâce à l’expérience acquise et aux conseils des ouvriers chevronnés avec qui il collaborait régulièrement. Aujourd’hui, il est reconnu pour son efficacité et sa précision dans les projets les plus exigeants.</p>\n<p>Professionnel 4<br>\n Thomas, jeune charpentier, débute dans le métier et manque encore d’aisance avec les outils et techniques. Il espère progresser en travaillant sur le terrain, aux côtés de ses collègues plus expérimentés, observant et participant activement aux projets pour acquérir les compétences nécessaires au fil du temps.</p>\n",
+    "options": [
+      "Professionnel 1",
+      "Professionnel 2",
+      "Professionnel 3",
+      "Professionnel 4"
+    ],
+    "correctIndex": 2,
+    "explanation": "Le professionnel 3, Luc, est l'exemple parfait d'un apprentissage sur le terrain. Il a développé ses compétences en travaillant sur des chantiers, en apprenant directement de l'expérience et des conseils des ouvriers plus expérimentés.",
+    "passage_html": "<p>Professionnel 1<br>\n Julie, graphiste depuis cinq ans, a acquis ses compétences dans une prestigieuse école spécialisée. Elle y a acquis des compétences en design, typographie et logiciels professionnels, lui permettant aujourd’hui de créer des visuels créatifs et percutants pour diverses entreprises et agences de communication.</p>\n<p>Professionnel 2<br>\n Sophie, mécanicienne automobile depuis vingt ans, maîtrise parfaitement son métier. Au fil des années, elle a rencontré et résolu une multitude de problèmes techniques. Ses collègues la consultent souvent pour son expertise et sa capacité à diagnostiquer rapidement les pannes les plus complexes.</p>\n<p>Professionnel 3<br>\n Luc, électricien depuis dix ans, a développé son savoir-faire en travaillant sur des chantiers. Il a appris à installer des systèmes électriques complexes grâce à l’expérience acquise et aux conseils des ouvriers chevronnés avec qui il collaborait régulièrement. Aujourd’hui, il est reconnu pour son efficacité et sa précision dans les projets les plus exigeants.</p>\n<p>Professionnel 4<br>\n Thomas, jeune charpentier, débute dans le métier et manque encore d’aisance avec les outils et techniques. Il espère progresser en travaillant sur le terrain, aux côtés de ses collègues plus expérimentés, observant et participant activement aux projets pour acquérir les compétences nécessaires au fil du temps.</p>\n",
+    "correct_index": 2,
+    "correct_text": "Professionnel 3"
+  },
+  {
+    "number": 20,
+    "prompt": "20.Quelle université octroie des bourses aux étudiants ?",
+    "passage": "Université 1 L’université est réputée pour la qualité de ses formations, mais son coût financier élevé représente un obstacle pour de nombreux étudiants. Ceux qui y accèdent doivent souvent chercher des solutions pour couvrir leurs frais d’inscription et de vie. Université 2 Ladite institution envisage de mettre en place un programme de bourses pour soutenir les étudiants affectés par la crise économique, qui rend difficile le financement autonome de leurs études à travers des emplois ou des ressources personnelles limitées. Université 3 Une institution universitaire dédiée forme des experts aptes à maîtriser l’analyse des marchés financiers, la gestion des risques et la création de stratégies financières complexes grâce à des études rigoureuses et des compétences techniques avancées. Université 4 L’université propose un soutien financier aux étudiants méritants, leur permettant de poursuivre leurs études sans contrainte économique. Ce programme vise à encourager l’excellence académique et à offrir des opportunités aux jeunes issus de milieux modestes.",
+    "passageHtml": "<p>Université 1<br>\n L’université est réputée pour la qualité de ses formations, mais son coût financier élevé représente un obstacle pour de nombreux étudiants. Ceux qui y accèdent doivent souvent chercher des solutions pour couvrir leurs frais d’inscription et de vie.</p>\n<p>Université 2<br>\n Ladite institution envisage de mettre en place un programme de bourses pour soutenir les étudiants affectés par la crise économique, qui rend difficile le financement autonome de leurs études à travers des emplois ou des ressources personnelles limitées.</p>\n<p>Université 3<br>\n Une institution universitaire dédiée forme des experts aptes à maîtriser l’analyse des marchés financiers, la gestion des risques et la création de stratégies financières complexes grâce à des études rigoureuses et des compétences techniques avancées.</p>\n<p>Université 4<br>\n L’université propose un soutien financier aux étudiants méritants, leur permettant de poursuivre leurs études sans contrainte économique. Ce programme vise à encourager l’excellence académique et à offrir des opportunités aux jeunes issus de milieux modestes.</p>\n",
+    "options": [
+      "Université 1",
+      "Université 2",
+      "Université 3",
+      "Université 4"
+    ],
+    "correctIndex": 1,
+    "explanation": "L'Université 2 envisage de mettre en place un programme de bourses pour soutenir les étudiants, en particulier ceux qui sont affectés par la crise économique et qui ont des difficultés financières pour financer leurs études.",
+    "passage_html": "<p>Université 1<br>\n L’université est réputée pour la qualité de ses formations, mais son coût financier élevé représente un obstacle pour de nombreux étudiants. Ceux qui y accèdent doivent souvent chercher des solutions pour couvrir leurs frais d’inscription et de vie.</p>\n<p>Université 2<br>\n Ladite institution envisage de mettre en place un programme de bourses pour soutenir les étudiants affectés par la crise économique, qui rend difficile le financement autonome de leurs études à travers des emplois ou des ressources personnelles limitées.</p>\n<p>Université 3<br>\n Une institution universitaire dédiée forme des experts aptes à maîtriser l’analyse des marchés financiers, la gestion des risques et la création de stratégies financières complexes grâce à des études rigoureuses et des compétences techniques avancées.</p>\n<p>Université 4<br>\n L’université propose un soutien financier aux étudiants méritants, leur permettant de poursuivre leurs études sans contrainte économique. Ce programme vise à encourager l’excellence académique et à offrir des opportunités aux jeunes issus de milieux modestes.</p>\n",
+    "correct_index": 1,
+    "correct_text": "Université 2"
+  },
+  {
+    "number": 21,
+    "prompt": "21.Quelle personne s’est orientée vers son métier par vocation ?",
+    "passage": "Personne 1 Elle s’est retrouvée dans l’ingénierie après avoir suivi les recommandations de ses professeurs. Elle a suivi le parcours sans réelle conviction, se laissant guider par les choix proposés, mais maintenant, elle se demande si ce domaine correspond réellement à ses aspirations profondes. Personne 2 Luc a suivi le souhait de ses parents en devenant avocat, bien que cela ne l’attirait pas au début. Avec le temps, il a découvert une véritable satisfaction à défendre ses clients et exceller dans les défis juridiques qu’il rencontre quotidiennement. Personne 3 Paul a choisi la finance pour les revenus élevés qu’elle offre. Pourtant, chaque jour, il se sent déconnecté de son travail, accomplissant ses tâches sans enthousiasme. Malgré le confort matériel, il ressent un vide dans sa carrière et ses aspirations. Personne 4 Fascinée par le soin des autres depuis son enfance, elle a choisi de devenir infirmière. Malgré les difficultés du métier, elle trouve un profond épanouissement en accompagnant ses patients et en apportant un réel changement dans leur quotidien.",
+    "passageHtml": "<p>Personne 1<br>\n Elle s’est retrouvée dans l’ingénierie après avoir suivi les recommandations de ses professeurs. Elle a suivi le parcours sans réelle conviction, se laissant guider par les choix proposés, mais maintenant, elle se demande si ce domaine correspond réellement à ses aspirations profondes.</p>\n<p>Personne 2<br>\n Luc a suivi le souhait de ses parents en devenant avocat, bien que cela ne l’attirait pas au début. Avec le temps, il a découvert une véritable satisfaction à défendre ses clients et exceller dans les défis juridiques qu’il rencontre quotidiennement.</p>\n<p>Personne 3<br>\n Paul a choisi la finance pour les revenus élevés qu’elle offre. Pourtant, chaque jour, il se sent déconnecté de son travail, accomplissant ses tâches sans enthousiasme. Malgré le confort matériel, il ressent un vide dans sa carrière et ses aspirations.</p>\n<p>Personne 4<br>\n Fascinée par le soin des autres depuis son enfance, elle a choisi de devenir infirmière. Malgré les difficultés du métier, elle trouve un profond épanouissement en accompagnant ses patients et en apportant un réel changement dans leur quotidien.</p>\n",
+    "options": [
+      "Personne 1",
+      "Personne 2",
+      "Personne 3",
+      "Personne 4"
+    ],
+    "correctIndex": 3,
+    "explanation": "Personne 4 s'est orientée vers le métier d'infirmière par vocation, car elle était fascinée par le soin des autres depuis son enfance et trouve un épanouissement profond dans ce métier, malgré ses difficultés.",
+    "passage_html": "<p>Personne 1<br>\n Elle s’est retrouvée dans l’ingénierie après avoir suivi les recommandations de ses professeurs. Elle a suivi le parcours sans réelle conviction, se laissant guider par les choix proposés, mais maintenant, elle se demande si ce domaine correspond réellement à ses aspirations profondes.</p>\n<p>Personne 2<br>\n Luc a suivi le souhait de ses parents en devenant avocat, bien que cela ne l’attirait pas au début. Avec le temps, il a découvert une véritable satisfaction à défendre ses clients et exceller dans les défis juridiques qu’il rencontre quotidiennement.</p>\n<p>Personne 3<br>\n Paul a choisi la finance pour les revenus élevés qu’elle offre. Pourtant, chaque jour, il se sent déconnecté de son travail, accomplissant ses tâches sans enthousiasme. Malgré le confort matériel, il ressent un vide dans sa carrière et ses aspirations.</p>\n<p>Personne 4<br>\n Fascinée par le soin des autres depuis son enfance, elle a choisi de devenir infirmière. Malgré les difficultés du métier, elle trouve un profond épanouissement en accompagnant ses patients et en apportant un réel changement dans leur quotidien.</p>\n",
+    "correct_index": 3,
+    "correct_text": "Personne 4"
+  },
+  {
+    "number": 22,
+    "prompt": "22.Quel graphique correspond au commentaire suivant ?",
+    "passage": "La courbe montre une croissance régulière des ventes au cours des cinq premiers mois, avec un pic important au sixième, probablement dû à des promotions saisonnières. Après ce sommet, une légère baisse est observée, suivie d’une reprise modérée. La reprise indique une stabilité dans les tendances d’achat, malgré quelques événements spécifiques.",
+    "passageHtml": "<p>La courbe montre une croissance régulière des ventes au cours des cinq premiers mois, avec un pic important au sixième, probablement dû à des promotions saisonnières. Après ce sommet, une légère baisse est observée, suivie d’une reprise modérée. La reprise indique une stabilité dans les tendances d’achat, malgré quelques événements spécifiques.</p>\n",
+    "options": [
+      "Graphique 1",
+      "Graphique 2",
+      "Graphique 3",
+      "Graphique 4"
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "passage_html": "<p>La courbe montre une croissance régulière des ventes au cours des cinq premiers mois, avec un pic important au sixième, probablement dû à des promotions saisonnières. Après ce sommet, une légère baisse est observée, suivie d’une reprise modérée. La reprise indique une stabilité dans les tendances d’achat, malgré quelques événements spécifiques.</p>\n",
+    "correct_index": 2,
+    "correct_text": "Graphique 3"
+  },
+  {
+    "number": 23,
+    "prompt": "23.Cette clause concerne…",
+    "passage": "Clause de Confidentialité Le Prestataire s’engage à maintenir strictement confidentielles toutes les informations fournies par le Client, qu’elles soient orales ou écrites, et à ne les utiliser qu’aux fins de l’exécution du présent Contrat. Cette obligation de confidentialité demeure en vigueur pendant toute la durée du Contrat et pour une période de deux (2) ans après sa résiliation. Le Prestataire s’engage à prendre toutes les mesures nécessaires pour protéger les informations confidentielles contre toute divulgation non autorisée. En cas de violation de cette clause, le Prestataire reconnaît que le Client pourra réclamer des dommages-intérêts pour remédier à toute atteinte à la confidentialité de ses informations.",
+    "passageHtml": "<p>Clause de Confidentialité</p>\n<p>Le Prestataire s’engage à maintenir strictement confidentielles toutes les informations fournies par le Client, qu’elles soient orales ou écrites, et à ne les utiliser qu’aux fins de l’exécution du présent Contrat. Cette obligation de confidentialité demeure en vigueur pendant toute la durée du Contrat et pour une période de deux (2) ans après sa résiliation. Le Prestataire s’engage à prendre toutes les mesures nécessaires pour protéger les informations confidentielles contre toute divulgation non autorisée. En cas de violation de cette clause, le Prestataire reconnaît que le Client pourra réclamer des dommages-intérêts pour remédier à toute atteinte à la confidentialité de ses informations.</p>\n",
+    "options": [
+      "La résiliation du contrat.",
+      "Les mesures injonctives.",
+      "La sécurité des données.",
+      "L'exécution du contrat."
+    ],
+    "correctIndex": 2,
+    "explanation": "La clause porte sur la confidentialité des informations fournies par le Client et les mesures à prendre pour éviter toute divulgation non autorisée.",
+    "passage_html": "<p>Clause de Confidentialité</p>\n<p>Le Prestataire s’engage à maintenir strictement confidentielles toutes les informations fournies par le Client, qu’elles soient orales ou écrites, et à ne les utiliser qu’aux fins de l’exécution du présent Contrat. Cette obligation de confidentialité demeure en vigueur pendant toute la durée du Contrat et pour une période de deux (2) ans après sa résiliation. Le Prestataire s’engage à prendre toutes les mesures nécessaires pour protéger les informations confidentielles contre toute divulgation non autorisée. En cas de violation de cette clause, le Prestataire reconnaît que le Client pourra réclamer des dommages-intérêts pour remédier à toute atteinte à la confidentialité de ses informations.</p>\n",
+    "correct_index": 2,
+    "correct_text": "La sécurité des données."
+  },
+  {
+    "number": 24,
+    "prompt": "24.En cas de non-respect de cette clause…",
+    "passage": "Clause de Confidentialité Le Prestataire s’engage à maintenir strictement confidentielles toutes les informations fournies par le Client, qu’elles soient orales ou écrites, et à ne les utiliser qu’aux fins de l’exécution du présent Contrat. Cette obligation de confidentialité demeure en vigueur pendant toute la durée du Contrat et pour une période de deux (2) ans après sa résiliation. Le Prestataire s’engage à prendre toutes les mesures nécessaires pour protéger les informations confidentielles contre toute divulgation non autorisée. En cas de violation de cette clause, le Prestataire reconnaît que le Client pourra réclamer des dommages-intérêts pour remédier à toute atteinte à la confidentialité de ses informations.",
+    "passageHtml": "<p>Clause de Confidentialité</p>\n<p>Le Prestataire s’engage à maintenir strictement confidentielles toutes les informations fournies par le Client, qu’elles soient orales ou écrites, et à ne les utiliser qu’aux fins de l’exécution du présent Contrat. Cette obligation de confidentialité demeure en vigueur pendant toute la durée du Contrat et pour une période de deux (2) ans après sa résiliation. Le Prestataire s’engage à prendre toutes les mesures nécessaires pour protéger les informations confidentielles contre toute divulgation non autorisée. En cas de violation de cette clause, le Prestataire reconnaît que le Client pourra réclamer des dommages-intérêts pour remédier à toute atteinte à la confidentialité de ses informations.</p>\n",
+    "options": [
+      "Le Client pourra suspendre le contrat.",
+      "Le Client pourra revendiquer un dédommagement.",
+      "Le Client pourra revendiquer une réduction des coûts.",
+      "Le Client pourra résilier le contrat sans appel."
+    ],
+    "correctIndex": 1,
+    "explanation": "En cas de violation de cette clause, le Client peut réclamer des dommages-intérêts pour toute atteinte à la confidentialité de ses informations.",
+    "passage_html": "<p>Clause de Confidentialité</p>\n<p>Le Prestataire s’engage à maintenir strictement confidentielles toutes les informations fournies par le Client, qu’elles soient orales ou écrites, et à ne les utiliser qu’aux fins de l’exécution du présent Contrat. Cette obligation de confidentialité demeure en vigueur pendant toute la durée du Contrat et pour une période de deux (2) ans après sa résiliation. Le Prestataire s’engage à prendre toutes les mesures nécessaires pour protéger les informations confidentielles contre toute divulgation non autorisée. En cas de violation de cette clause, le Prestataire reconnaît que le Client pourra réclamer des dommages-intérêts pour remédier à toute atteinte à la confidentialité de ses informations.</p>\n",
+    "correct_index": 1,
+    "correct_text": "Le Client pourra revendiquer un dédommagement."
+  },
+  {
+    "number": 25,
+    "prompt": "25.Dans le cadre de l’étude Albane, les participants devront entre autres…",
+    "passage": "L’étude Albane, lancée lundi 16 septembre, vise à actualiser les données sur l’évolution des maladies chroniques en France, et à mieux comprendre comment les habitudes alimentaires, l’activité physique ou l’environnement peuvent les influencer. D’ici fin 2026, 3000 Français (1000 enfants et 2000 adultes) seront sollicités pour répondre à des questionnaires et faire un bilan de santé. L’objectif avec cette étude pilotée par Santé publique France et l’Agence nationale de sécurité sanitaire de l’alimentation et de l’environnement Anses est aussi de mieux adapter, à terme, les politiques de prévention à chaque tranche d’âge de la vie. La sélection des personnes qui vont participer à cette enquête se fera par tirage au sort à partir d’une base de l’Insee représentative de la population. Les enfants et adultes sélectionnés donneront par leur âge, leur sexe, leur lieu de vie (ville ou campagne) une représentation conforme à celle de la population française âgée de 0 à 79 ans.",
+    "passageHtml": "<p>L’étude Albane, lancée lundi 16 septembre, vise à actualiser les données sur l’évolution des maladies chroniques en France, et à mieux comprendre comment les habitudes alimentaires, l’activité physique ou l’environnement peuvent les influencer. D’ici fin 2026, 3000 Français (1000 enfants et 2000 adultes) seront sollicités pour répondre à des questionnaires et faire un bilan de santé. L’objectif avec cette étude pilotée par Santé publique France et l’Agence nationale de sécurité sanitaire de l’alimentation et de l’environnement Anses est aussi de mieux adapter, à terme, les politiques de prévention à chaque tranche d’âge de la vie.</p>\n<p>La sélection des personnes qui vont participer à cette enquête se fera par tirage au sort à partir d’une base de l’Insee représentative de la population. Les enfants et adultes sélectionnés donneront par leur âge, leur sexe, leur lieu de vie (ville ou campagne) une représentation conforme à celle de la population française âgée de 0 à 79 ans.</p>\n",
+    "options": [
+      "Suivre un programme d'entraînement physique personnalisé.",
+      "Assister à des conférences sur les maladies chroniques.",
+      "Participer à des ateliers sur les habitudes alimentaires.",
+      "Subir un ensemble d'examens médicaux."
+    ],
+    "correctIndex": 3,
+    "explanation": "Les participants devront répondre à des questionnaires et faire un bilan de santé, ce qui implique qu'ils subiront un ensemble d'examens médicaux.",
+    "passage_html": "<p>L’étude Albane, lancée lundi 16 septembre, vise à actualiser les données sur l’évolution des maladies chroniques en France, et à mieux comprendre comment les habitudes alimentaires, l’activité physique ou l’environnement peuvent les influencer. D’ici fin 2026, 3000 Français (1000 enfants et 2000 adultes) seront sollicités pour répondre à des questionnaires et faire un bilan de santé. L’objectif avec cette étude pilotée par Santé publique France et l’Agence nationale de sécurité sanitaire de l’alimentation et de l’environnement Anses est aussi de mieux adapter, à terme, les politiques de prévention à chaque tranche d’âge de la vie.</p>\n<p>La sélection des personnes qui vont participer à cette enquête se fera par tirage au sort à partir d’une base de l’Insee représentative de la population. Les enfants et adultes sélectionnés donneront par leur âge, leur sexe, leur lieu de vie (ville ou campagne) une représentation conforme à celle de la population française âgée de 0 à 79 ans.</p>\n",
+    "correct_index": 3,
+    "correct_text": "Subir un ensemble d'examens médicaux."
+  },
+  {
+    "number": 26,
+    "prompt": "26.Les participants de l’étude seront désignés…",
+    "passage": "L’étude Albane, lancée lundi 16 septembre, vise à actualiser les données sur l’évolution des maladies chroniques en France, et à mieux comprendre comment les habitudes alimentaires, l’activité physique ou l’environnement peuvent les influencer. D’ici fin 2026, 3000 Français (1000 enfants et 2000 adultes) seront sollicités pour répondre à des questionnaires et faire un bilan de santé. L’objectif avec cette étude pilotée par Santé publique France et l’Agence nationale de sécurité sanitaire de l’alimentation et de l’environnement Anses est aussi de mieux adapter, à terme, les politiques de prévention à chaque tranche d’âge de la vie. La sélection des personnes qui vont participer à cette enquête se fera par tirage au sort à partir d’une base de l’Insee représentative de la population. Les enfants et adultes sélectionnés donneront par leur âge, leur sexe, leur lieu de vie (ville ou campagne) une représentation conforme à celle de la population française âgée de 0 à 79 ans.",
+    "passageHtml": "<p>L’étude Albane, lancée lundi 16 septembre, vise à actualiser les données sur l’évolution des maladies chroniques en France, et à mieux comprendre comment les habitudes alimentaires, l’activité physique ou l’environnement peuvent les influencer. D’ici fin 2026, 3000 Français (1000 enfants et 2000 adultes) seront sollicités pour répondre à des questionnaires et faire un bilan de santé. L’objectif avec cette étude pilotée par Santé publique France et l’Agence nationale de sécurité sanitaire de l’alimentation et de l’environnement Anses est aussi de mieux adapter, à terme, les politiques de prévention à chaque tranche d’âge de la vie.</p>\n<p>La sélection des personnes qui vont participer à cette enquête se fera par tirage au sort à partir d’une base de l’Insee représentative de la population. Les enfants et adultes sélectionnés donneront par leur âge, leur sexe, leur lieu de vie (ville ou campagne) une représentation conforme à celle de la population française âgée de 0 à 79 ans.</p>\n",
+    "options": [
+      "De manière aléatoire.",
+      "Par candidature volontaire en ligne.",
+      "Sur recommandation de leur médecin.",
+      "En fonction de leur état de santé préexistant."
+    ],
+    "correctIndex": 0,
+    "explanation": "Les participants seront sélectionnés par tirage au sort à partir d'une base de l'Insee représentative de la population.",
+    "passage_html": "<p>L’étude Albane, lancée lundi 16 septembre, vise à actualiser les données sur l’évolution des maladies chroniques en France, et à mieux comprendre comment les habitudes alimentaires, l’activité physique ou l’environnement peuvent les influencer. D’ici fin 2026, 3000 Français (1000 enfants et 2000 adultes) seront sollicités pour répondre à des questionnaires et faire un bilan de santé. L’objectif avec cette étude pilotée par Santé publique France et l’Agence nationale de sécurité sanitaire de l’alimentation et de l’environnement Anses est aussi de mieux adapter, à terme, les politiques de prévention à chaque tranche d’âge de la vie.</p>\n<p>La sélection des personnes qui vont participer à cette enquête se fera par tirage au sort à partir d’une base de l’Insee représentative de la population. Les enfants et adultes sélectionnés donneront par leur âge, leur sexe, leur lieu de vie (ville ou campagne) une représentation conforme à celle de la population française âgée de 0 à 79 ans.</p>\n",
+    "correct_index": 0,
+    "correct_text": "De manière aléatoire."
+  },
+  {
+    "number": 27,
+    "prompt": "27.Ce document est…",
+    "passage": "Objet: Clarification nécessaire suite à votre absence Date: 15 octobre 2022 Monsieur Raymond Doux, Le 10 octobre 2024, il a été constaté que vous ne vous êtes pas présenté à votre poste de travail en tant que Responsable des Ventes au sein de l’entreprise AGFI, sans avoir préalablement informé votre supérieur ou fourni de justification. Cette absence non signalée a perturbé l’organisation de l’équipe commerciale et a entraîné des retards dans le traitement des dossiers en cours, impactant le suivi de plusieurs clients. Votre rôle de Responsable des Ventes est crucial pour le bon fonctionnement de notre service, et nous comptons sur votre présence et votre implication au quotidien. Afin de mieux comprendre la situation et de prévenir de futurs incidents de ce type, je vous demande de bien vouloir nous communiquer par écrit les raisons de cette absence dans un délai de 48 heures. Je reste à votre disposition pour toute question ou besoin d’échange sur ce sujet. Cordialement, Frédérique Osey Directeur général AGFI",
+    "passageHtml": "<p>Objet: Clarification nécessaire suite à votre absence<br>\n Date: 15 octobre 2022</p>\n<p>Monsieur Raymond Doux,</p>\n<p>Le 10 octobre 2024, il a été constaté que vous ne vous êtes pas présenté à votre poste de travail en tant que Responsable des Ventes au sein de l’entreprise AGFI, sans avoir préalablement informé votre supérieur ou fourni de justification. Cette absence non signalée a perturbé l’organisation de l’équipe commerciale et a entraîné des retards dans le traitement des dossiers en cours, impactant le suivi de plusieurs clients.</p>\n<p>Votre rôle de Responsable des Ventes est crucial pour le bon fonctionnement de notre service, et nous comptons sur votre présence et votre implication au quotidien. Afin de mieux comprendre la situation et de prévenir de futurs incidents de ce type, je vous demande de bien vouloir nous communiquer par écrit les raisons de cette absence dans un délai de 48 heures.</p>\n<p>Je reste à votre disposition pour toute question ou besoin d’échange sur ce sujet.</p>\n<p>Cordialement,<br>\nFrédérique Osey<br>\n Directeur général<br>\n AGFI</p>\n",
+    "options": [
+      "Une sanction disciplinaire.",
+      "Une demande d'explications.",
+      "Une lettre de reproches.",
+      "Une lettre d'observation."
+    ],
+    "correctIndex": 1,
+    "explanation": "Ce document est une demande d'explications concernant l'absence non signalée de l'employé, afin de comprendre la situation.",
+    "passage_html": "<p>Objet: Clarification nécessaire suite à votre absence<br>\n Date: 15 octobre 2022</p>\n<p>Monsieur Raymond Doux,</p>\n<p>Le 10 octobre 2024, il a été constaté que vous ne vous êtes pas présenté à votre poste de travail en tant que Responsable des Ventes au sein de l’entreprise AGFI, sans avoir préalablement informé votre supérieur ou fourni de justification. Cette absence non signalée a perturbé l’organisation de l’équipe commerciale et a entraîné des retards dans le traitement des dossiers en cours, impactant le suivi de plusieurs clients.</p>\n<p>Votre rôle de Responsable des Ventes est crucial pour le bon fonctionnement de notre service, et nous comptons sur votre présence et votre implication au quotidien. Afin de mieux comprendre la situation et de prévenir de futurs incidents de ce type, je vous demande de bien vouloir nous communiquer par écrit les raisons de cette absence dans un délai de 48 heures.</p>\n<p>Je reste à votre disposition pour toute question ou besoin d’échange sur ce sujet.</p>\n<p>Cordialement,<br>\nFrédérique Osey<br>\n Directeur général<br>\n AGFI</p>\n",
+    "correct_index": 1,
+    "correct_text": "Une demande d'explications."
+  },
+  {
+    "number": 28,
+    "prompt": "28.Il est demandé à l’employé…",
+    "passage": "Objet: Clarification nécessaire suite à votre absence Date: 15 octobre 2022 Monsieur Raymond Doux, Le 10 octobre 2024, il a été constaté que vous ne vous êtes pas présenté à votre poste de travail en tant que Responsable des Ventes au sein de l’entreprise AGFI, sans avoir préalablement informé votre supérieur ou fourni de justification. Cette absence non signalée a perturbé l’organisation de l’équipe commerciale et a entraîné des retards dans le traitement des dossiers en cours, impactant le suivi de plusieurs clients. Votre rôle de Responsable des Ventes est crucial pour le bon fonctionnement de notre service, et nous comptons sur votre présence et votre implication au quotidien. Afin de mieux comprendre la situation et de prévenir de futurs incidents de ce type, je vous demande de bien vouloir nous communiquer par écrit les raisons de cette absence dans un délai de 48 heures. Je reste à votre disposition pour toute question ou besoin d’échange sur ce sujet. Cordialement, Frédérique Osey Directeur général AGFI",
+    "passageHtml": "<p>Objet: Clarification nécessaire suite à votre absence<br>\n Date: 15 octobre 2022</p>\n<p>Monsieur Raymond Doux,</p>\n<p>Le 10 octobre 2024, il a été constaté que vous ne vous êtes pas présenté à votre poste de travail en tant que Responsable des Ventes au sein de l’entreprise AGFI, sans avoir préalablement informé votre supérieur ou fourni de justification. Cette absence non signalée a perturbé l’organisation de l’équipe commerciale et a entraîné des retards dans le traitement des dossiers en cours, impactant le suivi de plusieurs clients.</p>\n<p>Votre rôle de Responsable des Ventes est crucial pour le bon fonctionnement de notre service, et nous comptons sur votre présence et votre implication au quotidien. Afin de mieux comprendre la situation et de prévenir de futurs incidents de ce type, je vous demande de bien vouloir nous communiquer par écrit les raisons de cette absence dans un délai de 48 heures.</p>\n<p>Je reste à votre disposition pour toute question ou besoin d’échange sur ce sujet.</p>\n<p>Cordialement,<br>\nFrédérique Osey<br>\n Directeur général<br>\n AGFI</p>\n",
+    "options": [
+      "De retourner immédiatement à son poste de travail.",
+      "De fournir un justificatif médical pour son absence.",
+      "De s'expliquer avec diligence.",
+      "De participer à une réunion avec la direction."
+    ],
+    "correctIndex": 2,
+    "explanation": "L'employé est invité à fournir par écrit les raisons de son absence dans un délai de 48 heures.",
+    "passage_html": "<p>Objet: Clarification nécessaire suite à votre absence<br>\n Date: 15 octobre 2022</p>\n<p>Monsieur Raymond Doux,</p>\n<p>Le 10 octobre 2024, il a été constaté que vous ne vous êtes pas présenté à votre poste de travail en tant que Responsable des Ventes au sein de l’entreprise AGFI, sans avoir préalablement informé votre supérieur ou fourni de justification. Cette absence non signalée a perturbé l’organisation de l’équipe commerciale et a entraîné des retards dans le traitement des dossiers en cours, impactant le suivi de plusieurs clients.</p>\n<p>Votre rôle de Responsable des Ventes est crucial pour le bon fonctionnement de notre service, et nous comptons sur votre présence et votre implication au quotidien. Afin de mieux comprendre la situation et de prévenir de futurs incidents de ce type, je vous demande de bien vouloir nous communiquer par écrit les raisons de cette absence dans un délai de 48 heures.</p>\n<p>Je reste à votre disposition pour toute question ou besoin d’échange sur ce sujet.</p>\n<p>Cordialement,<br>\nFrédérique Osey<br>\n Directeur général<br>\n AGFI</p>\n",
+    "correct_index": 2,
+    "correct_text": "De s'expliquer avec diligence."
+  },
+  {
+    "number": 29,
+    "prompt": "29.Cette clause stipule …",
+    "passage": "Clause de Mobilité Géographique: Monsieur Jean Leman, employé en qualité de Responsable des Ventes, reconnaît et accepte que, dans le cadre de ses fonctions et en raison des besoins de la société TEC, il pourra être muté dans tout autre établissement de l’entreprise situé dans les zones géographiques suivantes: Rivièreville, Montclair et Port-Nouveau, ou dans tout autre lieu dans un rayon de 100 kilomètres autour du siège social, actuellement situé à Grandville. Il est rappelé qu’avant toute mutation dans les zones géographiques précitées, l’entreprise informera l’employé trois mois avant, lui permettant de rejoindre sa nouvelle affectation. En cas de refus de rejoindre son nouveau poste de travail désigné en application de la présente clause, Monsieur Jean Leman pourra faire l’objet de sanctions disciplinaires.",
+    "passageHtml": "<p>Clause de Mobilité Géographique:</p>\n<p>Monsieur Jean Leman, employé en qualité de Responsable des Ventes, reconnaît et accepte que, dans le cadre de ses fonctions et en raison des besoins de la société TEC, il pourra être muté dans tout autre établissement de l’entreprise situé dans les zones géographiques suivantes: Rivièreville, Montclair et Port-Nouveau, ou dans tout autre lieu dans un rayon de 100 kilomètres autour du siège social, actuellement situé à Grandville. Il est rappelé qu’avant toute mutation dans les zones géographiques précitées, l’entreprise informera l’employé trois mois avant, lui permettant de rejoindre sa nouvelle affectation.</p>\n<p>En cas de refus de rejoindre son nouveau poste de travail désigné en application de la présente clause, Monsieur Jean Leman pourra faire l’objet de sanctions disciplinaires.</p>\n",
+    "options": [
+      "Que l'employé pourra être affecté au siège social de l'entreprise.",
+      "Que TEC a des branches à Rivièreville, Montclair et Port-Nouveau.",
+      "Qu'il est possible de changer le lieu de travail de l'employé.",
+      "Que l'employé muté doit aussitôt rejoindre son nouveau poste."
+    ],
+    "correctIndex": 2,
+    "explanation": "La clause de mobilité géographique indique que l'employé peut être muté dans différents lieux géographiques en fonction des besoins de l'entreprise.",
+    "passage_html": "<p>Clause de Mobilité Géographique:</p>\n<p>Monsieur Jean Leman, employé en qualité de Responsable des Ventes, reconnaît et accepte que, dans le cadre de ses fonctions et en raison des besoins de la société TEC, il pourra être muté dans tout autre établissement de l’entreprise situé dans les zones géographiques suivantes: Rivièreville, Montclair et Port-Nouveau, ou dans tout autre lieu dans un rayon de 100 kilomètres autour du siège social, actuellement situé à Grandville. Il est rappelé qu’avant toute mutation dans les zones géographiques précitées, l’entreprise informera l’employé trois mois avant, lui permettant de rejoindre sa nouvelle affectation.</p>\n<p>En cas de refus de rejoindre son nouveau poste de travail désigné en application de la présente clause, Monsieur Jean Leman pourra faire l’objet de sanctions disciplinaires.</p>\n",
+    "correct_index": 2,
+    "correct_text": "Qu'il est possible de changer le lieu de travail de l'employé."
+  },
+  {
+    "number": 30,
+    "prompt": "30.Avant toute affectation géographique de cet employé, l’employeur devra…",
+    "passage": "Clause de Mobilité Géographique: Monsieur Jean Leman, employé en qualité de Responsable des Ventes, reconnaît et accepte que, dans le cadre de ses fonctions et en raison des besoins de la société TEC, il pourra être muté dans tout autre établissement de l’entreprise situé dans les zones géographiques suivantes: Rivièreville, Montclair et Port-Nouveau, ou dans tout autre lieu dans un rayon de 100 kilomètres autour du siège social, actuellement situé à Grandville. Il est rappelé qu’avant toute mutation dans les zones géographiques précitées, l’entreprise informera l’employé trois mois avant, lui permettant de rejoindre sa nouvelle affectation. En cas de refus de rejoindre son nouveau poste de travail désigné en application de la présente clause, Monsieur Jean Leman pourra faire l’objet de sanctions disciplinaires.",
+    "passageHtml": "<p>Clause de Mobilité Géographique:</p>\n<p>Monsieur Jean Leman, employé en qualité de Responsable des Ventes, reconnaît et accepte que, dans le cadre de ses fonctions et en raison des besoins de la société TEC, il pourra être muté dans tout autre établissement de l’entreprise situé dans les zones géographiques suivantes: Rivièreville, Montclair et Port-Nouveau, ou dans tout autre lieu dans un rayon de 100 kilomètres autour du siège social, actuellement situé à Grandville. Il est rappelé qu’avant toute mutation dans les zones géographiques précitées, l’entreprise informera l’employé trois mois avant, lui permettant de rejoindre sa nouvelle affectation.</p>\n<p>En cas de refus de rejoindre son nouveau poste de travail désigné en application de la présente clause, Monsieur Jean Leman pourra faire l’objet de sanctions disciplinaires.</p>\n",
+    "options": [
+      "Prévoir une compensation financière pour le déplacement.",
+      "Respecter un délai de prévenance.",
+      "Demander son accord écrit pour sa mutation.",
+      "Offrir une formation adaptée au nouveau poste."
+    ],
+    "correctIndex": 1,
+    "explanation": "L'entreprise doit informer l'employé trois mois avant toute mutation dans les zones géographiques mentionnées.",
+    "passage_html": "<p>Clause de Mobilité Géographique:</p>\n<p>Monsieur Jean Leman, employé en qualité de Responsable des Ventes, reconnaît et accepte que, dans le cadre de ses fonctions et en raison des besoins de la société TEC, il pourra être muté dans tout autre établissement de l’entreprise situé dans les zones géographiques suivantes: Rivièreville, Montclair et Port-Nouveau, ou dans tout autre lieu dans un rayon de 100 kilomètres autour du siège social, actuellement situé à Grandville. Il est rappelé qu’avant toute mutation dans les zones géographiques précitées, l’entreprise informera l’employé trois mois avant, lui permettant de rejoindre sa nouvelle affectation.</p>\n<p>En cas de refus de rejoindre son nouveau poste de travail désigné en application de la présente clause, Monsieur Jean Leman pourra faire l’objet de sanctions disciplinaires.</p>\n",
+    "correct_index": 1,
+    "correct_text": "Respecter un délai de prévenance."
+  },
+  {
+    "number": 31,
+    "prompt": "31.Les indicateurs établis par les agences de notation…",
+    "passage": "Moody’s et de Fitch, deux grandes agences de notation vont rendre leur verdict, vendredi 27 avril, sur la santé financière de l’État. Leur note pourrait bien sanctionner ce dernier, dont le déficit budgétaire et la dette atteignent des niveaux inquiétants. […] L’objectif, c’est de s’assurer que les dettes peuvent être remboursées par les États, les communes, les entreprises privées. Pour établir leurs notes, les agences scrutent les grands indicateurs économiques et financiers d’un pays, comme la croissance, le déficit budgétaire, la dette, les dépenses, ou les recettes fiscales. Une fois que la note sort, les grands investisseurs seront guidés dans leur choix d’investir dans tel ou tel pays, d’investir dans la dette de tel ou tel État. Si la note d’un pays est décevante, les investisseurs auront théoriquement tendance à le bouder et le pays en question devra augmenter ses taux d’intérêt pour appâter les investisseurs, mais il pénalisera alors son économie avec des taux élevés. Les agences sont payées par les institutions qu’elles notent. Ainsi, en 2007, les agences de notation ont été critiquées pour avoir donné de bonnes notes à des produits financiers, qui par la suite ont déclenché la crise des subprimes.",
+    "passageHtml": "<p>Moody’s et de Fitch, deux grandes agences de notation vont rendre leur verdict, vendredi 27 avril, sur la santé financière de l’État. Leur note pourrait bien sanctionner ce dernier, dont le déficit budgétaire et la dette atteignent des niveaux inquiétants. […]</p>\n<p>L’objectif, c’est de s’assurer que les dettes peuvent être remboursées par les États, les communes, les entreprises privées.</p>\n<p>Pour établir leurs notes, les agences scrutent les grands indicateurs économiques et financiers d’un pays, comme la croissance, le déficit budgétaire, la dette, les dépenses, ou les recettes fiscales. Une fois que la note sort, les grands investisseurs seront guidés dans leur choix d’investir dans tel ou tel pays, d’investir dans la dette de tel ou tel État. Si la note d’un pays est décevante, les investisseurs auront théoriquement tendance à le bouder et le pays en question devra augmenter ses taux d’intérêt pour appâter les investisseurs, mais il pénalisera alors son économie avec des taux élevés. Les agences sont payées par les institutions qu’elles notent. Ainsi, en 2007, les agences de notation ont été critiquées pour avoir donné de bonnes notes à des produits financiers, qui par la suite ont déclenché la crise des subprimes.</p>\n",
+    "options": [
+      "Aident les investisseurs à évaluer le risque de placement dans un pays.",
+      "Déterminent les prix des matières premières pour les investisseurs.",
+      "Permettent aux investisseurs de détecter les pays stables.",
+      "Influencent la fiscalité des investissements pour les investisseurs."
+    ],
+    "correctIndex": 0,
+    "explanation": "Les agences de notation utilisent des indicateurs économiques et financiers pour évaluer la santé financière d'un pays, ce qui permet aux investisseurs de déterminer le risque associé à l'investissement dans ce pays.",
+    "passage_html": "<p>Moody’s et de Fitch, deux grandes agences de notation vont rendre leur verdict, vendredi 27 avril, sur la santé financière de l’État. Leur note pourrait bien sanctionner ce dernier, dont le déficit budgétaire et la dette atteignent des niveaux inquiétants. […]</p>\n<p>L’objectif, c’est de s’assurer que les dettes peuvent être remboursées par les États, les communes, les entreprises privées.</p>\n<p>Pour établir leurs notes, les agences scrutent les grands indicateurs économiques et financiers d’un pays, comme la croissance, le déficit budgétaire, la dette, les dépenses, ou les recettes fiscales. Une fois que la note sort, les grands investisseurs seront guidés dans leur choix d’investir dans tel ou tel pays, d’investir dans la dette de tel ou tel État. Si la note d’un pays est décevante, les investisseurs auront théoriquement tendance à le bouder et le pays en question devra augmenter ses taux d’intérêt pour appâter les investisseurs, mais il pénalisera alors son économie avec des taux élevés. Les agences sont payées par les institutions qu’elles notent. Ainsi, en 2007, les agences de notation ont été critiquées pour avoir donné de bonnes notes à des produits financiers, qui par la suite ont déclenché la crise des subprimes.</p>\n",
+    "correct_index": 0,
+    "correct_text": "Aident les investisseurs à évaluer le risque de placement dans un pays."
+  },
+  {
+    "number": 32,
+    "prompt": "32.Quel risque les agences encourent à percevoir leurs honoraires des entités qu’elles évaluent ?",
+    "passage": "Moody’s et de Fitch, deux grandes agences de notation vont rendre leur verdict, vendredi 27 avril, sur la santé financière de l’État. Leur note pourrait bien sanctionner ce dernier, dont le déficit budgétaire et la dette atteignent des niveaux inquiétants. […] L’objectif, c’est de s’assurer que les dettes peuvent être remboursées par les États, les communes, les entreprises privées. Pour établir leurs notes, les agences scrutent les grands indicateurs économiques et financiers d’un pays, comme la croissance, le déficit budgétaire, la dette, les dépenses, ou les recettes fiscales. Une fois que la note sort, les grands investisseurs seront guidés dans leur choix d’investir dans tel ou tel pays, d’investir dans la dette de tel ou tel État. Si la note d’un pays est décevante, les investisseurs auront théoriquement tendance à le bouder et le pays en question devra augmenter ses taux d’intérêt pour appâter les investisseurs, mais il pénalisera alors son économie avec des taux élevés. Les agences sont payées par les institutions qu’elles notent. Ainsi, en 2007, les agences de notation ont été critiquées pour avoir donné de bonnes notes à des produits financiers, qui par la suite ont déclenché la crise des subprimes.",
+    "passageHtml": "<p>Moody’s et de Fitch, deux grandes agences de notation vont rendre leur verdict, vendredi 27 avril, sur la santé financière de l’État. Leur note pourrait bien sanctionner ce dernier, dont le déficit budgétaire et la dette atteignent des niveaux inquiétants. […]</p>\n<p>L’objectif, c’est de s’assurer que les dettes peuvent être remboursées par les États, les communes, les entreprises privées.</p>\n<p>Pour établir leurs notes, les agences scrutent les grands indicateurs économiques et financiers d’un pays, comme la croissance, le déficit budgétaire, la dette, les dépenses, ou les recettes fiscales. Une fois que la note sort, les grands investisseurs seront guidés dans leur choix d’investir dans tel ou tel pays, d’investir dans la dette de tel ou tel État. Si la note d’un pays est décevante, les investisseurs auront théoriquement tendance à le bouder et le pays en question devra augmenter ses taux d’intérêt pour appâter les investisseurs, mais il pénalisera alors son économie avec des taux élevés. Les agences sont payées par les institutions qu’elles notent. Ainsi, en 2007, les agences de notation ont été critiquées pour avoir donné de bonnes notes à des produits financiers, qui par la suite ont déclenché la crise des subprimes.</p>\n",
+    "options": [
+      "Une évaluation impartiale.",
+      "L'absence de conflits d'intérêts.",
+      "Des décisions économiques inappropriées.",
+      "Des conflits d'intérêt."
+    ],
+    "correctIndex": 3,
+    "explanation": "Les agences de notation risquent des conflits d'intérêts en percevant leurs honoraires des entités qu'elles évaluent, ce qui peut affecter leur impartialité et la qualité de leurs évaluations.",
+    "passage_html": "<p>Moody’s et de Fitch, deux grandes agences de notation vont rendre leur verdict, vendredi 27 avril, sur la santé financière de l’État. Leur note pourrait bien sanctionner ce dernier, dont le déficit budgétaire et la dette atteignent des niveaux inquiétants. […]</p>\n<p>L’objectif, c’est de s’assurer que les dettes peuvent être remboursées par les États, les communes, les entreprises privées.</p>\n<p>Pour établir leurs notes, les agences scrutent les grands indicateurs économiques et financiers d’un pays, comme la croissance, le déficit budgétaire, la dette, les dépenses, ou les recettes fiscales. Une fois que la note sort, les grands investisseurs seront guidés dans leur choix d’investir dans tel ou tel pays, d’investir dans la dette de tel ou tel État. Si la note d’un pays est décevante, les investisseurs auront théoriquement tendance à le bouder et le pays en question devra augmenter ses taux d’intérêt pour appâter les investisseurs, mais il pénalisera alors son économie avec des taux élevés. Les agences sont payées par les institutions qu’elles notent. Ainsi, en 2007, les agences de notation ont été critiquées pour avoir donné de bonnes notes à des produits financiers, qui par la suite ont déclenché la crise des subprimes.</p>\n",
+    "correct_index": 3,
+    "correct_text": "Des conflits d'intérêt."
+  },
+  {
+    "number": 33,
+    "prompt": "33.Que critique l’auteur de ce texte ?",
+    "passage": "Le débat éducatif se focalise trop exclusivement sur les enseignants et ignore la diversité croissante des personnels de l’Ecole. […] Un récent rapport sénatorial souligne à quel point, contrairement à une idée répandue, l’école souffre d’un soutien trop faible avec quatre emplois administratifs en moyenne pour cent personnels et mille élèves, quatre fois moins qu’aux armées ou à l’économie. En bref, le budget de l’éducation nationale correspond à des moyens humains, et les besoins humains de l’école ne portent pas forcément en priorité sur l’enseignement. L’effort d’éducation doit mieux répondre aux besoins des jeunes qui ne trouvent pas à l’école les ingrédients dont ils ont besoin pour grandir et envisager l’avenir. En effet, en généralisant l’accès aux études secondaires, au collège dès les années 60, puis au lycée à partir des années 70, la démocratisation scolaire a laissé sur le bord du chemin 15% à 20 % d’une génération. Comme le soulignent Marie Duru-Bellat et François Dubet dans un ouvrage récent, l’échec scolaire est le fruit empoisonné d’un système éducatif qui confond depuis trop longtemps éducation et enseignement, comme si la réussite était évaluée uniquement en fonction du diplôme.[…] Au bilan, cessons de mesurer exclusivement notre effort pour la jeunesse par le nombre d’enseignants, alors même que les viviers de recrutement sont limités dans un marché de l’emploi qualifié de plus en plus concurrentiel. Nos enfants ont besoin d’un collectif d’adultes autour d’eux des enseignants, bien sûr, mais aussi, des familles soutenues, des éducateurs valorisés, des collectivités mobilisées. Le repli démographique offre de rares marges de manœuvre pour mieux nous porter collectivement au-devant des besoins des jeunes. Serons- nous à la hauteur ?",
+    "passageHtml": "<p>Le débat éducatif se focalise trop exclusivement sur les enseignants et ignore la diversité croissante des personnels de l’Ecole. […] Un récent rapport sénatorial souligne à quel point, contrairement à une idée répandue, l’école souffre d’un soutien trop faible avec quatre emplois administratifs en moyenne pour cent personnels et mille élèves, quatre fois moins qu’aux armées ou à l’économie. En bref, le budget de l’éducation nationale correspond à des moyens humains, et les besoins humains de l’école ne portent pas forcément en priorité sur l’enseignement.</p>\n<p>L’effort d’éducation doit mieux répondre aux besoins des jeunes qui ne trouvent pas à l’école les ingrédients dont ils ont besoin pour grandir et envisager l’avenir. En effet, en généralisant l’accès aux études secondaires, au collège dès les années 60, puis au lycée à partir des années 70, la démocratisation scolaire a laissé sur le bord du chemin 15% à 20 % d’une génération. Comme le soulignent Marie Duru-Bellat et François Dubet dans un ouvrage récent, l’échec scolaire est le fruit empoisonné d’un système éducatif qui confond depuis trop longtemps éducation et enseignement, comme si la réussite était évaluée uniquement en fonction du diplôme.[…]</p>\n<p>Au bilan, cessons de mesurer exclusivement notre effort pour la jeunesse par le nombre d’enseignants, alors même que les viviers de recrutement sont limités dans un marché de l’emploi qualifié de plus en plus concurrentiel. Nos enfants ont besoin d’un collectif d’adultes autour d’eux des enseignants, bien sûr, mais aussi, des familles soutenues, des éducateurs valorisés, des collectivités mobilisées. Le repli démographique offre de rares marges de manœuvre pour mieux nous porter collectivement au-devant des besoins des jeunes. Serons- nous à la hauteur ?</p>\n",
+    "options": [
+      "L'insuffisance de moyens humains alloués à l'Éducation nationale.",
+      "Le manque de diversité parmi les enseignants de l'École.",
+      "Le système éducatif attache plus de prix à l'effectif d'enseignants.",
+      "La baisse du niveau scolaire des élèves dans les établissements."
+    ],
+    "correctIndex": 0,
+    "explanation": "L'auteur critique la faible allocation de moyens humains, notamment en soulignant la pénurie de personnels administratifs par rapport à d'autres secteurs comme l'armée ou l'économie.",
+    "passage_html": "<p>Le débat éducatif se focalise trop exclusivement sur les enseignants et ignore la diversité croissante des personnels de l’Ecole. […] Un récent rapport sénatorial souligne à quel point, contrairement à une idée répandue, l’école souffre d’un soutien trop faible avec quatre emplois administratifs en moyenne pour cent personnels et mille élèves, quatre fois moins qu’aux armées ou à l’économie. En bref, le budget de l’éducation nationale correspond à des moyens humains, et les besoins humains de l’école ne portent pas forcément en priorité sur l’enseignement.</p>\n<p>L’effort d’éducation doit mieux répondre aux besoins des jeunes qui ne trouvent pas à l’école les ingrédients dont ils ont besoin pour grandir et envisager l’avenir. En effet, en généralisant l’accès aux études secondaires, au collège dès les années 60, puis au lycée à partir des années 70, la démocratisation scolaire a laissé sur le bord du chemin 15% à 20 % d’une génération. Comme le soulignent Marie Duru-Bellat et François Dubet dans un ouvrage récent, l’échec scolaire est le fruit empoisonné d’un système éducatif qui confond depuis trop longtemps éducation et enseignement, comme si la réussite était évaluée uniquement en fonction du diplôme.[…]</p>\n<p>Au bilan, cessons de mesurer exclusivement notre effort pour la jeunesse par le nombre d’enseignants, alors même que les viviers de recrutement sont limités dans un marché de l’emploi qualifié de plus en plus concurrentiel. Nos enfants ont besoin d’un collectif d’adultes autour d’eux des enseignants, bien sûr, mais aussi, des familles soutenues, des éducateurs valorisés, des collectivités mobilisées. Le repli démographique offre de rares marges de manœuvre pour mieux nous porter collectivement au-devant des besoins des jeunes. Serons- nous à la hauteur ?</p>\n",
+    "correct_index": 0,
+    "correct_text": "L'insuffisance de moyens humains alloués à l'Éducation nationale."
+  },
+  {
+    "number": 34,
+    "prompt": "34.L’ambition éducative actuelle se mesure…",
+    "passage": "Le débat éducatif se focalise trop exclusivement sur les enseignants et ignore la diversité croissante des personnels de l’Ecole. […] Un récent rapport sénatorial souligne à quel point, contrairement à une idée répandue, l’école souffre d’un soutien trop faible avec quatre emplois administratifs en moyenne pour cent personnels et mille élèves, quatre fois moins qu’aux armées ou à l’économie. En bref, le budget de l’éducation nationale correspond à des moyens humains, et les besoins humains de l’école ne portent pas forcément en priorité sur l’enseignement. L’effort d’éducation doit mieux répondre aux besoins des jeunes qui ne trouvent pas à l’école les ingrédients dont ils ont besoin pour grandir et envisager l’avenir. En effet, en généralisant l’accès aux études secondaires, au collège dès les années 60, puis au lycée à partir des années 70, la démocratisation scolaire a laissé sur le bord du chemin 15% à 20 % d’une génération. Comme le soulignent Marie Duru-Bellat et François Dubet dans un ouvrage récent, l’échec scolaire est le fruit empoisonné d’un système éducatif qui confond depuis trop longtemps éducation et enseignement, comme si la réussite était évaluée uniquement en fonction du diplôme.[…] Au bilan, cessons de mesurer exclusivement notre effort pour la jeunesse par le nombre d’enseignants, alors même que les viviers de recrutement sont limités dans un marché de l’emploi qualifié de plus en plus concurrentiel. Nos enfants ont besoin d’un collectif d’adultes autour d’eux des enseignants, bien sûr, mais aussi, des familles soutenues, des éducateurs valorisés, des collectivités mobilisées. Le repli démographique offre de rares marges de manœuvre pour mieux nous porter collectivement au-devant des besoins des jeunes. Serons- nous à la hauteur ?",
+    "passageHtml": "<p>Le débat éducatif se focalise trop exclusivement sur les enseignants et ignore la diversité croissante des personnels de l’Ecole. […] Un récent rapport sénatorial souligne à quel point, contrairement à une idée répandue, l’école souffre d’un soutien trop faible avec quatre emplois administratifs en moyenne pour cent personnels et mille élèves, quatre fois moins qu’aux armées ou à l’économie. En bref, le budget de l’éducation nationale correspond à des moyens humains, et les besoins humains de l’école ne portent pas forcément en priorité sur l’enseignement.</p>\n<p>L’effort d’éducation doit mieux répondre aux besoins des jeunes qui ne trouvent pas à l’école les ingrédients dont ils ont besoin pour grandir et envisager l’avenir. En effet, en généralisant l’accès aux études secondaires, au collège dès les années 60, puis au lycée à partir des années 70, la démocratisation scolaire a laissé sur le bord du chemin 15% à 20 % d’une génération. Comme le soulignent Marie Duru-Bellat et François Dubet dans un ouvrage récent, l’échec scolaire est le fruit empoisonné d’un système éducatif qui confond depuis trop longtemps éducation et enseignement, comme si la réussite était évaluée uniquement en fonction du diplôme.[…]</p>\n<p>Au bilan, cessons de mesurer exclusivement notre effort pour la jeunesse par le nombre d’enseignants, alors même que les viviers de recrutement sont limités dans un marché de l’emploi qualifié de plus en plus concurrentiel. Nos enfants ont besoin d’un collectif d’adultes autour d’eux des enseignants, bien sûr, mais aussi, des familles soutenues, des éducateurs valorisés, des collectivités mobilisées. Le repli démographique offre de rares marges de manœuvre pour mieux nous porter collectivement au-devant des besoins des jeunes. Serons- nous à la hauteur ?</p>\n",
+    "options": [
+      "À l'augmentation des budgets alloués aux établissements.",
+      "À la diversité des parcours éducatifs proposés aux élèves.",
+      "À la capacité de l'École à intégrer tous les jeunes.",
+      "En exclusivité à l'aune du diplôme."
+    ],
+    "correctIndex": 3,
+    "explanation": "L'auteur dénonce l'idée que l'éducation soit évaluée uniquement par le nombre de diplômes obtenus, sans prendre en compte d'autres facteurs comme l'intégration sociale des élèves et les moyens humains.",
+    "passage_html": "<p>Le débat éducatif se focalise trop exclusivement sur les enseignants et ignore la diversité croissante des personnels de l’Ecole. […] Un récent rapport sénatorial souligne à quel point, contrairement à une idée répandue, l’école souffre d’un soutien trop faible avec quatre emplois administratifs en moyenne pour cent personnels et mille élèves, quatre fois moins qu’aux armées ou à l’économie. En bref, le budget de l’éducation nationale correspond à des moyens humains, et les besoins humains de l’école ne portent pas forcément en priorité sur l’enseignement.</p>\n<p>L’effort d’éducation doit mieux répondre aux besoins des jeunes qui ne trouvent pas à l’école les ingrédients dont ils ont besoin pour grandir et envisager l’avenir. En effet, en généralisant l’accès aux études secondaires, au collège dès les années 60, puis au lycée à partir des années 70, la démocratisation scolaire a laissé sur le bord du chemin 15% à 20 % d’une génération. Comme le soulignent Marie Duru-Bellat et François Dubet dans un ouvrage récent, l’échec scolaire est le fruit empoisonné d’un système éducatif qui confond depuis trop longtemps éducation et enseignement, comme si la réussite était évaluée uniquement en fonction du diplôme.[…]</p>\n<p>Au bilan, cessons de mesurer exclusivement notre effort pour la jeunesse par le nombre d’enseignants, alors même que les viviers de recrutement sont limités dans un marché de l’emploi qualifié de plus en plus concurrentiel. Nos enfants ont besoin d’un collectif d’adultes autour d’eux des enseignants, bien sûr, mais aussi, des familles soutenues, des éducateurs valorisés, des collectivités mobilisées. Le repli démographique offre de rares marges de manœuvre pour mieux nous porter collectivement au-devant des besoins des jeunes. Serons- nous à la hauteur ?</p>\n",
+    "correct_index": 3,
+    "correct_text": "En exclusivité à l'aune du diplôme."
+  },
+  {
+    "number": 35,
+    "prompt": "35.L’auteur met en exergue…",
+    "passage": "La volonté politique d’intégrer prioritairement les jeunes adolescents par le sport afin d’éviter la rébellion la plus visible (vandalisme, violences physiques notamment) a paradoxalement entraîné une exclusion des filles et des jeunes femmes, et une « masculinisation » de l’espace public par les sports urbains, libres ou encadrés. […] Que ce soient dans les équipements municipaux de proximité, les gymnases ouverts en soirée ou dans le cadre des animations d’été organisées dans les quartiers, les filles sont généralement minoritaires, voire absentes et en tout cas, toujours reléguées à des fonctions et des activités conformes à leur place présumée (danse et activités « d’expression », voire supportrices des garçons). […] De plus, dans le programme d’activités du dispositif strasbourgeois, seul le football est proposé aux adolescents, ce qui entraîne une première division de genre. Et si des adolescentes viennent tout de même dans ces animations, elles occuperont alors la place de supportrices des joueurs, rôle qui leur est assigné dans d’autres domaines. En préparant involontairement ces jeunes filles à une domination masculine, une deuxième violence symbolique se dessine alors. Cette masculinisation des politiques d’insertion par le sport semble accompagner le retour des valeurs « viriles » qui se diffusent dans de nombreuses institutions, notamment l’école ou l’entreprise, et renforcent une domination masculine déjà très présente dans le monde social en général et dans le monde sportif en particulier. Prenant conscience de ce phénomène, la municipalité strasbourgeoise de l’époque a alors progressivement tenté de « féminiser » les politiques de la ville en développant davantage d’activités en direction des filles, en féminisant l’encadrement et en favorisant la mixité sexuelle.",
+    "passageHtml": "<p>La volonté politique d’intégrer prioritairement les jeunes adolescents par le sport afin d’éviter la rébellion la plus visible (vandalisme, violences physiques notamment) a paradoxalement entraîné une exclusion des filles et des jeunes femmes, et une « masculinisation » de l’espace public par les sports urbains, libres ou encadrés. […]</p>\n<p>Que ce soient dans les équipements municipaux de proximité, les gymnases ouverts en soirée ou dans le cadre des animations d’été organisées dans les quartiers, les filles sont généralement minoritaires, voire absentes et en tout cas, toujours reléguées à des fonctions et des activités conformes à leur place présumée (danse et activités « d’expression », voire supportrices des garçons). […]</p>\n<p>De plus, dans le programme d’activités du dispositif strasbourgeois, seul le football est proposé aux adolescents, ce qui entraîne une première division de genre. Et si des adolescentes viennent tout de même dans ces animations, elles occuperont alors la place de supportrices des joueurs, rôle qui leur est assigné dans d’autres domaines. En préparant involontairement ces jeunes filles à une domination masculine, une deuxième violence symbolique se dessine alors.</p>\n<p>Cette masculinisation des politiques d’insertion par le sport semble accompagner le retour des valeurs « viriles » qui se diffusent dans de nombreuses institutions, notamment l’école ou l’entreprise, et renforcent une domination masculine déjà très présente dans le monde social en général et dans le monde sportif en particulier. Prenant conscience de ce phénomène, la municipalité strasbourgeoise de l’époque a alors progressivement tenté de « féminiser » les politiques de la ville en développant davantage d’activités en direction des filles, en féminisant l’encadrement et en favorisant la mixité sexuelle.</p>\n",
+    "options": [
+      "La réussite des politiques municipales dans la création d'espaces sportifs pour tous.",
+      "Le besoin de renforcer la sécurité dans les installations sportives des quartiers.",
+      "L'importance du sport pour lutter contre la délinquance chez les jeunes.",
+      "Les effets pervers d'un dispositif d'insertion sociale."
+    ],
+    "correctIndex": 3,
+    "explanation": "L'auteur critique les effets négatifs d'une politique qui, tout en cherchant à intégrer les jeunes par le sport, exclut les filles et renforce des stéréotypes de genre, ce qui produit une forme de domination masculine.",
+    "passage_html": "<p>La volonté politique d’intégrer prioritairement les jeunes adolescents par le sport afin d’éviter la rébellion la plus visible (vandalisme, violences physiques notamment) a paradoxalement entraîné une exclusion des filles et des jeunes femmes, et une « masculinisation » de l’espace public par les sports urbains, libres ou encadrés. […]</p>\n<p>Que ce soient dans les équipements municipaux de proximité, les gymnases ouverts en soirée ou dans le cadre des animations d’été organisées dans les quartiers, les filles sont généralement minoritaires, voire absentes et en tout cas, toujours reléguées à des fonctions et des activités conformes à leur place présumée (danse et activités « d’expression », voire supportrices des garçons). […]</p>\n<p>De plus, dans le programme d’activités du dispositif strasbourgeois, seul le football est proposé aux adolescents, ce qui entraîne une première division de genre. Et si des adolescentes viennent tout de même dans ces animations, elles occuperont alors la place de supportrices des joueurs, rôle qui leur est assigné dans d’autres domaines. En préparant involontairement ces jeunes filles à une domination masculine, une deuxième violence symbolique se dessine alors.</p>\n<p>Cette masculinisation des politiques d’insertion par le sport semble accompagner le retour des valeurs « viriles » qui se diffusent dans de nombreuses institutions, notamment l’école ou l’entreprise, et renforcent une domination masculine déjà très présente dans le monde social en général et dans le monde sportif en particulier. Prenant conscience de ce phénomène, la municipalité strasbourgeoise de l’époque a alors progressivement tenté de « féminiser » les politiques de la ville en développant davantage d’activités en direction des filles, en féminisant l’encadrement et en favorisant la mixité sexuelle.</p>\n",
+    "correct_index": 3,
+    "correct_text": "Les effets pervers d'un dispositif d'insertion sociale."
+  },
+  {
+    "number": 36,
+    "prompt": "36.La prédominance masculine dans les stratégies d’inclusion…",
+    "passage": "La volonté politique d’intégrer prioritairement les jeunes adolescents par le sport afin d’éviter la rébellion la plus visible (vandalisme, violences physiques notamment) a paradoxalement entraîné une exclusion des filles et des jeunes femmes, et une « masculinisation » de l’espace public par les sports urbains, libres ou encadrés. […] Que ce soient dans les équipements municipaux de proximité, les gymnases ouverts en soirée ou dans le cadre des animations d’été organisées dans les quartiers, les filles sont généralement minoritaires, voire absentes et en tout cas, toujours reléguées à des fonctions et des activités conformes à leur place présumée (danse et activités « d’expression », voire supportrices des garçons). […] De plus, dans le programme d’activités du dispositif strasbourgeois, seul le football est proposé aux adolescents, ce qui entraîne une première division de genre. Et si des adolescentes viennent tout de même dans ces animations, elles occuperont alors la place de supportrices des joueurs, rôle qui leur est assigné dans d’autres domaines. En préparant involontairement ces jeunes filles à une domination masculine, une deuxième violence symbolique se dessine alors. Cette masculinisation des politiques d’insertion par le sport semble accompagner le retour des valeurs « viriles » qui se diffusent dans de nombreuses institutions, notamment l’école ou l’entreprise, et renforcent une domination masculine déjà très présente dans le monde social en général et dans le monde sportif en particulier. Prenant conscience de ce phénomène, la municipalité strasbourgeoise de l’époque a alors progressivement tenté de « féminiser » les politiques de la ville en développant davantage d’activités en direction des filles, en féminisant l’encadrement et en favorisant la mixité sexuelle.",
+    "passageHtml": "<p>La volonté politique d’intégrer prioritairement les jeunes adolescents par le sport afin d’éviter la rébellion la plus visible (vandalisme, violences physiques notamment) a paradoxalement entraîné une exclusion des filles et des jeunes femmes, et une « masculinisation » de l’espace public par les sports urbains, libres ou encadrés. […]</p>\n<p>Que ce soient dans les équipements municipaux de proximité, les gymnases ouverts en soirée ou dans le cadre des animations d’été organisées dans les quartiers, les filles sont généralement minoritaires, voire absentes et en tout cas, toujours reléguées à des fonctions et des activités conformes à leur place présumée (danse et activités « d’expression », voire supportrices des garçons). […]</p>\n<p>De plus, dans le programme d’activités du dispositif strasbourgeois, seul le football est proposé aux adolescents, ce qui entraîne une première division de genre. Et si des adolescentes viennent tout de même dans ces animations, elles occuperont alors la place de supportrices des joueurs, rôle qui leur est assigné dans d’autres domaines. En préparant involontairement ces jeunes filles à une domination masculine, une deuxième violence symbolique se dessine alors.</p>\n<p>Cette masculinisation des politiques d’insertion par le sport semble accompagner le retour des valeurs « viriles » qui se diffusent dans de nombreuses institutions, notamment l’école ou l’entreprise, et renforcent une domination masculine déjà très présente dans le monde social en général et dans le monde sportif en particulier. Prenant conscience de ce phénomène, la municipalité strasbourgeoise de l’époque a alors progressivement tenté de « féminiser » les politiques de la ville en développant davantage d’activités en direction des filles, en féminisant l’encadrement et en favorisant la mixité sexuelle.</p>\n",
+    "options": [
+      "Perpétue des stéréotypes de genre.",
+      "Promeut davantage d'activités pour les filles.",
+      "Promeut la disparition des inégalités de genre dans le sport.",
+      "Favorise l'impact global de l'insertion par le sport."
+    ],
+    "correctIndex": 0,
+    "explanation": "L'auteur souligne que la prédominance masculine dans ces stratégies d'insertion par le sport renforce les rôles traditionnels de genre, avec des filles reléguées à des fonctions secondaires comme supportrices, ce qui perpétue des stéréotypes.",
+    "passage_html": "<p>La volonté politique d’intégrer prioritairement les jeunes adolescents par le sport afin d’éviter la rébellion la plus visible (vandalisme, violences physiques notamment) a paradoxalement entraîné une exclusion des filles et des jeunes femmes, et une « masculinisation » de l’espace public par les sports urbains, libres ou encadrés. […]</p>\n<p>Que ce soient dans les équipements municipaux de proximité, les gymnases ouverts en soirée ou dans le cadre des animations d’été organisées dans les quartiers, les filles sont généralement minoritaires, voire absentes et en tout cas, toujours reléguées à des fonctions et des activités conformes à leur place présumée (danse et activités « d’expression », voire supportrices des garçons). […]</p>\n<p>De plus, dans le programme d’activités du dispositif strasbourgeois, seul le football est proposé aux adolescents, ce qui entraîne une première division de genre. Et si des adolescentes viennent tout de même dans ces animations, elles occuperont alors la place de supportrices des joueurs, rôle qui leur est assigné dans d’autres domaines. En préparant involontairement ces jeunes filles à une domination masculine, une deuxième violence symbolique se dessine alors.</p>\n<p>Cette masculinisation des politiques d’insertion par le sport semble accompagner le retour des valeurs « viriles » qui se diffusent dans de nombreuses institutions, notamment l’école ou l’entreprise, et renforcent une domination masculine déjà très présente dans le monde social en général et dans le monde sportif en particulier. Prenant conscience de ce phénomène, la municipalité strasbourgeoise de l’époque a alors progressivement tenté de « féminiser » les politiques de la ville en développant davantage d’activités en direction des filles, en féminisant l’encadrement et en favorisant la mixité sexuelle.</p>\n",
+    "correct_index": 0,
+    "correct_text": "Perpétue des stéréotypes de genre."
+  },
+  {
+    "number": 37,
+    "prompt": "37.Quel titre convient le mieux à ce texte ?",
+    "passage": "Le « mitard », ou cellule disciplinaire, reste aujourd’hui la sanction la plus prononcée par l’administration pénitentiaire pour des fautes de gravités variées. Prévues par décret en Conseil d’Etat, celles-ci vont de la violence au simple tapage. Le détenu y est enfermé vingt-trois heures par jour, seul dans un cachot dont la superficie est parfois inférieure à la taille réglementaire des cages de chien de chenil. Notre Constitution est difficilement compatible avec cette procédure et cette concentration de pouvoirs dans les mains de l’administration. Elle proclame dans son article 66 que l’autorité judiciaire (et non l’autorité administrative) est « gardienne de la liberté individuelle », ce qui signifie qu’elle lui donne le rôle de protéger le citoyen contre les détentions arbitraires. Elle déclare a également dans son article 34 que seule la loi (par opposition au pouvoir réglementaire) compétence pour instituer des règles limitant les libertés publiques ou s’intéressant aux peines. Cette répartition des responsabilités vise à organiser la séparation des pouvoirs, dont le principe est garanti par la Déclaration des droits de l’homme et du citoyen de 1789. Tous ces principes sont en contradiction avec le mitard et l’actuelle procédure disciplinaire. (…) En France, on se refuse donc encore en pratique à reconnaître dans la prison une forme de liberté résiduelle, garantie par la Constitution, et dont la protection serait du ressort des juges et de la loi. Pourtant, si elle n’existait pas, si la liberté s’arrêtait net aux portes des prisons, de quoi priverait-on le détenu en le mettant au cachot ?",
+    "passageHtml": "<p>Le « mitard », ou cellule disciplinaire, reste aujourd’hui la sanction la plus prononcée par l’administration pénitentiaire pour des fautes de gravités variées. Prévues par décret en Conseil d’Etat, celles-ci vont de la violence au simple tapage. Le détenu y est enfermé vingt-trois heures par jour, seul dans un cachot dont la superficie est parfois inférieure à la taille réglementaire des cages de chien de chenil.</p>\n<p>Notre Constitution est difficilement compatible avec cette procédure et cette concentration de pouvoirs dans les mains de l’administration. Elle proclame dans son article 66 que l’autorité judiciaire (et non l’autorité administrative) est « gardienne de la liberté individuelle », ce qui signifie qu’elle lui donne le rôle de protéger le citoyen contre les détentions arbitraires. Elle déclare a également dans son article 34 que seule la loi (par opposition au pouvoir réglementaire) compétence pour instituer des règles limitant les libertés publiques ou s’intéressant aux peines. Cette répartition des responsabilités vise à organiser la séparation des pouvoirs, dont le principe est garanti par la Déclaration des droits de l’homme et du citoyen de 1789.</p>\n<p>Tous ces principes sont en contradiction avec le mitard et l’actuelle procédure disciplinaire. (…)</p>\n<p>En France, on se refuse donc encore en pratique à reconnaître dans la prison une forme de liberté résiduelle, garantie par la Constitution, et dont la protection serait du ressort des juges et de la loi. Pourtant, si elle n’existait pas, si la liberté s’arrêtait net aux portes des prisons, de quoi priverait-on le détenu en le mettant au cachot ?</p>\n",
+    "options": [
+      "Le mitard, une incohérence juridique.",
+      "Le mitard: un outil de répression carcérale efficace.",
+      "Les droits des prisonniers en France.",
+      "La justice et l'isolement des détenus."
+    ],
+    "correctIndex": 0,
+    "explanation": "L'auteur critique le mitard, soulignant que cette procédure disciplinaire est en contradiction avec les principes juridiques et constitutionnels, ce qui en fait une incohérence juridique.",
+    "passage_html": "<p>Le « mitard », ou cellule disciplinaire, reste aujourd’hui la sanction la plus prononcée par l’administration pénitentiaire pour des fautes de gravités variées. Prévues par décret en Conseil d’Etat, celles-ci vont de la violence au simple tapage. Le détenu y est enfermé vingt-trois heures par jour, seul dans un cachot dont la superficie est parfois inférieure à la taille réglementaire des cages de chien de chenil.</p>\n<p>Notre Constitution est difficilement compatible avec cette procédure et cette concentration de pouvoirs dans les mains de l’administration. Elle proclame dans son article 66 que l’autorité judiciaire (et non l’autorité administrative) est « gardienne de la liberté individuelle », ce qui signifie qu’elle lui donne le rôle de protéger le citoyen contre les détentions arbitraires. Elle déclare a également dans son article 34 que seule la loi (par opposition au pouvoir réglementaire) compétence pour instituer des règles limitant les libertés publiques ou s’intéressant aux peines. Cette répartition des responsabilités vise à organiser la séparation des pouvoirs, dont le principe est garanti par la Déclaration des droits de l’homme et du citoyen de 1789.</p>\n<p>Tous ces principes sont en contradiction avec le mitard et l’actuelle procédure disciplinaire. (…)</p>\n<p>En France, on se refuse donc encore en pratique à reconnaître dans la prison une forme de liberté résiduelle, garantie par la Constitution, et dont la protection serait du ressort des juges et de la loi. Pourtant, si elle n’existait pas, si la liberté s’arrêtait net aux portes des prisons, de quoi priverait-on le détenu en le mettant au cachot ?</p>\n",
+    "correct_index": 0,
+    "correct_text": "Le mitard, une incohérence juridique."
+  },
+  {
+    "number": 38,
+    "prompt": "38.L’auteur nous interpelle sur le fait que…",
+    "passage": "Le « mitard », ou cellule disciplinaire, reste aujourd’hui la sanction la plus prononcée par l’administration pénitentiaire pour des fautes de gravités variées. Prévues par décret en Conseil d’Etat, celles-ci vont de la violence au simple tapage. Le détenu y est enfermé vingt-trois heures par jour, seul dans un cachot dont la superficie est parfois inférieure à la taille réglementaire des cages de chien de chenil. Notre Constitution est difficilement compatible avec cette procédure et cette concentration de pouvoirs dans les mains de l’administration. Elle proclame dans son article 66 que l’autorité judiciaire (et non l’autorité administrative) est « gardienne de la liberté individuelle », ce qui signifie qu’elle lui donne le rôle de protéger le citoyen contre les détentions arbitraires. Elle déclare a également dans son article 34 que seule la loi (par opposition au pouvoir réglementaire) compétence pour instituer des règles limitant les libertés publiques ou s’intéressant aux peines. Cette répartition des responsabilités vise à organiser la séparation des pouvoirs, dont le principe est garanti par la Déclaration des droits de l’homme et du citoyen de 1789. Tous ces principes sont en contradiction avec le mitard et l’actuelle procédure disciplinaire. (…) En France, on se refuse donc encore en pratique à reconnaître dans la prison une forme de liberté résiduelle, garantie par la Constitution, et dont la protection serait du ressort des juges et de la loi. Pourtant, si elle n’existait pas, si la liberté s’arrêtait net aux portes des prisons, de quoi priverait-on le détenu en le mettant au cachot ?",
+    "passageHtml": "<p>Le « mitard », ou cellule disciplinaire, reste aujourd’hui la sanction la plus prononcée par l’administration pénitentiaire pour des fautes de gravités variées. Prévues par décret en Conseil d’Etat, celles-ci vont de la violence au simple tapage. Le détenu y est enfermé vingt-trois heures par jour, seul dans un cachot dont la superficie est parfois inférieure à la taille réglementaire des cages de chien de chenil.</p>\n<p>Notre Constitution est difficilement compatible avec cette procédure et cette concentration de pouvoirs dans les mains de l’administration. Elle proclame dans son article 66 que l’autorité judiciaire (et non l’autorité administrative) est « gardienne de la liberté individuelle », ce qui signifie qu’elle lui donne le rôle de protéger le citoyen contre les détentions arbitraires. Elle déclare a également dans son article 34 que seule la loi (par opposition au pouvoir réglementaire) compétence pour instituer des règles limitant les libertés publiques ou s’intéressant aux peines. Cette répartition des responsabilités vise à organiser la séparation des pouvoirs, dont le principe est garanti par la Déclaration des droits de l’homme et du citoyen de 1789.</p>\n<p>Tous ces principes sont en contradiction avec le mitard et l’actuelle procédure disciplinaire. (…)</p>\n<p>En France, on se refuse donc encore en pratique à reconnaître dans la prison une forme de liberté résiduelle, garantie par la Constitution, et dont la protection serait du ressort des juges et de la loi. Pourtant, si elle n’existait pas, si la liberté s’arrêtait net aux portes des prisons, de quoi priverait-on le détenu en le mettant au cachot ?</p>\n",
+    "options": [
+      "Les détenus devraient être privés de leurs droits en prison.",
+      "La liberté s'arrête aux portes des prisons.",
+      "Les détenus conservent certains droits, malgré leur incarcération.",
+      "L'administration pénitentiaire devrait avoir plus de pouvoirs."
+    ],
+    "correctIndex": 2,
+    "explanation": "L'auteur soulève l'idée que même en prison, les détenus devraient conserver des droits fondamentaux, ce qui est en contradiction avec l'isolement imposé par le mitard.",
+    "passage_html": "<p>Le « mitard », ou cellule disciplinaire, reste aujourd’hui la sanction la plus prononcée par l’administration pénitentiaire pour des fautes de gravités variées. Prévues par décret en Conseil d’Etat, celles-ci vont de la violence au simple tapage. Le détenu y est enfermé vingt-trois heures par jour, seul dans un cachot dont la superficie est parfois inférieure à la taille réglementaire des cages de chien de chenil.</p>\n<p>Notre Constitution est difficilement compatible avec cette procédure et cette concentration de pouvoirs dans les mains de l’administration. Elle proclame dans son article 66 que l’autorité judiciaire (et non l’autorité administrative) est « gardienne de la liberté individuelle », ce qui signifie qu’elle lui donne le rôle de protéger le citoyen contre les détentions arbitraires. Elle déclare a également dans son article 34 que seule la loi (par opposition au pouvoir réglementaire) compétence pour instituer des règles limitant les libertés publiques ou s’intéressant aux peines. Cette répartition des responsabilités vise à organiser la séparation des pouvoirs, dont le principe est garanti par la Déclaration des droits de l’homme et du citoyen de 1789.</p>\n<p>Tous ces principes sont en contradiction avec le mitard et l’actuelle procédure disciplinaire. (…)</p>\n<p>En France, on se refuse donc encore en pratique à reconnaître dans la prison une forme de liberté résiduelle, garantie par la Constitution, et dont la protection serait du ressort des juges et de la loi. Pourtant, si elle n’existait pas, si la liberté s’arrêtait net aux portes des prisons, de quoi priverait-on le détenu en le mettant au cachot ?</p>\n",
+    "correct_index": 2,
+    "correct_text": "Les détenus conservent certains droits, malgré leur incarcération."
+  },
+  {
+    "number": 39,
+    "prompt": "39.Ce texte met en lumière…",
+    "passage": "Apparu avec la vague de « conteneurisation » qui a suivi la chute du mur de Berlin, le phénomène s’est intensifié à mesure que l’économie se mondialisait. Le mécanisme qui l’alimente est d’une redoutable simplicité : une fois les produits manufacturés des usines asiatiques arrivés à destination, les conteneurs ayant servi à les transporter repartent dans l’autre sens chargés de rebuts. Bien souvent constituée d’emballages plastiques de qualité et de nature variables, cette « matière secondaire » est devenue une marchandise comme les autres. Cette pratique peut être interprétée comme une continuité dans le temps et l’histoire de l’économie coloniale », analyse Mikaëla Le Meur, anthropologue à l’Université d’Aix-Marseille qui a longtemps travaillé sur le recyclage des déchets plastiques au Viêt-Nam. Comme d’autres États de la région, le Viêt-Nam envisage désormais d’interdire définitivement l’importation de matières plastiques usagées. Une mesure salutaire pour la santé et l’environnement de sa population, qui ne résout toutefois en rien le casse-tête du retraitement des déchets plastiques à l’échelle de la planète. “Tant que les pays riches poursuivront leurs exportations de plastique, il y aura toujours la possibilité de trouver de nouveaux exutoires dans les économies les plus paupérisées de la planète”, s’insurge Mikaëla Le Meur. Si la prise en charge du recyclage des déchets plastiques par le territoire qui les produit relève du plus évident principe de justice sociale, cette approche présente une autre vertu cardinale : inciter les citoyens que nous sommes à prendre enfin conscience de notre consommation excessive de plastiques en cessant une bonne fois pour toute de l’invisibiliser.",
+    "passageHtml": "<p>Apparu avec la vague de « conteneurisation » qui a suivi la chute du mur de Berlin, le phénomène s’est intensifié à mesure que l’économie se mondialisait. Le mécanisme qui l’alimente est d’une redoutable simplicité : une fois les produits manufacturés des usines asiatiques arrivés à destination, les conteneurs ayant servi à les transporter repartent dans l’autre sens chargés de rebuts. Bien souvent constituée d’emballages plastiques de qualité et de nature variables, cette « matière secondaire » est devenue une marchandise comme les autres.</p>\n<p>Cette pratique peut être interprétée comme une continuité dans le temps et l’histoire de l’économie coloniale », analyse Mikaëla Le Meur, anthropologue à l’Université d’Aix-Marseille qui a longtemps travaillé sur le recyclage des déchets plastiques au Viêt-Nam.</p>\n<p>Comme d’autres États de la région, le Viêt-Nam envisage désormais d’interdire définitivement l’importation de matières plastiques usagées. Une mesure salutaire pour la santé et l’environnement de sa population, qui ne résout toutefois en rien le casse-tête du retraitement des déchets plastiques à l’échelle de la planète.</p>\n<p>“Tant que les pays riches poursuivront leurs exportations de plastique, il y aura toujours la possibilité de trouver de nouveaux exutoires dans les économies les plus paupérisées de la planète”, s’insurge Mikaëla Le Meur. Si la prise en charge du recyclage des déchets plastiques par le territoire qui les produit relève du plus évident principe de justice sociale, cette approche présente une autre vertu cardinale : inciter les citoyens que nous sommes à prendre enfin conscience de notre consommation excessive de plastiques en cessant une bonne fois pour toute de l’invisibiliser.</p>\n",
+    "options": [
+      "L'impact positif de la mondialisation sur la gestion des déchets plastiques.",
+      "Le rôle central des pays riches dans la réduction des déchets plastiques au niveau mondial.",
+      "Le commerce international des déchets associé à des pratiques économiques inégalitaires.",
+      "La capacité du Viêt-Nam à recycler les déchets plastiques de manière autonome."
+    ],
+    "correctIndex": 2,
+    "explanation": "Le texte critique le commerce des déchets plastiques entre pays riches et pauvres, où les pays riches exportent leurs déchets vers des pays en développement, créant des pratiques économiques inégalitaires.",
+    "passage_html": "<p>Apparu avec la vague de « conteneurisation » qui a suivi la chute du mur de Berlin, le phénomène s’est intensifié à mesure que l’économie se mondialisait. Le mécanisme qui l’alimente est d’une redoutable simplicité : une fois les produits manufacturés des usines asiatiques arrivés à destination, les conteneurs ayant servi à les transporter repartent dans l’autre sens chargés de rebuts. Bien souvent constituée d’emballages plastiques de qualité et de nature variables, cette « matière secondaire » est devenue une marchandise comme les autres.</p>\n<p>Cette pratique peut être interprétée comme une continuité dans le temps et l’histoire de l’économie coloniale », analyse Mikaëla Le Meur, anthropologue à l’Université d’Aix-Marseille qui a longtemps travaillé sur le recyclage des déchets plastiques au Viêt-Nam.</p>\n<p>Comme d’autres États de la région, le Viêt-Nam envisage désormais d’interdire définitivement l’importation de matières plastiques usagées. Une mesure salutaire pour la santé et l’environnement de sa population, qui ne résout toutefois en rien le casse-tête du retraitement des déchets plastiques à l’échelle de la planète.</p>\n<p>“Tant que les pays riches poursuivront leurs exportations de plastique, il y aura toujours la possibilité de trouver de nouveaux exutoires dans les économies les plus paupérisées de la planète”, s’insurge Mikaëla Le Meur. Si la prise en charge du recyclage des déchets plastiques par le territoire qui les produit relève du plus évident principe de justice sociale, cette approche présente une autre vertu cardinale : inciter les citoyens que nous sommes à prendre enfin conscience de notre consommation excessive de plastiques en cessant une bonne fois pour toute de l’invisibiliser.</p>\n",
+    "correct_index": 2,
+    "correct_text": "Le commerce international des déchets associé à des pratiques économiques inégalitaires."
+  },
+  {
+    "number": 40,
+    "prompt": "40.Faire recycler les déchets plastiques par les pays qui les produisent…",
+    "passage": "Apparu avec la vague de « conteneurisation » qui a suivi la chute du mur de Berlin, le phénomène s’est intensifié à mesure que l’économie se mondialisait. Le mécanisme qui l’alimente est d’une redoutable simplicité : une fois les produits manufacturés des usines asiatiques arrivés à destination, les conteneurs ayant servi à les transporter repartent dans l’autre sens chargés de rebuts. Bien souvent constituée d’emballages plastiques de qualité et de nature variables, cette « matière secondaire » est devenue une marchandise comme les autres. Cette pratique peut être interprétée comme une continuité dans le temps et l’histoire de l’économie coloniale », analyse Mikaëla Le Meur, anthropologue à l’Université d’Aix-Marseille qui a longtemps travaillé sur le recyclage des déchets plastiques au Viêt-Nam. Comme d’autres États de la région, le Viêt-Nam envisage désormais d’interdire définitivement l’importation de matières plastiques usagées. Une mesure salutaire pour la santé et l’environnement de sa population, qui ne résout toutefois en rien le casse-tête du retraitement des déchets plastiques à l’échelle de la planète. “Tant que les pays riches poursuivront leurs exportations de plastique, il y aura toujours la possibilité de trouver de nouveaux exutoires dans les économies les plus paupérisées de la planète”, s’insurge Mikaëla Le Meur. Si la prise en charge du recyclage des déchets plastiques par le territoire qui les produit relève du plus évident principe de justice sociale, cette approche présente une autre vertu cardinale : inciter les citoyens que nous sommes à prendre enfin conscience de notre consommation excessive de plastiques en cessant une bonne fois pour toute de l’invisibiliser.",
+    "passageHtml": "<p>Apparu avec la vague de « conteneurisation » qui a suivi la chute du mur de Berlin, le phénomène s’est intensifié à mesure que l’économie se mondialisait. Le mécanisme qui l’alimente est d’une redoutable simplicité : une fois les produits manufacturés des usines asiatiques arrivés à destination, les conteneurs ayant servi à les transporter repartent dans l’autre sens chargés de rebuts. Bien souvent constituée d’emballages plastiques de qualité et de nature variables, cette « matière secondaire » est devenue une marchandise comme les autres.</p>\n<p>Cette pratique peut être interprétée comme une continuité dans le temps et l’histoire de l’économie coloniale », analyse Mikaëla Le Meur, anthropologue à l’Université d’Aix-Marseille qui a longtemps travaillé sur le recyclage des déchets plastiques au Viêt-Nam.</p>\n<p>Comme d’autres États de la région, le Viêt-Nam envisage désormais d’interdire définitivement l’importation de matières plastiques usagées. Une mesure salutaire pour la santé et l’environnement de sa population, qui ne résout toutefois en rien le casse-tête du retraitement des déchets plastiques à l’échelle de la planète.</p>\n<p>“Tant que les pays riches poursuivront leurs exportations de plastique, il y aura toujours la possibilité de trouver de nouveaux exutoires dans les économies les plus paupérisées de la planète”, s’insurge Mikaëla Le Meur. Si la prise en charge du recyclage des déchets plastiques par le territoire qui les produit relève du plus évident principe de justice sociale, cette approche présente une autre vertu cardinale : inciter les citoyens que nous sommes à prendre enfin conscience de notre consommation excessive de plastiques en cessant une bonne fois pour toute de l’invisibiliser.</p>\n",
+    "options": [
+      "Réduit la production de plastique au niveau mondial.",
+      "Éveille les consciences sur l'usage significatif du plastique.",
+      "Rend le recyclage moins coûteux pour les pays producteurs.",
+      "Accélère le processus de recyclage."
+    ],
+    "correctIndex": 1,
+    "explanation": "Le texte suggère que faire recycler les déchets plastiques dans les pays producteurs est une manière de sensibiliser les citoyens à leur consommation excessive de plastiques.",
+    "passage_html": "<p>Apparu avec la vague de « conteneurisation » qui a suivi la chute du mur de Berlin, le phénomène s’est intensifié à mesure que l’économie se mondialisait. Le mécanisme qui l’alimente est d’une redoutable simplicité : une fois les produits manufacturés des usines asiatiques arrivés à destination, les conteneurs ayant servi à les transporter repartent dans l’autre sens chargés de rebuts. Bien souvent constituée d’emballages plastiques de qualité et de nature variables, cette « matière secondaire » est devenue une marchandise comme les autres.</p>\n<p>Cette pratique peut être interprétée comme une continuité dans le temps et l’histoire de l’économie coloniale », analyse Mikaëla Le Meur, anthropologue à l’Université d’Aix-Marseille qui a longtemps travaillé sur le recyclage des déchets plastiques au Viêt-Nam.</p>\n<p>Comme d’autres États de la région, le Viêt-Nam envisage désormais d’interdire définitivement l’importation de matières plastiques usagées. Une mesure salutaire pour la santé et l’environnement de sa population, qui ne résout toutefois en rien le casse-tête du retraitement des déchets plastiques à l’échelle de la planète.</p>\n<p>“Tant que les pays riches poursuivront leurs exportations de plastique, il y aura toujours la possibilité de trouver de nouveaux exutoires dans les économies les plus paupérisées de la planète”, s’insurge Mikaëla Le Meur. Si la prise en charge du recyclage des déchets plastiques par le territoire qui les produit relève du plus évident principe de justice sociale, cette approche présente une autre vertu cardinale : inciter les citoyens que nous sommes à prendre enfin conscience de notre consommation excessive de plastiques en cessant une bonne fois pour toute de l’invisibiliser.</p>\n",
+    "correct_index": 1,
+    "correct_text": "Éveille les consciences sur l'usage significatif du plastique."
+  }
+]

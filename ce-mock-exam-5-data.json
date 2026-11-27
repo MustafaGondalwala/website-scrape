@@ -1,0 +1,682 @@
+[
+  {
+    "number": 1,
+    "prompt": "1.Le 26/11/2016 représente…",
+    "passage": "A CONSOMMER JUSQU’AU 26/11/2016 Lot : 64",
+    "passageHtml": "<p>A CONSOMMER<br>\nJUSQU’AU<br>\n26/11/2016<br>\nLot : 64</p>\n",
+    "options": [
+      "La date de lancement.",
+      "La date de péremption.",
+      "La date de mise en service.",
+      "La date de fabrication."
+    ],
+    "correctIndex": 1,
+    "explanation": "La mention \"A CONSOMMER JUSQU'AU\" fait référence à la date de péremption, indiquant jusqu'à quand le produit doit être consommé pour garantir sa qualité optimale.",
+    "passage_html": "<p>A CONSOMMER<br>\nJUSQU’AU<br>\n26/11/2016<br>\nLot : 64</p>\n",
+    "correct_index": 1,
+    "correct_text": "La date de péremption."
+  },
+  {
+    "number": 2,
+    "prompt": "2.Ce jour-là, on pourra…",
+    "passage": "Toile BRICOLAGE (14-100 ANS) 29 JUIN 10H-12H30 6 JUILLET 13H-15H30 Réservez au 00 78 65 34 23 23",
+    "passageHtml": "<p>Toile<br>\n BRICOLAGE (14-100 ANS) 29 JUIN 10H-12H30<br>\n 6 JUILLET 13H-15H30<br>\n Réservez au 00 78 65 34 23 23</p>\n",
+    "options": [
+      "Acheter des objets.",
+      "Échanger des objets.",
+      "Vendre des objets.",
+      "Réparer des objets."
+    ],
+    "correctIndex": 3,
+    "explanation": "L'événement est annoncé comme un atelier de bricolage, ce qui suggère qu'on pourra réparer des objets, et non les acheter, échanger, ou vendre.",
+    "passage_html": "<p>Toile<br>\n BRICOLAGE (14-100 ANS) 29 JUIN 10H-12H30<br>\n 6 JUILLET 13H-15H30<br>\n Réservez au 00 78 65 34 23 23</p>\n",
+    "correct_index": 3,
+    "correct_text": "Réparer des objets."
+  },
+  {
+    "number": 3,
+    "prompt": "3.Ce document présente…",
+    "passage": "",
+    "passageHtml": "",
+    "options": [
+      "Un programme de télévision.",
+      "Un programme de cinéma.",
+      "Une petite annonce.",
+      "Une publicité."
+    ],
+    "correctIndex": 0,
+    "explanation": "Le document liste des horaires et des séries, ce qui correspond à un programme de télévision, où sont indiqués les créneaux de diffusion des émissions et séries.",
+    "passage_html": "",
+    "correct_index": 0,
+    "correct_text": "Un programme de télévision."
+  },
+  {
+    "number": 4,
+    "prompt": "4.Cette annonce propose…",
+    "passage": "Besoin d’une baby-sitter? Confiez-nous vos enfants en toute confiance. Disponibles les soirs et week-ends. Réservez dès maintenant! Tarifs abordables. Service de qualité.",
+    "passageHtml": "<p>Besoin d’une baby-sitter?<br>\n Confiez-nous vos enfants en toute confiance.<br>\n Disponibles les soirs et week-ends. Réservez dès maintenant!<br>\n Tarifs abordables. Service de qualité.</p>\n",
+    "options": [
+      "Un atelier d'écriture pour enfants.",
+      "Des activités pour les enfants.",
+      "Un service de garde d'enfants.",
+      "Une assistance scolaire personnalisée."
+    ],
+    "correctIndex": 2,
+    "explanation": "L'annonce mentionne des services de baby-sitting disponibles en soirée et le week-end, ce qui correspond à un service de garde d'enfants.",
+    "passage_html": "<p>Besoin d’une baby-sitter?<br>\n Confiez-nous vos enfants en toute confiance.<br>\n Disponibles les soirs et week-ends. Réservez dès maintenant!<br>\n Tarifs abordables. Service de qualité.</p>\n",
+    "correct_index": 2,
+    "correct_text": "Un service de garde d'enfants."
+  },
+  {
+    "number": 5,
+    "prompt": "5.Pierre Lemaitre…",
+    "passage": "Pierre Lemaitre a remporté la première place du Prix Goncourt 2013 pour son roman “Au revoir là- haut”. Ce livre captivant raconte l’histoire de deux soldats de la Première Guerre mondiale qui montent une arnaque monumentale. Grâce à son écriture poignante et ses personnages profondément humains, Lemaitre a su conquérir le cœur des lecteurs et du jury.",
+    "passageHtml": "<p>Pierre Lemaitre a remporté la première place du Prix Goncourt 2013 pour son roman “Au revoir là- haut”. Ce livre captivant raconte l’histoire de deux soldats de la Première Guerre mondiale qui montent une arnaque monumentale. Grâce à son écriture poignante et ses personnages profondément humains, Lemaitre a su conquérir le cœur des lecteurs et du jury.</p>\n",
+    "options": [
+      "A peiné à séduire le jury du Goncourt.",
+      "Prendra part au Goncourt 2013.",
+      "Va bientôt publier son roman.",
+      "Est lauréat du Goncourt 2013."
+    ],
+    "correctIndex": 3,
+    "explanation": "Pierre Lemaitre a remporté le Prix Goncourt 2013 pour son roman \"Au revoir là-haut\", ce qui fait de lui le lauréat du Goncourt 2013.",
+    "passage_html": "<p>Pierre Lemaitre a remporté la première place du Prix Goncourt 2013 pour son roman “Au revoir là- haut”. Ce livre captivant raconte l’histoire de deux soldats de la Première Guerre mondiale qui montent une arnaque monumentale. Grâce à son écriture poignante et ses personnages profondément humains, Lemaitre a su conquérir le cœur des lecteurs et du jury.</p>\n",
+    "correct_index": 3,
+    "correct_text": "Est lauréat du Goncourt 2013."
+  },
+  {
+    "number": 6,
+    "prompt": "6.Quelle fête…",
+    "passage": "Festival des Étoiles Solidaires Rejoignez-nous le 15 juillet au Parc du Soleil pour une journée de musique, jeux et activités familiales! De 10h à 18h, profitez des talents locaux et de la bonne ambiance. Les sommes récoltées serviront à soutenir les enfants défavorisés. Billets en vente dès maintenant. Venez nombreux pour une cause noble !",
+    "passageHtml": "<p>Festival des Étoiles Solidaires </p>\n<p>Rejoignez-nous le 15 juillet au Parc du Soleil pour une journée de musique, jeux et activités familiales! De 10h à 18h, profitez des talents locaux et de la bonne ambiance. Les sommes récoltées serviront à soutenir les enfants défavorisés. Billets en vente dès maintenant. Venez nombreux pour une cause noble !</p>\n",
+    "options": [
+      "Accueille uniquement les enfants.",
+      "Est une action à but caritatif.",
+      "Est organisée par le Parc du Soleil.",
+      "Aura lieu au début du mois."
+    ],
+    "correctIndex": 1,
+    "explanation": "Le festival mentionne que les sommes récoltées serviront à soutenir les enfants défavorisés, ce qui en fait une action à but caritatif.",
+    "passage_html": "<p>Festival des Étoiles Solidaires </p>\n<p>Rejoignez-nous le 15 juillet au Parc du Soleil pour une journée de musique, jeux et activités familiales! De 10h à 18h, profitez des talents locaux et de la bonne ambiance. Les sommes récoltées serviront à soutenir les enfants défavorisés. Billets en vente dès maintenant. Venez nombreux pour une cause noble !</p>\n",
+    "correct_index": 1,
+    "correct_text": "Est une action à but caritatif."
+  },
+  {
+    "number": 7,
+    "prompt": "7.L’un des aspects de la vie de Simone Veil mis en avant dans le livre…",
+    "passage": "Une vie de Simone Veil est un témoignage poignant de résilience. Survivante de l’Holocauste, elle retrace son parcours avec une honnêteté désarmante, de l’enfer des camps de concentration à son rôle pionnier en politique. Sa lutte pour les droits des femmes et la justice sociale est inspirante. Son récit, empreint de dignité et de courage, offre une leçon d’humanité et d’espoir. Un ouvrage essentiel pour comprendre le XXe siècle et le combat pour la liberté.",
+    "passageHtml": "<p>Une vie de Simone Veil est un témoignage poignant de résilience. Survivante de l’Holocauste, elle retrace son parcours avec une honnêteté désarmante, de l’enfer des camps de concentration à son rôle pionnier en politique. Sa lutte pour les droits des femmes et la justice sociale est inspirante. Son récit, empreint de dignité et de courage, offre une leçon d’humanité et d’espoir. Un ouvrage essentiel pour comprendre le XXe siècle et le combat pour la liberté.</p>\n",
+    "options": [
+      "Son honnêteté désarmante.",
+      "Son amour pour les personnes pauvres.",
+      "Son engagement en politique.",
+      "Son succès dans le monde littéraire."
+    ],
+    "correctIndex": 2,
+    "explanation": "Le livre met en avant le parcours de Simone Veil en politique, notamment son rôle pionnier dans la défense des droits des femmes et sa lutte pour la justice sociale.",
+    "passage_html": "<p>Une vie de Simone Veil est un témoignage poignant de résilience. Survivante de l’Holocauste, elle retrace son parcours avec une honnêteté désarmante, de l’enfer des camps de concentration à son rôle pionnier en politique. Sa lutte pour les droits des femmes et la justice sociale est inspirante. Son récit, empreint de dignité et de courage, offre une leçon d’humanité et d’espoir. Un ouvrage essentiel pour comprendre le XXe siècle et le combat pour la liberté.</p>\n",
+    "correct_index": 2,
+    "correct_text": "Son engagement en politique."
+  },
+  {
+    "number": 8,
+    "prompt": "8.Pierrot a promis de venir malgré les ________",
+    "passage": "",
+    "passageHtml": "",
+    "options": [
+      "Cupidité",
+      "Pouvoirs",
+      "Environnements",
+      "Intempéries"
+    ],
+    "correctIndex": 3,
+    "explanation": "Le terme \"intempéries\" fait référence aux conditions météorologiques difficiles, ce qui explique que Pierrot ait promis de venir malgré cela.",
+    "passage_html": "",
+    "correct_index": 3,
+    "correct_text": "Intempéries"
+  },
+  {
+    "number": 9,
+    "prompt": "9.Le refuge est difficilement ________ en hiver.",
+    "passage": "",
+    "passageHtml": "",
+    "options": [
+      "Accordable",
+      "Accessible",
+      "Abreuvable",
+      "Abattable"
+    ],
+    "correctIndex": 1,
+    "explanation": "Le mot \"accessible\" est le plus approprié ici, car il indique que le refuge est difficile à atteindre ou à rejoindre en hiver en raison des conditions difficiles.",
+    "passage_html": "",
+    "correct_index": 1,
+    "correct_text": "Accessible"
+  },
+  {
+    "number": 10,
+    "prompt": "10.Il parla à en ________ haleine pendant 2 heures.",
+    "passage": "",
+    "passageHtml": "",
+    "options": [
+      "Trouver",
+      "Sentir",
+      "Perdre",
+      "Dégourdir"
+    ],
+    "correctIndex": 2,
+    "explanation": "L'expression correcte est \"parler à en perdre haleine\", ce qui signifie parler sans s'arrêter, de façon très intense ou longue.",
+    "passage_html": "",
+    "correct_index": 2,
+    "correct_text": "Perdre"
+  },
+  {
+    "number": 11,
+    "prompt": "11.Chaque matin, Séraphine fait ______ de l’eau pour son thé.",
+    "passage": "",
+    "passageHtml": "",
+    "options": [
+      "Émincer",
+      "Rissoler",
+      "Dorer",
+      "Frémir"
+    ],
+    "correctIndex": 3,
+    "explanation": "Lorsqu'on prépare de l'eau pour le thé, l'eau doit frémir, c'est-à-dire chauffer juste avant de bouillir, ce qui est l'étape avant de verser l'eau sur les feuilles de thé.",
+    "passage_html": "",
+    "correct_index": 3,
+    "correct_text": "Frémir"
+  },
+  {
+    "number": 12,
+    "prompt": "12.Son ______ témoignait de la précipitation avec laquelle Rolin était venu.",
+    "passage": "",
+    "passageHtml": "",
+    "options": [
+      "Halètement",
+      "Harcèlement",
+      "Dilemme",
+      "Respiration"
+    ],
+    "correctIndex": 0,
+    "explanation": "Dans ce contexte, \"halètement\" ou \"respiration\" sont des termes liés à la manière dont une personne souffle, mais \"halètement\" est plus approprié, car il évoque un souffle court et rapide, indiquant une grande précipitation ou un effort.",
+    "passage_html": "",
+    "correct_index": 0,
+    "correct_text": "Halètement"
+  },
+  {
+    "number": 13,
+    "prompt": "13.Cet ______ est désertique.",
+    "passage": "",
+    "passageHtml": "",
+    "options": [
+      "Îlot",
+      "Région",
+      "Île",
+      "Maison"
+    ],
+    "correctIndex": 0,
+    "explanation": "Le mot « îlot » est masculin et commence par une voyelle, ce qui correspond à « cet ». Les autres options ne conviennent pas grammaticalement ou sémantiquement ici.",
+    "passage_html": "",
+    "correct_index": 0,
+    "correct_text": "Îlot"
+  },
+  {
+    "number": 14,
+    "prompt": "14.(1)",
+    "passage": "L’échec est une étape (1) _______ dans la quête du succès. Il offre des leçons précieuses, forge la résilience et pousse à l’amélioration. Plutôt que de le craindre, il faut l’accepter comme un (2) _______ vers la croissance personnelle et professionnelle.",
+    "passageHtml": "<p>L’échec est une étape (1) _______ dans la quête du succès. Il offre des leçons précieuses, forge la résilience et pousse à l’amélioration. Plutôt que de le craindre, il faut l’accepter comme un (2) _______ vers la croissance personnelle et professionnelle.</p>\n",
+    "options": [
+      "Interminable",
+      "Inévitable",
+      "Conviviale",
+      "Indolore"
+    ],
+    "correctIndex": 1,
+    "explanation": "L'échec est souvent perçu comme inévitable dans la quête du succès, car il fait partie du processus d'apprentissage et d'amélioration.",
+    "passage_html": "<p>L’échec est une étape (1) _______ dans la quête du succès. Il offre des leçons précieuses, forge la résilience et pousse à l’amélioration. Plutôt que de le craindre, il faut l’accepter comme un (2) _______ vers la croissance personnelle et professionnelle.</p>\n",
+    "correct_index": 1,
+    "correct_text": "Inévitable"
+  },
+  {
+    "number": 15,
+    "prompt": "15.(2)",
+    "passage": "L’échec est une étape (1) _______ dans la quête du succès. Il offre des leçons précieuses, forge la résilience et pousse à l’amélioration. Plutôt que de le craindre, il faut l’accepter comme un (2) _______ vers la croissance personnelle et professionnelle.",
+    "passageHtml": "<p>L’échec est une étape (1) _______ dans la quête du succès. Il offre des leçons précieuses, forge la résilience et pousse à l’amélioration. Plutôt que de le craindre, il faut l’accepter comme un (2) _______ vers la croissance personnelle et professionnelle.</p>\n",
+    "options": [
+      "Ouverture",
+      "Succès",
+      "Couronne",
+      "Guide"
+    ],
+    "correctIndex": 3,
+    "explanation": "L'échec est un guide qui nous aide à progresser, nous enseignant des leçons importantes sur le chemin de la croissance personnelle et professionnelle.",
+    "passage_html": "<p>L’échec est une étape (1) _______ dans la quête du succès. Il offre des leçons précieuses, forge la résilience et pousse à l’amélioration. Plutôt que de le craindre, il faut l’accepter comme un (2) _______ vers la croissance personnelle et professionnelle.</p>\n",
+    "correct_index": 3,
+    "correct_text": "Guide"
+  },
+  {
+    "number": 16,
+    "prompt": "16.(1)",
+    "passage": "(1) _____ se manifeste par une abondance de richesse et de luxe, reflétant un mode de vie fastueux. Elle se traduit par des résidences somptueuses, des vêtements de haute couture et des festins extravagants. Cependant, elle soulève aussi des questions sur l’inégalité et la durabilité de tels (2) ______ dans notre société.",
+    "passageHtml": "<p>(1) _____ se manifeste par une abondance de richesse et de luxe, reflétant un mode de vie fastueux. Elle se traduit par des résidences somptueuses, des vêtements de haute couture et des festins extravagants. Cependant, elle soulève aussi des questions sur l’inégalité et la durabilité de tels (2) ______ dans notre société.</p>\n",
+    "options": [
+      "La magnanimité",
+      "La platitude",
+      "L'opulence",
+      "La causticité"
+    ],
+    "correctIndex": 2,
+    "explanation": "Le terme opulence désigne une grande richesse et luxe, correspondant parfaitement à la description d'un mode de vie fastueux.",
+    "passage_html": "<p>(1) _____ se manifeste par une abondance de richesse et de luxe, reflétant un mode de vie fastueux. Elle se traduit par des résidences somptueuses, des vêtements de haute couture et des festins extravagants. Cependant, elle soulève aussi des questions sur l’inégalité et la durabilité de tels (2) ______ dans notre société.</p>\n",
+    "correct_index": 2,
+    "correct_text": "L'opulence"
+  },
+  {
+    "number": 17,
+    "prompt": "17.(2)",
+    "passage": "(1) _____ se manifeste par une abondance de richesse et de luxe, reflétant un mode de vie fastueux. Elle se traduit par des résidences somptueuses, des vêtements de haute couture et des festins extravagants. Cependant, elle soulève aussi des questions sur l’inégalité et la durabilité de tels (2) ______ dans notre société.",
+    "passageHtml": "<p>(1) _____ se manifeste par une abondance de richesse et de luxe, reflétant un mode de vie fastueux. Elle se traduit par des résidences somptueuses, des vêtements de haute couture et des festins extravagants. Cependant, elle soulève aussi des questions sur l’inégalité et la durabilité de tels (2) ______ dans notre société.</p>\n",
+    "options": [
+      "Pratiques",
+      "Excès",
+      "Intempéries",
+      "Individus"
+    ],
+    "correctIndex": 1,
+    "explanation": "Les excès associés à l'opulence soulèvent des préoccupations sur l'inégalité et la durabilité, en raison de la consommation excessive et du gaspillage.",
+    "passage_html": "<p>(1) _____ se manifeste par une abondance de richesse et de luxe, reflétant un mode de vie fastueux. Elle se traduit par des résidences somptueuses, des vêtements de haute couture et des festins extravagants. Cependant, elle soulève aussi des questions sur l’inégalité et la durabilité de tels (2) ______ dans notre société.</p>\n",
+    "correct_index": 1,
+    "correct_text": "Excès"
+  },
+  {
+    "number": 18,
+    "prompt": "18.Quel auteur jouit d’une forte popularité ?",
+    "passage": "Écrivain 1 L’écrivaine Julie Martin, avec ses œuvres uniques et ses récits profonds, a su captiver un cercle restreint mais dévoué de lecteurs. Bien que ses livres ne soient pas massivement connus, ceux qui les découvrent sont souvent émerveillés par la finesse de son écriture et la richesse de ses histoires. Écrivain 2 L’écrivain Luc Dubois explore en profondeur les mystères de la philosophie dans ses ouvrages. À travers ses écrits, il interroge la nature de l’existence, la quête du sens et les dilemmes éthiques. Ses réflexions incitent les lecteurs à méditer sur leurs propres croyances et perspectives de vie. Écrivain 3 L’écrivain Thomas Léger explore avec enthousiasme le monde de l’écriture. Ses textes, pleins de fraîcheur et d’originalité, montrent une grande promesse. Bien que peu connu pour l’instant, il attire progressivement l’attention de lecteurs curieux et d’autres écrivains émergents. Écrivain 4 Patrick Dupont est l’objet d’une grande renommée grâce à ses romans captivants et profonds. Son talent littéraire lui a valu de nombreux éloges et distinctions. Ses œuvres, traduites en plusieurs langues, résonnent auprès d’un large public, confirmant son statut de figure emblématique dans le monde de la littérature.",
+    "passageHtml": "<p>Écrivain 1<br>\nL’écrivaine Julie Martin, avec ses œuvres uniques et ses récits profonds, a su captiver un cercle restreint mais dévoué de lecteurs. Bien que ses livres ne soient pas massivement connus, ceux qui les découvrent sont souvent émerveillés par la finesse de son écriture et la richesse de ses histoires.</p>\n<p>Écrivain 2<br>\nL’écrivain Luc Dubois explore en profondeur les mystères de la philosophie dans ses ouvrages. À travers ses écrits, il interroge la nature de l’existence, la quête du sens et les dilemmes éthiques. Ses réflexions incitent les lecteurs à méditer sur leurs propres croyances et perspectives de vie.</p>\n<p>Écrivain 3<br>\nL’écrivain Thomas Léger explore avec enthousiasme le monde de l’écriture. Ses textes, pleins de fraîcheur et d’originalité, montrent une grande promesse. Bien que peu connu pour l’instant, il attire progressivement l’attention de lecteurs curieux et d’autres écrivains émergents.</p>\n<p>Écrivain 4<br>\nPatrick Dupont est l’objet d’une grande renommée grâce à ses romans captivants et profonds. Son talent littéraire lui a valu de nombreux éloges et distinctions. Ses œuvres, traduites en plusieurs langues, résonnent auprès d’un large public, confirmant son statut de figure emblématique dans le monde de la littérature.</p>\n",
+    "options": [
+      "Écrivain 1",
+      "Écrivain 2",
+      "Écrivain 3",
+      "Écrivain 4"
+    ],
+    "correctIndex": 3,
+    "explanation": "L'écrivain 4, Patrick Dupont, est décrit comme une figure emblématique dans le monde de la littérature, avec de nombreux éloges, distinctions et des œuvres traduites en plusieurs langues, ce qui indique qu'il jouit d'une forte popularité.",
+    "passage_html": "<p>Écrivain 1<br>\nL’écrivaine Julie Martin, avec ses œuvres uniques et ses récits profonds, a su captiver un cercle restreint mais dévoué de lecteurs. Bien que ses livres ne soient pas massivement connus, ceux qui les découvrent sont souvent émerveillés par la finesse de son écriture et la richesse de ses histoires.</p>\n<p>Écrivain 2<br>\nL’écrivain Luc Dubois explore en profondeur les mystères de la philosophie dans ses ouvrages. À travers ses écrits, il interroge la nature de l’existence, la quête du sens et les dilemmes éthiques. Ses réflexions incitent les lecteurs à méditer sur leurs propres croyances et perspectives de vie.</p>\n<p>Écrivain 3<br>\nL’écrivain Thomas Léger explore avec enthousiasme le monde de l’écriture. Ses textes, pleins de fraîcheur et d’originalité, montrent une grande promesse. Bien que peu connu pour l’instant, il attire progressivement l’attention de lecteurs curieux et d’autres écrivains émergents.</p>\n<p>Écrivain 4<br>\nPatrick Dupont est l’objet d’une grande renommée grâce à ses romans captivants et profonds. Son talent littéraire lui a valu de nombreux éloges et distinctions. Ses œuvres, traduites en plusieurs langues, résonnent auprès d’un large public, confirmant son statut de figure emblématique dans le monde de la littérature.</p>\n",
+    "correct_index": 3,
+    "correct_text": "Écrivain 4"
+  },
+  {
+    "number": 19,
+    "prompt": "19.Laquelle de ces enseignes est un magasin sans caisses ?",
+    "passage": "Magasin 1 Dans cet espace commercial, les clients, malgré leur enthousiasme, patientent souvent longtemps avant de pouvoir finaliser leurs achats. Les produits populaires attirent une foule constante, créant une attente prolongée. L’expérience, bien que conviviale, est marquée par des moments d’impatience dus à la forte affluence et au processus d’achat. Magasin 2 Chez DUTEL, les clients entrent, sélectionnent leurs produits et sortent sans interruption. La technologie avancée enregistre automatiquement leurs achats, offrant une expérience fluide et sans files d’attente. Ce concept révolutionnaire transforme le shopping en un processus rapide et sans friction, redéfinissant ainsi les standards du commerce. Magasin 3 Chez nous, les clients passent par des caisses pour finaliser leurs achats. Avec plusieurs caissiers disponibles, le processus est fluide et efficace. Les caissiers, toujours courtois et rapides, assurent une expérience d’achat agréable, réduisant le temps d’attente pour chacun des clients. Magasin 4 Dans cet espace commercial traditionnel, les clients choisissent leurs produits et finalisent leurs achats de manière ordonnée. Grâce à des stratégies innovantes, le service est rapide et efficace. Les clients apprécient la simplicité et la familiarité du processus, qui allie modernité et efficacité pour une expérience d’achat agréable.",
+    "passageHtml": "<p>Magasin 1<br>\nDans cet espace commercial, les clients, malgré leur enthousiasme, patientent souvent longtemps avant de pouvoir finaliser leurs achats. Les produits populaires attirent une foule constante, créant une attente prolongée. L’expérience, bien que conviviale, est marquée par des moments d’impatience dus à la forte affluence et au processus d’achat.</p>\n<p>Magasin 2<br>\nChez DUTEL, les clients entrent, sélectionnent leurs produits et sortent sans interruption. La technologie avancée enregistre automatiquement leurs achats, offrant une expérience fluide et sans files d’attente. Ce concept révolutionnaire transforme le shopping en un processus rapide et sans friction, redéfinissant ainsi les standards du commerce.</p>\n<p>Magasin 3<br>\nChez nous, les clients passent par des caisses pour finaliser leurs achats. Avec plusieurs caissiers disponibles, le processus est fluide et efficace. Les caissiers, toujours courtois et rapides, assurent une expérience d’achat agréable, réduisant le temps d’attente pour chacun des clients.</p>\n<p>Magasin 4<br>\nDans cet espace commercial traditionnel, les clients choisissent leurs produits et finalisent leurs achats de manière ordonnée. Grâce à des stratégies innovantes, le service est rapide et efficace. Les clients apprécient la simplicité et la familiarité du processus, qui allie modernité et efficacité pour une expérience d’achat agréable.</p>\n",
+    "options": [
+      "Magasin 1",
+      "Magasin 2",
+      "Magasin 3",
+      "Magasin 4"
+    ],
+    "correctIndex": 1,
+    "explanation": "Le Magasin 2 (DUTEL) est décrit comme un magasin où les clients n'ont pas à passer par une caisse traditionnelle. La technologie avancée enregistre automatiquement les achats, permettant une expérience sans files d'attente et sans caisses.",
+    "passage_html": "<p>Magasin 1<br>\nDans cet espace commercial, les clients, malgré leur enthousiasme, patientent souvent longtemps avant de pouvoir finaliser leurs achats. Les produits populaires attirent une foule constante, créant une attente prolongée. L’expérience, bien que conviviale, est marquée par des moments d’impatience dus à la forte affluence et au processus d’achat.</p>\n<p>Magasin 2<br>\nChez DUTEL, les clients entrent, sélectionnent leurs produits et sortent sans interruption. La technologie avancée enregistre automatiquement leurs achats, offrant une expérience fluide et sans files d’attente. Ce concept révolutionnaire transforme le shopping en un processus rapide et sans friction, redéfinissant ainsi les standards du commerce.</p>\n<p>Magasin 3<br>\nChez nous, les clients passent par des caisses pour finaliser leurs achats. Avec plusieurs caissiers disponibles, le processus est fluide et efficace. Les caissiers, toujours courtois et rapides, assurent une expérience d’achat agréable, réduisant le temps d’attente pour chacun des clients.</p>\n<p>Magasin 4<br>\nDans cet espace commercial traditionnel, les clients choisissent leurs produits et finalisent leurs achats de manière ordonnée. Grâce à des stratégies innovantes, le service est rapide et efficace. Les clients apprécient la simplicité et la familiarité du processus, qui allie modernité et efficacité pour une expérience d’achat agréable.</p>\n",
+    "correct_index": 1,
+    "correct_text": "Magasin 2"
+  },
+  {
+    "number": 20,
+    "prompt": "20.Quel poste requiert d’avoir une expérience professionnelle ?",
+    "passage": "Poste 1 Nous recherchons un secrétaire pour notre équipe dynamique. Le candidat idéal doit posséder de solides connaissances en organisation, une maîtrise de la communication écrite et orale, et une grande capacité à gérer les tâches administratives. Une bonne connaissance des outils bureautiques est également essentielle pour ce poste. Poste 2 Nous recherchons un chirurgien pour rejoindre notre équipe médicale. Le candidat idéal doit montrer de bonnes connaissances théoriques et une formation pratique solide. Une bonne compréhension des procédures chirurgicales de base et une volonté d’apprendre et de développer ses compétences sont essentielles pour ce poste. Poste 3 Nous recherchons un développeur web compétent pour rejoindre notre équipe dynamique. Le candidat idéal doit posséder une expertise approfondie et avoir déjà fait ses preuves dans le domaine. Une familiarité approfondie avec le développement de sites complexes et une maîtrise des langages front-end et back-end sont nécessaires pour ce rôle. Poste 4 Nous recherchons un enseignant de chimie pour rejoindre notre équipe. Le candidat idéal doit posséder une solide compréhension des concepts chimiques, une passion pour l’enseignement et la capacité à rendre la matière captivante pour les élèves. Une aptitude à utiliser divers outils pédagogiques est essentielle.",
+    "passageHtml": "<p>Poste 1<br>\nNous recherchons un secrétaire pour notre équipe dynamique. Le candidat idéal doit posséder de solides connaissances en organisation, une maîtrise de la communication écrite et orale, et une grande capacité à gérer les tâches administratives. Une bonne connaissance des outils bureautiques est également essentielle pour ce poste.</p>\n<p>Poste 2<br>\nNous recherchons un chirurgien pour rejoindre notre équipe médicale. Le candidat idéal doit montrer de bonnes connaissances théoriques et une formation pratique solide. Une bonne compréhension des procédures chirurgicales de base et une volonté d’apprendre et de développer ses compétences sont essentielles pour ce poste.</p>\n<p>Poste 3<br>\nNous recherchons un développeur web compétent pour rejoindre notre équipe dynamique. Le candidat idéal doit posséder une expertise approfondie et avoir déjà fait ses preuves dans le domaine. Une familiarité approfondie avec le développement de sites complexes et une maîtrise des langages front-end et back-end sont nécessaires pour ce rôle.</p>\n<p>Poste 4<br>\nNous recherchons un enseignant de chimie pour rejoindre notre équipe. Le candidat idéal doit posséder une solide compréhension des concepts chimiques, une passion pour l’enseignement et la capacité à rendre la matière captivante pour les élèves. Une aptitude à utiliser divers outils pédagogiques est essentielle.</p>\n",
+    "options": [
+      "Poste 1",
+      "Poste 2",
+      "Poste 3",
+      "Poste 4"
+    ],
+    "correctIndex": 2,
+    "explanation": "Le Poste 3 (développeur web) précise que le candidat idéal doit avoir déjà fait ses preuves dans le domaine, ce qui implique qu'une expérience professionnelle est requise pour ce poste.",
+    "passage_html": "<p>Poste 1<br>\nNous recherchons un secrétaire pour notre équipe dynamique. Le candidat idéal doit posséder de solides connaissances en organisation, une maîtrise de la communication écrite et orale, et une grande capacité à gérer les tâches administratives. Une bonne connaissance des outils bureautiques est également essentielle pour ce poste.</p>\n<p>Poste 2<br>\nNous recherchons un chirurgien pour rejoindre notre équipe médicale. Le candidat idéal doit montrer de bonnes connaissances théoriques et une formation pratique solide. Une bonne compréhension des procédures chirurgicales de base et une volonté d’apprendre et de développer ses compétences sont essentielles pour ce poste.</p>\n<p>Poste 3<br>\nNous recherchons un développeur web compétent pour rejoindre notre équipe dynamique. Le candidat idéal doit posséder une expertise approfondie et avoir déjà fait ses preuves dans le domaine. Une familiarité approfondie avec le développement de sites complexes et une maîtrise des langages front-end et back-end sont nécessaires pour ce rôle.</p>\n<p>Poste 4<br>\nNous recherchons un enseignant de chimie pour rejoindre notre équipe. Le candidat idéal doit posséder une solide compréhension des concepts chimiques, une passion pour l’enseignement et la capacité à rendre la matière captivante pour les élèves. Une aptitude à utiliser divers outils pédagogiques est essentielle.</p>\n",
+    "correct_index": 2,
+    "correct_text": "Poste 3"
+  },
+  {
+    "number": 21,
+    "prompt": "21.Quel évènement est un spectacle de rue ?",
+    "passage": "Spectacle 1 Assistez à Nantes à un spectacle unique! Danseurs, musiciens et artistes de renommée se produiront pour une soirée inoubliable. Rendez-vous ce samedi à 20h au Théâtre Graslin pour une expérience artistique exceptionnelle. Ne manquez pas cet événement! Spectacle 2 Ne manquez pas un spectacle d’acrobates époustouflant au musée de Nantes! Venez admirer des performances aériennes incroyables et des numéros spectaculaires ce samedi à 18h. Une soirée magique vous attend, alliant art et prouesses physiques. Soyez de la partie ! Spectacle 3 Venez découvrir un opéra grandiose à Nantes ! Des voix envoûtantes et des musiciens talentueux vous transporteront dans une soirée magique. Rendez-vous ce samedi à 20h au Théâtre du Moule pour une performance inoubliable. Ne manquez pas cet événement exceptionnel! Spectacle 4 Venez à Nantes découvrir un spectacle urbain exceptionnel, à ciel ouvert ! Acrobates, jongleurs et musiciens vous enchanteront avec leurs talents éblouissants. Rendez-vous samedi à 18h place Royale pour une soirée magique pleine de surprises et d’émotions. Ne manquez pas cet événement !",
+    "passageHtml": "<p>Spectacle 1<br>\n Assistez à Nantes à un spectacle unique! Danseurs, musiciens et artistes de renommée se produiront pour une soirée inoubliable. Rendez-vous ce samedi à 20h au Théâtre Graslin pour une expérience artistique exceptionnelle. Ne manquez pas cet événement!</p>\n<p>Spectacle 2<br>\n Ne manquez pas un spectacle d’acrobates époustouflant au musée de Nantes! Venez admirer des performances aériennes incroyables et des numéros spectaculaires ce samedi à 18h. Une soirée magique vous attend, alliant art et prouesses physiques. Soyez de la partie !</p>\n<p>Spectacle 3<br>\n Venez découvrir un opéra grandiose à Nantes ! Des voix envoûtantes et des musiciens talentueux vous transporteront dans une soirée magique. Rendez-vous ce samedi à 20h au Théâtre du Moule pour une performance inoubliable. Ne manquez pas cet événement exceptionnel!</p>\n<p>Spectacle 4<br>\n Venez à Nantes découvrir un spectacle urbain exceptionnel, à ciel ouvert ! Acrobates, jongleurs et musiciens vous enchanteront avec leurs talents éblouissants. Rendez-vous samedi à 18h place Royale pour une soirée magique pleine de surprises et d’émotions. Ne manquez pas cet événement !</p>\n",
+    "options": [
+      "Spectacle 1",
+      "Spectacle 2",
+      "Spectacle 3",
+      "Spectacle 4"
+    ],
+    "correctIndex": 3,
+    "explanation": "Le Spectacle 4 est un spectacle urbain en plein air, ce qui en fait un événement de rue, à la différence des autres spectacles qui se déroulent dans des théâtres ou musées.",
+    "passage_html": "<p>Spectacle 1<br>\n Assistez à Nantes à un spectacle unique! Danseurs, musiciens et artistes de renommée se produiront pour une soirée inoubliable. Rendez-vous ce samedi à 20h au Théâtre Graslin pour une expérience artistique exceptionnelle. Ne manquez pas cet événement!</p>\n<p>Spectacle 2<br>\n Ne manquez pas un spectacle d’acrobates époustouflant au musée de Nantes! Venez admirer des performances aériennes incroyables et des numéros spectaculaires ce samedi à 18h. Une soirée magique vous attend, alliant art et prouesses physiques. Soyez de la partie !</p>\n<p>Spectacle 3<br>\n Venez découvrir un opéra grandiose à Nantes ! Des voix envoûtantes et des musiciens talentueux vous transporteront dans une soirée magique. Rendez-vous ce samedi à 20h au Théâtre du Moule pour une performance inoubliable. Ne manquez pas cet événement exceptionnel!</p>\n<p>Spectacle 4<br>\n Venez à Nantes découvrir un spectacle urbain exceptionnel, à ciel ouvert ! Acrobates, jongleurs et musiciens vous enchanteront avec leurs talents éblouissants. Rendez-vous samedi à 18h place Royale pour une soirée magique pleine de surprises et d’émotions. Ne manquez pas cet événement !</p>\n",
+    "correct_index": 3,
+    "correct_text": "Spectacle 4"
+  },
+  {
+    "number": 22,
+    "prompt": "22.Quel graphique correspond au commentaire suivant ?",
+    "passage": "L’activité touristique a stagné les trois premiers mois. Cependant, avec la mise en place de stratégies efficaces, les touristes affluent considérablement, faisant en sorte que depuis le mois de mai, l’activité reste en progression régulière.",
+    "passageHtml": "<p>L’activité touristique a stagné les trois premiers mois. Cependant, avec la mise en place de stratégies efficaces, les touristes affluent considérablement, faisant en sorte que depuis le mois de mai, l’activité reste en progression régulière.</p>\n",
+    "options": [
+      "Graphique 1",
+      "Graphique 2",
+      "Graphique 3",
+      "Graphique 4"
+    ],
+    "correctIndex": 3,
+    "explanation": "",
+    "passage_html": "<p>L’activité touristique a stagné les trois premiers mois. Cependant, avec la mise en place de stratégies efficaces, les touristes affluent considérablement, faisant en sorte que depuis le mois de mai, l’activité reste en progression régulière.</p>\n",
+    "correct_index": 3,
+    "correct_text": "Graphique 4"
+  },
+  {
+    "number": 23,
+    "prompt": "23.Ces boissons sont réservées…",
+    "passage": "Nouveau Produit en Rayon! Nous sommes ravis de vous annoncer l’arrivée de notre tout nouveau produit: BioDélice! BioDélice est une gamme de jus de fruits 100% bio, sans additifs ni conservateurs, destinée à ravir tous les palais, des plus jeunes aux plus âgés. Disponible en plusieurs saveurs délicieuses: orange, pomme, mangue, fraise, et bien plus encore ! Ces jus de fruits, sains et naturels, sont parfaits pour commencer la journée ou pour une pause rafraîchissante à tout moment. Venez découvrir BioDélice dans notre supermarché et profitez de notre offre de lancement exclusive ! Rejoignez-nous dès aujourd’hui pour goûter à cette explosion de saveurs authentiques et naturelles. Nous vous attendons à La Louve pour un moment de pure gourmandise!",
+    "passageHtml": "<p>Nouveau Produit en Rayon!</p>\n<p>Nous sommes ravis de vous annoncer l’arrivée de notre tout nouveau produit: BioDélice!</p>\n<p>BioDélice est une gamme de jus de fruits 100% bio, sans additifs ni conservateurs, destinée à ravir tous les palais, des plus jeunes aux plus âgés. Disponible en plusieurs saveurs délicieuses: orange, pomme, mangue, fraise, et bien plus encore !</p>\n<p>Ces jus de fruits, sains et naturels, sont parfaits pour commencer la journée ou pour une pause rafraîchissante à tout moment. Venez découvrir BioDélice dans notre supermarché et profitez de notre offre de lancement exclusive !</p>\n<p>Rejoignez-nous dès aujourd’hui pour goûter à cette explosion de saveurs authentiques et naturelles. Nous vous attendons à La Louve pour un moment de pure gourmandise!</p>\n",
+    "options": [
+      "Aux enfants",
+      "Aux adultes",
+      "Aux personnes âgées",
+      "À tout le monde"
+    ],
+    "correctIndex": 3,
+    "explanation": "Les jus BioDélice sont destinés à ravir tous les palais, des plus jeunes aux plus âgés, ce qui signifie qu'ils sont adaptés à tout le monde.",
+    "passage_html": "<p>Nouveau Produit en Rayon!</p>\n<p>Nous sommes ravis de vous annoncer l’arrivée de notre tout nouveau produit: BioDélice!</p>\n<p>BioDélice est une gamme de jus de fruits 100% bio, sans additifs ni conservateurs, destinée à ravir tous les palais, des plus jeunes aux plus âgés. Disponible en plusieurs saveurs délicieuses: orange, pomme, mangue, fraise, et bien plus encore !</p>\n<p>Ces jus de fruits, sains et naturels, sont parfaits pour commencer la journée ou pour une pause rafraîchissante à tout moment. Venez découvrir BioDélice dans notre supermarché et profitez de notre offre de lancement exclusive !</p>\n<p>Rejoignez-nous dès aujourd’hui pour goûter à cette explosion de saveurs authentiques et naturelles. Nous vous attendons à La Louve pour un moment de pure gourmandise!</p>\n",
+    "correct_index": 3,
+    "correct_text": "À tout le monde"
+  },
+  {
+    "number": 24,
+    "prompt": "24.Quelle affirmation est correcte ?",
+    "passage": "Nouveau Produit en Rayon! Nous sommes ravis de vous annoncer l’arrivée de notre tout nouveau produit: BioDélice! BioDélice est une gamme de jus de fruits 100% bio, sans additifs ni conservateurs, destinée à ravir tous les palais, des plus jeunes aux plus âgés. Disponible en plusieurs saveurs délicieuses: orange, pomme, mangue, fraise, et bien plus encore ! Ces jus de fruits, sains et naturels, sont parfaits pour commencer la journée ou pour une pause rafraîchissante à tout moment. Venez découvrir BioDélice dans notre supermarché et profitez de notre offre de lancement exclusive ! Rejoignez-nous dès aujourd’hui pour goûter à cette explosion de saveurs authentiques et naturelles. Nous vous attendons à La Louve pour un moment de pure gourmandise!",
+    "passageHtml": "<p>Nouveau Produit en Rayon!</p>\n<p>Nous sommes ravis de vous annoncer l’arrivée de notre tout nouveau produit: BioDélice!</p>\n<p>BioDélice est une gamme de jus de fruits 100% bio, sans additifs ni conservateurs, destinée à ravir tous les palais, des plus jeunes aux plus âgés. Disponible en plusieurs saveurs délicieuses: orange, pomme, mangue, fraise, et bien plus encore !</p>\n<p>Ces jus de fruits, sains et naturels, sont parfaits pour commencer la journée ou pour une pause rafraîchissante à tout moment. Venez découvrir BioDélice dans notre supermarché et profitez de notre offre de lancement exclusive !</p>\n<p>Rejoignez-nous dès aujourd’hui pour goûter à cette explosion de saveurs authentiques et naturelles. Nous vous attendons à La Louve pour un moment de pure gourmandise!</p>\n",
+    "options": [
+      "Les produits BioDélice connaissent un franc succès auprès des consommateurs.",
+      "La nouvelle boisson est légèrement alcoolisée.",
+      "Les produits BioDélice se vendent à vil prix.",
+      "Une séance de dégustation est programmée."
+    ],
+    "correctIndex": 0,
+    "explanation": "L'énoncé ne mentionne pas de séance de dégustation, ni que les produits sont à bas prix ou alcoolisés. Par contre, il est question d'une offre de lancement exclusive, ce qui laisse entendre que le produit rencontre un succès auprès des consommateurs.",
+    "passage_html": "<p>Nouveau Produit en Rayon!</p>\n<p>Nous sommes ravis de vous annoncer l’arrivée de notre tout nouveau produit: BioDélice!</p>\n<p>BioDélice est une gamme de jus de fruits 100% bio, sans additifs ni conservateurs, destinée à ravir tous les palais, des plus jeunes aux plus âgés. Disponible en plusieurs saveurs délicieuses: orange, pomme, mangue, fraise, et bien plus encore !</p>\n<p>Ces jus de fruits, sains et naturels, sont parfaits pour commencer la journée ou pour une pause rafraîchissante à tout moment. Venez découvrir BioDélice dans notre supermarché et profitez de notre offre de lancement exclusive !</p>\n<p>Rejoignez-nous dès aujourd’hui pour goûter à cette explosion de saveurs authentiques et naturelles. Nous vous attendons à La Louve pour un moment de pure gourmandise!</p>\n",
+    "correct_index": 0,
+    "correct_text": "Les produits BioDélice connaissent un franc succès auprès des consommateurs."
+  },
+  {
+    "number": 25,
+    "prompt": "25.Cette clause concerne…",
+    "passage": "Clause de Confidentialité Le Prestataire s’engage à maintenir strictement confidentielles toutes les informations fournies par le Client, qu’elles soient orales ou écrites, et à ne les utiliser qu’aux fins de l’exécution du présent Contrat. Cette obligation de confidentialité demeure en vigueur pendant toute la durée du Contrat et pour une période de deux (2) ans après sa résiliation. Le Prestataire s’engage à prendre toutes les mesures nécessaires pour protéger les informations confidentielles contre toute divulgation non autorisée. En cas de violation de cette clause, le Prestataire reconnaît que le Client pourra réclamer des dommages-intérêts pour remédier à toute atteinte à la confidentialité de ses informations.",
+    "passageHtml": "<p>Clause de Confidentialité</p>\n<p>Le Prestataire s’engage à maintenir strictement confidentielles toutes les informations fournies par le Client, qu’elles soient orales ou écrites, et à ne les utiliser qu’aux fins de l’exécution du présent Contrat. Cette obligation de confidentialité demeure en vigueur pendant toute la durée du Contrat et pour une période de deux (2) ans après sa résiliation. Le Prestataire s’engage à prendre toutes les mesures nécessaires pour protéger les informations confidentielles contre toute divulgation non autorisée. En cas de violation de cette clause, le Prestataire reconnaît que le Client pourra réclamer des dommages-intérêts pour remédier à toute atteinte à la confidentialité de ses informations.</p>\n",
+    "options": [
+      "La résiliation du contrat.",
+      "Les mesures injonctives.",
+      "La sécurité des données.",
+      "L'exécution du contrat."
+    ],
+    "correctIndex": 2,
+    "explanation": "Cette clause traite de la confidentialité des informations fournies par le Client et des mesures prises pour les protéger, ce qui relève de la sécurité des données.",
+    "passage_html": "<p>Clause de Confidentialité</p>\n<p>Le Prestataire s’engage à maintenir strictement confidentielles toutes les informations fournies par le Client, qu’elles soient orales ou écrites, et à ne les utiliser qu’aux fins de l’exécution du présent Contrat. Cette obligation de confidentialité demeure en vigueur pendant toute la durée du Contrat et pour une période de deux (2) ans après sa résiliation. Le Prestataire s’engage à prendre toutes les mesures nécessaires pour protéger les informations confidentielles contre toute divulgation non autorisée. En cas de violation de cette clause, le Prestataire reconnaît que le Client pourra réclamer des dommages-intérêts pour remédier à toute atteinte à la confidentialité de ses informations.</p>\n",
+    "correct_index": 2,
+    "correct_text": "La sécurité des données."
+  },
+  {
+    "number": 26,
+    "prompt": "26.En cas de non-respect de cette clause…",
+    "passage": "Clause de Confidentialité Le Prestataire s’engage à maintenir strictement confidentielles toutes les informations fournies par le Client, qu’elles soient orales ou écrites, et à ne les utiliser qu’aux fins de l’exécution du présent Contrat. Cette obligation de confidentialité demeure en vigueur pendant toute la durée du Contrat et pour une période de deux (2) ans après sa résiliation. Le Prestataire s’engage à prendre toutes les mesures nécessaires pour protéger les informations confidentielles contre toute divulgation non autorisée. En cas de violation de cette clause, le Prestataire reconnaît que le Client pourra réclamer des dommages-intérêts pour remédier à toute atteinte à la confidentialité de ses informations.",
+    "passageHtml": "<p>Clause de Confidentialité</p>\n<p>Le Prestataire s’engage à maintenir strictement confidentielles toutes les informations fournies par le Client, qu’elles soient orales ou écrites, et à ne les utiliser qu’aux fins de l’exécution du présent Contrat. Cette obligation de confidentialité demeure en vigueur pendant toute la durée du Contrat et pour une période de deux (2) ans après sa résiliation. Le Prestataire s’engage à prendre toutes les mesures nécessaires pour protéger les informations confidentielles contre toute divulgation non autorisée. En cas de violation de cette clause, le Prestataire reconnaît que le Client pourra réclamer des dommages-intérêts pour remédier à toute atteinte à la confidentialité de ses informations.</p>\n",
+    "options": [
+      "Le Client pourra suspendre le contrat.",
+      "Le Client pourra revendiquer un dédommagement.",
+      "Le Client pourra revendiquer une réduction des coûts.",
+      "Le Client pourra résilier le contrat sans appel."
+    ],
+    "correctIndex": 1,
+    "explanation": "En cas de violation de la clause, le Client peut réclamer des dommages-intérêts pour remédier à l'atteinte à la confidentialité, comme mentionné dans le texte.",
+    "passage_html": "<p>Clause de Confidentialité</p>\n<p>Le Prestataire s’engage à maintenir strictement confidentielles toutes les informations fournies par le Client, qu’elles soient orales ou écrites, et à ne les utiliser qu’aux fins de l’exécution du présent Contrat. Cette obligation de confidentialité demeure en vigueur pendant toute la durée du Contrat et pour une période de deux (2) ans après sa résiliation. Le Prestataire s’engage à prendre toutes les mesures nécessaires pour protéger les informations confidentielles contre toute divulgation non autorisée. En cas de violation de cette clause, le Prestataire reconnaît que le Client pourra réclamer des dommages-intérêts pour remédier à toute atteinte à la confidentialité de ses informations.</p>\n",
+    "correct_index": 1,
+    "correct_text": "Le Client pourra revendiquer un dédommagement."
+  },
+  {
+    "number": 27,
+    "prompt": "27.L’immatriculation consulaire…",
+    "passage": "L’immatriculation consulaire L’immatriculation consulaire est une formalité administrative qui concerne les Algériens résidant régulièrement dans un pays étranger. Elle constitue un préalable pour bénéficier de la protection consulaire et des différentes prestations fournies par les représentations consulaires. La carte d’immatriculation consulaire est délivrée gratuitement. Elle est valable cinq (5) ans; son renouvellement doit être demandé. Les personnes souhaitant se faire immatriculer pour la première fois, doivent obligatoirement se présenter au siège du consulat couvrant leur lieu de résidence. Les enfants mineurs (moins de 19 ans) sont immatriculés à la demande du titulaire de l’autorité parentale. En cas de divorce, il est obligatoire de présenter le jugement de divorce. Après l’immatriculation, tout changement de situation (état civil, adresse, profession, etc.) doit être signalé au consulat en fournissant les justificatifs correspondants. Un droit de timbre de deux (02) euros est requis pour l’établissement d’une attestation d’immatriculation.",
+    "passageHtml": "<p>L’immatriculation consulaire</p>\n<p>L’immatriculation consulaire est une formalité administrative qui concerne les Algériens résidant régulièrement dans un pays étranger. Elle constitue un préalable pour bénéficier de la protection consulaire et des différentes prestations fournies par les représentations consulaires.</p>\n<p>La carte d’immatriculation consulaire est délivrée gratuitement. Elle est valable cinq (5) ans; son renouvellement doit être demandé. Les personnes souhaitant se faire immatriculer pour la première fois, doivent obligatoirement se présenter au siège du consulat couvrant leur lieu de résidence.</p>\n<p>Les enfants mineurs (moins de 19 ans) sont immatriculés à la demande du titulaire de l’autorité parentale. En cas de divorce, il est obligatoire de présenter le jugement de divorce.</p>\n<p>Après l’immatriculation, tout changement de situation (état civil, adresse, profession, etc.) doit être signalé au consulat en fournissant les justificatifs correspondants.</p>\n<p>Un droit de timbre de deux (02) euros est requis pour l’établissement d’une attestation d’immatriculation.</p>\n",
+    "options": [
+      "Peut être utilisée pour régler les dépenses engagées par le citoyen.",
+      "Permet de se faire délivrer son passeport dans la minute.",
+      "Disculpe l'auteur d'un délit en terre étrangère.",
+      "Garantit un accès aux droits et aux services consulaires."
+    ],
+    "correctIndex": 3,
+    "explanation": "L'immatriculation consulaire permet d'avoir accès à la protection consulaire et aux services fournis par les représentations consulaires, comme mentionné dans le texte.",
+    "passage_html": "<p>L’immatriculation consulaire</p>\n<p>L’immatriculation consulaire est une formalité administrative qui concerne les Algériens résidant régulièrement dans un pays étranger. Elle constitue un préalable pour bénéficier de la protection consulaire et des différentes prestations fournies par les représentations consulaires.</p>\n<p>La carte d’immatriculation consulaire est délivrée gratuitement. Elle est valable cinq (5) ans; son renouvellement doit être demandé. Les personnes souhaitant se faire immatriculer pour la première fois, doivent obligatoirement se présenter au siège du consulat couvrant leur lieu de résidence.</p>\n<p>Les enfants mineurs (moins de 19 ans) sont immatriculés à la demande du titulaire de l’autorité parentale. En cas de divorce, il est obligatoire de présenter le jugement de divorce.</p>\n<p>Après l’immatriculation, tout changement de situation (état civil, adresse, profession, etc.) doit être signalé au consulat en fournissant les justificatifs correspondants.</p>\n<p>Un droit de timbre de deux (02) euros est requis pour l’établissement d’une attestation d’immatriculation.</p>\n",
+    "correct_index": 3,
+    "correct_text": "Garantit un accès aux droits et aux services consulaires."
+  },
+  {
+    "number": 28,
+    "prompt": "28.Quelle affirmation est correcte ?",
+    "passage": "L’immatriculation consulaire L’immatriculation consulaire est une formalité administrative qui concerne les Algériens résidant régulièrement dans un pays étranger. Elle constitue un préalable pour bénéficier de la protection consulaire et des différentes prestations fournies par les représentations consulaires. La carte d’immatriculation consulaire est délivrée gratuitement. Elle est valable cinq (5) ans; son renouvellement doit être demandé. Les personnes souhaitant se faire immatriculer pour la première fois, doivent obligatoirement se présenter au siège du consulat couvrant leur lieu de résidence. Les enfants mineurs (moins de 19 ans) sont immatriculés à la demande du titulaire de l’autorité parentale. En cas de divorce, il est obligatoire de présenter le jugement de divorce. Après l’immatriculation, tout changement de situation (état civil, adresse, profession, etc.) doit être signalé au consulat en fournissant les justificatifs correspondants. Un droit de timbre de deux (02) euros est requis pour l’établissement d’une attestation d’immatriculation.",
+    "passageHtml": "<p>L’immatriculation consulaire</p>\n<p>L’immatriculation consulaire est une formalité administrative qui concerne les Algériens résidant régulièrement dans un pays étranger. Elle constitue un préalable pour bénéficier de la protection consulaire et des différentes prestations fournies par les représentations consulaires.</p>\n<p>La carte d’immatriculation consulaire est délivrée gratuitement. Elle est valable cinq (5) ans; son renouvellement doit être demandé. Les personnes souhaitant se faire immatriculer pour la première fois, doivent obligatoirement se présenter au siège du consulat couvrant leur lieu de résidence.</p>\n<p>Les enfants mineurs (moins de 19 ans) sont immatriculés à la demande du titulaire de l’autorité parentale. En cas de divorce, il est obligatoire de présenter le jugement de divorce.</p>\n<p>Après l’immatriculation, tout changement de situation (état civil, adresse, profession, etc.) doit être signalé au consulat en fournissant les justificatifs correspondants.</p>\n<p>Un droit de timbre de deux (02) euros est requis pour l’établissement d’une attestation d’immatriculation.</p>\n",
+    "options": [
+      "La carte consulaire est renouvelée automatiquement tous les cinq ans.",
+      "L'immatriculation consulaire est exigée uniquement pour les adultes.",
+      "La carte consulaire est exigée aux personnes résidant en terre étrangère.",
+      "L'établissement d'une carte consulaire est exempt de frais."
+    ],
+    "correctIndex": 3,
+    "explanation": "La carte consulaire est gratuite. Elle doit être demandée pour les adultes et les mineurs vivant à l’étranger. Son renouvellement n’est pas automatique et seuls les documents officiels doivent être fournis pour les changements de situation.",
+    "passage_html": "<p>L’immatriculation consulaire</p>\n<p>L’immatriculation consulaire est une formalité administrative qui concerne les Algériens résidant régulièrement dans un pays étranger. Elle constitue un préalable pour bénéficier de la protection consulaire et des différentes prestations fournies par les représentations consulaires.</p>\n<p>La carte d’immatriculation consulaire est délivrée gratuitement. Elle est valable cinq (5) ans; son renouvellement doit être demandé. Les personnes souhaitant se faire immatriculer pour la première fois, doivent obligatoirement se présenter au siège du consulat couvrant leur lieu de résidence.</p>\n<p>Les enfants mineurs (moins de 19 ans) sont immatriculés à la demande du titulaire de l’autorité parentale. En cas de divorce, il est obligatoire de présenter le jugement de divorce.</p>\n<p>Après l’immatriculation, tout changement de situation (état civil, adresse, profession, etc.) doit être signalé au consulat en fournissant les justificatifs correspondants.</p>\n<p>Un droit de timbre de deux (02) euros est requis pour l’établissement d’une attestation d’immatriculation.</p>\n",
+    "correct_index": 3,
+    "correct_text": "L'établissement d'une carte consulaire est exempt de frais."
+  },
+  {
+    "number": 29,
+    "prompt": "29.Les auteurs de ce rapport…",
+    "passage": "Le présent rapport vise à faire état des implications et des défis liés à la mise en œuvre de la nouvelle loi sur la protection des données personnelles. Cette législation, entrée en vigueur récemment, exige que les entreprises obtiennent un consentement explicite avant de collecter et traiter les données des utilisateurs. Elle impose également des mesures de sécurité strictes pour protéger ces informations contre les violations. Le rapport analyse l’impact potentiel sur les opérations des entreprises, les coûts associés à la mise en conformité, et les avantages pour les consommateurs en termes de confidentialité accrue. Il examine également les sanctions prévues pour non-conformité et propose des recommandations pour faciliter l’adoption de la loi.",
+    "passageHtml": "<p>Le présent rapport vise à faire état des implications et des défis liés à la mise en œuvre de la nouvelle loi sur la protection des données personnelles.</p>\n<p>Cette législation, entrée en vigueur récemment, exige que les entreprises obtiennent un consentement explicite avant de collecter et traiter les données des utilisateurs. Elle impose également des mesures de sécurité strictes pour protéger ces informations contre les violations. Le rapport analyse l’impact potentiel sur les opérations des entreprises, les coûts associés à la mise en conformité, et les avantages pour les consommateurs en termes de confidentialité accrue. Il examine également les sanctions prévues pour non-conformité et propose des recommandations pour faciliter l’adoption de la loi.</p>\n",
+    "options": [
+      "Présentent les bénéfices financiers de la nouvelle loi.",
+      "Décrivent l'historique de la nouvelle loi.",
+      "Comparent différentes lois sur la protection des données.",
+      "Examinent les contours de l'implémentation de la nouvelle loi."
+    ],
+    "correctIndex": 3,
+    "explanation": "Le rapport se concentre sur l'analyse des implications de la mise en œuvre de la nouvelle loi, en détaillant son impact sur les entreprises, les coûts, et la conformité, ce qui correspond à l'examen des contours de son implémentation.",
+    "passage_html": "<p>Le présent rapport vise à faire état des implications et des défis liés à la mise en œuvre de la nouvelle loi sur la protection des données personnelles.</p>\n<p>Cette législation, entrée en vigueur récemment, exige que les entreprises obtiennent un consentement explicite avant de collecter et traiter les données des utilisateurs. Elle impose également des mesures de sécurité strictes pour protéger ces informations contre les violations. Le rapport analyse l’impact potentiel sur les opérations des entreprises, les coûts associés à la mise en conformité, et les avantages pour les consommateurs en termes de confidentialité accrue. Il examine également les sanctions prévues pour non-conformité et propose des recommandations pour faciliter l’adoption de la loi.</p>\n",
+    "correct_index": 3,
+    "correct_text": "Examinent les contours de l'implémentation de la nouvelle loi."
+  },
+  {
+    "number": 30,
+    "prompt": "30.Pour faciliter l’adoption de ladite loi, le rapport suggère…",
+    "passage": "Le présent rapport vise à faire état des implications et des défis liés à la mise en œuvre de la nouvelle loi sur la protection des données personnelles. Cette législation, entrée en vigueur récemment, exige que les entreprises obtiennent un consentement explicite avant de collecter et traiter les données des utilisateurs. Elle impose également des mesures de sécurité strictes pour protéger ces informations contre les violations. Le rapport analyse l’impact potentiel sur les opérations des entreprises, les coûts associés à la mise en conformité, et les avantages pour les consommateurs en termes de confidentialité accrue. Il examine également les sanctions prévues pour non-conformité et propose des recommandations pour faciliter l’adoption de la loi.",
+    "passageHtml": "<p>Le présent rapport vise à faire état des implications et des défis liés à la mise en œuvre de la nouvelle loi sur la protection des données personnelles.</p>\n<p>Cette législation, entrée en vigueur récemment, exige que les entreprises obtiennent un consentement explicite avant de collecter et traiter les données des utilisateurs. Elle impose également des mesures de sécurité strictes pour protéger ces informations contre les violations. Le rapport analyse l’impact potentiel sur les opérations des entreprises, les coûts associés à la mise en conformité, et les avantages pour les consommateurs en termes de confidentialité accrue. Il examine également les sanctions prévues pour non-conformité et propose des recommandations pour faciliter l’adoption de la loi.</p>\n",
+    "options": [
+      "Des incitations financières pour les entreprises.",
+      "Des orientations spécifiques.",
+      "Des coûts associés à la mise en conformité.",
+      "Une extension des délais de mise en conformité."
+    ],
+    "correctIndex": 1,
+    "explanation": "Le rapport propose des recommandations pour faciliter l'adoption de la loi, et l'expression \"orientations spécifiques\" fait référence à ces conseils pratiques pour aider à la mise en œuvre de la loi.",
+    "passage_html": "<p>Le présent rapport vise à faire état des implications et des défis liés à la mise en œuvre de la nouvelle loi sur la protection des données personnelles.</p>\n<p>Cette législation, entrée en vigueur récemment, exige que les entreprises obtiennent un consentement explicite avant de collecter et traiter les données des utilisateurs. Elle impose également des mesures de sécurité strictes pour protéger ces informations contre les violations. Le rapport analyse l’impact potentiel sur les opérations des entreprises, les coûts associés à la mise en conformité, et les avantages pour les consommateurs en termes de confidentialité accrue. Il examine également les sanctions prévues pour non-conformité et propose des recommandations pour faciliter l’adoption de la loi.</p>\n",
+    "correct_index": 1,
+    "correct_text": "Des orientations spécifiques."
+  },
+  {
+    "number": 31,
+    "prompt": "31.Ce supermarché coopératif et participatif…",
+    "passage": "Une idée différente de supermarché La Louve est un supermarché coopératif et participatif à Paris, où les membres travaillent trois heures par mois pour bénéficier de produits de qualité à prix réduits. Ce modèle unique en France s’inspire de la Park Slope Food Coop à Brooklyn, fondée en 1973. En France, cette initiative est bien appréciée, attirant des milliers de membres séduits par l’idée de participer activement à un projet collectif et responsable. La Louve privilégie les producteurs locaux et les circuits courts. La Louve offre également un espace de rencontre et de socialisation pour ses membres. En travaillant ensemble, ces derniers développent des liens sociaux et créent une communauté soudée autour de valeurs communes. Cet aspect communautaire est souvent cité comme un des principaux atouts du supermarché, contribuant à renforcer le tissu social local. Son succès a inspiré d’autres projets similaires dans plusieurs villes françaises, témoignant de l’intérêt croissant pour des modes de consommation plus éthiques et solidaires.",
+    "passageHtml": "<p>Une idée différente de supermarché</p>\n<p>La Louve est un supermarché coopératif et participatif à Paris, où les membres travaillent trois heures par mois pour bénéficier de produits de qualité à prix réduits. Ce modèle unique en France s’inspire de la Park Slope Food Coop à Brooklyn, fondée en 1973. En France, cette initiative est bien appréciée, attirant des milliers de membres séduits par l’idée de participer activement à un projet collectif et responsable. La Louve privilégie les producteurs locaux et les circuits courts.</p>\n<p>La Louve offre également un espace de rencontre et de socialisation pour ses membres. En travaillant ensemble, ces derniers développent des liens sociaux et créent une communauté soudée autour de valeurs communes. Cet aspect communautaire est souvent cité comme un des principaux atouts du supermarché, contribuant à renforcer le tissu social local.</p>\n<p>Son succès a inspiré d’autres projets similaires dans plusieurs villes françaises, témoignant de l’intérêt croissant pour des modes de consommation plus éthiques et solidaires.</p>\n",
+    "options": [
+      "Propose des produits à vil prix à tous les citoyens.",
+      "Soutient une agriculture durable.",
+      "Tient ses origines d'une initiative développée en France.",
+      "Va bientôt voir le jour à Paris."
+    ],
+    "correctIndex": 1,
+    "explanation": "La Louve soutient l'agriculture durable en privilégiant les producteurs locaux et les circuits courts, ce qui est une des caractéristiques de ce supermarché coopératif.",
+    "passage_html": "<p>Une idée différente de supermarché</p>\n<p>La Louve est un supermarché coopératif et participatif à Paris, où les membres travaillent trois heures par mois pour bénéficier de produits de qualité à prix réduits. Ce modèle unique en France s’inspire de la Park Slope Food Coop à Brooklyn, fondée en 1973. En France, cette initiative est bien appréciée, attirant des milliers de membres séduits par l’idée de participer activement à un projet collectif et responsable. La Louve privilégie les producteurs locaux et les circuits courts.</p>\n<p>La Louve offre également un espace de rencontre et de socialisation pour ses membres. En travaillant ensemble, ces derniers développent des liens sociaux et créent une communauté soudée autour de valeurs communes. Cet aspect communautaire est souvent cité comme un des principaux atouts du supermarché, contribuant à renforcer le tissu social local.</p>\n<p>Son succès a inspiré d’autres projets similaires dans plusieurs villes françaises, témoignant de l’intérêt croissant pour des modes de consommation plus éthiques et solidaires.</p>\n",
+    "correct_index": 1,
+    "correct_text": "Soutient une agriculture durable."
+  },
+  {
+    "number": 32,
+    "prompt": "32.Cette initiative…",
+    "passage": "Une idée différente de supermarché La Louve est un supermarché coopératif et participatif à Paris, où les membres travaillent trois heures par mois pour bénéficier de produits de qualité à prix réduits. Ce modèle unique en France s’inspire de la Park Slope Food Coop à Brooklyn, fondée en 1973. En France, cette initiative est bien appréciée, attirant des milliers de membres séduits par l’idée de participer activement à un projet collectif et responsable. La Louve privilégie les producteurs locaux et les circuits courts. La Louve offre également un espace de rencontre et de socialisation pour ses membres. En travaillant ensemble, ces derniers développent des liens sociaux et créent une communauté soudée autour de valeurs communes. Cet aspect communautaire est souvent cité comme un des principaux atouts du supermarché, contribuant à renforcer le tissu social local. Son succès a inspiré d’autres projets similaires dans plusieurs villes françaises, témoignant de l’intérêt croissant pour des modes de consommation plus éthiques et solidaires.",
+    "passageHtml": "<p>Une idée différente de supermarché</p>\n<p>La Louve est un supermarché coopératif et participatif à Paris, où les membres travaillent trois heures par mois pour bénéficier de produits de qualité à prix réduits. Ce modèle unique en France s’inspire de la Park Slope Food Coop à Brooklyn, fondée en 1973. En France, cette initiative est bien appréciée, attirant des milliers de membres séduits par l’idée de participer activement à un projet collectif et responsable. La Louve privilégie les producteurs locaux et les circuits courts.</p>\n<p>La Louve offre également un espace de rencontre et de socialisation pour ses membres. En travaillant ensemble, ces derniers développent des liens sociaux et créent une communauté soudée autour de valeurs communes. Cet aspect communautaire est souvent cité comme un des principaux atouts du supermarché, contribuant à renforcer le tissu social local.</p>\n<p>Son succès a inspiré d’autres projets similaires dans plusieurs villes françaises, témoignant de l’intérêt croissant pour des modes de consommation plus éthiques et solidaires.</p>\n",
+    "options": [
+      "A du mal à conquérir les autres agglomérations.",
+      "Rencontre un franc succès dans la capitale.",
+      "Est encore à sa phase expérimentale.",
+      "Suscite peu d'intérêt auprès du public."
+    ],
+    "correctIndex": 1,
+    "explanation": "L'initiative rencontre un franc succès à Paris, comme le montre le nombre de membres séduits par l'idée de participer activement à un projet collectif et responsable.",
+    "passage_html": "<p>Une idée différente de supermarché</p>\n<p>La Louve est un supermarché coopératif et participatif à Paris, où les membres travaillent trois heures par mois pour bénéficier de produits de qualité à prix réduits. Ce modèle unique en France s’inspire de la Park Slope Food Coop à Brooklyn, fondée en 1973. En France, cette initiative est bien appréciée, attirant des milliers de membres séduits par l’idée de participer activement à un projet collectif et responsable. La Louve privilégie les producteurs locaux et les circuits courts.</p>\n<p>La Louve offre également un espace de rencontre et de socialisation pour ses membres. En travaillant ensemble, ces derniers développent des liens sociaux et créent une communauté soudée autour de valeurs communes. Cet aspect communautaire est souvent cité comme un des principaux atouts du supermarché, contribuant à renforcer le tissu social local.</p>\n<p>Son succès a inspiré d’autres projets similaires dans plusieurs villes françaises, témoignant de l’intérêt croissant pour des modes de consommation plus éthiques et solidaires.</p>\n",
+    "correct_index": 1,
+    "correct_text": "Rencontre un franc succès dans la capitale."
+  },
+  {
+    "number": 33,
+    "prompt": "33.Le développement économique et social du pays reste entravé par…",
+    "passage": "Haïti: Entre Crises et Résilience Les évolutions socio-politiques en Haïti au cours des dernières décennies ont été marquées par des périodes de crise et des tentatives de réforme. Depuis la chute de la dictature de Jean-Claude Duvalier en 1986, le pays a traversé de nombreuses transitions politiques, cherchant à établir une démocratie stable. Les élections de 1990, qui ont conduit à la présidence de Jean-Bertrand Aristide, ont symbolisé un tournant important vers la démocratie. Cependant, des coups d’État et des mouvements populaires ont souvent perturbé le processus démocratique. La récurrence desdits évènements a empêché la mise en œuvre de réformes économiques et sociales nécessaires pour améliorer les conditions de vie des Haïtiens. En parallèle, la société haïtienne a montré une résilience remarquable face à des défis colossaux. Le tremblement de terre dévastateur de 2010 a exacerbé les problèmes existants, mais il a également mis en lumière la solidarité nationale et internationale. Des efforts de reconstruction ont été entrepris, bien que souvent ralentis par la corruption et la mauvaise gestion. Les récentes manifestations contre la corruption et la mauvaise gouvernance témoignent de l’engagement des citoyens pour un changement profond. La jeunesse, en particulier, joue un rôle crucial dans ces mouvements, réclamant plus de transparence et d’opportunités. Malgré les obstacles, des progrès sont notables dans certains domaines. Des initiatives locales et internationales visent à renforcer les institutions démocratiques, à promouvoir les droits humains et à stimuler le développement économique. Le chemin vers la stabilité et la prospérité reste ardu, mais la détermination du peuple haïtien demeure un atout précieux.",
+    "passageHtml": "<p>Haïti: Entre Crises et Résilience</p>\n<p>Les évolutions socio-politiques en Haïti au cours des dernières décennies ont été marquées par des périodes de crise et des tentatives de réforme. Depuis la chute de la dictature de Jean-Claude Duvalier en 1986, le pays a traversé de nombreuses transitions politiques, cherchant à établir une démocratie stable.</p>\n<p>Les élections de 1990, qui ont conduit à la présidence de Jean-Bertrand Aristide, ont symbolisé un tournant important vers la démocratie. Cependant, des coups d’État et des mouvements populaires ont souvent perturbé le processus démocratique. La récurrence desdits évènements a empêché la mise en œuvre de réformes économiques et sociales nécessaires pour améliorer les conditions de vie des Haïtiens.</p>\n<p>En parallèle, la société haïtienne a montré une résilience remarquable face à des défis colossaux. Le tremblement de terre dévastateur de 2010 a exacerbé les problèmes existants, mais il a également mis en lumière la solidarité nationale et internationale. Des efforts de reconstruction ont été entrepris, bien que souvent ralentis par la corruption et la mauvaise gestion.</p>\n<p>Les récentes manifestations contre la corruption et la mauvaise gouvernance témoignent de l’engagement des citoyens pour un changement profond. La jeunesse, en particulier, joue un rôle crucial dans ces mouvements, réclamant plus de transparence et d’opportunités.</p>\n<p>Malgré les obstacles, des progrès sont notables dans certains domaines. Des initiatives locales et internationales visent à renforcer les institutions démocratiques, à promouvoir les droits humains et à stimuler le développement économique. Le chemin vers la stabilité et la prospérité reste ardu, mais la détermination du peuple haïtien demeure un atout précieux.</p>\n",
+    "options": [
+      "L'instabilité politique persistante.",
+      "Des élections en mal de démocratie.",
+      "La corruption et la mauvaise gestion.",
+      "L'incompétence des décideurs politiques."
+    ],
+    "correctIndex": 2,
+    "explanation": "Le texte mentionne que la corruption et la mauvaise gestion ont ralenti les efforts de reconstruction après le tremblement de terre de 2010 et continuent d'entraver le développement économique et social. Cela met en lumière le rôle crucial de ces problèmes dans la stagnation du pays.",
+    "passage_html": "<p>Haïti: Entre Crises et Résilience</p>\n<p>Les évolutions socio-politiques en Haïti au cours des dernières décennies ont été marquées par des périodes de crise et des tentatives de réforme. Depuis la chute de la dictature de Jean-Claude Duvalier en 1986, le pays a traversé de nombreuses transitions politiques, cherchant à établir une démocratie stable.</p>\n<p>Les élections de 1990, qui ont conduit à la présidence de Jean-Bertrand Aristide, ont symbolisé un tournant important vers la démocratie. Cependant, des coups d’État et des mouvements populaires ont souvent perturbé le processus démocratique. La récurrence desdits évènements a empêché la mise en œuvre de réformes économiques et sociales nécessaires pour améliorer les conditions de vie des Haïtiens.</p>\n<p>En parallèle, la société haïtienne a montré une résilience remarquable face à des défis colossaux. Le tremblement de terre dévastateur de 2010 a exacerbé les problèmes existants, mais il a également mis en lumière la solidarité nationale et internationale. Des efforts de reconstruction ont été entrepris, bien que souvent ralentis par la corruption et la mauvaise gestion.</p>\n<p>Les récentes manifestations contre la corruption et la mauvaise gouvernance témoignent de l’engagement des citoyens pour un changement profond. La jeunesse, en particulier, joue un rôle crucial dans ces mouvements, réclamant plus de transparence et d’opportunités.</p>\n<p>Malgré les obstacles, des progrès sont notables dans certains domaines. Des initiatives locales et internationales visent à renforcer les institutions démocratiques, à promouvoir les droits humains et à stimuler le développement économique. Le chemin vers la stabilité et la prospérité reste ardu, mais la détermination du peuple haïtien demeure un atout précieux.</p>\n",
+    "correct_index": 2,
+    "correct_text": "La corruption et la mauvaise gestion."
+  },
+  {
+    "number": 34,
+    "prompt": "34.Les évolutions socio-politiques en Haïti reflètent…",
+    "passage": "Haïti: Entre Crises et Résilience Les évolutions socio-politiques en Haïti au cours des dernières décennies ont été marquées par des périodes de crise et des tentatives de réforme. Depuis la chute de la dictature de Jean-Claude Duvalier en 1986, le pays a traversé de nombreuses transitions politiques, cherchant à établir une démocratie stable. Les élections de 1990, qui ont conduit à la présidence de Jean-Bertrand Aristide, ont symbolisé un tournant important vers la démocratie. Cependant, des coups d’État et des mouvements populaires ont souvent perturbé le processus démocratique. La récurrence desdits évènements a empêché la mise en œuvre de réformes économiques et sociales nécessaires pour améliorer les conditions de vie des Haïtiens. En parallèle, la société haïtienne a montré une résilience remarquable face à des défis colossaux. Le tremblement de terre dévastateur de 2010 a exacerbé les problèmes existants, mais il a également mis en lumière la solidarité nationale et internationale. Des efforts de reconstruction ont été entrepris, bien que souvent ralentis par la corruption et la mauvaise gestion. Les récentes manifestations contre la corruption et la mauvaise gouvernance témoignent de l’engagement des citoyens pour un changement profond. La jeunesse, en particulier, joue un rôle crucial dans ces mouvements, réclamant plus de transparence et d’opportunités. Malgré les obstacles, des progrès sont notables dans certains domaines. Des initiatives locales et internationales visent à renforcer les institutions démocratiques, à promouvoir les droits humains et à stimuler le développement économique. Le chemin vers la stabilité et la prospérité reste ardu, mais la détermination du peuple haïtien demeure un atout précieux.",
+    "passageHtml": "<p>Haïti: Entre Crises et Résilience</p>\n<p>Les évolutions socio-politiques en Haïti au cours des dernières décennies ont été marquées par des périodes de crise et des tentatives de réforme. Depuis la chute de la dictature de Jean-Claude Duvalier en 1986, le pays a traversé de nombreuses transitions politiques, cherchant à établir une démocratie stable.</p>\n<p>Les élections de 1990, qui ont conduit à la présidence de Jean-Bertrand Aristide, ont symbolisé un tournant important vers la démocratie. Cependant, des coups d’État et des mouvements populaires ont souvent perturbé le processus démocratique. La récurrence desdits évènements a empêché la mise en œuvre de réformes économiques et sociales nécessaires pour améliorer les conditions de vie des Haïtiens.</p>\n<p>En parallèle, la société haïtienne a montré une résilience remarquable face à des défis colossaux. Le tremblement de terre dévastateur de 2010 a exacerbé les problèmes existants, mais il a également mis en lumière la solidarité nationale et internationale. Des efforts de reconstruction ont été entrepris, bien que souvent ralentis par la corruption et la mauvaise gestion.</p>\n<p>Les récentes manifestations contre la corruption et la mauvaise gouvernance témoignent de l’engagement des citoyens pour un changement profond. La jeunesse, en particulier, joue un rôle crucial dans ces mouvements, réclamant plus de transparence et d’opportunités.</p>\n<p>Malgré les obstacles, des progrès sont notables dans certains domaines. Des initiatives locales et internationales visent à renforcer les institutions démocratiques, à promouvoir les droits humains et à stimuler le développement économique. Le chemin vers la stabilité et la prospérité reste ardu, mais la détermination du peuple haïtien demeure un atout précieux.</p>\n",
+    "options": [
+      "La stabilité des institutions démocratiques.",
+      "La transparence dans la gestion des biens publics.",
+      "Une quête continue de démocratie et de justice sociale.",
+      "Le désengagement des citoyens pour un changement profond."
+    ],
+    "correctIndex": 2,
+    "explanation": "Le texte souligne que Haïti a traversé de nombreuses crises politiques et qu'il existe une quête continue pour la démocratie et la justice sociale, notamment avec la participation active de la jeunesse dans les manifestations réclamant la transparence et de meilleures opportunités.",
+    "passage_html": "<p>Haïti: Entre Crises et Résilience</p>\n<p>Les évolutions socio-politiques en Haïti au cours des dernières décennies ont été marquées par des périodes de crise et des tentatives de réforme. Depuis la chute de la dictature de Jean-Claude Duvalier en 1986, le pays a traversé de nombreuses transitions politiques, cherchant à établir une démocratie stable.</p>\n<p>Les élections de 1990, qui ont conduit à la présidence de Jean-Bertrand Aristide, ont symbolisé un tournant important vers la démocratie. Cependant, des coups d’État et des mouvements populaires ont souvent perturbé le processus démocratique. La récurrence desdits évènements a empêché la mise en œuvre de réformes économiques et sociales nécessaires pour améliorer les conditions de vie des Haïtiens.</p>\n<p>En parallèle, la société haïtienne a montré une résilience remarquable face à des défis colossaux. Le tremblement de terre dévastateur de 2010 a exacerbé les problèmes existants, mais il a également mis en lumière la solidarité nationale et internationale. Des efforts de reconstruction ont été entrepris, bien que souvent ralentis par la corruption et la mauvaise gestion.</p>\n<p>Les récentes manifestations contre la corruption et la mauvaise gouvernance témoignent de l’engagement des citoyens pour un changement profond. La jeunesse, en particulier, joue un rôle crucial dans ces mouvements, réclamant plus de transparence et d’opportunités.</p>\n<p>Malgré les obstacles, des progrès sont notables dans certains domaines. Des initiatives locales et internationales visent à renforcer les institutions démocratiques, à promouvoir les droits humains et à stimuler le développement économique. Le chemin vers la stabilité et la prospérité reste ardu, mais la détermination du peuple haïtien demeure un atout précieux.</p>\n",
+    "correct_index": 2,
+    "correct_text": "Une quête continue de démocratie et de justice sociale."
+  },
+  {
+    "number": 35,
+    "prompt": "35.Selon Gaspard Koenig, le revenu universel :",
+    "passage": "Le revenu universel Les partisans du revenu universel, tels que Gaspard Koenig, estiment qu’il pourrait garantir une sécurité financière de base à tous les citoyens, indépendamment de leur situation professionnelle. Cette sécurité permettrait de réduire la pauvreté, d’atténuer les inégalités sociales et d’offrir à chacun la possibilité de se consacrer à des activités épanouissantes, sans la pression constante de la survie économique. De plus, dans un monde où l’automatisation et l’intelligence artificielle menacent de nombreux emplois traditionnels, un revenu universel pourrait fournir un filet de sécurité essentiel. Il simplifierait également les systèmes de protection sociale en fusionnant diverses aides en une seule allocation, réduisant ainsi la bureaucratie et les coûts administratifs. Cependant, les opposants soulèvent plusieurs objections. Le coût d’un revenu universel est souvent jugé prohibitif, nécessitant des ressources financières considérables qui pourraient entraîner une hausse des impôts ou un endettement accru. Il y a également des préoccupations concernant l’incitation au travail : certains craignent que recevoir un revenu sans condition puisse dissuader les individus de chercher un emploi, affectant ainsi la productivité globale. De plus, le revenu universel ne résout pas nécessairement les problèmes structurels de l’économie, tels que le manque d’emplois de qualité ou les inégalités d’accès à l’éducation et aux soins de santé. En conclusion, le débat sur le revenu universel, tel que proposé par Gaspard Koenig, repose sur un équilibre entre les avantages potentiels de sécurité et de simplification, et les défis financiers et sociétaux qu’il présente.",
+    "passageHtml": "<p>Le revenu universel</p>\n<p>Les partisans du revenu universel, tels que Gaspard Koenig, estiment qu’il pourrait garantir une sécurité financière de base à tous les citoyens, indépendamment de leur situation professionnelle. Cette sécurité permettrait de réduire la pauvreté, d’atténuer les inégalités sociales et d’offrir à chacun la possibilité de se consacrer à des activités épanouissantes, sans la pression constante de la survie économique. De plus, dans un monde où l’automatisation et l’intelligence artificielle menacent de nombreux emplois traditionnels, un revenu universel pourrait fournir un filet de sécurité essentiel. Il simplifierait également les systèmes de protection sociale en fusionnant diverses aides en une seule allocation, réduisant ainsi la bureaucratie et les coûts administratifs.</p>\n<p>Cependant, les opposants soulèvent plusieurs objections. Le coût d’un revenu universel est souvent jugé prohibitif, nécessitant des ressources financières considérables qui pourraient entraîner une hausse des impôts ou un endettement accru. Il y a également des préoccupations concernant l’incitation au travail : certains craignent que recevoir un revenu sans condition puisse dissuader les individus de chercher un emploi, affectant ainsi la productivité globale. De plus, le revenu universel ne résout pas nécessairement les problèmes structurels de l’économie, tels que le manque d’emplois de qualité ou les inégalités d’accès à l’éducation et aux soins de santé.</p>\n<p>En conclusion, le débat sur le revenu universel, tel que proposé par Gaspard Koenig, repose sur un équilibre entre les avantages potentiels de sécurité et de simplification, et les défis financiers et sociétaux qu’il présente.</p>\n",
+    "options": [
+      "Représente une solution innovante aux défis économiques et sociaux modernes.",
+      "Permet de se consacrer à des activités épanouissantes sans pression économique.",
+      "Garantit une augmentation des impôts pour tous les citoyens.",
+      "Résout tous les problèmes structurels de l'économie."
+    ],
+    "correctIndex": 1,
+    "explanation": "Gaspard Koenig highlights that the universal basic income allows individuals to pursue fulfilling activities without the constant pressure of economic survival. This aligns with the concept of the income providing financial security, freeing people from economic anxiety and enabling them to focus on more meaningful endeavors.",
+    "passage_html": "<p>Le revenu universel</p>\n<p>Les partisans du revenu universel, tels que Gaspard Koenig, estiment qu’il pourrait garantir une sécurité financière de base à tous les citoyens, indépendamment de leur situation professionnelle. Cette sécurité permettrait de réduire la pauvreté, d’atténuer les inégalités sociales et d’offrir à chacun la possibilité de se consacrer à des activités épanouissantes, sans la pression constante de la survie économique. De plus, dans un monde où l’automatisation et l’intelligence artificielle menacent de nombreux emplois traditionnels, un revenu universel pourrait fournir un filet de sécurité essentiel. Il simplifierait également les systèmes de protection sociale en fusionnant diverses aides en une seule allocation, réduisant ainsi la bureaucratie et les coûts administratifs.</p>\n<p>Cependant, les opposants soulèvent plusieurs objections. Le coût d’un revenu universel est souvent jugé prohibitif, nécessitant des ressources financières considérables qui pourraient entraîner une hausse des impôts ou un endettement accru. Il y a également des préoccupations concernant l’incitation au travail : certains craignent que recevoir un revenu sans condition puisse dissuader les individus de chercher un emploi, affectant ainsi la productivité globale. De plus, le revenu universel ne résout pas nécessairement les problèmes structurels de l’économie, tels que le manque d’emplois de qualité ou les inégalités d’accès à l’éducation et aux soins de santé.</p>\n<p>En conclusion, le débat sur le revenu universel, tel que proposé par Gaspard Koenig, repose sur un équilibre entre les avantages potentiels de sécurité et de simplification, et les défis financiers et sociétaux qu’il présente.</p>\n",
+    "correct_index": 1,
+    "correct_text": "Permet de se consacrer à des activités épanouissantes sans pression économique."
+  },
+  {
+    "number": 36,
+    "prompt": "36.Concernant ses effets sur le marché du travail, le revenu universel…",
+    "passage": "Le revenu universel Les partisans du revenu universel, tels que Gaspard Koenig, estiment qu’il pourrait garantir une sécurité financière de base à tous les citoyens, indépendamment de leur situation professionnelle. Cette sécurité permettrait de réduire la pauvreté, d’atténuer les inégalités sociales et d’offrir à chacun la possibilité de se consacrer à des activités épanouissantes, sans la pression constante de la survie économique. De plus, dans un monde où l’automatisation et l’intelligence artificielle menacent de nombreux emplois traditionnels, un revenu universel pourrait fournir un filet de sécurité essentiel. Il simplifierait également les systèmes de protection sociale en fusionnant diverses aides en une seule allocation, réduisant ainsi la bureaucratie et les coûts administratifs. Cependant, les opposants soulèvent plusieurs objections. Le coût d’un revenu universel est souvent jugé prohibitif, nécessitant des ressources financières considérables qui pourraient entraîner une hausse des impôts ou un endettement accru. Il y a également des préoccupations concernant l’incitation au travail : certains craignent que recevoir un revenu sans condition puisse dissuader les individus de chercher un emploi, affectant ainsi la productivité globale. De plus, le revenu universel ne résout pas nécessairement les problèmes structurels de l’économie, tels que le manque d’emplois de qualité ou les inégalités d’accès à l’éducation et aux soins de santé. En conclusion, le débat sur le revenu universel, tel que proposé par Gaspard Koenig, repose sur un équilibre entre les avantages potentiels de sécurité et de simplification, et les défis financiers et sociétaux qu’il présente.",
+    "passageHtml": "<p>Le revenu universel</p>\n<p>Les partisans du revenu universel, tels que Gaspard Koenig, estiment qu’il pourrait garantir une sécurité financière de base à tous les citoyens, indépendamment de leur situation professionnelle. Cette sécurité permettrait de réduire la pauvreté, d’atténuer les inégalités sociales et d’offrir à chacun la possibilité de se consacrer à des activités épanouissantes, sans la pression constante de la survie économique. De plus, dans un monde où l’automatisation et l’intelligence artificielle menacent de nombreux emplois traditionnels, un revenu universel pourrait fournir un filet de sécurité essentiel. Il simplifierait également les systèmes de protection sociale en fusionnant diverses aides en une seule allocation, réduisant ainsi la bureaucratie et les coûts administratifs.</p>\n<p>Cependant, les opposants soulèvent plusieurs objections. Le coût d’un revenu universel est souvent jugé prohibitif, nécessitant des ressources financières considérables qui pourraient entraîner une hausse des impôts ou un endettement accru. Il y a également des préoccupations concernant l’incitation au travail : certains craignent que recevoir un revenu sans condition puisse dissuader les individus de chercher un emploi, affectant ainsi la productivité globale. De plus, le revenu universel ne résout pas nécessairement les problèmes structurels de l’économie, tels que le manque d’emplois de qualité ou les inégalités d’accès à l’éducation et aux soins de santé.</p>\n<p>En conclusion, le débat sur le revenu universel, tel que proposé par Gaspard Koenig, repose sur un équilibre entre les avantages potentiels de sécurité et de simplification, et les défis financiers et sociétaux qu’il présente.</p>\n",
+    "options": [
+      "Encourage la création d'emplois de qualité.",
+      "Il assure un accès égal à l'éducation et aux soins de santé.",
+      "Accroît la motivation des individus à trouver du travail.",
+      "Pourrait freiner la quête des opportunités professionnelles."
+    ],
+    "correctIndex": 3,
+    "explanation": "The text presents concerns from opponents of the universal basic income, stating that some fear it could dissuade individuals from seeking employment. This is because the unconditional provision of income might reduce the incentive to work, affecting overall productivity and potentially reducing the quest for job opportunities.",
+    "passage_html": "<p>Le revenu universel</p>\n<p>Les partisans du revenu universel, tels que Gaspard Koenig, estiment qu’il pourrait garantir une sécurité financière de base à tous les citoyens, indépendamment de leur situation professionnelle. Cette sécurité permettrait de réduire la pauvreté, d’atténuer les inégalités sociales et d’offrir à chacun la possibilité de se consacrer à des activités épanouissantes, sans la pression constante de la survie économique. De plus, dans un monde où l’automatisation et l’intelligence artificielle menacent de nombreux emplois traditionnels, un revenu universel pourrait fournir un filet de sécurité essentiel. Il simplifierait également les systèmes de protection sociale en fusionnant diverses aides en une seule allocation, réduisant ainsi la bureaucratie et les coûts administratifs.</p>\n<p>Cependant, les opposants soulèvent plusieurs objections. Le coût d’un revenu universel est souvent jugé prohibitif, nécessitant des ressources financières considérables qui pourraient entraîner une hausse des impôts ou un endettement accru. Il y a également des préoccupations concernant l’incitation au travail : certains craignent que recevoir un revenu sans condition puisse dissuader les individus de chercher un emploi, affectant ainsi la productivité globale. De plus, le revenu universel ne résout pas nécessairement les problèmes structurels de l’économie, tels que le manque d’emplois de qualité ou les inégalités d’accès à l’éducation et aux soins de santé.</p>\n<p>En conclusion, le débat sur le revenu universel, tel que proposé par Gaspard Koenig, repose sur un équilibre entre les avantages potentiels de sécurité et de simplification, et les défis financiers et sociétaux qu’il présente.</p>\n",
+    "correct_index": 3,
+    "correct_text": "Pourrait freiner la quête des opportunités professionnelles."
+  },
+  {
+    "number": 37,
+    "prompt": "37.Quelle est la thématique principale abordée par Laurence Dardenne dans son livre ?",
+    "passage": "Le livre de Laurence Dardenne aborde une thématique novatrice et engageante en matière de santé mentale. Dardenne explore l’idée d’une psychiatrie qui repose sur la collaboration active entre les professionnels de la santé mentale, les patients, et la communauté, visant à déstigmatiser les troubles mentaux et à promouvoir une prise en charge plus humaine et inclusive. Dans cet ouvrage, l’auteure propose des réflexions profondes sur les limites du système psychiatrique traditionnel, souvent critiqué pour son approche paternaliste et déconnectée des réalités quotidiennes des patients. Elle plaide pour une psychiatrie qui valorise l’expérience des personnes concernées, en intégrant leurs points de vue et en les impliquant dans les décisions concernant leur traitement. Laurence Dardenne met en avant des exemples concrets et des initiatives réussies via son approche concernant une meilleure prise en charge des maladies mentales, illustrant comment cette dernière peut améliorer la qualité des soins et le bien-être des patients. Elle souligne également l’importance de l’éducation et de la sensibilisation du public pour changer les perceptions et réduire la stigmatisation associée aux troubles mentaux. En somme, ce document est un appel à repenser notre approche de la santé mentale, en construisant un système plus participatif, inclusif et respectueux des droits des personnes souffrant de troubles psychiques. Un ouvrage essentiel pour tous ceux qui s’intéressent à l’avenir de la psychiatrie.",
+    "passageHtml": "<p>Le livre de Laurence Dardenne aborde une thématique novatrice et engageante en matière de santé mentale. Dardenne explore l’idée d’une psychiatrie qui repose sur la collaboration active entre les professionnels de la santé mentale, les patients, et la communauté, visant à déstigmatiser les troubles mentaux et à promouvoir une prise en charge plus humaine et inclusive.</p>\n<p>Dans cet ouvrage, l’auteure propose des réflexions profondes sur les limites du système psychiatrique traditionnel, souvent critiqué pour son approche paternaliste et déconnectée des réalités quotidiennes des patients. Elle plaide pour une psychiatrie qui valorise l’expérience des personnes concernées, en intégrant leurs points de vue et en les impliquant dans les décisions concernant leur traitement.</p>\n<p>Laurence Dardenne met en avant des exemples concrets et des initiatives réussies via son approche concernant une meilleure prise en charge des maladies mentales, illustrant comment cette dernière peut améliorer la qualité des soins et le bien-être des patients. Elle souligne également l’importance de l’éducation et de la sensibilisation du public pour changer les perceptions et réduire la stigmatisation associée aux troubles mentaux.</p>\n<p>En somme, ce document est un appel à repenser notre approche de la santé mentale, en construisant un système plus participatif, inclusif et respectueux des droits des personnes souffrant de troubles psychiques. Un ouvrage essentiel pour tous ceux qui s’intéressent à l’avenir de la psychiatrie.</p>\n",
+    "options": [
+      "Les avancées médicales en psychiatrie.",
+      "La critique des médicaments psychotropes.",
+      "La psychiatrie participative et citoyenne.",
+      "L'importance du système psychiatrique traditionnel."
+    ],
+    "correctIndex": 2,
+    "explanation": "The primary theme in Laurence Dardenne's book is participatory psychiatry, where she emphasizes the need for collaboration between patients, professionals, and the community to address mental health care in a more humane and inclusive way. The book critiques the traditional, paternalistic system and advocates for a psychiatry that values the experiences of those affected by mental health issues.",
+    "passage_html": "<p>Le livre de Laurence Dardenne aborde une thématique novatrice et engageante en matière de santé mentale. Dardenne explore l’idée d’une psychiatrie qui repose sur la collaboration active entre les professionnels de la santé mentale, les patients, et la communauté, visant à déstigmatiser les troubles mentaux et à promouvoir une prise en charge plus humaine et inclusive.</p>\n<p>Dans cet ouvrage, l’auteure propose des réflexions profondes sur les limites du système psychiatrique traditionnel, souvent critiqué pour son approche paternaliste et déconnectée des réalités quotidiennes des patients. Elle plaide pour une psychiatrie qui valorise l’expérience des personnes concernées, en intégrant leurs points de vue et en les impliquant dans les décisions concernant leur traitement.</p>\n<p>Laurence Dardenne met en avant des exemples concrets et des initiatives réussies via son approche concernant une meilleure prise en charge des maladies mentales, illustrant comment cette dernière peut améliorer la qualité des soins et le bien-être des patients. Elle souligne également l’importance de l’éducation et de la sensibilisation du public pour changer les perceptions et réduire la stigmatisation associée aux troubles mentaux.</p>\n<p>En somme, ce document est un appel à repenser notre approche de la santé mentale, en construisant un système plus participatif, inclusif et respectueux des droits des personnes souffrant de troubles psychiques. Un ouvrage essentiel pour tous ceux qui s’intéressent à l’avenir de la psychiatrie.</p>\n",
+    "correct_index": 2,
+    "correct_text": "La psychiatrie participative et citoyenne."
+  },
+  {
+    "number": 38,
+    "prompt": "38.Comment Laurence Dardenne propose-t-elle d’améliorer la qualité des soins en psychiatrie ?",
+    "passage": "Le livre de Laurence Dardenne aborde une thématique novatrice et engageante en matière de santé mentale. Dardenne explore l’idée d’une psychiatrie qui repose sur la collaboration active entre les professionnels de la santé mentale, les patients, et la communauté, visant à déstigmatiser les troubles mentaux et à promouvoir une prise en charge plus humaine et inclusive. Dans cet ouvrage, l’auteure propose des réflexions profondes sur les limites du système psychiatrique traditionnel, souvent critiqué pour son approche paternaliste et déconnectée des réalités quotidiennes des patients. Elle plaide pour une psychiatrie qui valorise l’expérience des personnes concernées, en intégrant leurs points de vue et en les impliquant dans les décisions concernant leur traitement. Laurence Dardenne met en avant des exemples concrets et des initiatives réussies via son approche concernant une meilleure prise en charge des maladies mentales, illustrant comment cette dernière peut améliorer la qualité des soins et le bien-être des patients. Elle souligne également l’importance de l’éducation et de la sensibilisation du public pour changer les perceptions et réduire la stigmatisation associée aux troubles mentaux. En somme, ce document est un appel à repenser notre approche de la santé mentale, en construisant un système plus participatif, inclusif et respectueux des droits des personnes souffrant de troubles psychiques. Un ouvrage essentiel pour tous ceux qui s’intéressent à l’avenir de la psychiatrie.",
+    "passageHtml": "<p>Le livre de Laurence Dardenne aborde une thématique novatrice et engageante en matière de santé mentale. Dardenne explore l’idée d’une psychiatrie qui repose sur la collaboration active entre les professionnels de la santé mentale, les patients, et la communauté, visant à déstigmatiser les troubles mentaux et à promouvoir une prise en charge plus humaine et inclusive.</p>\n<p>Dans cet ouvrage, l’auteure propose des réflexions profondes sur les limites du système psychiatrique traditionnel, souvent critiqué pour son approche paternaliste et déconnectée des réalités quotidiennes des patients. Elle plaide pour une psychiatrie qui valorise l’expérience des personnes concernées, en intégrant leurs points de vue et en les impliquant dans les décisions concernant leur traitement.</p>\n<p>Laurence Dardenne met en avant des exemples concrets et des initiatives réussies via son approche concernant une meilleure prise en charge des maladies mentales, illustrant comment cette dernière peut améliorer la qualité des soins et le bien-être des patients. Elle souligne également l’importance de l’éducation et de la sensibilisation du public pour changer les perceptions et réduire la stigmatisation associée aux troubles mentaux.</p>\n<p>En somme, ce document est un appel à repenser notre approche de la santé mentale, en construisant un système plus participatif, inclusif et respectueux des droits des personnes souffrant de troubles psychiques. Un ouvrage essentiel pour tous ceux qui s’intéressent à l’avenir de la psychiatrie.</p>\n",
+    "options": [
+      "En impliquant activement les citoyens et les malades dans le processus de soin.",
+      "En augmentant le nombre de médicaments disponibles.",
+      "En fermant les établissements psychiatriques traditionnels.",
+      "En adoptant une approche plus autoritaire des soins."
+    ],
+    "correctIndex": 0,
+    "explanation": "Laurence Dardenne suggests improving mental health care by actively involving patients and the community in decision-making about their treatment. This participatory approach is key to enhancing the quality of care and creating a more respectful and effective mental health system. The text emphasizes the importance of integrating the perspectives of those directly affected by mental health issues.",
+    "passage_html": "<p>Le livre de Laurence Dardenne aborde une thématique novatrice et engageante en matière de santé mentale. Dardenne explore l’idée d’une psychiatrie qui repose sur la collaboration active entre les professionnels de la santé mentale, les patients, et la communauté, visant à déstigmatiser les troubles mentaux et à promouvoir une prise en charge plus humaine et inclusive.</p>\n<p>Dans cet ouvrage, l’auteure propose des réflexions profondes sur les limites du système psychiatrique traditionnel, souvent critiqué pour son approche paternaliste et déconnectée des réalités quotidiennes des patients. Elle plaide pour une psychiatrie qui valorise l’expérience des personnes concernées, en intégrant leurs points de vue et en les impliquant dans les décisions concernant leur traitement.</p>\n<p>Laurence Dardenne met en avant des exemples concrets et des initiatives réussies via son approche concernant une meilleure prise en charge des maladies mentales, illustrant comment cette dernière peut améliorer la qualité des soins et le bien-être des patients. Elle souligne également l’importance de l’éducation et de la sensibilisation du public pour changer les perceptions et réduire la stigmatisation associée aux troubles mentaux.</p>\n<p>En somme, ce document est un appel à repenser notre approche de la santé mentale, en construisant un système plus participatif, inclusif et respectueux des droits des personnes souffrant de troubles psychiques. Un ouvrage essentiel pour tous ceux qui s’intéressent à l’avenir de la psychiatrie.</p>\n",
+    "correct_index": 0,
+    "correct_text": "En impliquant activement les citoyens et les malades dans le processus de soin."
+  },
+  {
+    "number": 39,
+    "prompt": "39.Selon le texte, quel principe fondamental sous-tend l’approche de consommation des individus ?",
+    "passage": "Nos façons de consommer Les marques auxquelles s’adressent les individus revendiquent des principes (et des convictions) qui articulent des prises de position et des actes quant aux produits proposés, aux processus de production, aux conditions de travail, aux discours publicitaires, etc. Parler d’éthique, c’est partir du principe que les individus qui achètent des biens ne recherchent pas qu’une valeur d’utilité; ils choisissent et décident en fonction de ce qu’ils estiment bon. Il est donc possible d’identifier des stratégies consommatoires, auxquelles les individus peuvent avoir recours. Pour ce faire, il faut d’abord partir de ce premier moteur qu’est le bonheur. En essayant de lier des valeurs instrumentales (la facilité d’usage, la rapidité, le prix bas) à des valeurs terminales (l’amour, l’être ensemble, le bonheur), le marketing a créé une sorte d’échelle des êtres qui est orientée vers une quête du bonheur. Il est possible de mettre en évidence plusieurs stratégies consommatoires dont l’une consiste à favoriser des désirs qui sont à la fois naturels et nécessaires. Il s’agit tout bonnement d’une stratégie consommatoire qui peut s’apparenter à une éthique de la sobriété. Cette logique critique des plaisirs correspond à l’idée épicurienne selon laquelle il convient de s’écarter des biens qui pourraient tôt ou tard susciter de la douleur ou de la servitude. Cette représentation de la consommation prône l’absence de fioritures et de futilités. On valorise le bien dans sa dimension fonctionnelle, en le réduisant souvent à sa valeur d’usage.",
+    "passageHtml": "<p>Nos façons de consommer</p>\n<p>Les marques auxquelles s’adressent les individus revendiquent des principes (et des convictions) qui articulent des prises de position et des actes quant aux produits proposés, aux processus de production, aux conditions de travail, aux discours publicitaires, etc. Parler d’éthique, c’est partir du principe que les individus qui achètent des biens ne recherchent pas qu’une valeur d’utilité; ils choisissent et décident en fonction de ce qu’ils estiment bon.</p>\n<p>Il est donc possible d’identifier des stratégies consommatoires, auxquelles les individus peuvent avoir recours. Pour ce faire, il faut d’abord partir de ce premier moteur qu’est le bonheur. En essayant de lier des valeurs instrumentales (la facilité d’usage, la rapidité, le prix bas) à des valeurs terminales (l’amour, l’être ensemble, le bonheur), le marketing a créé une sorte d’échelle des êtres qui est orientée vers une quête du bonheur. Il est possible de mettre en évidence plusieurs stratégies consommatoires dont l’une consiste à favoriser des désirs qui sont à la fois naturels et nécessaires. Il s’agit tout bonnement d’une stratégie consommatoire qui peut s’apparenter à une éthique de la sobriété. Cette logique critique des plaisirs correspond à l’idée épicurienne selon laquelle il convient de s’écarter des biens qui pourraient tôt ou tard susciter de la douleur ou de la servitude. Cette représentation de la consommation prône l’absence de fioritures et de futilités. On valorise le bien dans sa dimension fonctionnelle, en le réduisant souvent à sa valeur d’usage.</p>\n",
+    "options": [
+      "La rapidité",
+      "La félicité",
+      "Le prix bas",
+      "La facilité d'usage"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text suggests that individuals make consumption decisions based on values they deem important, which are related to both functional values (such as ease of use, speed, and low price) and terminal values (such as love and happiness). Among the given choices, \"le prix bas\" (low price) is highlighted as one of the instrumental values linked to the pursuit of happiness in consumption.",
+    "passage_html": "<p>Nos façons de consommer</p>\n<p>Les marques auxquelles s’adressent les individus revendiquent des principes (et des convictions) qui articulent des prises de position et des actes quant aux produits proposés, aux processus de production, aux conditions de travail, aux discours publicitaires, etc. Parler d’éthique, c’est partir du principe que les individus qui achètent des biens ne recherchent pas qu’une valeur d’utilité; ils choisissent et décident en fonction de ce qu’ils estiment bon.</p>\n<p>Il est donc possible d’identifier des stratégies consommatoires, auxquelles les individus peuvent avoir recours. Pour ce faire, il faut d’abord partir de ce premier moteur qu’est le bonheur. En essayant de lier des valeurs instrumentales (la facilité d’usage, la rapidité, le prix bas) à des valeurs terminales (l’amour, l’être ensemble, le bonheur), le marketing a créé une sorte d’échelle des êtres qui est orientée vers une quête du bonheur. Il est possible de mettre en évidence plusieurs stratégies consommatoires dont l’une consiste à favoriser des désirs qui sont à la fois naturels et nécessaires. Il s’agit tout bonnement d’une stratégie consommatoire qui peut s’apparenter à une éthique de la sobriété. Cette logique critique des plaisirs correspond à l’idée épicurienne selon laquelle il convient de s’écarter des biens qui pourraient tôt ou tard susciter de la douleur ou de la servitude. Cette représentation de la consommation prône l’absence de fioritures et de futilités. On valorise le bien dans sa dimension fonctionnelle, en le réduisant souvent à sa valeur d’usage.</p>\n",
+    "correct_index": 1,
+    "correct_text": "La félicité"
+  },
+  {
+    "number": 40,
+    "prompt": "40.Quelle est la logique principale de la stratégie consommatoire évoquée ?",
+    "passage": "Nos façons de consommer Les marques auxquelles s’adressent les individus revendiquent des principes (et des convictions) qui articulent des prises de position et des actes quant aux produits proposés, aux processus de production, aux conditions de travail, aux discours publicitaires, etc. Parler d’éthique, c’est partir du principe que les individus qui achètent des biens ne recherchent pas qu’une valeur d’utilité; ils choisissent et décident en fonction de ce qu’ils estiment bon. Il est donc possible d’identifier des stratégies consommatoires, auxquelles les individus peuvent avoir recours. Pour ce faire, il faut d’abord partir de ce premier moteur qu’est le bonheur. En essayant de lier des valeurs instrumentales (la facilité d’usage, la rapidité, le prix bas) à des valeurs terminales (l’amour, l’être ensemble, le bonheur), le marketing a créé une sorte d’échelle des êtres qui est orientée vers une quête du bonheur. Il est possible de mettre en évidence plusieurs stratégies consommatoires dont l’une consiste à favoriser des désirs qui sont à la fois naturels et nécessaires. Il s’agit tout bonnement d’une stratégie consommatoire qui peut s’apparenter à une éthique de la sobriété. Cette logique critique des plaisirs correspond à l’idée épicurienne selon laquelle il convient de s’écarter des biens qui pourraient tôt ou tard susciter de la douleur ou de la servitude. Cette représentation de la consommation prône l’absence de fioritures et de futilités. On valorise le bien dans sa dimension fonctionnelle, en le réduisant souvent à sa valeur d’usage.",
+    "passageHtml": "<p>Nos façons de consommer</p>\n<p>Les marques auxquelles s’adressent les individus revendiquent des principes (et des convictions) qui articulent des prises de position et des actes quant aux produits proposés, aux processus de production, aux conditions de travail, aux discours publicitaires, etc. Parler d’éthique, c’est partir du principe que les individus qui achètent des biens ne recherchent pas qu’une valeur d’utilité; ils choisissent et décident en fonction de ce qu’ils estiment bon.</p>\n<p>Il est donc possible d’identifier des stratégies consommatoires, auxquelles les individus peuvent avoir recours. Pour ce faire, il faut d’abord partir de ce premier moteur qu’est le bonheur. En essayant de lier des valeurs instrumentales (la facilité d’usage, la rapidité, le prix bas) à des valeurs terminales (l’amour, l’être ensemble, le bonheur), le marketing a créé une sorte d’échelle des êtres qui est orientée vers une quête du bonheur. Il est possible de mettre en évidence plusieurs stratégies consommatoires dont l’une consiste à favoriser des désirs qui sont à la fois naturels et nécessaires. Il s’agit tout bonnement d’une stratégie consommatoire qui peut s’apparenter à une éthique de la sobriété. Cette logique critique des plaisirs correspond à l’idée épicurienne selon laquelle il convient de s’écarter des biens qui pourraient tôt ou tard susciter de la douleur ou de la servitude. Cette représentation de la consommation prône l’absence de fioritures et de futilités. On valorise le bien dans sa dimension fonctionnelle, en le réduisant souvent à sa valeur d’usage.</p>\n",
+    "options": [
+      "Maximiser le plaisir à tout prix.",
+      "Augmenter la quantité de biens de luxe.",
+      "Reléguer au second plan, les désirs à la fois naturels et nécessaires.",
+      "La consommation est une affaire d'essentialité."
+    ],
+    "correctIndex": 3,
+    "explanation": "Le texte décrit une stratégie consommatoire qui valorise les désirs naturels et nécessaires, en prônant une approche de la consommation qui se concentre sur l'essentialité. Cette logique critique les plaisirs superflus et privilégie le bien dans sa dimension fonctionnelle, réduisant les biens à leur valeur d'usage. Cela correspond à une éthique de la sobriété et à la recherche de ce qui est véritablement nécessaire, plutôt qu'à une recherche excessive de plaisirs ou de biens luxueux.",
+    "passage_html": "<p>Nos façons de consommer</p>\n<p>Les marques auxquelles s’adressent les individus revendiquent des principes (et des convictions) qui articulent des prises de position et des actes quant aux produits proposés, aux processus de production, aux conditions de travail, aux discours publicitaires, etc. Parler d’éthique, c’est partir du principe que les individus qui achètent des biens ne recherchent pas qu’une valeur d’utilité; ils choisissent et décident en fonction de ce qu’ils estiment bon.</p>\n<p>Il est donc possible d’identifier des stratégies consommatoires, auxquelles les individus peuvent avoir recours. Pour ce faire, il faut d’abord partir de ce premier moteur qu’est le bonheur. En essayant de lier des valeurs instrumentales (la facilité d’usage, la rapidité, le prix bas) à des valeurs terminales (l’amour, l’être ensemble, le bonheur), le marketing a créé une sorte d’échelle des êtres qui est orientée vers une quête du bonheur. Il est possible de mettre en évidence plusieurs stratégies consommatoires dont l’une consiste à favoriser des désirs qui sont à la fois naturels et nécessaires. Il s’agit tout bonnement d’une stratégie consommatoire qui peut s’apparenter à une éthique de la sobriété. Cette logique critique des plaisirs correspond à l’idée épicurienne selon laquelle il convient de s’écarter des biens qui pourraient tôt ou tard susciter de la douleur ou de la servitude. Cette représentation de la consommation prône l’absence de fioritures et de futilités. On valorise le bien dans sa dimension fonctionnelle, en le réduisant souvent à sa valeur d’usage.</p>\n",
+    "correct_index": 3,
+    "correct_text": "La consommation est une affaire d'essentialité."
+  }
+]

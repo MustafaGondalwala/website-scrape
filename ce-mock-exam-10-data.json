@@ -1,0 +1,682 @@
+[
+  {
+    "number": 1,
+    "prompt": "1.Ce document est…",
+    "passage": "Berghotel Grosse Scheidegg 3818 Grindelwald Famille R. Müller Rech. N° 4572 30.07.2007/13:29:17 Bar Tableau 7/01 2 x Latte Macchiato à 4,50 CHF 1 x Gloki à 5.00 CHF 1 x Escalope de porc à 22.00 CHF 1 x Chässpätzli à 18.50 CHF Total : 54,50 CHF y compris 7,6% TVA 54,50 CHF = 36,33 euros Ça t’a servi : Ursula N° MwSt : 430 234 Tél. : 033 853 67 16 Fax. : 033 853 67 19 E-mail : grossescheidegg@bluewin.ch",
+    "passageHtml": "<p>Berghotel Grosse Scheidegg<br>\n3818 Grindelwald<br>\nFamille R. Müller<br>\nRech. N° 4572<br>\n30.07.2007/13:29:17<br>\nBar<br>\nTableau 7/01</p>\n<p>2 x Latte Macchiato à 4,50 CHF<br>\n1 x Gloki à 5.00 CHF<br>\n1 x Escalope de porc à 22.00 CHF<br>\n1 x Chässpätzli à 18.50 CHF</p>\n<p>Total : 54,50 CHF<br>\ny compris 7,6% TVA<br>\n54,50 CHF = 36,33 euros</p>\n<p>Ça t’a servi : Ursula<br>\nN° MwSt : 430 234<br>\nTél. : 033 853 67 16<br>\nFax. : 033 853 67 19<br>\nE-mail : grossescheidegg@bluewin.ch</p>\n",
+    "options": [
+      "une petite annonce.",
+      "un ticket de caisse.",
+      "l'étiquette d'un vêtement.",
+      "un relevé bancaire."
+    ],
+    "correctIndex": 1,
+    "explanation": "Le document est un ticket de caisse émis par un hôtel/restaurant. Il détaille des consommations dans un bar, avec le total et les informations concernant la TVA et la conversion en euros, ce qui est typique d'un ticket de caisse.",
+    "passage_html": "<p>Berghotel Grosse Scheidegg<br>\n3818 Grindelwald<br>\nFamille R. Müller<br>\nRech. N° 4572<br>\n30.07.2007/13:29:17<br>\nBar<br>\nTableau 7/01</p>\n<p>2 x Latte Macchiato à 4,50 CHF<br>\n1 x Gloki à 5.00 CHF<br>\n1 x Escalope de porc à 22.00 CHF<br>\n1 x Chässpätzli à 18.50 CHF</p>\n<p>Total : 54,50 CHF<br>\ny compris 7,6% TVA<br>\n54,50 CHF = 36,33 euros</p>\n<p>Ça t’a servi : Ursula<br>\nN° MwSt : 430 234<br>\nTél. : 033 853 67 16<br>\nFax. : 033 853 67 19<br>\nE-mail : grossescheidegg@bluewin.ch</p>\n",
+    "correct_index": 1,
+    "correct_text": "un ticket de caisse."
+  },
+  {
+    "number": 2,
+    "prompt": "2.On peut lire cette information…",
+    "passage": "“50% laine, 30% polyester, 20% viscose”",
+    "passageHtml": "<p>“50% laine, 30% polyester, 20% viscose”</p>\n",
+    "options": [
+      "sur une porte de magasin.",
+      "sur un livre pour enfants.",
+      "sur une bouteille d'eau.",
+      "sur une étiquette de vêtement."
+    ],
+    "correctIndex": 3,
+    "explanation": "Les informations concernant la composition d'un vêtement (telles que \"50% laine, 30% polyester, 20% viscose\") sont généralement indiquées sur l'étiquette du vêtement. Cette étiquette permet aux consommateurs de savoir des matériaux utilisés dans la fabrication de l'article, ce qui peut influencer leur choix d'achat en fonction de leurs préférences ou besoins.",
+    "passage_html": "<p>“50% laine, 30% polyester, 20% viscose”</p>\n",
+    "correct_index": 3,
+    "correct_text": "sur une étiquette de vêtement."
+  },
+  {
+    "number": 3,
+    "prompt": "3.L’auteur de ce courriel…",
+    "passage": "De : a.bensahlla@sgc-media.com À : Moi, 5 autres À toute l’équipe de communication digitale, Je vous informe que la réunion sur les nouvelles politiques d’accès à l’intranet aura bien lieu mardi 5 octobre à 10h, dans la salle B15. Votre présence est obligatoire. Si vous ne pouvez pas être présent, merci d’envoyer un courriel aux ressources humaines avant mercredi 29 septembre. Nous traiterons vos demandes d’absence au cas par cas. Merci de votre collaboration. Bien à vous, Ali Bensahla Directeur des ressources humaines",
+    "passageHtml": "<p>De : a.bensahlla@sgc-media.com<br>\n À : Moi, 5 autres</p>\n<p>À toute l’équipe de communication digitale,</p>\n<p>Je vous informe que la réunion sur les nouvelles politiques d’accès à l’intranet aura bien lieu mardi 5 octobre à 10h, dans la salle B15. Votre présence est obligatoire.</p>\n<p>Si vous ne pouvez pas être présent, merci d’envoyer un courriel aux ressources humaines avant mercredi 29 septembre. Nous traiterons vos demandes d’absence au cas par cas.</p>\n<p>Merci de votre collaboration.</p>\n<p>Bien à vous,<br>\n Ali Bensahla<br>\n Directeur des ressources humaines</p>\n",
+    "options": [
+      "confirme un rendez-vous.",
+      "donne accès à l'intranet.",
+      "confirme la tenue d'une réunion.",
+      "reporte une réunion d'équipe."
+    ],
+    "correctIndex": 3,
+    "explanation": "Dans ce courriel, l'auteur, Ali Bensahla, confirme que la réunion sur les nouvelles politiques d'accès à l'intranet aura bien lieu le mardi 5 octobre à 10h, dans la salle B15, et que la présence de tous est obligatoire. Il ne reporte pas de réunion, il s'agit bien d'une confirmation de sa tenue.",
+    "passage_html": "<p>De : a.bensahlla@sgc-media.com<br>\n À : Moi, 5 autres</p>\n<p>À toute l’équipe de communication digitale,</p>\n<p>Je vous informe que la réunion sur les nouvelles politiques d’accès à l’intranet aura bien lieu mardi 5 octobre à 10h, dans la salle B15. Votre présence est obligatoire.</p>\n<p>Si vous ne pouvez pas être présent, merci d’envoyer un courriel aux ressources humaines avant mercredi 29 septembre. Nous traiterons vos demandes d’absence au cas par cas.</p>\n<p>Merci de votre collaboration.</p>\n<p>Bien à vous,<br>\n Ali Bensahla<br>\n Directeur des ressources humaines</p>\n",
+    "correct_index": 3,
+    "correct_text": "reporte une réunion d'équipe."
+  },
+  {
+    "number": 4,
+    "prompt": "4.Ce document annonce…",
+    "passage": "Le 28 avril 2023, une quarantaine de Britanniques de Warminster, ville jumelée avec Flers, accompagnés de leurs familles flériennes d’accueil, seront chaleureusement accueillis en salle d’honneur de la mairie par Yves Goasdoué, maire de Flers, entouré de quatre maires-adjoints et de trois conseillers municipaux de la majorité. Ces moments de retrouvailles amicales marqueront le cinquantième anniversaire du jumelage entre les deux villes.",
+    "passageHtml": "<p>Le 28 avril 2023, une quarantaine de Britanniques de Warminster, ville jumelée avec Flers, accompagnés de leurs familles flériennes d’accueil, seront chaleureusement accueillis en salle d’honneur de la mairie par Yves Goasdoué, maire de Flers, entouré de quatre maires-adjoints et de trois conseillers municipaux de la majorité. Ces moments de retrouvailles amicales marqueront le cinquantième anniversaire du jumelage entre les deux villes.</p>\n",
+    "options": [
+      "une célébration officielle.",
+      "l'élection du maire de Flers.",
+      "un voyage à Warminster.",
+      "l'anniversaire d'Yves Goasdoué."
+    ],
+    "correctIndex": 0,
+    "explanation": "Le texte annonce l'accueil d'une délégation britannique à Flers à l'occasion du cinquantième anniversaire du jumelage entre les deux villes, ce qui constitue une célébration officielle.",
+    "passage_html": "<p>Le 28 avril 2023, une quarantaine de Britanniques de Warminster, ville jumelée avec Flers, accompagnés de leurs familles flériennes d’accueil, seront chaleureusement accueillis en salle d’honneur de la mairie par Yves Goasdoué, maire de Flers, entouré de quatre maires-adjoints et de trois conseillers municipaux de la majorité. Ces moments de retrouvailles amicales marqueront le cinquantième anniversaire du jumelage entre les deux villes.</p>\n",
+    "correct_index": 0,
+    "correct_text": "une célébration officielle."
+  },
+  {
+    "number": 5,
+    "prompt": "5.L’entreprise ModernStyle…",
+    "passage": "Dans le cadre d’une restructuration interne, Modern Style accompagne ses salariés dans leur évolution. Grâce à un financement dédié, l’entreprise offre à ses collaborateurs des opportunités de formation et de développement de compétences, assurant ainsi une transition professionnelle réussie dans le contexte de cette reconfiguration organisationnelle. Cette initiative souligne l’engagement de Modern Style envers le bien-être de ses employés.",
+    "passageHtml": "<p>Dans le cadre d’une restructuration interne, Modern Style accompagne ses salariés dans leur évolution. Grâce à un financement dédié, l’entreprise offre à ses collaborateurs des opportunités de formation et de développement de compétences, assurant ainsi une transition professionnelle réussie dans le contexte de cette reconfiguration organisationnelle. Cette initiative souligne l’engagement de Modern Style envers le bien-être de ses employés.</p>\n",
+    "options": [
+      "achète une nouvelle usine.",
+      "engage de nouveaux employés.",
+      "finance la reconversion de ses salariés.",
+      "a été récompensée pour ses initiatives."
+    ],
+    "correctIndex": 2,
+    "explanation": "The text describes how Modern Style provides financial support for training and skill development, helping employees transition in the face of organizational changes. This indicates that the company finances the reconversion of its employees, not buying an factory, hiring new ones, or receiving an award.",
+    "passage_html": "<p>Dans le cadre d’une restructuration interne, Modern Style accompagne ses salariés dans leur évolution. Grâce à un financement dédié, l’entreprise offre à ses collaborateurs des opportunités de formation et de développement de compétences, assurant ainsi une transition professionnelle réussie dans le contexte de cette reconfiguration organisationnelle. Cette initiative souligne l’engagement de Modern Style envers le bien-être de ses employés.</p>\n",
+    "correct_index": 2,
+    "correct_text": "finance la reconversion de ses salariés."
+  },
+  {
+    "number": 6,
+    "prompt": "6.Dans ce roman, l’auteure décrit…",
+    "passage": "Embarquez pour une aventure festive avec Emma dans “Un Noël Extraordinaire” Coincée dans une petite ville, cette jeune femme, qui déteste Noël, découvre l’amour inattendu en durant les fêtes de fin d’années. Une histoire pleine de rencontres et de réflexions, prouvant que la saison de Noël peut apporter bien plus que des lumières scintillantes. Préparez-vous pour un Noël qui changera tout. Avec “Un Noël Extraordinaire,” Marie Duval, dévoile son deuxième roman, captivant par sa plume délicate et son talent narratif exceptionnel.",
+    "passageHtml": "<p>Embarquez pour une aventure festive avec Emma dans “Un Noël Extraordinaire” Coincée dans une petite ville, cette jeune femme, qui déteste Noël, découvre l’amour inattendu en durant les fêtes de fin d’années.</p>\n<p>Une histoire pleine de rencontres et de réflexions, prouvant que la saison de Noël peut apporter bien plus que des lumières scintillantes. Préparez-vous pour un Noël qui changera tout.</p>\n<p>Avec “Un Noël Extraordinaire,” Marie Duval, dévoile son deuxième roman, captivant par sa plume délicate et son talent narratif exceptionnel.</p>\n",
+    "options": [
+      "une histoire d'horreur.",
+      "une histoire d'amour.",
+      "l'art des décorations de Noël.",
+      "une histoire de science-fiction."
+    ],
+    "correctIndex": 1,
+    "explanation": "The text clearly indicates that the story is about Emma, who discovers unexpected love during Christmas, making it a romance story rather than horror, decoration-focused, or science fiction.",
+    "passage_html": "<p>Embarquez pour une aventure festive avec Emma dans “Un Noël Extraordinaire” Coincée dans une petite ville, cette jeune femme, qui déteste Noël, découvre l’amour inattendu en durant les fêtes de fin d’années.</p>\n<p>Une histoire pleine de rencontres et de réflexions, prouvant que la saison de Noël peut apporter bien plus que des lumières scintillantes. Préparez-vous pour un Noël qui changera tout.</p>\n<p>Avec “Un Noël Extraordinaire,” Marie Duval, dévoile son deuxième roman, captivant par sa plume délicate et son talent narratif exceptionnel.</p>\n",
+    "correct_index": 1,
+    "correct_text": "une histoire d'amour."
+  },
+  {
+    "number": 7,
+    "prompt": "7.Cette association…",
+    "passage": "L’Association Étoile de Noël illumine les fêtes dans les centres d’hébergement pour les personnes en situation précaire. Avec des repas chaleureux, des cadeaux et une dose d’espoir, nous créons ensemble des moments de joie et de solidarité. Pendant cette période festive, chaque action contribue à faire briller l’esprit de Noël et apporte réconfort aux plus vulnérables. Rejoignez-nous dans cette mission en faisant un don, car ensemble, nous pouvons éclairer le chemin vers un Noël plus lumineux pour tous.",
+    "passageHtml": "<p>L’Association Étoile de Noël illumine les fêtes dans les centres d’hébergement pour les personnes en situation précaire. Avec des repas chaleureux, des cadeaux et une dose d’espoir, nous créons ensemble des moments de joie et de solidarité. Pendant cette période festive, chaque action contribue à faire briller l’esprit de Noël et apporte réconfort aux plus vulnérables.</p>\n<p>Rejoignez-nous dans cette mission en faisant un don, car ensemble, nous pouvons éclairer le chemin vers un Noël plus lumineux pour tous.</p>\n",
+    "options": [
+      "aide les personnes en situation de précarité à trouver un hébergement.",
+      "fait des dons pour les personnes en situation précaire.",
+      "donne des décorations de Noël aux personnes pauvres.",
+      "organise les fêtes de Noël dans les centres d'hébergement pour les personnes en situation de précarité."
+    ],
+    "correctIndex": 3,
+    "explanation": "The association organizes Christmas celebrations, including meals, gifts, and support for people in precarious situations, specifically within shelters, which is mentioned in the text.",
+    "passage_html": "<p>L’Association Étoile de Noël illumine les fêtes dans les centres d’hébergement pour les personnes en situation précaire. Avec des repas chaleureux, des cadeaux et une dose d’espoir, nous créons ensemble des moments de joie et de solidarité. Pendant cette période festive, chaque action contribue à faire briller l’esprit de Noël et apporte réconfort aux plus vulnérables.</p>\n<p>Rejoignez-nous dans cette mission en faisant un don, car ensemble, nous pouvons éclairer le chemin vers un Noël plus lumineux pour tous.</p>\n",
+    "correct_index": 3,
+    "correct_text": "organise les fêtes de Noël dans les centres d'hébergement pour les personnes en situation de précarité."
+  },
+  {
+    "number": 8,
+    "prompt": "8.Montréal et Ottawa sont des ______ du Canada.",
+    "passage": "",
+    "passageHtml": "",
+    "options": [
+      "origines",
+      "paie",
+      "villes",
+      "province"
+    ],
+    "correctIndex": 2,
+    "explanation": "Montréal et Ottawa sont des villes situées au Canada, donc la bonne réponse est \"villes.\"",
+    "passage_html": "",
+    "correct_index": 2,
+    "correct_text": "villes"
+  },
+  {
+    "number": 9,
+    "prompt": "9.J’ai oublié de vous prévenir, je vous demande ______",
+    "passage": "",
+    "passageHtml": "",
+    "options": [
+      "pardon",
+      "merci",
+      "mes excuses",
+      "désolée"
+    ],
+    "correctIndex": 2,
+    "explanation": "La phrase demande des excuses pour un oubli, donc la réponse correcte est \"mes excuses.\"",
+    "passage_html": "",
+    "correct_index": 2,
+    "correct_text": "mes excuses"
+  },
+  {
+    "number": 10,
+    "prompt": "10.Notre-Dame de Paris est le premier ______ de Victor Hugo.",
+    "passage": "",
+    "passageHtml": "",
+    "options": [
+      "nouvelle",
+      "film",
+      "roman",
+      "texte"
+    ],
+    "correctIndex": 2,
+    "explanation": "\"Notre-Dame de Paris\" est un roman écrit par Victor Hugo, donc la bonne réponse est \"roman.\"",
+    "passage_html": "",
+    "correct_index": 2,
+    "correct_text": "roman"
+  },
+  {
+    "number": 11,
+    "prompt": "11.La ligne verte, un des romans cultes de Stephen King, a été ______ au cinéma.",
+    "passage": "",
+    "passageHtml": "",
+    "options": [
+      "adapté",
+      "traduire",
+      "traduit",
+      "filmé"
+    ],
+    "correctIndex": 0,
+    "explanation": "\"La ligne verte\" a été transformée pour le cinéma, ce qui fait de \"adapté\" la réponse correcte.",
+    "passage_html": "",
+    "correct_index": 0,
+    "correct_text": "adapté"
+  },
+  {
+    "number": 12,
+    "prompt": "12.Est-ce que tu peux _______ à la réunion demain à 14h ?",
+    "passage": "",
+    "passageHtml": "",
+    "options": [
+      "attendre",
+      "assister",
+      "accéder",
+      "disponible"
+    ],
+    "correctIndex": 1,
+    "explanation": "Le verbe \"assister\" signifie être présent à un événement, comme une réunion, ce qui est la bonne réponse.",
+    "passage_html": "",
+    "correct_index": 1,
+    "correct_text": "assister"
+  },
+  {
+    "number": 13,
+    "prompt": "13.Ce logiciel de traitement de texte est une bonne ________ à Word.",
+    "passage": "",
+    "passageHtml": "",
+    "options": [
+      "opportunité",
+      "assistance",
+      "éventualité",
+      "alternative"
+    ],
+    "correctIndex": 3,
+    "explanation": "\"Alternative\" signifie une option de remplacement, ce qui convient parfaitement dans ce contexte où un logiciel est proposé comme une autre option à Word.",
+    "passage_html": "",
+    "correct_index": 3,
+    "correct_text": "alternative"
+  },
+  {
+    "number": 14,
+    "prompt": "14.(1)",
+    "passage": "En poursuivant votre (1) _____ sur notre site internet, vous consentez à l’utilisation de cookies, (2) _____ notre politique de confidentialité. Ces cookies nous permettent de comprendre comment vous interagissez avec notre contenu, d’analyser les tendances du trafic et d’optimiser votre expérience en ligne. Soyez assuré(e) que les informations collectées restent confidentielles et sont utilisées uniquement dans le but d’améliorer nos services.",
+    "passageHtml": "<p>En poursuivant votre (1) _____ sur notre site internet, vous consentez à l’utilisation de cookies, (2) _____  notre politique de confidentialité. Ces cookies nous permettent de comprendre comment vous interagissez avec notre contenu, d’analyser les tendances du trafic et d’optimiser votre expérience en ligne. Soyez assuré(e) que les informations collectées restent confidentielles et sont utilisées uniquement dans le but d’améliorer nos services.</p>\n",
+    "options": [
+      "expérience",
+      "navigation",
+      "promenade",
+      "voyage"
+    ],
+    "correctIndex": 1,
+    "explanation": "\"Navigation\" is the correct term for browsing the internet in this context.",
+    "passage_html": "<p>En poursuivant votre (1) _____ sur notre site internet, vous consentez à l’utilisation de cookies, (2) _____  notre politique de confidentialité. Ces cookies nous permettent de comprendre comment vous interagissez avec notre contenu, d’analyser les tendances du trafic et d’optimiser votre expérience en ligne. Soyez assuré(e) que les informations collectées restent confidentielles et sont utilisées uniquement dans le but d’améliorer nos services.</p>\n",
+    "correct_index": 1,
+    "correct_text": "navigation"
+  },
+  {
+    "number": 15,
+    "prompt": "15.(2)",
+    "passage": "En poursuivant votre (1) _____ sur notre site internet, vous consentez à l’utilisation de cookies, (2) _____ notre politique de confidentialité. Ces cookies nous permettent de comprendre comment vous interagissez avec notre contenu, d’analyser les tendances du trafic et d’optimiser votre expérience en ligne. Soyez assuré(e) que les informations collectées restent confidentielles et sont utilisées uniquement dans le but d’améliorer nos services.",
+    "passageHtml": "<p>En poursuivant votre (1) _____ sur notre site internet, vous consentez à l’utilisation de cookies, (2) _____  notre politique de confidentialité. Ces cookies nous permettent de comprendre comment vous interagissez avec notre contenu, d’analyser les tendances du trafic et d’optimiser votre expérience en ligne. Soyez assuré(e) que les informations collectées restent confidentielles et sont utilisées uniquement dans le but d’améliorer nos services.</p>\n",
+    "options": [
+      "dépendant de",
+      "en fonction de",
+      "permis par",
+      "conformément à"
+    ],
+    "correctIndex": 3,
+    "explanation": "\"Conformément à\" correctly translates to \"in accordance with,\" indicating that the use of cookies follows the privacy policy.",
+    "passage_html": "<p>En poursuivant votre (1) _____ sur notre site internet, vous consentez à l’utilisation de cookies, (2) _____  notre politique de confidentialité. Ces cookies nous permettent de comprendre comment vous interagissez avec notre contenu, d’analyser les tendances du trafic et d’optimiser votre expérience en ligne. Soyez assuré(e) que les informations collectées restent confidentielles et sont utilisées uniquement dans le but d’améliorer nos services.</p>\n",
+    "correct_index": 3,
+    "correct_text": "conformément à"
+  },
+  {
+    "number": 16,
+    "prompt": "16.(1)",
+    "passage": "Pour faciliter le processus, veuillez présenter votre (1) _____ original lors du retour en magasin. Si vous avez effectué votre achat en ligne, suivez simplement les instructions de retour indiquées sur notre site web. Les retours sont (2) _____ rapidement, et nous nous efforçons de rembourser votre compte dans les plus brefs délais.",
+    "passageHtml": "<p>Pour faciliter le processus, veuillez présenter votre (1) _____ original lors du retour en magasin. Si vous avez effectué votre achat en ligne, suivez simplement les instructions de retour indiquées sur notre site web. Les retours sont (2) _____ rapidement, et nous nous efforçons de rembourser votre compte dans les plus brefs délais.</p>\n",
+    "options": [
+      "reçu",
+      "réception",
+      "papier",
+      "facturation"
+    ],
+    "correctIndex": 3,
+    "explanation": "\"Reçu\" is the correct word here, as it refers to the proof of purchase, which is necessary when returning items.",
+    "passage_html": "<p>Pour faciliter le processus, veuillez présenter votre (1) _____ original lors du retour en magasin. Si vous avez effectué votre achat en ligne, suivez simplement les instructions de retour indiquées sur notre site web. Les retours sont (2) _____ rapidement, et nous nous efforçons de rembourser votre compte dans les plus brefs délais.</p>\n",
+    "correct_index": 3,
+    "correct_text": "facturation"
+  },
+  {
+    "number": 17,
+    "prompt": "17.(2)",
+    "passage": "Pour faciliter le processus, veuillez présenter votre (1) _____ original lors du retour en magasin. Si vous avez effectué votre achat en ligne, suivez simplement les instructions de retour indiquées sur notre site web. Les retours sont (2) _____ rapidement, et nous nous efforçons de rembourser votre compte dans les plus brefs délais.",
+    "passageHtml": "<p>Pour faciliter le processus, veuillez présenter votre (1) _____ original lors du retour en magasin. Si vous avez effectué votre achat en ligne, suivez simplement les instructions de retour indiquées sur notre site web. Les retours sont (2) _____ rapidement, et nous nous efforçons de rembourser votre compte dans les plus brefs délais.</p>\n",
+    "options": [
+      "faites",
+      "tu fais",
+      "traités",
+      "rédigés"
+    ],
+    "correctIndex": 2,
+    "explanation": "\"Traités\" is correct because it means \"handled\" or \"processed,\" which fits the context of returns being processed quickly.",
+    "passage_html": "<p>Pour faciliter le processus, veuillez présenter votre (1) _____ original lors du retour en magasin. Si vous avez effectué votre achat en ligne, suivez simplement les instructions de retour indiquées sur notre site web. Les retours sont (2) _____ rapidement, et nous nous efforçons de rembourser votre compte dans les plus brefs délais.</p>\n",
+    "correct_index": 2,
+    "correct_text": "traités"
+  },
+  {
+    "number": 18,
+    "prompt": "18.Quel reportage parle d’un festival avec des artistes de Toulon ?",
+    "passage": "Reportage 1 Du 15 au 20 janvier, le festival “Lumière sur l’Art” illuminera la ville de Toulon. Des artistes de diverses régions présenteront des performances variées. Un rendez-vous incontournable pour célébrer la créativité et inspirer l’année à venir. Reportage 2 Du 15 au 20 janvier, le festival “Lumière sur l’Art” illuminera la ville de Toulon. Des artistes talentueux présenteront des performances sur le thème de la lumière. Un rendez-vous incontournable pour célébrer la créativité et inspirer l’année à venir. Reportage 3 Du 15 au 20 janvier, le festival “Lumière sur l’Art” illuminera la ville de Toulon. Des artistes francophones présenteront des performances variées. Un rendez-vous incontournable pour célébrer la créativité et inspirer l’année à venir. Reportage 4 Du 15 au 20 janvier, le festival “Lumière sur l’Art” illuminera la ville de Toulon. Des talents locaux présenteront des performances variées. Un rendez-vous incontournable pour célébrer la créativité et inspirer l’année à venir.",
+    "passageHtml": "<p>Reportage 1<br>\nDu 15 au 20 janvier, le festival “Lumière sur l’Art” illuminera la ville de Toulon. Des artistes de diverses régions présenteront des performances variées. Un rendez-vous incontournable pour célébrer la créativité et inspirer l’année à venir.</p>\n<p>Reportage 2<br>\nDu 15 au 20 janvier, le festival “Lumière sur l’Art” illuminera la ville de Toulon. Des artistes talentueux présenteront des performances sur le thème de la lumière. Un rendez-vous incontournable pour célébrer la créativité et inspirer l’année à venir.</p>\n<p>Reportage 3<br>\nDu 15 au 20 janvier, le festival “Lumière sur l’Art” illuminera la ville de Toulon. Des artistes francophones présenteront des performances variées. Un rendez-vous incontournable pour célébrer la créativité et inspirer l’année à venir.</p>\n<p>Reportage 4<br>\nDu 15 au 20 janvier, le festival “Lumière sur l’Art” illuminera la ville de Toulon. Des talents locaux présenteront des performances variées. Un rendez-vous incontournable pour célébrer la créativité et inspirer l’année à venir.</p>\n",
+    "options": [
+      "Reportage 1",
+      "Reportage 2",
+      "Reportage 3",
+      "Reportage 4"
+    ],
+    "correctIndex": 3,
+    "explanation": "Le Reportage 4 mentionne spécifiquement des \"talents locaux,\" ce qui fait référence à des artistes de Toulon.",
+    "passage_html": "<p>Reportage 1<br>\nDu 15 au 20 janvier, le festival “Lumière sur l’Art” illuminera la ville de Toulon. Des artistes de diverses régions présenteront des performances variées. Un rendez-vous incontournable pour célébrer la créativité et inspirer l’année à venir.</p>\n<p>Reportage 2<br>\nDu 15 au 20 janvier, le festival “Lumière sur l’Art” illuminera la ville de Toulon. Des artistes talentueux présenteront des performances sur le thème de la lumière. Un rendez-vous incontournable pour célébrer la créativité et inspirer l’année à venir.</p>\n<p>Reportage 3<br>\nDu 15 au 20 janvier, le festival “Lumière sur l’Art” illuminera la ville de Toulon. Des artistes francophones présenteront des performances variées. Un rendez-vous incontournable pour célébrer la créativité et inspirer l’année à venir.</p>\n<p>Reportage 4<br>\nDu 15 au 20 janvier, le festival “Lumière sur l’Art” illuminera la ville de Toulon. Des talents locaux présenteront des performances variées. Un rendez-vous incontournable pour célébrer la créativité et inspirer l’année à venir.</p>\n",
+    "correct_index": 3,
+    "correct_text": "Reportage 4"
+  },
+  {
+    "number": 19,
+    "prompt": "19.Quelle université s’est spécialisée dans l’enseignement à distance ?",
+    "passage": "Université 1 L’Université TELUQ est la seule université francophone à offrir des enseignements entièrement en ligne. Elle place la flexibilité au cœur de l’apprentissage, permettant à chacun de poursuivre ses études selon son rythme et ses besoins. Université 2 L’Université de Montréal, au cœur de la métropole québécoise, incarne l’excellence académique et la diversité. Un lieu d’innovation où la recherche et l’éducation se rencontrent pour former les esprits brillants de demain. Université 3 L’Université Paris X Nanterre, au cœur de la région parisienne, offre un cadre dynamique pour l’enseignement supérieur. Reconnue pour son excellence académique, elle promeut l’innovation et la diversité, façonnant les leaders de demain. Université 4 L’Université du Québec à Trois-Rivières (UQTR), nichée au cœur du Québec, offre une éducation de qualité et une communauté vibrante. Catalyseur de réussite, elle forme des esprits brillants dans un environnement dynamique.",
+    "passageHtml": "<p>Université 1<br>\nL’Université TELUQ est la seule université francophone à offrir des enseignements entièrement en ligne. Elle place la flexibilité au cœur de l’apprentissage, permettant à chacun de poursuivre ses études selon son rythme et ses besoins.</p>\n<p>Université 2<br>\nL’Université de Montréal, au cœur de la métropole québécoise, incarne l’excellence académique et la diversité. Un lieu d’innovation où la recherche et l’éducation se rencontrent pour former les esprits brillants de demain.</p>\n<p>Université 3<br>\nL’Université Paris X Nanterre, au cœur de la région parisienne, offre un cadre dynamique pour l’enseignement supérieur. Reconnue pour son excellence académique, elle promeut l’innovation et la diversité, façonnant les leaders de demain.</p>\n<p>Université 4<br>\nL’Université du Québec à Trois-Rivières (UQTR), nichée au cœur du Québec, offre une éducation de qualité et une communauté vibrante. Catalyseur de réussite, elle forme des esprits brillants dans un environnement dynamique.</p>\n",
+    "options": [
+      "Université 1",
+      "Université 2",
+      "Université 3",
+      "Université 4"
+    ],
+    "correctIndex": 0,
+    "explanation": "L'Université TELUQ (Université 1) est spécifiquement mentionnée comme étant spécialisée dans l'enseignement entièrement en ligne.",
+    "passage_html": "<p>Université 1<br>\nL’Université TELUQ est la seule université francophone à offrir des enseignements entièrement en ligne. Elle place la flexibilité au cœur de l’apprentissage, permettant à chacun de poursuivre ses études selon son rythme et ses besoins.</p>\n<p>Université 2<br>\nL’Université de Montréal, au cœur de la métropole québécoise, incarne l’excellence académique et la diversité. Un lieu d’innovation où la recherche et l’éducation se rencontrent pour former les esprits brillants de demain.</p>\n<p>Université 3<br>\nL’Université Paris X Nanterre, au cœur de la région parisienne, offre un cadre dynamique pour l’enseignement supérieur. Reconnue pour son excellence académique, elle promeut l’innovation et la diversité, façonnant les leaders de demain.</p>\n<p>Université 4<br>\nL’Université du Québec à Trois-Rivières (UQTR), nichée au cœur du Québec, offre une éducation de qualité et une communauté vibrante. Catalyseur de réussite, elle forme des esprits brillants dans un environnement dynamique.</p>\n",
+    "correct_index": 0,
+    "correct_text": "Université 1"
+  },
+  {
+    "number": 20,
+    "prompt": "20.Quelle entreprise propose des biens immobiliers ?",
+    "passage": "Entreprise 1 Chez Georgette est un restaurant fondé en 1981 à Rimouski, mené par la famille Simard depuis trois générations. Dégustez les recettes traditionnelles transmises à Denis Simard par son père et sa grand-mère, ainsi que des plats modernes délicieux. Entreprise 2 MécanoTech, le spécialiste de la réparation et de l’entretien des voitures, motos et vélo électriques. Allant de toute réparation en mécanique et carrosserie, vente de pièces, nos mécaniciens experts sont là pour vous servir. Entreprise 3 Découvrez l’excellence financière avec le Cabinet comptable Sabine François. Notre expertise vous garantit une gestion transparente et efficace de vos comptes. Confiez-nous votre réussite économique! Entreprise 4 Chez Maisons Tremblay, nous sommes des experts dans l’achat et vente de propriétés à Montréal et dans les environs. Contactez-nous pour prendre rendez-vous.",
+    "passageHtml": "<p>Entreprise 1<br>\nChez Georgette est un restaurant fondé en 1981 à Rimouski, mené par la famille Simard depuis trois générations. Dégustez les recettes traditionnelles transmises à Denis Simard par son père et sa grand-mère, ainsi que des plats modernes délicieux.</p>\n<p>Entreprise 2<br>\nMécanoTech, le spécialiste de la réparation et de l’entretien des voitures, motos et vélo électriques. Allant de toute réparation en mécanique et carrosserie, vente de pièces, nos mécaniciens experts sont là pour vous servir.</p>\n<p>Entreprise 3<br>\nDécouvrez l’excellence financière avec le Cabinet comptable Sabine François. Notre expertise vous garantit une gestion transparente et efficace de vos comptes. Confiez-nous votre réussite économique!</p>\n<p>Entreprise 4<br>\nChez Maisons Tremblay, nous sommes des experts dans l’achat et vente de propriétés à Montréal et dans les environs. Contactez-nous pour prendre rendez-vous.</p>\n",
+    "options": [
+      "Entreprise 1",
+      "Entreprise 2",
+      "Entreprise 3",
+      "Entreprise 4"
+    ],
+    "correctIndex": 3,
+    "explanation": "L'Entreprise 4, Maisons Tremblay, est spécialisée dans l'achat et la vente de propriétés, ce qui en fait l'entreprise qui propose des biens immobiliers.",
+    "passage_html": "<p>Entreprise 1<br>\nChez Georgette est un restaurant fondé en 1981 à Rimouski, mené par la famille Simard depuis trois générations. Dégustez les recettes traditionnelles transmises à Denis Simard par son père et sa grand-mère, ainsi que des plats modernes délicieux.</p>\n<p>Entreprise 2<br>\nMécanoTech, le spécialiste de la réparation et de l’entretien des voitures, motos et vélo électriques. Allant de toute réparation en mécanique et carrosserie, vente de pièces, nos mécaniciens experts sont là pour vous servir.</p>\n<p>Entreprise 3<br>\nDécouvrez l’excellence financière avec le Cabinet comptable Sabine François. Notre expertise vous garantit une gestion transparente et efficace de vos comptes. Confiez-nous votre réussite économique!</p>\n<p>Entreprise 4<br>\nChez Maisons Tremblay, nous sommes des experts dans l’achat et vente de propriétés à Montréal et dans les environs. Contactez-nous pour prendre rendez-vous.</p>\n",
+    "correct_index": 3,
+    "correct_text": "Entreprise 4"
+  },
+  {
+    "number": 21,
+    "prompt": "21.Quel hôtel est idéal pour un rassemblement professionnel ?",
+    "passage": "Hôtel 1 Le Majestic vous invite à une expérience inoubliable, alliant hospitalité marocaine et élégance moderne. Découvrez des chambres somptueuses, une cuisine exquise et une vue enchanteresse. Venez découvrir notre oasis de confort et de raffinement. Hôtel 2 Situé à 15 min de l’aéroport, l’Hôtel Prestige de Casablanca propose des chambres modernes. 5 salles de réunion confortables et entièrement équipées pouvant accueillir jusqu’à 150 personnes sont à votre disposition. Hôtel 3 Bienvenue chez Athena Hotel! Entre mer scintillante et histoire millénaire, découvrez l’hospitalité chaleureuse, des chambres confortables et une cuisine délicieuse. Laissez-vous emporter par l’atmosphère unique de la Grèce, où le passé et le présent se rencontrent dans un cadre exceptionnel. Hôtel 4 Le Panthéon vous offre des chambres confortables et une cuisine exquise. Imprégnez-vous de l’atmosphère unique où le passé et le présent se mêlent harmonieusement, le tout dans un cadre exceptionnel.",
+    "passageHtml": "<p>Hôtel 1<br>\nLe Majestic vous invite à une expérience inoubliable, alliant hospitalité marocaine et élégance moderne. Découvrez des chambres somptueuses, une cuisine exquise et une vue enchanteresse. Venez découvrir notre oasis de confort et de raffinement.</p>\n<p>Hôtel 2<br>\nSitué à 15 min de l’aéroport, l’Hôtel Prestige de Casablanca propose des chambres modernes. 5 salles de réunion confortables et entièrement équipées pouvant accueillir jusqu’à 150 personnes sont à votre disposition.</p>\n<p>Hôtel 3<br>\nBienvenue chez Athena Hotel! Entre mer scintillante et histoire millénaire, découvrez l’hospitalité chaleureuse, des chambres confortables et une cuisine délicieuse. Laissez-vous emporter par l’atmosphère unique de la Grèce, où le passé et le présent se rencontrent dans un cadre exceptionnel.</p>\n<p>Hôtel 4<br>\nLe Panthéon vous offre des chambres confortables et une cuisine exquise. Imprégnez-vous de l’atmosphère unique où le passé et le présent se mêlent harmonieusement, le tout dans un cadre exceptionnel.</p>\n",
+    "options": [
+      "Hôtel 1",
+      "Hôtel 2",
+      "Hôtel 3",
+      "Hôtel 4"
+    ],
+    "correctIndex": 1,
+    "explanation": "L'Hôtel 2 mentionne spécifiquement des \"salles de réunion confortables et entièrement équipées,\" ce qui le rend idéal pour des rassemblements professionnels.",
+    "passage_html": "<p>Hôtel 1<br>\nLe Majestic vous invite à une expérience inoubliable, alliant hospitalité marocaine et élégance moderne. Découvrez des chambres somptueuses, une cuisine exquise et une vue enchanteresse. Venez découvrir notre oasis de confort et de raffinement.</p>\n<p>Hôtel 2<br>\nSitué à 15 min de l’aéroport, l’Hôtel Prestige de Casablanca propose des chambres modernes. 5 salles de réunion confortables et entièrement équipées pouvant accueillir jusqu’à 150 personnes sont à votre disposition.</p>\n<p>Hôtel 3<br>\nBienvenue chez Athena Hotel! Entre mer scintillante et histoire millénaire, découvrez l’hospitalité chaleureuse, des chambres confortables et une cuisine délicieuse. Laissez-vous emporter par l’atmosphère unique de la Grèce, où le passé et le présent se rencontrent dans un cadre exceptionnel.</p>\n<p>Hôtel 4<br>\nLe Panthéon vous offre des chambres confortables et une cuisine exquise. Imprégnez-vous de l’atmosphère unique où le passé et le présent se mêlent harmonieusement, le tout dans un cadre exceptionnel.</p>\n",
+    "correct_index": 1,
+    "correct_text": "Hôtel 2"
+  },
+  {
+    "number": 22,
+    "prompt": "22.Quel graphique correspond au commentaire suivant ?",
+    "passage": "Au Québec, le nombre de personnes dont la première langue officielle parlée est l’anglais franchit le million. Cette même année, la proportion de personnes dont la première langue officielle parlée est l’anglais est de 13%.",
+    "passageHtml": "<p>Au Québec, le nombre de personnes dont la première langue officielle parlée est l’anglais franchit le million. Cette même année, la proportion de personnes dont la première langue officielle parlée est l’anglais est de 13%.</p>\n",
+    "options": [
+      "Graphique 1",
+      "Graphique 2",
+      "Graphique 3",
+      "Graphique 4"
+    ],
+    "correctIndex": 0,
+    "explanation": "",
+    "passage_html": "<p>Au Québec, le nombre de personnes dont la première langue officielle parlée est l’anglais franchit le million. Cette même année, la proportion de personnes dont la première langue officielle parlée est l’anglais est de 13%.</p>\n",
+    "correct_index": 0,
+    "correct_text": "Graphique 1"
+  },
+  {
+    "number": 23,
+    "prompt": "23.Ce document donne…",
+    "passage": "Ce que les résidents permanents peuvent faire À titre de RP, vous avez le droit : • à la plupart des avantages offerts aux citoyens canadiens, y compris un numéro d’assurance sociale pour travailler au Canada et une couverture des soins de santé (consultez le site web de votre province pour en savoir plus); • d’habiter, de travailler ou d’étudier n’importe où au Canada ; • de demander la citoyenneté canadienne ; • de bénéficier de la protection des lois canadiennes et de la Charte canadienne des droits et libertés. • Les résidents permanents doivent payer des impôts et respecter toutes les lois canadiennes à l’échelle fédérale, provinciale et municipale. (source: https://www.canada.ca/fr/immigration-refugies-citoyennete)",
+    "passageHtml": "<p>Ce que les résidents permanents peuvent faire</p>\n<p>À titre de RP, vous avez le droit :<br>\n • à la plupart des avantages offerts aux citoyens canadiens, y compris un numéro d’assurance sociale pour travailler au Canada et une couverture des soins de santé (consultez le site web de votre province pour en savoir plus);<br>\n • d’habiter, de travailler ou d’étudier n’importe où au Canada ;<br>\n • de demander la citoyenneté canadienne ;<br>\n • de bénéficier de la protection des lois canadiennes et de la Charte canadienne des droits et libertés.<br>\n • Les résidents permanents doivent payer des impôts et respecter toutes les lois canadiennes à l’échelle fédérale, provinciale et municipale.</p>\n<p>(source: https://www.canada.ca/fr/immigration-refugies-citoyennete)</p>\n",
+    "options": [
+      "des conseils aux résidents permanents.",
+      "des informations sur les droits des résidents permanents.",
+      "des conseils pour obtenir la résidence permanente.",
+      "les obligations des résidents permanents."
+    ],
+    "correctIndex": 1,
+    "explanation": "Le texte décrit les droits que possèdent les résidents permanents au Canada, comme le droit de travailler, d’étudier, de vivre partout au Canada et de demander la citoyenneté.",
+    "passage_html": "<p>Ce que les résidents permanents peuvent faire</p>\n<p>À titre de RP, vous avez le droit :<br>\n • à la plupart des avantages offerts aux citoyens canadiens, y compris un numéro d’assurance sociale pour travailler au Canada et une couverture des soins de santé (consultez le site web de votre province pour en savoir plus);<br>\n • d’habiter, de travailler ou d’étudier n’importe où au Canada ;<br>\n • de demander la citoyenneté canadienne ;<br>\n • de bénéficier de la protection des lois canadiennes et de la Charte canadienne des droits et libertés.<br>\n • Les résidents permanents doivent payer des impôts et respecter toutes les lois canadiennes à l’échelle fédérale, provinciale et municipale.</p>\n<p>(source: https://www.canada.ca/fr/immigration-refugies-citoyennete)</p>\n",
+    "correct_index": 1,
+    "correct_text": "des informations sur les droits des résidents permanents."
+  },
+  {
+    "number": 24,
+    "prompt": "24.Selon ce document…",
+    "passage": "Ce que les résidents permanents peuvent faire À titre de RP, vous avez le droit : • à la plupart des avantages offerts aux citoyens canadiens, y compris un numéro d’assurance sociale pour travailler au Canada et une couverture des soins de santé (consultez le site web de votre province pour en savoir plus); • d’habiter, de travailler ou d’étudier n’importe où au Canada ; • de demander la citoyenneté canadienne ; • de bénéficier de la protection des lois canadiennes et de la Charte canadienne des droits et libertés. • Les résidents permanents doivent payer des impôts et respecter toutes les lois canadiennes à l’échelle fédérale, provinciale et municipale. (source: https://www.canada.ca/fr/immigration-refugies-citoyennete)",
+    "passageHtml": "<p>Ce que les résidents permanents peuvent faire</p>\n<p>À titre de RP, vous avez le droit :<br>\n • à la plupart des avantages offerts aux citoyens canadiens, y compris un numéro d’assurance sociale pour travailler au Canada et une couverture des soins de santé (consultez le site web de votre province pour en savoir plus);<br>\n • d’habiter, de travailler ou d’étudier n’importe où au Canada ;<br>\n • de demander la citoyenneté canadienne ;<br>\n • de bénéficier de la protection des lois canadiennes et de la Charte canadienne des droits et libertés.<br>\n • Les résidents permanents doivent payer des impôts et respecter toutes les lois canadiennes à l’échelle fédérale, provinciale et municipale.</p>\n<p>(source: https://www.canada.ca/fr/immigration-refugies-citoyennete)</p>\n",
+    "options": [
+      "la résidence permanente permet d'obtenir la citoyenneté canadienne.",
+      "les résidents permanents ne peuvent pas travailler.",
+      "les résidents permanents ont peu d'avantages.",
+      "les résidents permanents doivent consulter le site web de leur province."
+    ],
+    "correctIndex": 0,
+    "explanation": "Une des lignes du texte dit clairement que les résidents permanents ont le droit « de demander la citoyenneté canadienne ».",
+    "passage_html": "<p>Ce que les résidents permanents peuvent faire</p>\n<p>À titre de RP, vous avez le droit :<br>\n • à la plupart des avantages offerts aux citoyens canadiens, y compris un numéro d’assurance sociale pour travailler au Canada et une couverture des soins de santé (consultez le site web de votre province pour en savoir plus);<br>\n • d’habiter, de travailler ou d’étudier n’importe où au Canada ;<br>\n • de demander la citoyenneté canadienne ;<br>\n • de bénéficier de la protection des lois canadiennes et de la Charte canadienne des droits et libertés.<br>\n • Les résidents permanents doivent payer des impôts et respecter toutes les lois canadiennes à l’échelle fédérale, provinciale et municipale.</p>\n<p>(source: https://www.canada.ca/fr/immigration-refugies-citoyennete)</p>\n",
+    "correct_index": 0,
+    "correct_text": "la résidence permanente permet d'obtenir la citoyenneté canadienne."
+  },
+  {
+    "number": 25,
+    "prompt": "25.Selon ce document…",
+    "passage": "Intégrez l’humour en gestion : une clé méconnue du bien-être et de l’engagement en milieu professionnel. L’humour améliore les relations et la communication, entraînant des avantages tels que des émotions positives, un engagement accru, une baisse de l’absentéisme, et une meilleure cohésion d’équipe. Notre formation vous aide à prendre conscience de votre approche envers l’humour, à développer des compétences pertinentes, favorisant des relations authentiques, empathiques, et propices à la collaboration, à la productivité et au bien-être. Explorez cette opportunité unique pour créer un environnement professionnel dynamique, où le rire et la positivité sont des catalyseurs puissants de succès. Formation en petits groupes de 2 à 6 personnes. Durée: deux jours.",
+    "passageHtml": "<p>Intégrez l’humour en gestion : une clé méconnue du bien-être et de l’engagement en milieu professionnel.</p>\n<p>L’humour améliore les relations et la communication, entraînant des avantages tels que des émotions positives, un engagement accru, une baisse de l’absentéisme, et une meilleure cohésion d’équipe.</p>\n<p>Notre formation vous aide à prendre conscience de votre approche envers l’humour, à développer des compétences pertinentes, favorisant des relations authentiques, empathiques, et propices à la collaboration, à la productivité et au bien-être.</p>\n<p>Explorez cette opportunité unique pour créer un environnement professionnel dynamique, où le rire et la positivité sont des catalyseurs puissants de succès.</p>\n<p>Formation en petits groupes de 2 à 6 personnes. Durée: deux jours.</p>\n",
+    "options": [
+      "les employés ne rient pas assez.",
+      "la formation permet de devenir humoriste.",
+      "la formation est pour tout type d'employés.",
+      "l'humour est un outil efficace pour améliorer la culture organisationnelle."
+    ],
+    "correctIndex": 3,
+    "explanation": "Le document met en avant que l'humour est un outil efficace pour améliorer les relations, la communication et la culture organisationnelle. Il n'indique pas que les employés ne rient pas assez, ni que la formation permet de devenir humoriste.",
+    "passage_html": "<p>Intégrez l’humour en gestion : une clé méconnue du bien-être et de l’engagement en milieu professionnel.</p>\n<p>L’humour améliore les relations et la communication, entraînant des avantages tels que des émotions positives, un engagement accru, une baisse de l’absentéisme, et une meilleure cohésion d’équipe.</p>\n<p>Notre formation vous aide à prendre conscience de votre approche envers l’humour, à développer des compétences pertinentes, favorisant des relations authentiques, empathiques, et propices à la collaboration, à la productivité et au bien-être.</p>\n<p>Explorez cette opportunité unique pour créer un environnement professionnel dynamique, où le rire et la positivité sont des catalyseurs puissants de succès.</p>\n<p>Formation en petits groupes de 2 à 6 personnes. Durée: deux jours.</p>\n",
+    "correct_index": 3,
+    "correct_text": "l'humour est un outil efficace pour améliorer la culture organisationnelle."
+  },
+  {
+    "number": 26,
+    "prompt": "26.Ce document précise…",
+    "passage": "Intégrez l’humour en gestion : une clé méconnue du bien-être et de l’engagement en milieu professionnel. L’humour améliore les relations et la communication, entraînant des avantages tels que des émotions positives, un engagement accru, une baisse de l’absentéisme, et une meilleure cohésion d’équipe. Notre formation vous aide à prendre conscience de votre approche envers l’humour, à développer des compétences pertinentes, favorisant des relations authentiques, empathiques, et propices à la collaboration, à la productivité et au bien-être. Explorez cette opportunité unique pour créer un environnement professionnel dynamique, où le rire et la positivité sont des catalyseurs puissants de succès. Formation en petits groupes de 2 à 6 personnes. Durée: deux jours.",
+    "passageHtml": "<p>Intégrez l’humour en gestion : une clé méconnue du bien-être et de l’engagement en milieu professionnel.</p>\n<p>L’humour améliore les relations et la communication, entraînant des avantages tels que des émotions positives, un engagement accru, une baisse de l’absentéisme, et une meilleure cohésion d’équipe.</p>\n<p>Notre formation vous aide à prendre conscience de votre approche envers l’humour, à développer des compétences pertinentes, favorisant des relations authentiques, empathiques, et propices à la collaboration, à la productivité et au bien-être.</p>\n<p>Explorez cette opportunité unique pour créer un environnement professionnel dynamique, où le rire et la positivité sont des catalyseurs puissants de succès.</p>\n<p>Formation en petits groupes de 2 à 6 personnes. Durée: deux jours.</p>\n",
+    "options": [
+      "que les gestionnaires manquent d'humour.",
+      "qu'un comédien sera l'instructeur.",
+      "que la formation est collective.",
+      "que les employés se sentiront bien uniquement s'ils s'amusent."
+    ],
+    "correctIndex": 3,
+    "explanation": "Le document mentionne que la formation se déroule en petits groupes, ce qui indique qu'elle est collective. Il ne précise pas que la formation est donnée par un comédien ou que les employés ne se sentiront bien que s'ils s'amusent.",
+    "passage_html": "<p>Intégrez l’humour en gestion : une clé méconnue du bien-être et de l’engagement en milieu professionnel.</p>\n<p>L’humour améliore les relations et la communication, entraînant des avantages tels que des émotions positives, un engagement accru, une baisse de l’absentéisme, et une meilleure cohésion d’équipe.</p>\n<p>Notre formation vous aide à prendre conscience de votre approche envers l’humour, à développer des compétences pertinentes, favorisant des relations authentiques, empathiques, et propices à la collaboration, à la productivité et au bien-être.</p>\n<p>Explorez cette opportunité unique pour créer un environnement professionnel dynamique, où le rire et la positivité sont des catalyseurs puissants de succès.</p>\n<p>Formation en petits groupes de 2 à 6 personnes. Durée: deux jours.</p>\n",
+    "correct_index": 3,
+    "correct_text": "que les employés se sentiront bien uniquement s'ils s'amusent."
+  },
+  {
+    "number": 27,
+    "prompt": "27.Les auteurs de ce document…",
+    "passage": "Grève des employés de “MODE AUTENTIK” Face à l’impasse dans les négociations avec la direction, le syndicat a décidé à l’unanimité d’appeler à une grève pour défendre nos droits et conditions de travail. Les revendications portent sur des salaires équitables, des conditions de travail sécurisées, et le respect de nos acquis sociaux. Malgré nos efforts de dialogue, la direction n’a pas répondu favorablement à nos demandes légitimes. La grève débutera le 20 février à 8h. Nous comptons sur la solidarité de chaque membre pour renforcer notre position. Des assemblées générales seront organisées pour informer et mobiliser les employés. Engagez-vous activement : participez aux lignes de piquetage, partagez notre message sur les réseaux sociaux et encouragez vos collègues à se joindre à nous. La visibilité renforce notre détermination. Solidaires pour la justice sociale !",
+    "passageHtml": "<p>Grève des employés de “MODE AUTENTIK”</p>\n<p>Face à l’impasse dans les négociations avec la direction, le syndicat a décidé à l’unanimité d’appeler à une grève pour défendre nos droits et conditions de travail.</p>\n<p>Les revendications portent sur des salaires équitables, des conditions de travail sécurisées, et le respect de nos acquis sociaux. Malgré nos efforts de dialogue, la direction n’a pas répondu favorablement à nos demandes légitimes.</p>\n<p>La grève débutera le 20 février à 8h. Nous comptons sur la solidarité de chaque membre pour renforcer notre position. Des assemblées générales seront organisées pour informer et mobiliser les employés.</p>\n<p>Engagez-vous activement : participez aux lignes de piquetage, partagez notre message sur les réseaux sociaux et encouragez vos collègues à se joindre à nous. La visibilité renforce notre détermination.</p>\n<p>Solidaires pour la justice sociale !</p>\n",
+    "options": [
+      "veulent qu'on engage plus d'employés.",
+      "vont négocier avec la direction.",
+      "appellent à la grève au sein de leur entreprise.",
+      "veulent démissionner."
+    ],
+    "correctIndex": 2,
+    "explanation": "Le document appelle clairement à une grève pour défendre les droits et conditions de travail des employés, ce qui montre qu'ils appellent à la grève au sein de leur entreprise.",
+    "passage_html": "<p>Grève des employés de “MODE AUTENTIK”</p>\n<p>Face à l’impasse dans les négociations avec la direction, le syndicat a décidé à l’unanimité d’appeler à une grève pour défendre nos droits et conditions de travail.</p>\n<p>Les revendications portent sur des salaires équitables, des conditions de travail sécurisées, et le respect de nos acquis sociaux. Malgré nos efforts de dialogue, la direction n’a pas répondu favorablement à nos demandes légitimes.</p>\n<p>La grève débutera le 20 février à 8h. Nous comptons sur la solidarité de chaque membre pour renforcer notre position. Des assemblées générales seront organisées pour informer et mobiliser les employés.</p>\n<p>Engagez-vous activement : participez aux lignes de piquetage, partagez notre message sur les réseaux sociaux et encouragez vos collègues à se joindre à nous. La visibilité renforce notre détermination.</p>\n<p>Solidaires pour la justice sociale !</p>\n",
+    "correct_index": 2,
+    "correct_text": "appellent à la grève au sein de leur entreprise."
+  },
+  {
+    "number": 28,
+    "prompt": "28.Ils dénoncent notamment…",
+    "passage": "Grève des employés de “MODE AUTENTIK” Face à l’impasse dans les négociations avec la direction, le syndicat a décidé à l’unanimité d’appeler à une grève pour défendre nos droits et conditions de travail. Les revendications portent sur des salaires équitables, des conditions de travail sécurisées, et le respect de nos acquis sociaux. Malgré nos efforts de dialogue, la direction n’a pas répondu favorablement à nos demandes légitimes. La grève débutera le 20 février à 8h. Nous comptons sur la solidarité de chaque membre pour renforcer notre position. Des assemblées générales seront organisées pour informer et mobiliser les employés. Engagez-vous activement : participez aux lignes de piquetage, partagez notre message sur les réseaux sociaux et encouragez vos collègues à se joindre à nous. La visibilité renforce notre détermination. Solidaires pour la justice sociale !",
+    "passageHtml": "<p>Grève des employés de “MODE AUTENTIK”</p>\n<p>Face à l’impasse dans les négociations avec la direction, le syndicat a décidé à l’unanimité d’appeler à une grève pour défendre nos droits et conditions de travail.</p>\n<p>Les revendications portent sur des salaires équitables, des conditions de travail sécurisées, et le respect de nos acquis sociaux. Malgré nos efforts de dialogue, la direction n’a pas répondu favorablement à nos demandes légitimes.</p>\n<p>La grève débutera le 20 février à 8h. Nous comptons sur la solidarité de chaque membre pour renforcer notre position. Des assemblées générales seront organisées pour informer et mobiliser les employés.</p>\n<p>Engagez-vous activement : participez aux lignes de piquetage, partagez notre message sur les réseaux sociaux et encouragez vos collègues à se joindre à nous. La visibilité renforce notre détermination.</p>\n<p>Solidaires pour la justice sociale !</p>\n",
+    "options": [
+      "les négociations fructueuses avec la direction.",
+      "le manque de mobilisation des employés.",
+      "le respect des droits et des conditions de travail.",
+      "les salaires inégaux, les conditions de travail dangereuses et l'irrespect des avantages sociaux."
+    ],
+    "correctIndex": 3,
+    "explanation": "Le document mentionne que les revendications portent sur des salaires équitables, des conditions de travail sécurisées et le respect des acquis sociaux, ce qui dénonce des problèmes concernant les salaires, la sécurité au travail et les avantages sociaux.",
+    "passage_html": "<p>Grève des employés de “MODE AUTENTIK”</p>\n<p>Face à l’impasse dans les négociations avec la direction, le syndicat a décidé à l’unanimité d’appeler à une grève pour défendre nos droits et conditions de travail.</p>\n<p>Les revendications portent sur des salaires équitables, des conditions de travail sécurisées, et le respect de nos acquis sociaux. Malgré nos efforts de dialogue, la direction n’a pas répondu favorablement à nos demandes légitimes.</p>\n<p>La grève débutera le 20 février à 8h. Nous comptons sur la solidarité de chaque membre pour renforcer notre position. Des assemblées générales seront organisées pour informer et mobiliser les employés.</p>\n<p>Engagez-vous activement : participez aux lignes de piquetage, partagez notre message sur les réseaux sociaux et encouragez vos collègues à se joindre à nous. La visibilité renforce notre détermination.</p>\n<p>Solidaires pour la justice sociale !</p>\n",
+    "correct_index": 3,
+    "correct_text": "les salaires inégaux, les conditions de travail dangereuses et l'irrespect des avantages sociaux."
+  },
+  {
+    "number": 29,
+    "prompt": "29.Le projet de construction a pour objectif…",
+    "passage": "Nous sommes ravis de vous annoncer le lancement officiel du projet de construction du nouveau collège Thomas Pesquet soulignant notre engagement envers une éducation de qualité. Ce projet, débutant le 5 mars 2024, offrira des installations dernier cri, des salles de classe innovantes et des espaces sportifs de qualité qui accueilleront les collégiens du collège Victor Hugo, ce dernier étant devenu trop vétuste. La construction sera supervisée par une équipe expérimentée, garantissant le respect des normes les plus élevées. Nous sommes reconnaissants pour le soutien de notre communauté éducative. Anticipons ensemble l’achèvement de cette infrastructure, modelant l’avenir de l’éducation au collège Thomas Pesquet. Les forums de consultation organisés pour recueillir les suggestions et les aspirations de la communauté afin de personnaliser au mieux cet espace d’apprentissage pour nos collégiens, se termineront le 20 mars 2023. Restez à l’écoute pour des mises à jour sur ce projet passionnant.",
+    "passageHtml": "<p>Nous sommes ravis de vous annoncer le lancement officiel du projet de construction du nouveau collège Thomas Pesquet soulignant notre engagement envers une éducation de qualité.</p>\n<p>Ce projet, débutant le 5 mars 2024, offrira des installations dernier cri, des salles de classe innovantes et des espaces sportifs de qualité qui accueilleront les collégiens du collège Victor Hugo, ce dernier étant devenu trop vétuste.</p>\n<p>La construction sera supervisée par une équipe expérimentée, garantissant le respect des normes les plus élevées. Nous sommes reconnaissants pour le soutien de notre communauté éducative.</p>\n<p>Anticipons ensemble l’achèvement de cette infrastructure, modelant l’avenir de l’éducation au collège Thomas Pesquet.</p>\n<p>Les forums de consultation organisés pour recueillir les suggestions et les aspirations de la communauté afin de personnaliser au mieux cet espace d’apprentissage pour nos collégiens, se termineront le 20 mars 2023.</p>\n<p>Restez à l’écoute pour des mises à jour sur ce projet passionnant.</p>\n",
+    "options": [
+      "de rendre hommage à Victor Hugo.",
+      "de désengorger le collège Victor Hugo.",
+      "de remplacer un collège abîmé par le temps.",
+      "d'accueillir plus de collégiens."
+    ],
+    "correctIndex": 2,
+    "explanation": "Le texte précise que le collège Victor Hugo est devenu trop vétuste, ce qui explique que le projet de construction vise à le remplacer.",
+    "passage_html": "<p>Nous sommes ravis de vous annoncer le lancement officiel du projet de construction du nouveau collège Thomas Pesquet soulignant notre engagement envers une éducation de qualité.</p>\n<p>Ce projet, débutant le 5 mars 2024, offrira des installations dernier cri, des salles de classe innovantes et des espaces sportifs de qualité qui accueilleront les collégiens du collège Victor Hugo, ce dernier étant devenu trop vétuste.</p>\n<p>La construction sera supervisée par une équipe expérimentée, garantissant le respect des normes les plus élevées. Nous sommes reconnaissants pour le soutien de notre communauté éducative.</p>\n<p>Anticipons ensemble l’achèvement de cette infrastructure, modelant l’avenir de l’éducation au collège Thomas Pesquet.</p>\n<p>Les forums de consultation organisés pour recueillir les suggestions et les aspirations de la communauté afin de personnaliser au mieux cet espace d’apprentissage pour nos collégiens, se termineront le 20 mars 2023.</p>\n<p>Restez à l’écoute pour des mises à jour sur ce projet passionnant.</p>\n",
+    "correct_index": 2,
+    "correct_text": "de remplacer un collège abîmé par le temps."
+  },
+  {
+    "number": 30,
+    "prompt": "30.Ce projet permettra…",
+    "passage": "Nous sommes ravis de vous annoncer le lancement officiel du projet de construction du nouveau collège Thomas Pesquet soulignant notre engagement envers une éducation de qualité. Ce projet, débutant le 5 mars 2024, offrira des installations dernier cri, des salles de classe innovantes et des espaces sportifs de qualité qui accueilleront les collégiens du collège Victor Hugo, ce dernier étant devenu trop vétuste. La construction sera supervisée par une équipe expérimentée, garantissant le respect des normes les plus élevées. Nous sommes reconnaissants pour le soutien de notre communauté éducative. Anticipons ensemble l’achèvement de cette infrastructure, modelant l’avenir de l’éducation au collège Thomas Pesquet. Les forums de consultation organisés pour recueillir les suggestions et les aspirations de la communauté afin de personnaliser au mieux cet espace d’apprentissage pour nos collégiens, se termineront le 20 mars 2023. Restez à l’écoute pour des mises à jour sur ce projet passionnant.",
+    "passageHtml": "<p>Nous sommes ravis de vous annoncer le lancement officiel du projet de construction du nouveau collège Thomas Pesquet soulignant notre engagement envers une éducation de qualité.</p>\n<p>Ce projet, débutant le 5 mars 2024, offrira des installations dernier cri, des salles de classe innovantes et des espaces sportifs de qualité qui accueilleront les collégiens du collège Victor Hugo, ce dernier étant devenu trop vétuste.</p>\n<p>La construction sera supervisée par une équipe expérimentée, garantissant le respect des normes les plus élevées. Nous sommes reconnaissants pour le soutien de notre communauté éducative.</p>\n<p>Anticipons ensemble l’achèvement de cette infrastructure, modelant l’avenir de l’éducation au collège Thomas Pesquet.</p>\n<p>Les forums de consultation organisés pour recueillir les suggestions et les aspirations de la communauté afin de personnaliser au mieux cet espace d’apprentissage pour nos collégiens, se termineront le 20 mars 2023.</p>\n<p>Restez à l’écoute pour des mises à jour sur ce projet passionnant.</p>\n",
+    "options": [
+      "aux collégiens d'étudier dans des espaces vétustes.",
+      "d'offrir un espace d'apprentissage moderne.",
+      "de proposer une éducation personnalisée.",
+      "de faire plus de sport."
+    ],
+    "correctIndex": 1,
+    "explanation": "Le projet mentionne des installations dernier cri, des salles de classe innovantes, et des espaces sportifs de qualité, indiquant un espace d'apprentissage moderne.",
+    "passage_html": "<p>Nous sommes ravis de vous annoncer le lancement officiel du projet de construction du nouveau collège Thomas Pesquet soulignant notre engagement envers une éducation de qualité.</p>\n<p>Ce projet, débutant le 5 mars 2024, offrira des installations dernier cri, des salles de classe innovantes et des espaces sportifs de qualité qui accueilleront les collégiens du collège Victor Hugo, ce dernier étant devenu trop vétuste.</p>\n<p>La construction sera supervisée par une équipe expérimentée, garantissant le respect des normes les plus élevées. Nous sommes reconnaissants pour le soutien de notre communauté éducative.</p>\n<p>Anticipons ensemble l’achèvement de cette infrastructure, modelant l’avenir de l’éducation au collège Thomas Pesquet.</p>\n<p>Les forums de consultation organisés pour recueillir les suggestions et les aspirations de la communauté afin de personnaliser au mieux cet espace d’apprentissage pour nos collégiens, se termineront le 20 mars 2023.</p>\n<p>Restez à l’écoute pour des mises à jour sur ce projet passionnant.</p>\n",
+    "correct_index": 1,
+    "correct_text": "d'offrir un espace d'apprentissage moderne."
+  },
+  {
+    "number": 31,
+    "prompt": "31.Un des objectifs du programme “Action culturelle et langue française” est…",
+    "passage": "Le programme annuel “Action culturelle et langue française” vise à réduire les inégalités d’accès à la langue française et à la culture. Il met en œuvre des projets culturels ou artistiques destinés à ceux qui cherchent à acquérir ou à renforcer le français. À travers ce programme, nous voulons : encourager l’utilisation des pratiques culturelles et artistiques comme moyens d’appropriation du français, favoriser les actions de partenariats au niveau local entre professionnels de la culture et experts de l’appropriation du français, et valoriser les langues parlées par des populations d’origine étrangère ou les langues régionales. Une attention particulière est accordée aux territoires prioritaires, notamment les quartiers de la politique de la ville, les territoires ruraux et ultramarins. L’initiative aspire à créer des opportunités équitables et inclusives, promouvant ainsi la diversité linguistique et culturelle.",
+    "passageHtml": "<p>Le programme annuel “Action culturelle et langue française” vise à réduire les inégalités d’accès à la langue française et à la culture. Il met en œuvre des projets culturels ou artistiques destinés à ceux qui cherchent à acquérir ou à renforcer le français.</p>\n<p>À travers ce programme, nous voulons : encourager l’utilisation des pratiques culturelles et artistiques comme moyens d’appropriation du français, favoriser les actions de partenariats au niveau local entre professionnels de la culture et experts de l’appropriation du français, et valoriser les langues parlées par des populations d’origine étrangère ou les langues régionales.</p>\n<p>Une attention particulière est accordée aux territoires prioritaires, notamment les quartiers de la politique de la ville, les territoires ruraux et ultramarins. L’initiative aspire à créer des opportunités équitables et inclusives, promouvant ainsi la diversité linguistique et culturelle.</p>\n",
+    "options": [
+      "de donner accès au plus grand nombre à la langue française et à la culture.",
+      "de s'occuper des territoires prioritaires.",
+      "de promouvoir les cultures et langues étrangères.",
+      "de diffuser le français dans le monde."
+    ],
+    "correctIndex": 0,
+    "explanation": "Le programme vise à réduire les inégalités d'accès à la langue française et à la culture, en favorisant des projets culturels et artistiques pour ceux qui souhaitent renforcer leur maîtrise du français.",
+    "passage_html": "<p>Le programme annuel “Action culturelle et langue française” vise à réduire les inégalités d’accès à la langue française et à la culture. Il met en œuvre des projets culturels ou artistiques destinés à ceux qui cherchent à acquérir ou à renforcer le français.</p>\n<p>À travers ce programme, nous voulons : encourager l’utilisation des pratiques culturelles et artistiques comme moyens d’appropriation du français, favoriser les actions de partenariats au niveau local entre professionnels de la culture et experts de l’appropriation du français, et valoriser les langues parlées par des populations d’origine étrangère ou les langues régionales.</p>\n<p>Une attention particulière est accordée aux territoires prioritaires, notamment les quartiers de la politique de la ville, les territoires ruraux et ultramarins. L’initiative aspire à créer des opportunités équitables et inclusives, promouvant ainsi la diversité linguistique et culturelle.</p>\n",
+    "correct_index": 0,
+    "correct_text": "de donner accès au plus grand nombre à la langue française et à la culture."
+  },
+  {
+    "number": 32,
+    "prompt": "32.Ce document précise que…",
+    "passage": "Le programme annuel “Action culturelle et langue française” vise à réduire les inégalités d’accès à la langue française et à la culture. Il met en œuvre des projets culturels ou artistiques destinés à ceux qui cherchent à acquérir ou à renforcer le français. À travers ce programme, nous voulons : encourager l’utilisation des pratiques culturelles et artistiques comme moyens d’appropriation du français, favoriser les actions de partenariats au niveau local entre professionnels de la culture et experts de l’appropriation du français, et valoriser les langues parlées par des populations d’origine étrangère ou les langues régionales. Une attention particulière est accordée aux territoires prioritaires, notamment les quartiers de la politique de la ville, les territoires ruraux et ultramarins. L’initiative aspire à créer des opportunités équitables et inclusives, promouvant ainsi la diversité linguistique et culturelle.",
+    "passageHtml": "<p>Le programme annuel “Action culturelle et langue française” vise à réduire les inégalités d’accès à la langue française et à la culture. Il met en œuvre des projets culturels ou artistiques destinés à ceux qui cherchent à acquérir ou à renforcer le français.</p>\n<p>À travers ce programme, nous voulons : encourager l’utilisation des pratiques culturelles et artistiques comme moyens d’appropriation du français, favoriser les actions de partenariats au niveau local entre professionnels de la culture et experts de l’appropriation du français, et valoriser les langues parlées par des populations d’origine étrangère ou les langues régionales.</p>\n<p>Une attention particulière est accordée aux territoires prioritaires, notamment les quartiers de la politique de la ville, les territoires ruraux et ultramarins. L’initiative aspire à créer des opportunités équitables et inclusives, promouvant ainsi la diversité linguistique et culturelle.</p>\n",
+    "options": [
+      "le programme veut diffuser le français en France et à l'étranger.",
+      "le français doit remplacer les langues régionales.",
+      "l'un des buts du programme est de promouvoir les langues et les cultures de façon équitable et inclusive.",
+      "le programme favorise des partenariats avec des experts étrangers."
+    ],
+    "correctIndex": 2,
+    "explanation": "Le programme vise à promouvoir la diversité linguistique et culturelle de manière inclusive, en valorisant non seulement la langue française mais aussi les langues régionales et celles parlées par des populations d'origine étrangère.",
+    "passage_html": "<p>Le programme annuel “Action culturelle et langue française” vise à réduire les inégalités d’accès à la langue française et à la culture. Il met en œuvre des projets culturels ou artistiques destinés à ceux qui cherchent à acquérir ou à renforcer le français.</p>\n<p>À travers ce programme, nous voulons : encourager l’utilisation des pratiques culturelles et artistiques comme moyens d’appropriation du français, favoriser les actions de partenariats au niveau local entre professionnels de la culture et experts de l’appropriation du français, et valoriser les langues parlées par des populations d’origine étrangère ou les langues régionales.</p>\n<p>Une attention particulière est accordée aux territoires prioritaires, notamment les quartiers de la politique de la ville, les territoires ruraux et ultramarins. L’initiative aspire à créer des opportunités équitables et inclusives, promouvant ainsi la diversité linguistique et culturelle.</p>\n",
+    "correct_index": 2,
+    "correct_text": "l'un des buts du programme est de promouvoir les langues et les cultures de façon équitable et inclusive."
+  },
+  {
+    "number": 33,
+    "prompt": "33.Selon l’article…",
+    "passage": "La Crise du Logement Social en Île-de-France Paris, le 1er janvier 2024 – La crise des logements sociaux en Île-de-France atteint des proportions alarmantes, laissant de nombreuses familles sans abri malgré les efforts gouvernementaux. La demande croissante s’accompagne de listes d’attente interminables, touchant particulièrement les familles à revenus modestes. La crise découle de divers facteurs, de la pression démographique à l’envolée des loyers. Les associations et défenseurs des droits sociaux sonnent l’alarme, appelant à des actions immédiates. Les raisons de cette crise appellent à des investissements massifs dans la construction de nouveaux logements sociaux pour répondre à la demande pressante. Les autorités locales et nationales sont pressées d’agir. La construction rapide de logements abordables doit devenir une priorité pour assurer à chaque citoyen francilien le droit fondamental à un logement décent. L’urgence impose une révision des politiques d’aménagement urbain pour résoudre cette crise aiguë. Le logement social ne doit pas être un privilège, mais un droit accessible à tous. L’heure est à l’action collective pour garantir un toit à ceux qui en ont le plus besoin.",
+    "passageHtml": "<p>La Crise du Logement Social en Île-de-France</p>\n<p>Paris, le 1er janvier 2024 – La crise des logements sociaux en Île-de-France atteint des proportions alarmantes, laissant de nombreuses familles sans abri malgré les efforts gouvernementaux. La demande croissante s’accompagne de listes d’attente interminables, touchant particulièrement les familles à revenus modestes.</p>\n<p>La crise découle de divers facteurs, de la pression démographique à l’envolée des loyers. Les associations et défenseurs des droits sociaux sonnent l’alarme, appelant à des actions immédiates. Les raisons de cette crise appellent à des investissements massifs dans la construction de nouveaux logements sociaux pour répondre à la demande pressante.</p>\n<p>Les autorités locales et nationales sont pressées d’agir. La construction rapide de logements abordables doit devenir une priorité pour assurer à chaque citoyen francilien le droit fondamental à un logement décent.</p>\n<p>L’urgence impose une révision des politiques d’aménagement urbain pour résoudre cette crise aiguë.</p>\n<p>Le logement social ne doit pas être un privilège, mais un droit accessible à tous. L’heure est à l’action collective pour garantir un toit à ceux qui en ont le plus besoin.</p>\n",
+    "options": [
+      "les demandes de logements sont traitées rapidement.",
+      "les listes d'attente pour les logements sociaux sont longues.",
+      "le logement social est accessible à tous.",
+      "les autorités agissent vite."
+    ],
+    "correctIndex": 1,
+    "explanation": "Le texte mentionne que la demande croissante s'accompagne de listes d'attente interminables, ce qui indique que le traitement des demandes est lent et que la situation est problématique.",
+    "passage_html": "<p>La Crise du Logement Social en Île-de-France</p>\n<p>Paris, le 1er janvier 2024 – La crise des logements sociaux en Île-de-France atteint des proportions alarmantes, laissant de nombreuses familles sans abri malgré les efforts gouvernementaux. La demande croissante s’accompagne de listes d’attente interminables, touchant particulièrement les familles à revenus modestes.</p>\n<p>La crise découle de divers facteurs, de la pression démographique à l’envolée des loyers. Les associations et défenseurs des droits sociaux sonnent l’alarme, appelant à des actions immédiates. Les raisons de cette crise appellent à des investissements massifs dans la construction de nouveaux logements sociaux pour répondre à la demande pressante.</p>\n<p>Les autorités locales et nationales sont pressées d’agir. La construction rapide de logements abordables doit devenir une priorité pour assurer à chaque citoyen francilien le droit fondamental à un logement décent.</p>\n<p>L’urgence impose une révision des politiques d’aménagement urbain pour résoudre cette crise aiguë.</p>\n<p>Le logement social ne doit pas être un privilège, mais un droit accessible à tous. L’heure est à l’action collective pour garantir un toit à ceux qui en ont le plus besoin.</p>\n",
+    "correct_index": 1,
+    "correct_text": "les listes d'attente pour les logements sociaux sont longues."
+  },
+  {
+    "number": 34,
+    "prompt": "34.La ou les raison(s) de la crise sont…",
+    "passage": "La Crise du Logement Social en Île-de-France Paris, le 1er janvier 2024 – La crise des logements sociaux en Île-de-France atteint des proportions alarmantes, laissant de nombreuses familles sans abri malgré les efforts gouvernementaux. La demande croissante s’accompagne de listes d’attente interminables, touchant particulièrement les familles à revenus modestes. La crise découle de divers facteurs, de la pression démographique à l’envolée des loyers. Les associations et défenseurs des droits sociaux sonnent l’alarme, appelant à des actions immédiates. Les raisons de cette crise appellent à des investissements massifs dans la construction de nouveaux logements sociaux pour répondre à la demande pressante. Les autorités locales et nationales sont pressées d’agir. La construction rapide de logements abordables doit devenir une priorité pour assurer à chaque citoyen francilien le droit fondamental à un logement décent. L’urgence impose une révision des politiques d’aménagement urbain pour résoudre cette crise aiguë. Le logement social ne doit pas être un privilège, mais un droit accessible à tous. L’heure est à l’action collective pour garantir un toit à ceux qui en ont le plus besoin.",
+    "passageHtml": "<p>La Crise du Logement Social en Île-de-France</p>\n<p>Paris, le 1er janvier 2024 – La crise des logements sociaux en Île-de-France atteint des proportions alarmantes, laissant de nombreuses familles sans abri malgré les efforts gouvernementaux. La demande croissante s’accompagne de listes d’attente interminables, touchant particulièrement les familles à revenus modestes.</p>\n<p>La crise découle de divers facteurs, de la pression démographique à l’envolée des loyers. Les associations et défenseurs des droits sociaux sonnent l’alarme, appelant à des actions immédiates. Les raisons de cette crise appellent à des investissements massifs dans la construction de nouveaux logements sociaux pour répondre à la demande pressante.</p>\n<p>Les autorités locales et nationales sont pressées d’agir. La construction rapide de logements abordables doit devenir une priorité pour assurer à chaque citoyen francilien le droit fondamental à un logement décent.</p>\n<p>L’urgence impose une révision des politiques d’aménagement urbain pour résoudre cette crise aiguë.</p>\n<p>Le logement social ne doit pas être un privilège, mais un droit accessible à tous. L’heure est à l’action collective pour garantir un toit à ceux qui en ont le plus besoin.</p>\n",
+    "options": [
+      "les coûts de construction élevés.",
+      "l'augmentation de la population et les loyers élevés.",
+      "l'opposition des autorités.",
+      "la pandémie."
+    ],
+    "correctIndex": 3,
+    "explanation": "Le texte mentionne que la crise du logement social en Île-de-France résulte de facteurs comme l'augmentation de la population (pression démographique) et la hausse des loyers, et non de la pandémie ou de l'opposition des autorités.",
+    "passage_html": "<p>La Crise du Logement Social en Île-de-France</p>\n<p>Paris, le 1er janvier 2024 – La crise des logements sociaux en Île-de-France atteint des proportions alarmantes, laissant de nombreuses familles sans abri malgré les efforts gouvernementaux. La demande croissante s’accompagne de listes d’attente interminables, touchant particulièrement les familles à revenus modestes.</p>\n<p>La crise découle de divers facteurs, de la pression démographique à l’envolée des loyers. Les associations et défenseurs des droits sociaux sonnent l’alarme, appelant à des actions immédiates. Les raisons de cette crise appellent à des investissements massifs dans la construction de nouveaux logements sociaux pour répondre à la demande pressante.</p>\n<p>Les autorités locales et nationales sont pressées d’agir. La construction rapide de logements abordables doit devenir une priorité pour assurer à chaque citoyen francilien le droit fondamental à un logement décent.</p>\n<p>L’urgence impose une révision des politiques d’aménagement urbain pour résoudre cette crise aiguë.</p>\n<p>Le logement social ne doit pas être un privilège, mais un droit accessible à tous. L’heure est à l’action collective pour garantir un toit à ceux qui en ont le plus besoin.</p>\n",
+    "correct_index": 3,
+    "correct_text": "la pandémie."
+  },
+  {
+    "number": 35,
+    "prompt": "35.D’après cet article, les réseaux sociaux…",
+    "passage": "Les Réseaux Sociaux et la Concentration L’omniprésence des réseaux sociaux impacte notre capacité à se concentrer. Ces plateformes, bien qu’offrant une connectivité instantanée, introduisent des défis majeurs à la concentration. La tentation du travail multitâche en ligne, exacerbée par des notifications incessantes, fragmente notre attention, affectant la qualité de notre travail au quotidien. “La constante exposition aux contenus sociaux crée un terrain propice à la comparaison sociale, engendrant stress et anxiété”, explique le Dr André, psychologue à Montreuil. Cette pression sociale peut détourner notre attention des tâches essentielles, entravant notre productivité. Pourtant, une utilisation réfléchie des réseaux sociaux peut atténuer ces effets néfastes. Établir des limites de temps, désactiver les notifications intempestives et instaurer des moments sans écrans sont autant de stratégies pour restaurer la concentration. “Trouver un équilibre entre connectivité en ligne et concentration personnelle demeure crucial dans notre ère numérique”, prévient le psychologue.",
+    "passageHtml": "<p>Les Réseaux Sociaux et la Concentration</p>\n<p>L’omniprésence des réseaux sociaux impacte notre capacité à se concentrer. Ces plateformes, bien qu’offrant une connectivité instantanée, introduisent des défis majeurs à la concentration. La tentation du travail multitâche en ligne, exacerbée par des notifications incessantes, fragmente notre attention, affectant la qualité de notre travail au quotidien.</p>\n<p>“La constante exposition aux contenus sociaux crée un terrain propice à la comparaison sociale, engendrant stress et anxiété”, explique le Dr André, psychologue à Montreuil. Cette pression sociale peut détourner notre attention des tâches essentielles, entravant notre productivité.</p>\n<p>Pourtant, une utilisation réfléchie des réseaux sociaux peut atténuer ces effets néfastes. Établir des limites de temps, désactiver les notifications intempestives et instaurer des moments sans écrans sont autant de stratégies pour restaurer la concentration. “Trouver un équilibre entre connectivité en ligne et concentration personnelle demeure crucial dans notre ère numérique”, prévient le psychologue.</p>\n",
+    "options": [
+      "augmentent l'attention.",
+      "n'ont que des effets positifs.",
+      "sont bénéfiques.",
+      "détériorent la concentration."
+    ],
+    "correctIndex": 3,
+    "explanation": "Le texte mentionne que les réseaux sociaux fragmentent l'attention et affectent la qualité du travail quotidien, ce qui indique qu'ils détériorent la concentration.",
+    "passage_html": "<p>Les Réseaux Sociaux et la Concentration</p>\n<p>L’omniprésence des réseaux sociaux impacte notre capacité à se concentrer. Ces plateformes, bien qu’offrant une connectivité instantanée, introduisent des défis majeurs à la concentration. La tentation du travail multitâche en ligne, exacerbée par des notifications incessantes, fragmente notre attention, affectant la qualité de notre travail au quotidien.</p>\n<p>“La constante exposition aux contenus sociaux crée un terrain propice à la comparaison sociale, engendrant stress et anxiété”, explique le Dr André, psychologue à Montreuil. Cette pression sociale peut détourner notre attention des tâches essentielles, entravant notre productivité.</p>\n<p>Pourtant, une utilisation réfléchie des réseaux sociaux peut atténuer ces effets néfastes. Établir des limites de temps, désactiver les notifications intempestives et instaurer des moments sans écrans sont autant de stratégies pour restaurer la concentration. “Trouver un équilibre entre connectivité en ligne et concentration personnelle demeure crucial dans notre ère numérique”, prévient le psychologue.</p>\n",
+    "correct_index": 3,
+    "correct_text": "détériorent la concentration."
+  },
+  {
+    "number": 36,
+    "prompt": "36.Selon le psychologue, les réseaux sociaux…",
+    "passage": "Les Réseaux Sociaux et la Concentration L’omniprésence des réseaux sociaux impacte notre capacité à se concentrer. Ces plateformes, bien qu’offrant une connectivité instantanée, introduisent des défis majeurs à la concentration. La tentation du travail multitâche en ligne, exacerbée par des notifications incessantes, fragmente notre attention, affectant la qualité de notre travail au quotidien. “La constante exposition aux contenus sociaux crée un terrain propice à la comparaison sociale, engendrant stress et anxiété”, explique le Dr André, psychologue à Montreuil. Cette pression sociale peut détourner notre attention des tâches essentielles, entravant notre productivité. Pourtant, une utilisation réfléchie des réseaux sociaux peut atténuer ces effets néfastes. Établir des limites de temps, désactiver les notifications intempestives et instaurer des moments sans écrans sont autant de stratégies pour restaurer la concentration. “Trouver un équilibre entre connectivité en ligne et concentration personnelle demeure crucial dans notre ère numérique”, prévient le psychologue.",
+    "passageHtml": "<p>Les Réseaux Sociaux et la Concentration</p>\n<p>L’omniprésence des réseaux sociaux impacte notre capacité à se concentrer. Ces plateformes, bien qu’offrant une connectivité instantanée, introduisent des défis majeurs à la concentration. La tentation du travail multitâche en ligne, exacerbée par des notifications incessantes, fragmente notre attention, affectant la qualité de notre travail au quotidien.</p>\n<p>“La constante exposition aux contenus sociaux crée un terrain propice à la comparaison sociale, engendrant stress et anxiété”, explique le Dr André, psychologue à Montreuil. Cette pression sociale peut détourner notre attention des tâches essentielles, entravant notre productivité.</p>\n<p>Pourtant, une utilisation réfléchie des réseaux sociaux peut atténuer ces effets néfastes. Établir des limites de temps, désactiver les notifications intempestives et instaurer des moments sans écrans sont autant de stratégies pour restaurer la concentration. “Trouver un équilibre entre connectivité en ligne et concentration personnelle demeure crucial dans notre ère numérique”, prévient le psychologue.</p>\n",
+    "options": [
+      "augmentent l'attention.",
+      "permettent de mieux travailler.",
+      "sont anxiogènes et stressants.",
+      "augmentent la productivité."
+    ],
+    "correctIndex": 2,
+    "explanation": "Le Dr André explique que l'exposition constante aux contenus sociaux crée un terrain propice à la comparaison sociale, engendrant du stress et de l'anxiété, ce qui rend les réseaux sociaux anxiogènes et stressants.",
+    "passage_html": "<p>Les Réseaux Sociaux et la Concentration</p>\n<p>L’omniprésence des réseaux sociaux impacte notre capacité à se concentrer. Ces plateformes, bien qu’offrant une connectivité instantanée, introduisent des défis majeurs à la concentration. La tentation du travail multitâche en ligne, exacerbée par des notifications incessantes, fragmente notre attention, affectant la qualité de notre travail au quotidien.</p>\n<p>“La constante exposition aux contenus sociaux crée un terrain propice à la comparaison sociale, engendrant stress et anxiété”, explique le Dr André, psychologue à Montreuil. Cette pression sociale peut détourner notre attention des tâches essentielles, entravant notre productivité.</p>\n<p>Pourtant, une utilisation réfléchie des réseaux sociaux peut atténuer ces effets néfastes. Établir des limites de temps, désactiver les notifications intempestives et instaurer des moments sans écrans sont autant de stratégies pour restaurer la concentration. “Trouver un équilibre entre connectivité en ligne et concentration personnelle demeure crucial dans notre ère numérique”, prévient le psychologue.</p>\n",
+    "correct_index": 2,
+    "correct_text": "sont anxiogènes et stressants."
+  },
+  {
+    "number": 37,
+    "prompt": "37.Selon cet article, …",
+    "passage": "Un Acte Historique La France écrit une page historique en lançant le processus de restitution d’œuvres d’art africaines acquises pendant la période coloniale. Ces trésors, longtemps exposés dans des musées français, amorcent un retour significatif vers leurs terres d’origine, symbolisant un pas vers la réparation des injustices historiques et la promotion de la diversité culturelle. Les débats sur la restitution des biens culturels africains ont gagné en ampleur, mettant en lumière l’importance cruciale de replacer ces œuvres dans leur contexte culturel et historique authentique. Au-delà de la symbolique, cette initiative ouvre la voie à des relations plus équitables et respectueuses entre la France et les nations africaines. Elle favorise un dialogue interculturel enrichi et renforce la préservation du patrimoine mondial. Cette démarche reflète un engagement envers une reconnaissance mutuelle et la construction d’un avenir où le respect de la diversité culturelle devient un pilier essentiel des relations internationales, érigeant ainsi un pont vers une compréhension plus profonde entre les cultures.",
+    "passageHtml": "<p>Un Acte Historique</p>\n<p>La France écrit une page historique en lançant le processus de restitution d’œuvres d’art africaines acquises pendant la période coloniale. Ces trésors, longtemps exposés dans des musées français, amorcent un retour significatif vers leurs terres d’origine, symbolisant un pas vers la réparation des injustices historiques et la promotion de la diversité culturelle.</p>\n<p>Les débats sur la restitution des biens culturels africains ont gagné en ampleur, mettant en lumière l’importance cruciale de replacer ces œuvres dans leur contexte culturel et historique authentique. Au-delà de la symbolique, cette initiative ouvre la voie à des relations plus équitables et respectueuses entre la France et les nations africaines. Elle favorise un dialogue interculturel enrichi et renforce la préservation du patrimoine mondial.</p>\n<p>Cette démarche reflète un engagement envers une reconnaissance mutuelle et la construction d’un avenir où le respect de la diversité culturelle devient un pilier essentiel des relations internationales, érigeant ainsi un pont vers une compréhension plus profonde entre les cultures.</p>\n",
+    "options": [
+      "les nations africaines aiment la culture française.",
+      "les musées français ont trop d'œuvres africaines.",
+      "la France et les pays africains dialoguent sur la culture.",
+      "la France restitue des œuvres d'art à d'anciennes colonies."
+    ],
+    "correctIndex": 3,
+    "explanation": "Le texte parle de la restitution des œuvres d'art africaines à leurs terres d'origine, ce qui illustre un dialogue culturel et la réparation des injustices historiques. Il met également l'accent sur la restitution à des pays africains, ce qui souligne une relation entre la France et les nations africaines.",
+    "passage_html": "<p>Un Acte Historique</p>\n<p>La France écrit une page historique en lançant le processus de restitution d’œuvres d’art africaines acquises pendant la période coloniale. Ces trésors, longtemps exposés dans des musées français, amorcent un retour significatif vers leurs terres d’origine, symbolisant un pas vers la réparation des injustices historiques et la promotion de la diversité culturelle.</p>\n<p>Les débats sur la restitution des biens culturels africains ont gagné en ampleur, mettant en lumière l’importance cruciale de replacer ces œuvres dans leur contexte culturel et historique authentique. Au-delà de la symbolique, cette initiative ouvre la voie à des relations plus équitables et respectueuses entre la France et les nations africaines. Elle favorise un dialogue interculturel enrichi et renforce la préservation du patrimoine mondial.</p>\n<p>Cette démarche reflète un engagement envers une reconnaissance mutuelle et la construction d’un avenir où le respect de la diversité culturelle devient un pilier essentiel des relations internationales, érigeant ainsi un pont vers une compréhension plus profonde entre les cultures.</p>\n",
+    "correct_index": 3,
+    "correct_text": "la France restitue des œuvres d'art à d'anciennes colonies."
+  },
+  {
+    "number": 38,
+    "prompt": "38.L’auteur de cet article pense que…",
+    "passage": "Un Acte Historique La France écrit une page historique en lançant le processus de restitution d’œuvres d’art africaines acquises pendant la période coloniale. Ces trésors, longtemps exposés dans des musées français, amorcent un retour significatif vers leurs terres d’origine, symbolisant un pas vers la réparation des injustices historiques et la promotion de la diversité culturelle. Les débats sur la restitution des biens culturels africains ont gagné en ampleur, mettant en lumière l’importance cruciale de replacer ces œuvres dans leur contexte culturel et historique authentique. Au-delà de la symbolique, cette initiative ouvre la voie à des relations plus équitables et respectueuses entre la France et les nations africaines. Elle favorise un dialogue interculturel enrichi et renforce la préservation du patrimoine mondial. Cette démarche reflète un engagement envers une reconnaissance mutuelle et la construction d’un avenir où le respect de la diversité culturelle devient un pilier essentiel des relations internationales, érigeant ainsi un pont vers une compréhension plus profonde entre les cultures.",
+    "passageHtml": "<p>Un Acte Historique</p>\n<p>La France écrit une page historique en lançant le processus de restitution d’œuvres d’art africaines acquises pendant la période coloniale. Ces trésors, longtemps exposés dans des musées français, amorcent un retour significatif vers leurs terres d’origine, symbolisant un pas vers la réparation des injustices historiques et la promotion de la diversité culturelle.</p>\n<p>Les débats sur la restitution des biens culturels africains ont gagné en ampleur, mettant en lumière l’importance cruciale de replacer ces œuvres dans leur contexte culturel et historique authentique. Au-delà de la symbolique, cette initiative ouvre la voie à des relations plus équitables et respectueuses entre la France et les nations africaines. Elle favorise un dialogue interculturel enrichi et renforce la préservation du patrimoine mondial.</p>\n<p>Cette démarche reflète un engagement envers une reconnaissance mutuelle et la construction d’un avenir où le respect de la diversité culturelle devient un pilier essentiel des relations internationales, érigeant ainsi un pont vers une compréhension plus profonde entre les cultures.</p>\n",
+    "options": [
+      "la France ne devrait pas rendre ces œuvres.",
+      "le processus de restitution améliorera les relations entre la France et les nations africaines.",
+      "il n'y a pas de dialogue interculturel.",
+      "les nations africaines ne voudraient pas ces œuvres."
+    ],
+    "correctIndex": 1,
+    "explanation": "L'article souligne que la restitution des œuvres ouvre la voie à des relations plus équitables entre la France et les nations africaines et favorise un dialogue interculturel enrichi, ce qui indique que l'auteur croit que ce processus améliorera les relations.",
+    "passage_html": "<p>Un Acte Historique</p>\n<p>La France écrit une page historique en lançant le processus de restitution d’œuvres d’art africaines acquises pendant la période coloniale. Ces trésors, longtemps exposés dans des musées français, amorcent un retour significatif vers leurs terres d’origine, symbolisant un pas vers la réparation des injustices historiques et la promotion de la diversité culturelle.</p>\n<p>Les débats sur la restitution des biens culturels africains ont gagné en ampleur, mettant en lumière l’importance cruciale de replacer ces œuvres dans leur contexte culturel et historique authentique. Au-delà de la symbolique, cette initiative ouvre la voie à des relations plus équitables et respectueuses entre la France et les nations africaines. Elle favorise un dialogue interculturel enrichi et renforce la préservation du patrimoine mondial.</p>\n<p>Cette démarche reflète un engagement envers une reconnaissance mutuelle et la construction d’un avenir où le respect de la diversité culturelle devient un pilier essentiel des relations internationales, érigeant ainsi un pont vers une compréhension plus profonde entre les cultures.</p>\n",
+    "correct_index": 1,
+    "correct_text": "le processus de restitution améliorera les relations entre la France et les nations africaines."
+  },
+  {
+    "number": 39,
+    "prompt": "39.D’après cet article, les électeurs veulent…",
+    "passage": "Enjeux Majeurs et Attentes : Les Élections Municipales à Montréal A l’approche des élections municipales à Montréal, l’effervescence démocratique gagne la métropole québécoise. Les enjeux sont multiples, du développement urbain à la mobilité durable, en passant par la gestion des espaces publics. Les candidats s’engagent dans des débats animés, cherchant à répondre aux préoccupations des citoyens. La question cruciale de l’habitation abordable suscite des débats passionnés, tandis que la revitalisation des quartiers et l’amélioration des services publics restent des priorités. La mobilité urbaine émerge également comme un point central, avec des discussions sur l’expansion des réseaux de transports en commun et le développement de pistes cyclables. Les électeurs attendent des engagements concrets pour faire de Montréal une ville plus accessible et durable. Ces élections municipales ne sont pas seulement un rendez-vous démocratique, mais aussi une opportunité pour les citoyens de façonner l’avenir de leur ville. La participation active de la population sera déterminante pour élire des représentants capables de relever les défis de Montréal avec vision et engagement.",
+    "passageHtml": "<p>Enjeux Majeurs et Attentes : Les Élections Municipales à Montréal</p>\n<p>A l’approche des élections municipales à Montréal, l’effervescence démocratique gagne la métropole québécoise. Les enjeux sont multiples, du développement urbain à la mobilité durable, en passant par la gestion des espaces publics.</p>\n<p>Les candidats s’engagent dans des débats animés, cherchant à répondre aux préoccupations des citoyens. La question cruciale de l’habitation abordable suscite des débats passionnés, tandis que la revitalisation des quartiers et l’amélioration des services publics restent des priorités.</p>\n<p>La mobilité urbaine émerge également comme un point central, avec des discussions sur l’expansion des réseaux de transports en commun et le développement de pistes cyclables. Les électeurs attendent des engagements concrets pour faire de Montréal une ville plus accessible et durable.</p>\n<p>Ces élections municipales ne sont pas seulement un rendez-vous démocratique, mais aussi une opportunité pour les citoyens de façonner l’avenir de leur ville. La participation active de la population sera déterminante pour élire des représentants capables de relever les défis de Montréal avec vision et engagement.</p>\n",
+    "options": [
+      "vivre en banlieue de Montréal.",
+      "participer un peu aux élections.",
+      "une ville accessible et respectueuse de l'environnement.",
+      "suivre des débats animés."
+    ],
+    "correctIndex": 2,
+    "explanation": "L'article mentionne que les électeurs attendent des engagements concrets pour rendre Montréal plus accessible et durable, ce qui montre qu'ils veulent une ville respectueuse de l'environnement et facile d'accès.",
+    "passage_html": "<p>Enjeux Majeurs et Attentes : Les Élections Municipales à Montréal</p>\n<p>A l’approche des élections municipales à Montréal, l’effervescence démocratique gagne la métropole québécoise. Les enjeux sont multiples, du développement urbain à la mobilité durable, en passant par la gestion des espaces publics.</p>\n<p>Les candidats s’engagent dans des débats animés, cherchant à répondre aux préoccupations des citoyens. La question cruciale de l’habitation abordable suscite des débats passionnés, tandis que la revitalisation des quartiers et l’amélioration des services publics restent des priorités.</p>\n<p>La mobilité urbaine émerge également comme un point central, avec des discussions sur l’expansion des réseaux de transports en commun et le développement de pistes cyclables. Les électeurs attendent des engagements concrets pour faire de Montréal une ville plus accessible et durable.</p>\n<p>Ces élections municipales ne sont pas seulement un rendez-vous démocratique, mais aussi une opportunité pour les citoyens de façonner l’avenir de leur ville. La participation active de la population sera déterminante pour élire des représentants capables de relever les défis de Montréal avec vision et engagement.</p>\n",
+    "correct_index": 2,
+    "correct_text": "une ville accessible et respectueuse de l'environnement."
+  },
+  {
+    "number": 40,
+    "prompt": "40.Selon l’auteur, un des enjeux des élections est …",
+    "passage": "Enjeux Majeurs et Attentes : Les Élections Municipales à Montréal A l’approche des élections municipales à Montréal, l’effervescence démocratique gagne la métropole québécoise. Les enjeux sont multiples, du développement urbain à la mobilité durable, en passant par la gestion des espaces publics. Les candidats s’engagent dans des débats animés, cherchant à répondre aux préoccupations des citoyens. La question cruciale de l’habitation abordable suscite des débats passionnés, tandis que la revitalisation des quartiers et l’amélioration des services publics restent des priorités. La mobilité urbaine émerge également comme un point central, avec des discussions sur l’expansion des réseaux de transports en commun et le développement de pistes cyclables. Les électeurs attendent des engagements concrets pour faire de Montréal une ville plus accessible et durable. Ces élections municipales ne sont pas seulement un rendez-vous démocratique, mais aussi une opportunité pour les citoyens de façonner l’avenir de leur ville. La participation active de la population sera déterminante pour élire des représentants capables de relever les défis de Montréal avec vision et engagement.",
+    "passageHtml": "<p>Enjeux Majeurs et Attentes : Les Élections Municipales à Montréal</p>\n<p>A l’approche des élections municipales à Montréal, l’effervescence démocratique gagne la métropole québécoise. Les enjeux sont multiples, du développement urbain à la mobilité durable, en passant par la gestion des espaces publics.</p>\n<p>Les candidats s’engagent dans des débats animés, cherchant à répondre aux préoccupations des citoyens. La question cruciale de l’habitation abordable suscite des débats passionnés, tandis que la revitalisation des quartiers et l’amélioration des services publics restent des priorités.</p>\n<p>La mobilité urbaine émerge également comme un point central, avec des discussions sur l’expansion des réseaux de transports en commun et le développement de pistes cyclables. Les électeurs attendent des engagements concrets pour faire de Montréal une ville plus accessible et durable.</p>\n<p>Ces élections municipales ne sont pas seulement un rendez-vous démocratique, mais aussi une opportunité pour les citoyens de façonner l’avenir de leur ville. La participation active de la population sera déterminante pour élire des représentants capables de relever les défis de Montréal avec vision et engagement.</p>\n",
+    "options": [
+      "l'offre de logements à prix accessibles.",
+      "la distribution de bicyclettes aux habitants.",
+      "l'expansion des automobiles.",
+      "la participation de la population active aux élections."
+    ],
+    "correctIndex": 0,
+    "explanation": "L'article souligne que la question de l'habitation abordable suscite des débats passionnés, ce qui en fait un enjeu majeur des élections municipales.",
+    "passage_html": "<p>Enjeux Majeurs et Attentes : Les Élections Municipales à Montréal</p>\n<p>A l’approche des élections municipales à Montréal, l’effervescence démocratique gagne la métropole québécoise. Les enjeux sont multiples, du développement urbain à la mobilité durable, en passant par la gestion des espaces publics.</p>\n<p>Les candidats s’engagent dans des débats animés, cherchant à répondre aux préoccupations des citoyens. La question cruciale de l’habitation abordable suscite des débats passionnés, tandis que la revitalisation des quartiers et l’amélioration des services publics restent des priorités.</p>\n<p>La mobilité urbaine émerge également comme un point central, avec des discussions sur l’expansion des réseaux de transports en commun et le développement de pistes cyclables. Les électeurs attendent des engagements concrets pour faire de Montréal une ville plus accessible et durable.</p>\n<p>Ces élections municipales ne sont pas seulement un rendez-vous démocratique, mais aussi une opportunité pour les citoyens de façonner l’avenir de leur ville. La participation active de la population sera déterminante pour élire des représentants capables de relever les défis de Montréal avec vision et engagement.</p>\n",
+    "correct_index": 0,
+    "correct_text": "l'offre de logements à prix accessibles."
+  }
+]

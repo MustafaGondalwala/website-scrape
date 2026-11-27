@@ -1,0 +1,682 @@
+[
+  {
+    "number": 1,
+    "prompt": "1.Ce document propose :",
+    "passage": "Lapins nains ! Je vends deux petits lapins de quatre mois. Ils sont nés à la ferme, entourés d’autres animaux. Ils ont besoin d’une nouvelle maison car nous partons à l’étranger ! Ils sont affectueux avec les humains et ils aiment le contact avec les hamsters et les souris. Si vous êtes une personne sérieuse qui aime s’occuper des animaux, contactez-nous au : 00.01.02.03.04",
+    "passageHtml": "<p>Lapins nains !</p>\n<p>Je vends deux petits lapins de quatre mois. Ils sont nés à la ferme, entourés d’autres animaux. Ils ont besoin d’une nouvelle maison car nous partons à l’étranger !</p>\n<p>Ils sont affectueux avec les humains et ils aiment le contact avec les hamsters et les souris.</p>\n<p>Si vous êtes une personne sérieuse qui aime s’occuper des animaux, contactez-nous au : 00.01.02.03.04</p>\n",
+    "options": [
+      "d'acheter des animaux de compagnie.",
+      "de s'occuper d'animaux malades.",
+      "de participer à une visite de la ferme.",
+      "de garder des animaux pendant les vacances."
+    ],
+    "correctIndex": 0,
+    "explanation": "L’annonce parle de deux lapins à vendre qui cherchent une nouvelle maison. Cela montre qu’il s’agit d’une proposition pour acheter des animaux de compagnie.",
+    "passage_html": "<p>Lapins nains !</p>\n<p>Je vends deux petits lapins de quatre mois. Ils sont nés à la ferme, entourés d’autres animaux. Ils ont besoin d’une nouvelle maison car nous partons à l’étranger !</p>\n<p>Ils sont affectueux avec les humains et ils aiment le contact avec les hamsters et les souris.</p>\n<p>Si vous êtes une personne sérieuse qui aime s’occuper des animaux, contactez-nous au : 00.01.02.03.04</p>\n",
+    "correct_index": 0,
+    "correct_text": "d'acheter des animaux de compagnie."
+  },
+  {
+    "number": 2,
+    "prompt": "2.Ce document est :",
+    "passage": "Attention : en raison d’un afflux important de commandes pendant la période promotionnelle, les délais de traitement peuvent être prolongés jusqu’à 72 h. Nous faisons le maximum pour assurer les expéditions dans les meilleurs délais. Merci de votre patience.",
+    "passageHtml": "<p>Attention : en raison d’un afflux important de commandes pendant la période promotionnelle, les délais de traitement peuvent être prolongés jusqu’à 72 h.<br>\n Nous faisons le maximum pour assurer les expéditions dans les meilleurs délais. Merci de votre patience.</p>\n",
+    "options": [
+      "une mesure de gestion prévisionnelle de crise.",
+      "une communication d’anticipation commerciale.",
+      "un ajustement contextuel d’une promesse de service.",
+      "un aveu de dégradation temporaire de la prestation."
+    ],
+    "correctIndex": 2,
+    "explanation": "Le message informe les clients que, en raison d’un contexte exceptionnel (fortes commandes), les délais habituels peuvent être allongés.\n L’entreprise ajuste donc temporairement sa promesse de service (délais de livraison), tout en rassurant sur les efforts faits. Ce n’est pas un aveu d’échec, mais un ajustement adapté à la situation.",
+    "passage_html": "<p>Attention : en raison d’un afflux important de commandes pendant la période promotionnelle, les délais de traitement peuvent être prolongés jusqu’à 72 h.<br>\n Nous faisons le maximum pour assurer les expéditions dans les meilleurs délais. Merci de votre patience.</p>\n",
+    "correct_index": 2,
+    "correct_text": "un ajustement contextuel d’une promesse de service."
+  },
+  {
+    "number": 3,
+    "prompt": "3.Ce document propose",
+    "passage": "PARTICIPEZ À NOTRE CONCOURS! Dans le cadre du Festival “Montréal en lumières”, gagnez 4 billets pour “Ari Cui-Cui et les patins magiques” ce dimanche 20 février à 15h au Théâtre de la ville. Participez avant le jeudi 17 février à 17h et dîtes nous avec qui vous voulez assister à la représentation. Bonne chance!",
+    "passageHtml": "<p>PARTICIPEZ À NOTRE CONCOURS!</p>\n<p>Dans le cadre du Festival “Montréal en lumières”, gagnez 4 billets pour “Ari Cui-Cui et les patins magiques” ce dimanche 20 février à 15h au Théâtre de la ville.</p>\n<p>Participez avant le jeudi 17 février à 17h et dîtes nous avec qui vous voulez assister à la représentation.</p>\n<p>Bonne chance!</p>\n",
+    "options": [
+      "une vente de tickets à prix réduit.",
+      "une rencontre avec une star.",
+      "un jeu pour voir un spectacle.",
+      "un événement réservé à des abonnés."
+    ],
+    "correctIndex": 2,
+    "explanation": "Le texte invite les lecteurs à participer à un concours pour gagner des billets, ce qui correspond à un jeu pour assister à un spectacle.",
+    "passage_html": "<p>PARTICIPEZ À NOTRE CONCOURS!</p>\n<p>Dans le cadre du Festival “Montréal en lumières”, gagnez 4 billets pour “Ari Cui-Cui et les patins magiques” ce dimanche 20 février à 15h au Théâtre de la ville.</p>\n<p>Participez avant le jeudi 17 février à 17h et dîtes nous avec qui vous voulez assister à la représentation.</p>\n<p>Bonne chance!</p>\n",
+    "correct_index": 2,
+    "correct_text": "un jeu pour voir un spectacle."
+  },
+  {
+    "number": 4,
+    "prompt": "4.Ce message propose",
+    "passage": "Suisse – Neufchâtel (centre-ville), superbe appartement, cinq pièces, trois chambres, deux salles de bain, cuisine équipée, grand balcon avec très belle vue, disponible le 1er septembre. 2800 francs par mois, eau et électricité non comprises. A voir absolument !",
+    "passageHtml": "<p>Suisse – Neufchâtel (centre-ville), superbe appartement, cinq pièces, trois chambres, deux salles de bain, cuisine équipée, grand balcon avec très belle vue, disponible le 1er septembre.</p>\n<p>2800 francs par mois, eau et électricité non comprises.</p>\n<p>A voir absolument !</p>\n",
+    "options": [
+      "de profiter d'un séjour.",
+      "de visiter un site touristique.",
+      "de louer un logement.",
+      "d'acheter un article."
+    ],
+    "correctIndex": 2,
+    "explanation": "Le texte décrit un appartement à louer avec ses caractéristiques, son prix mensuel et sa disponibilité, ce qui correspond à une offre de location de logement.",
+    "passage_html": "<p>Suisse – Neufchâtel (centre-ville), superbe appartement, cinq pièces, trois chambres, deux salles de bain, cuisine équipée, grand balcon avec très belle vue, disponible le 1er septembre.</p>\n<p>2800 francs par mois, eau et électricité non comprises.</p>\n<p>A voir absolument !</p>\n",
+    "correct_index": 2,
+    "correct_text": "de louer un logement."
+  },
+  {
+    "number": 5,
+    "prompt": "5.Ce document est…",
+    "passage": "Depuis la disparition soudaine de leur tante Suzanne, les réunions du dimanche n’avaient plus la même saveur. C’est toujours Mireille, l’aînée, qui tenait à perpétuer les traditions, mais le cœur n’y était plus. Julien, le cadet, avait déménagé à Québec, et Léa, absorbée par son nouveau travail en soins palliatifs, ne répondait plus aux invitations. Seule Mamie Simone semblait immuable, fidèle au vieux fauteuil vert, attendant silencieusement que tout revienne comme avant.",
+    "passageHtml": "<p>Depuis la disparition soudaine de leur tante Suzanne, les réunions du dimanche n’avaient plus la même saveur.</p>\n<p>C’est toujours Mireille, l’aînée, qui tenait à perpétuer les traditions, mais le cœur n’y était plus.</p>\n<p>Julien, le cadet, avait déménagé à Québec, et Léa, absorbée par son nouveau travail en soins palliatifs, ne répondait plus aux invitations.</p>\n<p>Seule Mamie Simone semblait immuable, fidèle au vieux fauteuil vert, attendant silencieusement que tout revienne comme avant.</p>\n",
+    "options": [
+      "un récit professionnel",
+      "une biographie informelle",
+      "une lettre nostalgique",
+      "une narration familiale"
+    ],
+    "correctIndex": 3,
+    "explanation": "Le texte raconte une situation personnelle et intime, centrée sur une famille, ses habitudes, ses membres et l’évolution de leurs relations après un décès. Il s’agit clairement d’un récit à caractère familial, et non d’un texte professionnel, d’une biographie ou d’une lettre.",
+    "passage_html": "<p>Depuis la disparition soudaine de leur tante Suzanne, les réunions du dimanche n’avaient plus la même saveur.</p>\n<p>C’est toujours Mireille, l’aînée, qui tenait à perpétuer les traditions, mais le cœur n’y était plus.</p>\n<p>Julien, le cadet, avait déménagé à Québec, et Léa, absorbée par son nouveau travail en soins palliatifs, ne répondait plus aux invitations.</p>\n<p>Seule Mamie Simone semblait immuable, fidèle au vieux fauteuil vert, attendant silencieusement que tout revienne comme avant.</p>\n",
+    "correct_index": 3,
+    "correct_text": "une narration familiale"
+  },
+  {
+    "number": 6,
+    "prompt": "6.Ce document est…",
+    "passage": "Le bureau des affaires sociales est désormais fusionné avec le guichet des aides au logement. Les usagers peuvent effectuer leurs démarches les lundis et jeudis, uniquement sur rendez-vous. Les demandes urgentes (expulsion imminente, coupure d’eau ou d’électricité) doivent être signalées à l’accueil avec justificatif. Un nouveau formulaire en ligne est disponible à partir du 5 septembre sur montreal-services.ca.",
+    "passageHtml": "<p>Le bureau des affaires sociales est désormais fusionné avec le guichet des aides au logement.</p>\n<p>Les usagers peuvent effectuer leurs démarches les lundis et jeudis, uniquement sur rendez-vous.</p>\n<p>Les demandes urgentes (expulsion imminente, coupure d’eau ou d’électricité) doivent être signalées à l’accueil avec justificatif.</p>\n<p>Un nouveau formulaire en ligne est disponible à partir du 5 septembre sur montreal-services.ca.</p>\n",
+    "options": [
+      "Un règlement interne.",
+      "Une consigne d'urgence.",
+      "Une notice administrative.",
+      "Une plainte officielle."
+    ],
+    "correctIndex": 2,
+    "explanation": "Le document informe les usagers des nouvelles modalités pour effectuer leurs démarches, des jours disponibles, des urgences à signaler, et de la mise en place d’un formulaire en ligne. Ce type d’information correspond à une notice administrative destinée à guider les utilisateurs.",
+    "passage_html": "<p>Le bureau des affaires sociales est désormais fusionné avec le guichet des aides au logement.</p>\n<p>Les usagers peuvent effectuer leurs démarches les lundis et jeudis, uniquement sur rendez-vous.</p>\n<p>Les demandes urgentes (expulsion imminente, coupure d’eau ou d’électricité) doivent être signalées à l’accueil avec justificatif.</p>\n<p>Un nouveau formulaire en ligne est disponible à partir du 5 septembre sur montreal-services.ca.</p>\n",
+    "correct_index": 2,
+    "correct_text": "Une notice administrative."
+  },
+  {
+    "number": 7,
+    "prompt": "7.Ce document est…",
+    "passage": "Des nuisances sonores excessives ayant été signalées à plusieurs reprises, nous rappelons que tout bruit gênant après 22h est interdit. Des contrôles aléatoires seront effectués. Les contrevenants s’exposent à des sanctions pouvant aller jusqu’à l’expulsion. Merci de respecter le règlement intérieur.",
+    "passageHtml": "<p>Des nuisances sonores excessives ayant été signalées à plusieurs reprises, nous rappelons que tout bruit gênant après 22h est interdit. Des contrôles aléatoires seront effectués. Les contrevenants s’exposent à des sanctions pouvant aller jusqu’à l’expulsion. Merci de respecter le règlement intérieur.</p>\n",
+    "options": [
+      "Un avertissement comportemental assorti d'une menace.",
+      "Une application renforcée d'une règle préexistante.",
+      "Une note dissuasive à visée réglementaire.",
+      "Une procédure précontentieuse à portée informative."
+    ],
+    "correctIndex": 0,
+    "explanation": "Le texte rappelle une règle existante et avertit clairement que des sanctions, y compris l’expulsion, seront appliquées. C’est donc un avertissement avec une menace pour inciter au respect du règlement.",
+    "passage_html": "<p>Des nuisances sonores excessives ayant été signalées à plusieurs reprises, nous rappelons que tout bruit gênant après 22h est interdit. Des contrôles aléatoires seront effectués. Les contrevenants s’exposent à des sanctions pouvant aller jusqu’à l’expulsion. Merci de respecter le règlement intérieur.</p>\n",
+    "correct_index": 0,
+    "correct_text": "Un avertissement comportemental assorti d'une menace."
+  },
+  {
+    "number": 8,
+    "prompt": "8.Elle porte une paire de ____ pour se protéger les mains.",
+    "passage": "",
+    "passageHtml": "",
+    "options": [
+      "gants",
+      "lunettes",
+      "chaussures",
+      "bottes"
+    ],
+    "correctIndex": 0,
+    "explanation": "On utilise des gants pour protéger les mains. Les autres options (lunettes, chaussures, bottes) protègent d'autres parties du corps.",
+    "passage_html": "",
+    "correct_index": 0,
+    "correct_text": "gants"
+  },
+  {
+    "number": 9,
+    "prompt": "9.Au Québec, les élèves ____ l’école à 7h30.",
+    "passage": "",
+    "passageHtml": "",
+    "options": [
+      "trouvent",
+      "écoutent",
+      "commencent",
+      "passent"
+    ],
+    "correctIndex": 2,
+    "explanation": "Le verbe qui complète correctement la phrase est \"commencent\" car les élèves commencent l'école à 7h30, c’est-à-dire qu’ils débutent leurs cours à cette heure.",
+    "passage_html": "",
+    "correct_index": 2,
+    "correct_text": "commencent"
+  },
+  {
+    "number": 10,
+    "prompt": "10.Avant de commencer une activité sportive, donnez-vous des ____.",
+    "passage": "",
+    "passageHtml": "",
+    "options": [
+      "résultats",
+      "objectifs",
+      "idées",
+      "projets"
+    ],
+    "correctIndex": 1,
+    "explanation": "Le mot \"objectifs\" convient le mieux ici, car avant de commencer une activité sportive, on se fixe des buts à atteindre, comme améliorer sa forme ou courir une certaine distance.",
+    "passage_html": "",
+    "correct_index": 1,
+    "correct_text": "objectifs"
+  },
+  {
+    "number": 11,
+    "prompt": "11.Le Québec ____ quatre fois plus d’étudiants internationaux que le reste du pays.",
+    "passage": "",
+    "passageHtml": "",
+    "options": [
+      "rencontre",
+      "enlève",
+      "reporte",
+      "reçoit"
+    ],
+    "correctIndex": 3,
+    "explanation": "Le verbe \"reçoit\" est le plus approprié ici, car il indique que le Québec accueille un grand nombre d'étudiants internationaux, ce qui correspond bien au sens de la phrase.",
+    "passage_html": "",
+    "correct_index": 3,
+    "correct_text": "reçoit"
+  },
+  {
+    "number": 12,
+    "prompt": "12.Pendant la manifestation, les trains circuleront comme prévu. Cependant, le trafic des bus du réseau national sera ____.",
+    "passage": "",
+    "passageHtml": "",
+    "options": [
+      "réquisitionné",
+      "endommagé",
+      "déplacé",
+      "perturbé"
+    ],
+    "correctIndex": 3,
+    "explanation": "Le mot \"perturbé\" est le plus adapté ici, car lors d'une manifestation, les transports comme les bus peuvent être affectés, ralentis ou modifiés dans leur fonctionnement normal.",
+    "passage_html": "",
+    "correct_index": 3,
+    "correct_text": "perturbé"
+  },
+  {
+    "number": 13,
+    "prompt": "13.La rue peut être un lieu tout à fait indiqué pour ____ artistiques.",
+    "passage": "",
+    "passageHtml": "",
+    "options": [
+      "établir",
+      "définir",
+      "proclamer",
+      "encourager"
+    ],
+    "correctIndex": 3,
+    "explanation": "La phrase signifie que la rue est un bon endroit pour encourager l’expression de talents artistiques. Les autres verbes (établir, définir, proclamer) ne correspondent pas ici.",
+    "passage_html": "",
+    "correct_index": 3,
+    "correct_text": "encourager"
+  },
+  {
+    "number": 14,
+    "prompt": "14.(1)",
+    "passage": "Les habitants qui font réparer leurs objets en panne reçoivent depuis 2 ans une prime. Une [1] ____ éco-responsable mise en place par la ville, qui tente de limiter le gaspillage. L’objectif : baisser la facture de réparation, et ainsi [2] ____ l’activité des artisans.",
+    "passageHtml": "<p>Les habitants qui font réparer leurs objets en panne reçoivent depuis 2 ans une prime. Une [1] ____ éco-responsable mise en place par la ville, qui tente de limiter le gaspillage.<br>\n L’objectif : baisser la facture de réparation, et ainsi [2] ____ l’activité des artisans.</p>\n",
+    "options": [
+      "création",
+      "démarche",
+      "attitude",
+      "demande"
+    ],
+    "correctIndex": 1,
+    "explanation": "Démarche éco-responsable est une expression courante pour désigner une action ou une politique respectueuse de l’environnement.",
+    "passage_html": "<p>Les habitants qui font réparer leurs objets en panne reçoivent depuis 2 ans une prime. Une [1] ____ éco-responsable mise en place par la ville, qui tente de limiter le gaspillage.<br>\n L’objectif : baisser la facture de réparation, et ainsi [2] ____ l’activité des artisans.</p>\n",
+    "correct_index": 1,
+    "correct_text": "démarche"
+  },
+  {
+    "number": 15,
+    "prompt": "15.(2)",
+    "passage": "Les habitants qui font réparer leurs objets en panne reçoivent depuis 2 ans une prime. Une [1] ____ éco-responsable mise en place par la ville, qui tente de limiter le gaspillage. L’objectif : baisser la facture de réparation, et ainsi [2] ____ l’activité des artisans.",
+    "passageHtml": "<p>Les habitants qui font réparer leurs objets en panne reçoivent depuis 2 ans une prime. Une [1] ____ éco-responsable mise en place par la ville, qui tente de limiter le gaspillage.<br>\n L’objectif : baisser la facture de réparation, et ainsi [2] ____ l’activité des artisans.</p>\n",
+    "options": [
+      "approuver",
+      "confirmer",
+      "soutenir",
+      "autoriser"
+    ],
+    "correctIndex": 2,
+    "explanation": "Soutenir l'activité des artisans signifie aider à maintenir ou développer leur travail, ce qui correspond bien à l’idée de les encourager via une prime.",
+    "passage_html": "<p>Les habitants qui font réparer leurs objets en panne reçoivent depuis 2 ans une prime. Une [1] ____ éco-responsable mise en place par la ville, qui tente de limiter le gaspillage.<br>\n L’objectif : baisser la facture de réparation, et ainsi [2] ____ l’activité des artisans.</p>\n",
+    "correct_index": 2,
+    "correct_text": "soutenir"
+  },
+  {
+    "number": 16,
+    "prompt": "16.(1)",
+    "passage": "L’agence fédérale signale que si la population canadienne continue d’augmenter dans l’avenir, ce sera surtout grâce à [1] ____ qui devrait rester assez importante au cours des prochaines décennies. Celle-ci ne parvient toutefois pas à accroître de façon significative la proportion des jeunes dans la population, si bien que le Canada demeurera dépendant de l’extérieur pour assurer [2] ____ de sa population.",
+    "passageHtml": "<p>L’agence fédérale signale que si la population canadienne continue d’augmenter dans l’avenir, ce sera surtout grâce à [1] ____ qui devrait rester assez importante au cours des prochaines décennies. Celle-ci ne parvient toutefois pas à accroître de façon significative la proportion des jeunes dans la population, si bien que le Canada demeurera dépendant de l’extérieur pour assurer [2] ____ de sa population.</p>\n",
+    "options": [
+      "l'immigration",
+      "la croissance naturelle",
+      "la natalité élevée",
+      "l’urbanisation rapide"
+    ],
+    "correctIndex": 0,
+    "explanation": "L'immigration est la cause principale de l’augmentation de la population selon le contexte.",
+    "passage_html": "<p>L’agence fédérale signale que si la population canadienne continue d’augmenter dans l’avenir, ce sera surtout grâce à [1] ____ qui devrait rester assez importante au cours des prochaines décennies. Celle-ci ne parvient toutefois pas à accroître de façon significative la proportion des jeunes dans la population, si bien que le Canada demeurera dépendant de l’extérieur pour assurer [2] ____ de sa population.</p>\n",
+    "correct_index": 0,
+    "correct_text": "l'immigration"
+  },
+  {
+    "number": 17,
+    "prompt": "17.(2)",
+    "passage": "L’agence fédérale signale que si la population canadienne continue d’augmenter dans l’avenir, ce sera surtout grâce à [1] ____ qui devrait rester assez importante au cours des prochaines décennies. Celle-ci ne parvient toutefois pas à accroître de façon significative la proportion des jeunes dans la population, si bien que le Canada demeurera dépendant de l’extérieur pour assurer [2] ____ de sa population.",
+    "passageHtml": "<p>L’agence fédérale signale que si la population canadienne continue d’augmenter dans l’avenir, ce sera surtout grâce à [1] ____ qui devrait rester assez importante au cours des prochaines décennies. Celle-ci ne parvient toutefois pas à accroître de façon significative la proportion des jeunes dans la population, si bien que le Canada demeurera dépendant de l’extérieur pour assurer [2] ____ de sa population.</p>\n",
+    "options": [
+      "le renouvellement",
+      "le vieillissement",
+      "le remplacement des générations",
+      "la croissance économique"
+    ],
+    "correctIndex": 0,
+    "explanation": "Le renouvellement fait référence au remplacement générationnel, c’est-à-dire maintenir une population stable en nombre malgré le vieillissement.",
+    "passage_html": "<p>L’agence fédérale signale que si la population canadienne continue d’augmenter dans l’avenir, ce sera surtout grâce à [1] ____ qui devrait rester assez importante au cours des prochaines décennies. Celle-ci ne parvient toutefois pas à accroître de façon significative la proportion des jeunes dans la population, si bien que le Canada demeurera dépendant de l’extérieur pour assurer [2] ____ de sa population.</p>\n",
+    "correct_index": 0,
+    "correct_text": "le renouvellement"
+  },
+  {
+    "number": 18,
+    "prompt": "18.Lequel de ces films raconte une histoire criminelle ?",
+    "passage": "Film 1 Enzo vient d’un quartier pauvre. Employé dans un club de tennis fréquenté par des personnes riches, il est prêt à tout pour changer son destin et se fait remarquer par Lina, une ex-championne qui décide de l’aider. Film 2 Un célèbre homme politique est accusé d’avoir tué son épouse, retrouvée morte dans une chambre d’hôtel au bord de la mer du Nord. Est-il coupable ou innocent ? Personne ne le sait. Et peut-être que lui non plus. Film 3 Dans les années 1970, l’histoire vraie d’un petit garçon vivant au Liban avec sa famille. Il passe son temps à s’amuser avec ses copains, jusqu’à ce que la guerre civile éclate, mettant fin à l’innocence de l’enfance. Film 4 Katia Lalande a été une très grande créatrice de roses. Aujourd’hui, elle est au bord de la faillite. Avec ses trois employés, elle se lance dans une aventure extraordinaire pour sauver sa petite exploitation artisanale.",
+    "passageHtml": "<p>Film 1<br>\n Enzo vient d’un quartier pauvre. Employé dans un club de tennis fréquenté par des personnes riches, il est prêt à tout pour changer son destin et se fait remarquer par Lina, une ex-championne qui décide de l’aider.</p>\n<p>Film 2<br>\n Un célèbre homme politique est accusé d’avoir tué son épouse, retrouvée morte dans une chambre d’hôtel au bord de la mer du Nord. Est-il coupable ou innocent ? Personne ne le sait. Et peut-être que lui non plus.</p>\n<p>Film 3<br>\n Dans les années 1970, l’histoire vraie d’un petit garçon vivant au Liban avec sa famille. Il passe son temps à s’amuser avec ses copains, jusqu’à ce que la guerre civile éclate, mettant fin à l’innocence de l’enfance.</p>\n<p>Film 4<br>\n Katia Lalande a été une très grande créatrice de roses. Aujourd’hui, elle est au bord de la faillite. Avec ses trois employés, elle se lance dans une aventure extraordinaire pour sauver sa petite exploitation artisanale.</p>\n",
+    "options": [
+      "Film 1",
+      "Film 2",
+      "Film 3",
+      "Film 4"
+    ],
+    "correctIndex": 1,
+    "explanation": "Le Film 2 traite d'une enquête sur un meurtre présumé impliquant un homme politique. Le crime (la mort suspecte de son épouse) est au cœur de l'intrigue, ce qui en fait une histoire criminelle.",
+    "passage_html": "<p>Film 1<br>\n Enzo vient d’un quartier pauvre. Employé dans un club de tennis fréquenté par des personnes riches, il est prêt à tout pour changer son destin et se fait remarquer par Lina, une ex-championne qui décide de l’aider.</p>\n<p>Film 2<br>\n Un célèbre homme politique est accusé d’avoir tué son épouse, retrouvée morte dans une chambre d’hôtel au bord de la mer du Nord. Est-il coupable ou innocent ? Personne ne le sait. Et peut-être que lui non plus.</p>\n<p>Film 3<br>\n Dans les années 1970, l’histoire vraie d’un petit garçon vivant au Liban avec sa famille. Il passe son temps à s’amuser avec ses copains, jusqu’à ce que la guerre civile éclate, mettant fin à l’innocence de l’enfance.</p>\n<p>Film 4<br>\n Katia Lalande a été une très grande créatrice de roses. Aujourd’hui, elle est au bord de la faillite. Avec ses trois employés, elle se lance dans une aventure extraordinaire pour sauver sa petite exploitation artisanale.</p>\n",
+    "correct_index": 1,
+    "correct_text": "Film 2"
+  },
+  {
+    "number": 19,
+    "prompt": "19.Quel restaurant propose un repas végétarien ?",
+    "passage": "Restaurant 1 Restaurant idéal pour un dîner romantique avec une vue magnifique sur la ville de Montréal ! Notre cuisine est originale et à base de produits régionaux. Le menu << tout légumes >> est très apprécié des personnes qui ne mangent ni viande, ni poisson. Restaurant 2 La cuisine proposée par notre jeune cuisinier brésilien est authentique et délicieuse de l’entrée jusqu’au dessert. Nos serveurs sont tous souriants et disponibles. En été, vous pouvez apprécier votre repas en terrasse en écoutant de la samba. En hiver, nos deux salles intérieures sont bien chauffées. Restaurant 3 Ici, on propose une cuisine classique pour un excellent rapport qualité-prix. C’est une très bonne adresse pour les amateurs de viande et de charcuterie. Un lieu plutôt réservé aux repas en famille ou entre amis. Les serveurs sont très attentionnés et tous les clients repartent satisfaits. Restaurant 4 Nos deux jeunes cuisiniers travaillent exclusivement avec des produits frais. Le menu est imaginé chaque jour ! Le service est très professionnel et le restaurant a un petit salon calme pour les réunions et les dîners privés. Vous pouvez même organiser votre anniversaire.",
+    "passageHtml": "<p>Restaurant 1<br>\n Restaurant idéal pour un dîner romantique avec une vue magnifique sur la ville de Montréal ! Notre cuisine est originale et à base de produits régionaux. Le menu &lt;&lt; tout légumes &gt;&gt; est très apprécié des personnes qui ne mangent ni viande, ni poisson.</p>\n<p>Restaurant 2<br>\n La cuisine proposée par notre jeune cuisinier brésilien est authentique et délicieuse de l’entrée jusqu’au dessert. Nos serveurs sont tous souriants et disponibles. En été, vous pouvez apprécier votre repas en terrasse en écoutant de la samba. En hiver, nos deux salles intérieures sont bien chauffées.</p>\n<p>Restaurant 3<br>\n Ici, on propose une cuisine classique pour un excellent rapport qualité-prix. C’est une très bonne adresse pour les amateurs de viande et de charcuterie. Un lieu plutôt réservé aux repas en famille ou entre amis. Les serveurs sont très attentionnés et tous les clients repartent satisfaits.</p>\n<p>Restaurant 4<br>\n Nos deux jeunes cuisiniers travaillent exclusivement avec des produits frais. Le menu est imaginé chaque jour ! Le service est très professionnel et le restaurant a un petit salon calme pour les réunions et les dîners privés. Vous pouvez même organiser votre anniversaire.</p>\n",
+    "options": [
+      "Restaurant 1",
+      "Restaurant 2",
+      "Restaurant 3",
+      "Restaurant 4"
+    ],
+    "correctIndex": 0,
+    "explanation": "Le Restaurant 1 mentionne clairement un menu << tout légumes >>, apprécié par ceux qui ne mangent ni viande, ni poisson, ce qui en fait un choix végétarien.",
+    "passage_html": "<p>Restaurant 1<br>\n Restaurant idéal pour un dîner romantique avec une vue magnifique sur la ville de Montréal ! Notre cuisine est originale et à base de produits régionaux. Le menu &lt;&lt; tout légumes &gt;&gt; est très apprécié des personnes qui ne mangent ni viande, ni poisson.</p>\n<p>Restaurant 2<br>\n La cuisine proposée par notre jeune cuisinier brésilien est authentique et délicieuse de l’entrée jusqu’au dessert. Nos serveurs sont tous souriants et disponibles. En été, vous pouvez apprécier votre repas en terrasse en écoutant de la samba. En hiver, nos deux salles intérieures sont bien chauffées.</p>\n<p>Restaurant 3<br>\n Ici, on propose une cuisine classique pour un excellent rapport qualité-prix. C’est une très bonne adresse pour les amateurs de viande et de charcuterie. Un lieu plutôt réservé aux repas en famille ou entre amis. Les serveurs sont très attentionnés et tous les clients repartent satisfaits.</p>\n<p>Restaurant 4<br>\n Nos deux jeunes cuisiniers travaillent exclusivement avec des produits frais. Le menu est imaginé chaque jour ! Le service est très professionnel et le restaurant a un petit salon calme pour les réunions et les dîners privés. Vous pouvez même organiser votre anniversaire.</p>\n",
+    "correct_index": 0,
+    "correct_text": "Restaurant 1"
+  },
+  {
+    "number": 20,
+    "prompt": "20.Quelle offre d’emploi propose un poste de commercial ?",
+    "passage": "Offre 1 Dans le cadre de notre expansion récente, nous recherchons actuellement un Expert-comptable (h/f) spécialiste de l’immobilier. Nous vous offrons la possibilité de mettre votre talent au service d’une entreprise renommée à l’international. Emploi à pourvoir immédiatement. Offre 2 Vous aimez le sport ? Dynamique et souriant vous savez convaincre ? Vous êtes disponible pour des déplacements au niveau international ? Dans le cadre du développement de notre entreprise, nous recherchons un représentant en ventes sur toute la zone Europe. Offre 3 Notre groupe dispose d’une offre élargie qui le rend unique, avec une vision novatrice de la relation entre tous les acteurs du domaine : entreprises, candidats à l’emploi, institutionnels. Nous recherchons pour notre agence spécialisée, plusieurs conseillers emploi et carrière h/f. Offre 4 Nous recherchons, dans le cadre de l’ouverture d’une agence spécialisée dans le secteur de la restauration, un(e) Responsable d’agence. Notre entreprise est devenue un groupe référent avec ses solutions innovantes dans le recrutement et le détachement de compétences.",
+    "passageHtml": "<p>Offre 1<br>\n Dans le cadre de notre expansion récente, nous recherchons actuellement un Expert-comptable (h/f) spécialiste de l’immobilier. Nous vous offrons la possibilité de mettre votre talent au service d’une entreprise renommée à l’international. Emploi à pourvoir immédiatement.</p>\n<p>Offre 2<br>\n Vous aimez le sport ? Dynamique et souriant vous savez convaincre ? Vous êtes disponible pour des déplacements au niveau international ? Dans le cadre du développement de notre entreprise, nous recherchons un représentant en ventes sur toute la zone Europe.</p>\n<p>Offre 3<br>\n Notre groupe dispose d’une offre élargie qui le rend unique, avec une vision novatrice de la relation entre tous les acteurs du domaine : entreprises, candidats à l’emploi, institutionnels. Nous recherchons pour notre agence spécialisée, plusieurs conseillers emploi et carrière h/f.</p>\n<p>Offre 4<br>\n Nous recherchons, dans le cadre de l’ouverture d’une agence spécialisée dans le secteur de la restauration, un(e) Responsable d’agence. Notre entreprise est devenue un groupe référent avec ses solutions innovantes dans le recrutement et le détachement de compétences.</p>\n",
+    "options": [
+      "Offre 1",
+      "Offre 2",
+      "Offre 3",
+      "Offre 4"
+    ],
+    "correctIndex": 1,
+    "explanation": "Offre 2 cherche un représentant en ventes, ce qui est clairement un poste de commercial, notamment avec des déplacements internationaux et des compétences en persuasion.",
+    "passage_html": "<p>Offre 1<br>\n Dans le cadre de notre expansion récente, nous recherchons actuellement un Expert-comptable (h/f) spécialiste de l’immobilier. Nous vous offrons la possibilité de mettre votre talent au service d’une entreprise renommée à l’international. Emploi à pourvoir immédiatement.</p>\n<p>Offre 2<br>\n Vous aimez le sport ? Dynamique et souriant vous savez convaincre ? Vous êtes disponible pour des déplacements au niveau international ? Dans le cadre du développement de notre entreprise, nous recherchons un représentant en ventes sur toute la zone Europe.</p>\n<p>Offre 3<br>\n Notre groupe dispose d’une offre élargie qui le rend unique, avec une vision novatrice de la relation entre tous les acteurs du domaine : entreprises, candidats à l’emploi, institutionnels. Nous recherchons pour notre agence spécialisée, plusieurs conseillers emploi et carrière h/f.</p>\n<p>Offre 4<br>\n Nous recherchons, dans le cadre de l’ouverture d’une agence spécialisée dans le secteur de la restauration, un(e) Responsable d’agence. Notre entreprise est devenue un groupe référent avec ses solutions innovantes dans le recrutement et le détachement de compétences.</p>\n",
+    "correct_index": 1,
+    "correct_text": "Offre 2"
+  },
+  {
+    "number": 21,
+    "prompt": "21.Quelle fonction relève principalement du contrôle financier et de l’évaluation de la dépense publique ?",
+    "passage": "Fonction 1 La fonction de trésorier général s’exerce dans une perspective d’équilibre macroéconomique, où la gestion de la liquidité publique impose une articulation constante entre prévisions fiscales, émissions obligataires et pilotage prudentiel de la dette souveraine. Fonction 2 La fonction de préfet dépasse la simple représentation étatique; elle implique une médiation territoriale, la gestion de crises multiscalaires et l’application de politiques nationales dans un tissu local souvent rétif aux logiques descendantes. Fonction 3 La fonction d’inspecteur des finances, réputée pour son exigence analytique, vise à contrôler la régularité, mais aussi l’efficience des dépenses publiques, tout en contribuant, dans certaines configurations, à la formulation de réformes budgétaires structurelles. Fonction 4 La fonction de directeur de cabinet, bien qu’éclipsée dans l’organigramme formel, concentre une part décisive de l’ingénierie décisionnelle, en articulant arbitrages politiques, contraintes administratives et jeux d’influence entre parties prenantes internes et externes.",
+    "passageHtml": "<p>Fonction 1<br>\n La fonction de trésorier général s’exerce dans une perspective d’équilibre macroéconomique, où la gestion de la liquidité publique impose une articulation constante entre prévisions fiscales, émissions obligataires et pilotage prudentiel de la dette souveraine.</p>\n<p>Fonction 2<br>\n La fonction de préfet dépasse la simple représentation étatique; elle implique une médiation territoriale, la gestion de crises multiscalaires et l’application de politiques nationales dans un tissu local souvent rétif aux logiques descendantes.</p>\n<p>Fonction 3<br>\n La fonction d’inspecteur des finances, réputée pour son exigence analytique, vise à contrôler la régularité, mais aussi l’efficience des dépenses publiques, tout en contribuant, dans certaines configurations, à la formulation de réformes budgétaires structurelles.</p>\n<p>Fonction 4<br>\n La fonction de directeur de cabinet, bien qu’éclipsée dans l’organigramme formel, concentre une part décisive de l’ingénierie décisionnelle, en articulant arbitrages politiques, contraintes administratives et jeux d’influence entre parties prenantes internes et externes.</p>\n",
+    "options": [
+      "Fonction 1",
+      "Fonction 2",
+      "Fonction 3",
+      "Fonction 4"
+    ],
+    "correctIndex": 2,
+    "explanation": "La fonction d'inspecteur des finances est spécifiquement dédiée au contrôle de la régularité et de l'efficience des dépenses publiques, ainsi qu’à la contribution à la réforme budgétaire. C’est donc cette fonction qui correspond au contrôle financier et à l’évaluation de la dépense publique.",
+    "passage_html": "<p>Fonction 1<br>\n La fonction de trésorier général s’exerce dans une perspective d’équilibre macroéconomique, où la gestion de la liquidité publique impose une articulation constante entre prévisions fiscales, émissions obligataires et pilotage prudentiel de la dette souveraine.</p>\n<p>Fonction 2<br>\n La fonction de préfet dépasse la simple représentation étatique; elle implique une médiation territoriale, la gestion de crises multiscalaires et l’application de politiques nationales dans un tissu local souvent rétif aux logiques descendantes.</p>\n<p>Fonction 3<br>\n La fonction d’inspecteur des finances, réputée pour son exigence analytique, vise à contrôler la régularité, mais aussi l’efficience des dépenses publiques, tout en contribuant, dans certaines configurations, à la formulation de réformes budgétaires structurelles.</p>\n<p>Fonction 4<br>\n La fonction de directeur de cabinet, bien qu’éclipsée dans l’organigramme formel, concentre une part décisive de l’ingénierie décisionnelle, en articulant arbitrages politiques, contraintes administratives et jeux d’influence entre parties prenantes internes et externes.</p>\n",
+    "correct_index": 2,
+    "correct_text": "Fonction 3"
+  },
+  {
+    "number": 22,
+    "prompt": "22.Quel graphique correspond au commentaire suivant ?",
+    "passage": "<< Bien qu’on observe un écart considérable sur la première tranche d’âge, la tendance s’équilibre progressivement puis s’inverse jusqu’à rendre la différence minime parmi les personnes plus âgées. >>",
+    "passageHtml": "<p>&lt;&lt; Bien qu’on observe un écart considérable sur la première tranche d’âge, la tendance s’équilibre progressivement puis s’inverse jusqu’à rendre la différence minime parmi les personnes plus âgées. &gt;&gt;</p>\n",
+    "options": [
+      "Graphique 1",
+      "Graphique 2",
+      "Graphique 3",
+      "Graphique 4"
+    ],
+    "correctIndex": 3,
+    "explanation": "Graphique 4 montre une forte différence entre les hommes et les femmes chez les 16–24 ans. Cet écart diminue progressivement avec l’âge et devient presque nul chez les 35–44 ans. La tendance s’inverse légèrement à partir de 45–54 ans, puis la différence devient minime chez les 55–65 ans et plus.",
+    "passage_html": "<p>&lt;&lt; Bien qu’on observe un écart considérable sur la première tranche d’âge, la tendance s’équilibre progressivement puis s’inverse jusqu’à rendre la différence minime parmi les personnes plus âgées. &gt;&gt;</p>\n",
+    "correct_index": 3,
+    "correct_text": "Graphique 4"
+  },
+  {
+    "number": 23,
+    "prompt": "23.La candidate a une expérience dans le domaine",
+    "passage": "Je vous adresse ma candidature pour le poste de jeune fille au pair. J’ai l’habitude des enfants car je travaille dans un centre de loisirs depuis deux ans. J’aimerais aujourd’hui travailler dans un pays étranger pour rencontrer une nouvelle famille et découvrir sa culture. Je souhaite aussi améliorer mon anglais, compétence essentielle pour mes études. Je suis dynamique et patiente. Je peux participer à la préparation des repas et aux tâches ménagères. Le bien-être des enfants est une priorité, c’est pourquoi je leur propose des activités qui respectent leur rythme physiologique.",
+    "passageHtml": "<p>Je vous adresse ma candidature pour le poste de jeune fille au pair.</p>\n<p>J’ai l’habitude des enfants car je travaille dans un centre de loisirs depuis deux ans. J’aimerais aujourd’hui travailler dans un pays étranger pour rencontrer une nouvelle famille et découvrir sa culture. Je souhaite aussi améliorer mon anglais, compétence essentielle pour mes études.</p>\n<p>Je suis dynamique et patiente. Je peux participer à la préparation des repas et aux tâches ménagères. Le bien-être des enfants est une priorité, c’est pourquoi je leur propose des activités qui respectent leur rythme physiologique.</p>\n",
+    "options": [
+      "de l'animation",
+      "de l'entretien",
+      "de la restauration",
+      "de la médecine"
+    ],
+    "correctIndex": 0,
+    "explanation": "Elle indique qu’elle travaille dans un centre de loisirs depuis deux ans, ce qui correspond au domaine de l’animation (activités pour enfants). Elle mentionne aussi d’autres compétences, mais son expérience principale est bien liée à l’animation.",
+    "passage_html": "<p>Je vous adresse ma candidature pour le poste de jeune fille au pair.</p>\n<p>J’ai l’habitude des enfants car je travaille dans un centre de loisirs depuis deux ans. J’aimerais aujourd’hui travailler dans un pays étranger pour rencontrer une nouvelle famille et découvrir sa culture. Je souhaite aussi améliorer mon anglais, compétence essentielle pour mes études.</p>\n<p>Je suis dynamique et patiente. Je peux participer à la préparation des repas et aux tâches ménagères. Le bien-être des enfants est une priorité, c’est pourquoi je leur propose des activités qui respectent leur rythme physiologique.</p>\n",
+    "correct_index": 0,
+    "correct_text": "de l'animation"
+  },
+  {
+    "number": 24,
+    "prompt": "24.La candidate pourra :",
+    "passage": "Je vous adresse ma candidature pour le poste de jeune fille au pair. J’ai l’habitude des enfants car je travaille dans un centre de loisirs depuis deux ans. J’aimerais aujourd’hui travailler dans un pays étranger pour rencontrer une nouvelle famille et découvrir sa culture. Je souhaite aussi améliorer mon anglais, compétence essentielle pour mes études. Je suis dynamique et patiente. Je peux participer à la préparation des repas et aux tâches ménagères. Le bien-être des enfants est une priorité, c’est pourquoi je leur propose des activités qui respectent leur rythme physiologique.",
+    "passageHtml": "<p>Je vous adresse ma candidature pour le poste de jeune fille au pair.</p>\n<p>J’ai l’habitude des enfants car je travaille dans un centre de loisirs depuis deux ans. J’aimerais aujourd’hui travailler dans un pays étranger pour rencontrer une nouvelle famille et découvrir sa culture. Je souhaite aussi améliorer mon anglais, compétence essentielle pour mes études.</p>\n<p>Je suis dynamique et patiente. Je peux participer à la préparation des repas et aux tâches ménagères. Le bien-être des enfants est une priorité, c’est pourquoi je leur propose des activités qui respectent leur rythme physiologique.</p>\n",
+    "options": [
+      "participer à un événement culturel",
+      "utiliser une langue étrangère",
+      "assister à une formation en anglais",
+      "passer du temps avec sa famille"
+    ],
+    "correctIndex": 1,
+    "explanation": "Elle dit qu’elle souhaite améliorer son anglais en travaillant à l’étranger, ce qui implique qu’elle va utiliser une langue étrangère (l’anglais) dans un contexte réel, et non suivre une formation formelle.",
+    "passage_html": "<p>Je vous adresse ma candidature pour le poste de jeune fille au pair.</p>\n<p>J’ai l’habitude des enfants car je travaille dans un centre de loisirs depuis deux ans. J’aimerais aujourd’hui travailler dans un pays étranger pour rencontrer une nouvelle famille et découvrir sa culture. Je souhaite aussi améliorer mon anglais, compétence essentielle pour mes études.</p>\n<p>Je suis dynamique et patiente. Je peux participer à la préparation des repas et aux tâches ménagères. Le bien-être des enfants est une priorité, c’est pourquoi je leur propose des activités qui respectent leur rythme physiologique.</p>\n",
+    "correct_index": 1,
+    "correct_text": "utiliser une langue étrangère"
+  },
+  {
+    "number": 25,
+    "prompt": "25.Ce message informe sur",
+    "passage": "L’activité partielle, appelée aussi « chômage partiel », est un dispositif d’aide aux entreprises qui font face à des difficultés économiques. Il permet aux salariés, placés en activité partielle, de recevoir de la part de leur employeur une indemnité visant à compenser la perte de rémunération du fait des heures non travaillées. Le salarié placé en activité partielle voit son nombre d’heures de travail réduit partiellement ou en totalité pour une période déterminée. La période indemnisée au titre de l’activité partielle par l’employeur est considérée comme chômée. Cela signifie que le contrat de travail est suspendu mais n’est pas rompu.",
+    "passageHtml": "<p>L’activité partielle, appelée aussi « chômage partiel », est un dispositif d’aide aux entreprises qui font face à des difficultés économiques. Il permet aux salariés, placés en activité partielle, de recevoir de la part de leur employeur une indemnité visant à compenser la perte de rémunération du fait des heures non travaillées.</p>\n<p>Le salarié placé en activité partielle voit son nombre d’heures de travail réduit partiellement ou en totalité pour une période déterminée. La période indemnisée au titre de l’activité partielle par l’employeur est considérée comme chômée. Cela signifie que le contrat de travail est suspendu mais n’est pas rompu.</p>\n",
+    "options": [
+      "les conditions de rupture du contrat de travail.",
+      "les possibilités de compensation financière pour les salariés.",
+      "les droits au chômage lors de la perte d’un emploi.",
+      "la limite du temps de travail lors d’une période chômée."
+    ],
+    "correctIndex": 1,
+    "explanation": "Le texte explique que, pendant une période d’activité partielle, le salarié reçoit une indemnité compensant la perte de rémunération due aux heures non travaillées. Il ne s’agit donc pas de licenciement ni de chômage complet, mais bien d’un dispositif de compensation financière.",
+    "passage_html": "<p>L’activité partielle, appelée aussi « chômage partiel », est un dispositif d’aide aux entreprises qui font face à des difficultés économiques. Il permet aux salariés, placés en activité partielle, de recevoir de la part de leur employeur une indemnité visant à compenser la perte de rémunération du fait des heures non travaillées.</p>\n<p>Le salarié placé en activité partielle voit son nombre d’heures de travail réduit partiellement ou en totalité pour une période déterminée. La période indemnisée au titre de l’activité partielle par l’employeur est considérée comme chômée. Cela signifie que le contrat de travail est suspendu mais n’est pas rompu.</p>\n",
+    "correct_index": 1,
+    "correct_text": "les possibilités de compensation financière pour les salariés."
+  },
+  {
+    "number": 26,
+    "prompt": "26.Selon ce document,",
+    "passage": "L’activité partielle, appelée aussi « chômage partiel », est un dispositif d’aide aux entreprises qui font face à des difficultés économiques. Il permet aux salariés, placés en activité partielle, de recevoir de la part de leur employeur une indemnité visant à compenser la perte de rémunération du fait des heures non travaillées. Le salarié placé en activité partielle voit son nombre d’heures de travail réduit partiellement ou en totalité pour une période déterminée. La période indemnisée au titre de l’activité partielle par l’employeur est considérée comme chômée. Cela signifie que le contrat de travail est suspendu mais n’est pas rompu.",
+    "passageHtml": "<p>L’activité partielle, appelée aussi « chômage partiel », est un dispositif d’aide aux entreprises qui font face à des difficultés économiques. Il permet aux salariés, placés en activité partielle, de recevoir de la part de leur employeur une indemnité visant à compenser la perte de rémunération du fait des heures non travaillées.</p>\n<p>Le salarié placé en activité partielle voit son nombre d’heures de travail réduit partiellement ou en totalité pour une période déterminée. La période indemnisée au titre de l’activité partielle par l’employeur est considérée comme chômée. Cela signifie que le contrat de travail est suspendu mais n’est pas rompu.</p>\n",
+    "options": [
+      "l'entreprise peut rompre un contrat de travail sans préavis.",
+      "l'entreprise peut verser une compensation financière au salarié.",
+      "l'État peut pénaliser le dépassement de la durée légale de travail.",
+      "l'employeur peut interrompre la rémunération des salariés."
+    ],
+    "correctIndex": 1,
+    "explanation": "Le texte indique que, pendant une période d’activité partielle, le salarié reçoit une indemnité de la part de l’employeur pour compenser les heures non travaillées.\n Il ne s'agit ni d'une rupture de contrat, ni d'une coupure totale de salaire, mais d’un maintien partiel de la rémunération grâce à une compensation financière.",
+    "passage_html": "<p>L’activité partielle, appelée aussi « chômage partiel », est un dispositif d’aide aux entreprises qui font face à des difficultés économiques. Il permet aux salariés, placés en activité partielle, de recevoir de la part de leur employeur une indemnité visant à compenser la perte de rémunération du fait des heures non travaillées.</p>\n<p>Le salarié placé en activité partielle voit son nombre d’heures de travail réduit partiellement ou en totalité pour une période déterminée. La période indemnisée au titre de l’activité partielle par l’employeur est considérée comme chômée. Cela signifie que le contrat de travail est suspendu mais n’est pas rompu.</p>\n",
+    "correct_index": 1,
+    "correct_text": "l'entreprise peut verser une compensation financière au salarié."
+  },
+  {
+    "number": 27,
+    "prompt": "27.Quel est le rôle principal de la déclaration des conflits d’intérêts ?",
+    "passage": "Guide interne – Gestion des conflits d’intérêts au sein de l’entreprise La gestion des conflits d’intérêts constitue un enjeu majeur pour la transparence et l’intégrité de notre organisation. Afin de prévenir toute situation susceptible de compromettre l’objectivité des décisions, il est indispensable que chaque collaborateur identifie, déclare et gère les situations conflictuelles potentielles. Un conflit d’intérêts peut survenir lorsqu’un intérêt personnel, financier ou relationnel influence, ou pourrait influencer, l’exercice impartial des fonctions professionnelles. Cette définition large inclut notamment les cas de relations familiales, de participations financières dans des entreprises partenaires ou concurrentes, ainsi que d’activités extraprofessionnelles pouvant interférer avec les missions confiées. La politique interne impose une déclaration systématique dès l’apparition d’un conflit, suivie d’une évaluation par le comité d’éthique qui proposera des mesures adaptées, telles que la mise à l’écart temporaire ou définitive des décisions concernées. Il est également recommandé d’adopter une posture de vigilance permanente afin d’anticiper les risques et de maintenir la confiance des parties prenantes.",
+    "passageHtml": "<p>Guide interne – Gestion des conflits d’intérêts au sein de l’entreprise</p>\n<p>La gestion des conflits d’intérêts constitue un enjeu majeur pour la transparence et l’intégrité de notre organisation.</p>\n<p>Afin de prévenir toute situation susceptible de compromettre l’objectivité des décisions, il est indispensable que chaque collaborateur identifie, déclare et gère les situations conflictuelles potentielles.</p>\n<p>Un conflit d’intérêts peut survenir lorsqu’un intérêt personnel, financier ou relationnel influence, ou pourrait influencer, l’exercice impartial des fonctions professionnelles. Cette définition large inclut notamment les cas de relations familiales, de participations financières dans des entreprises partenaires ou concurrentes, ainsi que d’activités extraprofessionnelles pouvant interférer avec les missions confiées.</p>\n<p>La politique interne impose une déclaration systématique dès l’apparition d’un conflit, suivie d’une évaluation par le comité d’éthique qui proposera des mesures adaptées, telles que la mise à l’écart temporaire ou définitive des décisions concernées. Il est également recommandé d’adopter une posture de vigilance permanente afin d’anticiper les risques et de maintenir la confiance des parties prenantes.</p>\n",
+    "options": [
+      "Prévenir toute influence sur l'objectivité des décisions.",
+      "Favoriser les relations familiales.",
+      "Augmenter les participations financières.",
+      "Accélérer les processus décisionnels."
+    ],
+    "correctIndex": 0,
+    "explanation": "La déclaration des conflits d'intérêts vise à éviter que des intérêts personnels n’influencent les décisions professionnelles, garantissant ainsi l’objectivité et la transparence.",
+    "passage_html": "<p>Guide interne – Gestion des conflits d’intérêts au sein de l’entreprise</p>\n<p>La gestion des conflits d’intérêts constitue un enjeu majeur pour la transparence et l’intégrité de notre organisation.</p>\n<p>Afin de prévenir toute situation susceptible de compromettre l’objectivité des décisions, il est indispensable que chaque collaborateur identifie, déclare et gère les situations conflictuelles potentielles.</p>\n<p>Un conflit d’intérêts peut survenir lorsqu’un intérêt personnel, financier ou relationnel influence, ou pourrait influencer, l’exercice impartial des fonctions professionnelles. Cette définition large inclut notamment les cas de relations familiales, de participations financières dans des entreprises partenaires ou concurrentes, ainsi que d’activités extraprofessionnelles pouvant interférer avec les missions confiées.</p>\n<p>La politique interne impose une déclaration systématique dès l’apparition d’un conflit, suivie d’une évaluation par le comité d’éthique qui proposera des mesures adaptées, telles que la mise à l’écart temporaire ou définitive des décisions concernées. Il est également recommandé d’adopter une posture de vigilance permanente afin d’anticiper les risques et de maintenir la confiance des parties prenantes.</p>\n",
+    "correct_index": 0,
+    "correct_text": "Prévenir toute influence sur l'objectivité des décisions."
+  },
+  {
+    "number": 28,
+    "prompt": "28.Qui évalue les situations de conflit d’intérêts déclarées ?",
+    "passage": "Guide interne – Gestion des conflits d’intérêts au sein de l’entreprise La gestion des conflits d’intérêts constitue un enjeu majeur pour la transparence et l’intégrité de notre organisation. Afin de prévenir toute situation susceptible de compromettre l’objectivité des décisions, il est indispensable que chaque collaborateur identifie, déclare et gère les situations conflictuelles potentielles. Un conflit d’intérêts peut survenir lorsqu’un intérêt personnel, financier ou relationnel influence, ou pourrait influencer, l’exercice impartial des fonctions professionnelles. Cette définition large inclut notamment les cas de relations familiales, de participations financières dans des entreprises partenaires ou concurrentes, ainsi que d’activités extraprofessionnelles pouvant interférer avec les missions confiées. La politique interne impose une déclaration systématique dès l’apparition d’un conflit, suivie d’une évaluation par le comité d’éthique qui proposera des mesures adaptées, telles que la mise à l’écart temporaire ou définitive des décisions concernées. Il est également recommandé d’adopter une posture de vigilance permanente afin d’anticiper les risques et de maintenir la confiance des parties prenantes.",
+    "passageHtml": "<p>Guide interne – Gestion des conflits d’intérêts au sein de l’entreprise</p>\n<p>La gestion des conflits d’intérêts constitue un enjeu majeur pour la transparence et l’intégrité de notre organisation.</p>\n<p>Afin de prévenir toute situation susceptible de compromettre l’objectivité des décisions, il est indispensable que chaque collaborateur identifie, déclare et gère les situations conflictuelles potentielles.</p>\n<p>Un conflit d’intérêts peut survenir lorsqu’un intérêt personnel, financier ou relationnel influence, ou pourrait influencer, l’exercice impartial des fonctions professionnelles. Cette définition large inclut notamment les cas de relations familiales, de participations financières dans des entreprises partenaires ou concurrentes, ainsi que d’activités extraprofessionnelles pouvant interférer avec les missions confiées.</p>\n<p>La politique interne impose une déclaration systématique dès l’apparition d’un conflit, suivie d’une évaluation par le comité d’éthique qui proposera des mesures adaptées, telles que la mise à l’écart temporaire ou définitive des décisions concernées. Il est également recommandé d’adopter une posture de vigilance permanente afin d’anticiper les risques et de maintenir la confiance des parties prenantes.</p>\n",
+    "options": [
+      "Le service informatique.",
+      "Le comité d'éthique.",
+      "Le service de contrôle interne.",
+      "La Direction des Ressources Humaines."
+    ],
+    "correctIndex": 1,
+    "explanation": "C’est le comité d’éthique qui est chargé d’évaluer les conflits d’intérêts déclarés et de proposer des mesures adaptées pour les gérer.",
+    "passage_html": "<p>Guide interne – Gestion des conflits d’intérêts au sein de l’entreprise</p>\n<p>La gestion des conflits d’intérêts constitue un enjeu majeur pour la transparence et l’intégrité de notre organisation.</p>\n<p>Afin de prévenir toute situation susceptible de compromettre l’objectivité des décisions, il est indispensable que chaque collaborateur identifie, déclare et gère les situations conflictuelles potentielles.</p>\n<p>Un conflit d’intérêts peut survenir lorsqu’un intérêt personnel, financier ou relationnel influence, ou pourrait influencer, l’exercice impartial des fonctions professionnelles. Cette définition large inclut notamment les cas de relations familiales, de participations financières dans des entreprises partenaires ou concurrentes, ainsi que d’activités extraprofessionnelles pouvant interférer avec les missions confiées.</p>\n<p>La politique interne impose une déclaration systématique dès l’apparition d’un conflit, suivie d’une évaluation par le comité d’éthique qui proposera des mesures adaptées, telles que la mise à l’écart temporaire ou définitive des décisions concernées. Il est également recommandé d’adopter une posture de vigilance permanente afin d’anticiper les risques et de maintenir la confiance des parties prenantes.</p>\n",
+    "correct_index": 1,
+    "correct_text": "Le comité d'éthique."
+  },
+  {
+    "number": 29,
+    "prompt": "29.Ce courrier a été adressé à Monsieur Lefort pour",
+    "passage": "Monsieur Lefort, Je représente les intérêts de Monsieur Dufour François, photographe. Monsieur Dufour est titulaire des droits d’auteur sur ses œuvres et pourrait demander réparation contre toutes reproductions faites sans son consentement. Or, mon client a constaté que vous utilisiez sans autorisation sur votre site Internet ses œuvres originales. Dans ces circonstances, une action à votre encontre aurait de fortes chances d’aboutir favorablement. Cependant, mon client m’a demandé de rechercher avec vous une solution amiable visant au retrait des images litigieuses de votre site Internet. Faute de réaction de votre part sous huitaine, j’ai pour instruction d’engager toute action utile à votre encontre. Je vous prie de croire, Monsieur Lefort, en l’assurance de ma considération. Maître Rivet",
+    "passageHtml": "<p>Monsieur Lefort,</p>\n<p>Je représente les intérêts de Monsieur Dufour François, photographe.</p>\n<p>Monsieur Dufour est titulaire des droits d’auteur sur ses œuvres et pourrait demander réparation contre toutes reproductions faites sans son consentement.</p>\n<p>Or, mon client a constaté que vous utilisiez sans autorisation sur votre site Internet ses œuvres originales.</p>\n<p>Dans ces circonstances, une action à votre encontre aurait de fortes chances d’aboutir favorablement. Cependant, mon client m’a demandé de rechercher avec vous une solution amiable visant au retrait des images litigieuses de votre site Internet. Faute de réaction de votre part sous huitaine, j’ai pour instruction d’engager toute action utile à votre encontre.</p>\n<p>Je vous prie de croire, Monsieur Lefort, en l’assurance de ma considération.</p>\n<p>Maître Rivet</p>\n",
+    "options": [
+      "lui contester les préjudices d'une sanction judiciaire.",
+      "l'appeler au respect de la législation en vigueur.",
+      "l'informer d'une action en justice intentée contre lui.",
+      "lui réclamer le règlement d'une infraction."
+    ],
+    "correctIndex": 1,
+    "explanation": "Le courrier alerte Monsieur Lefort qu’il utilise des œuvres protégées sans autorisation, ce qui viole la loi sur les droits d’auteur. Il l’invite à trouver une solution amiable avant d’engager une action judiciaire. C’est un appel au respect de la loi, pas encore une information officielle sur une action en justice engagée.",
+    "passage_html": "<p>Monsieur Lefort,</p>\n<p>Je représente les intérêts de Monsieur Dufour François, photographe.</p>\n<p>Monsieur Dufour est titulaire des droits d’auteur sur ses œuvres et pourrait demander réparation contre toutes reproductions faites sans son consentement.</p>\n<p>Or, mon client a constaté que vous utilisiez sans autorisation sur votre site Internet ses œuvres originales.</p>\n<p>Dans ces circonstances, une action à votre encontre aurait de fortes chances d’aboutir favorablement. Cependant, mon client m’a demandé de rechercher avec vous une solution amiable visant au retrait des images litigieuses de votre site Internet. Faute de réaction de votre part sous huitaine, j’ai pour instruction d’engager toute action utile à votre encontre.</p>\n<p>Je vous prie de croire, Monsieur Lefort, en l’assurance de ma considération.</p>\n<p>Maître Rivet</p>\n",
+    "correct_index": 1,
+    "correct_text": "l'appeler au respect de la législation en vigueur."
+  },
+  {
+    "number": 30,
+    "prompt": "30.Le client de Maître Rivet",
+    "passage": "Monsieur Lefort, Je représente les intérêts de Monsieur Dufour François, photographe. Monsieur Dufour est titulaire des droits d’auteur sur ses œuvres et pourrait demander réparation contre toutes reproductions faites sans son consentement. Or, mon client a constaté que vous utilisiez sans autorisation sur votre site Internet ses œuvres originales. Dans ces circonstances, une action à votre encontre aurait de fortes chances d’aboutir favorablement. Cependant, mon client m’a demandé de rechercher avec vous une solution amiable visant au retrait des images litigieuses de votre site Internet. Faute de réaction de votre part sous huitaine, j’ai pour instruction d’engager toute action utile à votre encontre. Je vous prie de croire, Monsieur Lefort, en l’assurance de ma considération. Maître Rivet",
+    "passageHtml": "<p>Monsieur Lefort,</p>\n<p>Je représente les intérêts de Monsieur Dufour François, photographe.</p>\n<p>Monsieur Dufour est titulaire des droits d’auteur sur ses œuvres et pourrait demander réparation contre toutes reproductions faites sans son consentement.</p>\n<p>Or, mon client a constaté que vous utilisiez sans autorisation sur votre site Internet ses œuvres originales.</p>\n<p>Dans ces circonstances, une action à votre encontre aurait de fortes chances d’aboutir favorablement. Cependant, mon client m’a demandé de rechercher avec vous une solution amiable visant au retrait des images litigieuses de votre site Internet. Faute de réaction de votre part sous huitaine, j’ai pour instruction d’engager toute action utile à votre encontre.</p>\n<p>Je vous prie de croire, Monsieur Lefort, en l’assurance de ma considération.</p>\n<p>Maître Rivet</p>\n",
+    "options": [
+      "propose une démarche de conciliation.",
+      "réclame la mobilisation d'une commission de contrôle.",
+      "exige une réponse par retour de courrier.",
+      "demande une compensation pour le préjudice subi."
+    ],
+    "correctIndex": 0,
+    "explanation": "Le client (Monsieur Dufour) a demandé à son avocat de chercher une solution amiable avec Monsieur Lefort, ce qui signifie qu’il propose une conciliation avant d’éventuellement entamer des poursuites.",
+    "passage_html": "<p>Monsieur Lefort,</p>\n<p>Je représente les intérêts de Monsieur Dufour François, photographe.</p>\n<p>Monsieur Dufour est titulaire des droits d’auteur sur ses œuvres et pourrait demander réparation contre toutes reproductions faites sans son consentement.</p>\n<p>Or, mon client a constaté que vous utilisiez sans autorisation sur votre site Internet ses œuvres originales.</p>\n<p>Dans ces circonstances, une action à votre encontre aurait de fortes chances d’aboutir favorablement. Cependant, mon client m’a demandé de rechercher avec vous une solution amiable visant au retrait des images litigieuses de votre site Internet. Faute de réaction de votre part sous huitaine, j’ai pour instruction d’engager toute action utile à votre encontre.</p>\n<p>Je vous prie de croire, Monsieur Lefort, en l’assurance de ma considération.</p>\n<p>Maître Rivet</p>\n",
+    "correct_index": 0,
+    "correct_text": "propose une démarche de conciliation."
+  },
+  {
+    "number": 31,
+    "prompt": "31.Selon cet article, les comportements agressifs sur internet",
+    "passage": "Médias et comportements Des chercheurs danois se sont demandé pourquoi les discussions en ligne sont plus hostiles que les discussions hors ligne. L’une des explications souvent avancées réside dans le fait que la psychologie humaine serait adaptée à une interaction en face à face, de personne à personne. Selon cette hypothèse, le comportement des gens changerait donc pour le pire lors de discussions impersonnelles qui se déroulent en ligne. Or, dans huit études s’appuyant sur des expériences comportementales, les chercheurs n’ont pas pu confirmer cette hypothèse, bien au contraire. Leurs résultats montrent que les discussions hostiles sont causées par des individus motivés par leur statut qui sont tout aussi hostiles en ligne que hors ligne. Ils ont également constaté que les gens bienveillants évitent habituellement toutes polémiques, qu’elles se produisent dans les blogues, les forums ou les réseaux sociaux. Il n’existe pas de solution facile pour empêcher les comportements agressifs sur internet. Les chercheurs pensent qu’il est pratiquement impossible de bloquer la haine en ligne par l’éducation, puisqu’elle n’est pas le fruit de l’ignorance : les gens hostiles savent que leurs mots blessent et c’est pourquoi ils les utilisent. La meilleure façon de les contrer passerait alors par une modération intensive des sites de discussion.",
+    "passageHtml": "<p>Médias et comportements</p>\n<p>Des chercheurs danois se sont demandé pourquoi les discussions en ligne sont plus hostiles que les discussions hors ligne. L’une des explications souvent avancées réside dans le fait que la psychologie humaine serait adaptée à une interaction en face à face, de personne à personne. Selon cette hypothèse, le comportement des gens changerait donc pour le pire lors de discussions impersonnelles qui se déroulent en ligne. Or, dans huit études s’appuyant sur des expériences comportementales, les chercheurs n’ont pas pu confirmer cette hypothèse, bien au contraire. Leurs résultats montrent que les discussions hostiles sont causées par des individus motivés par leur statut qui sont tout aussi hostiles en ligne que hors ligne. Ils ont également constaté que les gens bienveillants évitent habituellement toutes polémiques, qu’elles se produisent dans les blogues, les forums ou les réseaux sociaux. Il n’existe pas de solution facile pour empêcher les comportements agressifs sur internet. Les chercheurs pensent qu’il est pratiquement impossible de bloquer la haine en ligne par l’éducation, puisqu’elle n’est pas le fruit de l’ignorance : les gens hostiles savent que leurs mots blessent et c’est pourquoi ils les utilisent. La meilleure façon de les contrer passerait alors par une modération intensive des sites de discussion.</p>\n",
+    "options": [
+      "restent tolérés par la plupart des réseaux sociaux.",
+      "sont causés par des gens agissant consciemment.",
+      "sont provoqués par des thèmes très polémiques.",
+      "résultent d'une absence d'éducation aux médias."
+    ],
+    "correctIndex": 1,
+    "explanation": "L’article souligne que les comportements agressifs ne sont pas dus à l’ignorance, mais à des individus qui savent que leurs propos blessent et les utilisent délibérément.",
+    "passage_html": "<p>Médias et comportements</p>\n<p>Des chercheurs danois se sont demandé pourquoi les discussions en ligne sont plus hostiles que les discussions hors ligne. L’une des explications souvent avancées réside dans le fait que la psychologie humaine serait adaptée à une interaction en face à face, de personne à personne. Selon cette hypothèse, le comportement des gens changerait donc pour le pire lors de discussions impersonnelles qui se déroulent en ligne. Or, dans huit études s’appuyant sur des expériences comportementales, les chercheurs n’ont pas pu confirmer cette hypothèse, bien au contraire. Leurs résultats montrent que les discussions hostiles sont causées par des individus motivés par leur statut qui sont tout aussi hostiles en ligne que hors ligne. Ils ont également constaté que les gens bienveillants évitent habituellement toutes polémiques, qu’elles se produisent dans les blogues, les forums ou les réseaux sociaux. Il n’existe pas de solution facile pour empêcher les comportements agressifs sur internet. Les chercheurs pensent qu’il est pratiquement impossible de bloquer la haine en ligne par l’éducation, puisqu’elle n’est pas le fruit de l’ignorance : les gens hostiles savent que leurs mots blessent et c’est pourquoi ils les utilisent. La meilleure façon de les contrer passerait alors par une modération intensive des sites de discussion.</p>\n",
+    "correct_index": 1,
+    "correct_text": "sont causés par des gens agissant consciemment."
+  },
+  {
+    "number": 32,
+    "prompt": "32.Les recherches ont permis aux scientifiques de",
+    "passage": "Médias et comportements Des chercheurs danois se sont demandé pourquoi les discussions en ligne sont plus hostiles que les discussions hors ligne. L’une des explications souvent avancées réside dans le fait que la psychologie humaine serait adaptée à une interaction en face à face, de personne à personne. Selon cette hypothèse, le comportement des gens changerait donc pour le pire lors de discussions impersonnelles qui se déroulent en ligne. Or, dans huit études s’appuyant sur des expériences comportementales, les chercheurs n’ont pas pu confirmer cette hypothèse, bien au contraire. Leurs résultats montrent que les discussions hostiles sont causées par des individus motivés par leur statut qui sont tout aussi hostiles en ligne que hors ligne. Ils ont également constaté que les gens bienveillants évitent habituellement toutes polémiques, qu’elles se produisent dans les blogues, les forums ou les réseaux sociaux. Il n’existe pas de solution facile pour empêcher les comportements agressifs sur internet. Les chercheurs pensent qu’il est pratiquement impossible de bloquer la haine en ligne par l’éducation, puisqu’elle n’est pas le fruit de l’ignorance : les gens hostiles savent que leurs mots blessent et c’est pourquoi ils les utilisent. La meilleure façon de les contrer passerait alors par une modération intensive des sites de discussion.",
+    "passageHtml": "<p>Médias et comportements</p>\n<p>Des chercheurs danois se sont demandé pourquoi les discussions en ligne sont plus hostiles que les discussions hors ligne. L’une des explications souvent avancées réside dans le fait que la psychologie humaine serait adaptée à une interaction en face à face, de personne à personne. Selon cette hypothèse, le comportement des gens changerait donc pour le pire lors de discussions impersonnelles qui se déroulent en ligne. Or, dans huit études s’appuyant sur des expériences comportementales, les chercheurs n’ont pas pu confirmer cette hypothèse, bien au contraire. Leurs résultats montrent que les discussions hostiles sont causées par des individus motivés par leur statut qui sont tout aussi hostiles en ligne que hors ligne. Ils ont également constaté que les gens bienveillants évitent habituellement toutes polémiques, qu’elles se produisent dans les blogues, les forums ou les réseaux sociaux. Il n’existe pas de solution facile pour empêcher les comportements agressifs sur internet. Les chercheurs pensent qu’il est pratiquement impossible de bloquer la haine en ligne par l’éducation, puisqu’elle n’est pas le fruit de l’ignorance : les gens hostiles savent que leurs mots blessent et c’est pourquoi ils les utilisent. La meilleure façon de les contrer passerait alors par une modération intensive des sites de discussion.</p>\n",
+    "options": [
+      "constater une plus grande agressivité dans les relations en ligne.",
+      "remettre en cause les idées reçues sur l'agressivité en ligne.",
+      "démontrer l'influence des réseaux sociaux sur la communication.",
+      "démontrer le lien entre anonymat et agressivité."
+    ],
+    "correctIndex": 1,
+    "explanation": "Les chercheurs n'ont pas confirmé l'idée que la psychologie humaine fait que les gens sont plus agressifs en ligne à cause du manque d'interaction en face à face. Ils ont ainsi remis en question cette hypothèse courante, montrant que les comportements hostiles dépendent d'individus motivés par leur statut, pas du contexte en ligne.",
+    "passage_html": "<p>Médias et comportements</p>\n<p>Des chercheurs danois se sont demandé pourquoi les discussions en ligne sont plus hostiles que les discussions hors ligne. L’une des explications souvent avancées réside dans le fait que la psychologie humaine serait adaptée à une interaction en face à face, de personne à personne. Selon cette hypothèse, le comportement des gens changerait donc pour le pire lors de discussions impersonnelles qui se déroulent en ligne. Or, dans huit études s’appuyant sur des expériences comportementales, les chercheurs n’ont pas pu confirmer cette hypothèse, bien au contraire. Leurs résultats montrent que les discussions hostiles sont causées par des individus motivés par leur statut qui sont tout aussi hostiles en ligne que hors ligne. Ils ont également constaté que les gens bienveillants évitent habituellement toutes polémiques, qu’elles se produisent dans les blogues, les forums ou les réseaux sociaux. Il n’existe pas de solution facile pour empêcher les comportements agressifs sur internet. Les chercheurs pensent qu’il est pratiquement impossible de bloquer la haine en ligne par l’éducation, puisqu’elle n’est pas le fruit de l’ignorance : les gens hostiles savent que leurs mots blessent et c’est pourquoi ils les utilisent. La meilleure façon de les contrer passerait alors par une modération intensive des sites de discussion.</p>\n",
+    "correct_index": 1,
+    "correct_text": "remettre en cause les idées reçues sur l'agressivité en ligne."
+  },
+  {
+    "number": 33,
+    "prompt": "33.D’après l’article, les feux de végétation",
+    "passage": "Au Canada, les feux de végétation brûlent en moyenne 2,5 millions d’hectares de forêts par année. Les incendies posent alors un défi pour l’aménagement forestier car ils sont à la fois bénéfiques et dangereux. Les feux non-maîtrisés peuvent représenter une menace pour les collectivités et détruire d’importantes quantités de ressources. Toutefois, les incendies sont aussi un phénomène naturel et ils participent à la régénération de l’écosystème forestier. Des évaluations de plus en plus précises de la situation des feux au Canada aident les gestionnaires des terres à utiliser les connaissances de la science forestière pour réduire les risques de feu de végétation et à optimiser les avantages de tels feux. Un petit nombre de feux consiste alors en des brûlages dirigés par des forestiers autorisés. Le but est de reproduire les processus naturels liés aux feux de végétation. Ils constituent un précieux outil pour les ressources lorsqu’il s’agit d’améliorer les conditions écologiques et d’éliminer l’accumulation excessive de combustibles. Cependant, tous les feux de végétation ne peuvent pas être contrôlés. Les organismes responsables des forêts exploitent donc la force du feu naturel pour tirer avantage de ses bénéfices écologiques tout en limitant les dommages et les coûts potentiels.",
+    "passageHtml": "<p>Au Canada, les feux de végétation brûlent en moyenne 2,5 millions d’hectares de forêts par année. Les incendies posent alors un défi pour l’aménagement forestier car ils sont à la fois bénéfiques et dangereux.</p>\n<p>Les feux non-maîtrisés peuvent représenter une menace pour les collectivités et détruire d’importantes quantités de ressources. Toutefois, les incendies sont aussi un phénomène naturel et ils participent à la régénération de l’écosystème forestier. Des évaluations de plus en plus précises de la situation des feux au Canada aident les gestionnaires des terres à utiliser les connaissances de la science forestière pour réduire les risques de feu de végétation et à optimiser les avantages de tels feux. Un petit nombre de feux consiste alors en des brûlages dirigés par des forestiers autorisés. Le but est de reproduire les processus naturels liés aux feux de végétation. Ils constituent un précieux outil pour les ressources lorsqu’il s’agit d’améliorer les conditions écologiques et d’éliminer l’accumulation excessive de combustibles.</p>\n<p>Cependant, tous les feux de végétation ne peuvent pas être contrôlés. Les organismes responsables des forêts exploitent donc la force du feu naturel pour tirer avantage de ses bénéfices écologiques tout en limitant les dommages et les coûts potentiels.</p>\n",
+    "options": [
+      "constituent un danger pour le renouvellement de la biodiversité.",
+      "représentent une opportunité pour la gestion forestière.",
+      "surviennent de moins en moins à proximité des zones habitées.",
+      "contribuent à la régulation de la superficie des forêts."
+    ],
+    "correctIndex": 1,
+    "explanation": "L'article explique que les feux de végétation, bien que parfois dangereux, ont un rôle bénéfique pour la régénération des forêts. Ils sont utilisés stratégiquement par les gestionnaires forestiers pour améliorer l'écosystème et réduire les risques, ce qui montre qu'ils sont une opportunité pour la gestion durable des forêts.",
+    "passage_html": "<p>Au Canada, les feux de végétation brûlent en moyenne 2,5 millions d’hectares de forêts par année. Les incendies posent alors un défi pour l’aménagement forestier car ils sont à la fois bénéfiques et dangereux.</p>\n<p>Les feux non-maîtrisés peuvent représenter une menace pour les collectivités et détruire d’importantes quantités de ressources. Toutefois, les incendies sont aussi un phénomène naturel et ils participent à la régénération de l’écosystème forestier. Des évaluations de plus en plus précises de la situation des feux au Canada aident les gestionnaires des terres à utiliser les connaissances de la science forestière pour réduire les risques de feu de végétation et à optimiser les avantages de tels feux. Un petit nombre de feux consiste alors en des brûlages dirigés par des forestiers autorisés. Le but est de reproduire les processus naturels liés aux feux de végétation. Ils constituent un précieux outil pour les ressources lorsqu’il s’agit d’améliorer les conditions écologiques et d’éliminer l’accumulation excessive de combustibles.</p>\n<p>Cependant, tous les feux de végétation ne peuvent pas être contrôlés. Les organismes responsables des forêts exploitent donc la force du feu naturel pour tirer avantage de ses bénéfices écologiques tout en limitant les dommages et les coûts potentiels.</p>\n",
+    "correct_index": 1,
+    "correct_text": "représentent une opportunité pour la gestion forestière."
+  },
+  {
+    "number": 34,
+    "prompt": "34.L’article démontre qu’il faut",
+    "passage": "Au Canada, les feux de végétation brûlent en moyenne 2,5 millions d’hectares de forêts par année. Les incendies posent alors un défi pour l’aménagement forestier car ils sont à la fois bénéfiques et dangereux. Les feux non-maîtrisés peuvent représenter une menace pour les collectivités et détruire d’importantes quantités de ressources. Toutefois, les incendies sont aussi un phénomène naturel et ils participent à la régénération de l’écosystème forestier. Des évaluations de plus en plus précises de la situation des feux au Canada aident les gestionnaires des terres à utiliser les connaissances de la science forestière pour réduire les risques de feu de végétation et à optimiser les avantages de tels feux. Un petit nombre de feux consiste alors en des brûlages dirigés par des forestiers autorisés. Le but est de reproduire les processus naturels liés aux feux de végétation. Ils constituent un précieux outil pour les ressources lorsqu’il s’agit d’améliorer les conditions écologiques et d’éliminer l’accumulation excessive de combustibles. Cependant, tous les feux de végétation ne peuvent pas être contrôlés. Les organismes responsables des forêts exploitent donc la force du feu naturel pour tirer avantage de ses bénéfices écologiques tout en limitant les dommages et les coûts potentiels.",
+    "passageHtml": "<p>Au Canada, les feux de végétation brûlent en moyenne 2,5 millions d’hectares de forêts par année. Les incendies posent alors un défi pour l’aménagement forestier car ils sont à la fois bénéfiques et dangereux.</p>\n<p>Les feux non-maîtrisés peuvent représenter une menace pour les collectivités et détruire d’importantes quantités de ressources. Toutefois, les incendies sont aussi un phénomène naturel et ils participent à la régénération de l’écosystème forestier. Des évaluations de plus en plus précises de la situation des feux au Canada aident les gestionnaires des terres à utiliser les connaissances de la science forestière pour réduire les risques de feu de végétation et à optimiser les avantages de tels feux. Un petit nombre de feux consiste alors en des brûlages dirigés par des forestiers autorisés. Le but est de reproduire les processus naturels liés aux feux de végétation. Ils constituent un précieux outil pour les ressources lorsqu’il s’agit d’améliorer les conditions écologiques et d’éliminer l’accumulation excessive de combustibles.</p>\n<p>Cependant, tous les feux de végétation ne peuvent pas être contrôlés. Les organismes responsables des forêts exploitent donc la force du feu naturel pour tirer avantage de ses bénéfices écologiques tout en limitant les dommages et les coûts potentiels.</p>\n",
+    "options": [
+      "faire pousser davantage de bois pour le chauffage.",
+      "financer les recherches sur les bienfaits des feux de végétation.",
+      "respecter le cycle naturel de régénération de la forêt.",
+      "utiliser de manière réfléchie les feux de végétation."
+    ],
+    "correctIndex": 3,
+    "explanation": "Le texte montre que, bien que les feux soient parfois destructeurs, ils ont aussi un rôle naturel et bénéfique pour la forêt. Les gestionnaires utilisent donc des brûlages contrôlés pour en tirer les avantages écologiques tout en limitant les risques. Cela implique une utilisation réfléchie et encadrée des feux de végétation.",
+    "passage_html": "<p>Au Canada, les feux de végétation brûlent en moyenne 2,5 millions d’hectares de forêts par année. Les incendies posent alors un défi pour l’aménagement forestier car ils sont à la fois bénéfiques et dangereux.</p>\n<p>Les feux non-maîtrisés peuvent représenter une menace pour les collectivités et détruire d’importantes quantités de ressources. Toutefois, les incendies sont aussi un phénomène naturel et ils participent à la régénération de l’écosystème forestier. Des évaluations de plus en plus précises de la situation des feux au Canada aident les gestionnaires des terres à utiliser les connaissances de la science forestière pour réduire les risques de feu de végétation et à optimiser les avantages de tels feux. Un petit nombre de feux consiste alors en des brûlages dirigés par des forestiers autorisés. Le but est de reproduire les processus naturels liés aux feux de végétation. Ils constituent un précieux outil pour les ressources lorsqu’il s’agit d’améliorer les conditions écologiques et d’éliminer l’accumulation excessive de combustibles.</p>\n<p>Cependant, tous les feux de végétation ne peuvent pas être contrôlés. Les organismes responsables des forêts exploitent donc la force du feu naturel pour tirer avantage de ses bénéfices écologiques tout en limitant les dommages et les coûts potentiels.</p>\n",
+    "correct_index": 3,
+    "correct_text": "utiliser de manière réfléchie les feux de végétation."
+  },
+  {
+    "number": 35,
+    "prompt": "35.Selon le chercheur Patrick Borel, manger des insectes est",
+    "passage": "L’industrie des insectes en plein fourmillement L’entomophagie, c’est-à-dire le fait de manger des insectes, est déjà répandue dans de nombreux pays. Quelque deux milliards d’habitants sur la planète consomment près de deux mille espèces d’insectes différentes. << Manger moins de viande et davantage de fruits et légumes implique de jouer sur des leviers psychologiques et culturels, insiste le chercheur Patrick Borel. Il faut tout d'abord éduquer les populations à cette consommation. Côté environnement, pas d'hésitation. « Les fermes à insectes présentent de nombreux avantages par rapport aux élevages de porcs et de bovins, explique le chercheur. Les insectes ont besoin de beaucoup moins d'eau, de moins d'espace, ils produisent moins de gaz à effet de serre. Restent les coûts. « L'un des problèmes actuels est le coût du kilo de protéine d'insectes, encore trop élevé », souligne Patrick Borel. La filière est naissante, elle aurait besoin d'un coup de pouce pour devenir compétitive. L'Organisation des Nations Unies pour l'alimentation et l'agriculture, et l'Autorité européenne de sécurité des aliments encouragent l'utilisation des insectes qui peuvent contribuer à la sécurité alimentaire et présentent des bénéfices pour l'environnement. << Mais sur le plan gouvernemental, en France, c'est encore hésitant », conclut Patrick Borel.",
+    "passageHtml": "<p>L’industrie des insectes en plein fourmillement</p>\n<p>L’entomophagie, c’est-à-dire le fait de manger des insectes, est déjà répandue dans de nombreux pays. Quelque deux milliards d’habitants sur la planète consomment près de deux mille espèces d’insectes différentes. &lt;&lt; Manger moins de viande et davantage de fruits et légumes implique de jouer sur des leviers psychologiques et culturels, insiste le chercheur Patrick Borel. Il faut tout d'abord éduquer les populations à cette consommation.\n\nCôté environnement, pas d'hésitation. « Les fermes à insectes présentent de nombreux avantages par rapport aux élevages de porcs et de bovins, explique le chercheur. Les insectes ont besoin de beaucoup moins d'eau, de moins d'espace, ils produisent moins de gaz à effet de serre.\n\nRestent les coûts. « L'un des problèmes actuels est le coût du kilo de protéine d'insectes, encore trop élevé », souligne Patrick Borel. La filière est naissante, elle aurait besoin d'un coup de pouce pour devenir compétitive. L'Organisation des Nations Unies pour l'alimentation et l'agriculture, et l'Autorité européenne de sécurité des aliments encouragent l'utilisation des insectes qui peuvent contribuer à la sécurité alimentaire et présentent des bénéfices pour l'environnement. &lt;&lt; Mais sur le plan gouvernemental, en France, c'est encore hésitant », conclut Patrick Borel.\n\n</p>\n",
+    "options": [
+      "une habitude alimentaire qui suscite un engouement mondial.",
+      "est un mode alimentaire usité qui provoque encore des réticences.",
+      "est un marqueur culturel spécifique aux cultures africaines et asiatiques.",
+      "est une pratique plébiscitée pour ses bienfaits thérapeutiques."
+    ],
+    "correctIndex": 1,
+    "explanation": "Patrick Borel souligne que bien que l’entomophagie soit répandue dans le monde, elle nécessite encore une éducation des populations car elle suscite des réticences, notamment en France où les autorités restent hésitantes. Cela montre que cette pratique est connue mais pas encore pleinement acceptée partout.",
+    "passage_html": "<p>L’industrie des insectes en plein fourmillement</p>\n<p>L’entomophagie, c’est-à-dire le fait de manger des insectes, est déjà répandue dans de nombreux pays. Quelque deux milliards d’habitants sur la planète consomment près de deux mille espèces d’insectes différentes. &lt;&lt; Manger moins de viande et davantage de fruits et légumes implique de jouer sur des leviers psychologiques et culturels, insiste le chercheur Patrick Borel. Il faut tout d'abord éduquer les populations à cette consommation.\n\nCôté environnement, pas d'hésitation. « Les fermes à insectes présentent de nombreux avantages par rapport aux élevages de porcs et de bovins, explique le chercheur. Les insectes ont besoin de beaucoup moins d'eau, de moins d'espace, ils produisent moins de gaz à effet de serre.\n\nRestent les coûts. « L'un des problèmes actuels est le coût du kilo de protéine d'insectes, encore trop élevé », souligne Patrick Borel. La filière est naissante, elle aurait besoin d'un coup de pouce pour devenir compétitive. L'Organisation des Nations Unies pour l'alimentation et l'agriculture, et l'Autorité européenne de sécurité des aliments encouragent l'utilisation des insectes qui peuvent contribuer à la sécurité alimentaire et présentent des bénéfices pour l'environnement. &lt;&lt; Mais sur le plan gouvernemental, en France, c'est encore hésitant », conclut Patrick Borel.\n\n</p>\n",
+    "correct_index": 1,
+    "correct_text": "est un mode alimentaire usité qui provoque encore des réticences."
+  },
+  {
+    "number": 36,
+    "prompt": "36.L’élevage d’insectes",
+    "passage": "L’industrie des insectes en plein fourmillement L’entomophagie, c’est-à-dire le fait de manger des insectes, est déjà répandue dans de nombreux pays. Quelque deux milliards d’habitants sur la planète consomment près de deux mille espèces d’insectes différentes. << Manger moins de viande et davantage de fruits et légumes implique de jouer sur des leviers psychologiques et culturels, insiste le chercheur Patrick Borel. Il faut tout d'abord éduquer les populations à cette consommation. Côté environnement, pas d'hésitation. « Les fermes à insectes présentent de nombreux avantages par rapport aux élevages de porcs et de bovins, explique le chercheur. Les insectes ont besoin de beaucoup moins d'eau, de moins d'espace, ils produisent moins de gaz à effet de serre. Restent les coûts. « L'un des problèmes actuels est le coût du kilo de protéine d'insectes, encore trop élevé », souligne Patrick Borel. La filière est naissante, elle aurait besoin d'un coup de pouce pour devenir compétitive. L'Organisation des Nations Unies pour l'alimentation et l'agriculture, et l'Autorité européenne de sécurité des aliments encouragent l'utilisation des insectes qui peuvent contribuer à la sécurité alimentaire et présentent des bénéfices pour l'environnement. << Mais sur le plan gouvernemental, en France, c'est encore hésitant », conclut Patrick Borel.",
+    "passageHtml": "<p>L’industrie des insectes en plein fourmillement</p>\n<p>L’entomophagie, c’est-à-dire le fait de manger des insectes, est déjà répandue dans de nombreux pays. Quelque deux milliards d’habitants sur la planète consomment près de deux mille espèces d’insectes différentes. &lt;&lt; Manger moins de viande et davantage de fruits et légumes implique de jouer sur des leviers psychologiques et culturels, insiste le chercheur Patrick Borel. Il faut tout d'abord éduquer les populations à cette consommation.\n\nCôté environnement, pas d'hésitation. « Les fermes à insectes présentent de nombreux avantages par rapport aux élevages de porcs et de bovins, explique le chercheur. Les insectes ont besoin de beaucoup moins d'eau, de moins d'espace, ils produisent moins de gaz à effet de serre.\n\nRestent les coûts. « L'un des problèmes actuels est le coût du kilo de protéine d'insectes, encore trop élevé », souligne Patrick Borel. La filière est naissante, elle aurait besoin d'un coup de pouce pour devenir compétitive. L'Organisation des Nations Unies pour l'alimentation et l'agriculture, et l'Autorité européenne de sécurité des aliments encouragent l'utilisation des insectes qui peuvent contribuer à la sécurité alimentaire et présentent des bénéfices pour l'environnement. &lt;&lt; Mais sur le plan gouvernemental, en France, c'est encore hésitant », conclut Patrick Borel.\n\n</p>\n",
+    "options": [
+      "est encouragé par les associations d'agriculteurs.",
+      "présente un intérêt écologique évident.",
+      "permet de produire des protéines bon marché.",
+      "peut se développer sans aide financière."
+    ],
+    "correctIndex": 1,
+    "explanation": "Le texte indique que les insectes nécessitent moins d’eau, moins d’espace et produisent moins de gaz à effet de serre que les élevages traditionnels. Ces éléments montrent clairement les avantages écologiques de l’élevage d’insectes. En revanche, il est aussi précisé que le coût reste élevé et que la filière a besoin de soutien, ce qui exclut les autres propositions.",
+    "passage_html": "<p>L’industrie des insectes en plein fourmillement</p>\n<p>L’entomophagie, c’est-à-dire le fait de manger des insectes, est déjà répandue dans de nombreux pays. Quelque deux milliards d’habitants sur la planète consomment près de deux mille espèces d’insectes différentes. &lt;&lt; Manger moins de viande et davantage de fruits et légumes implique de jouer sur des leviers psychologiques et culturels, insiste le chercheur Patrick Borel. Il faut tout d'abord éduquer les populations à cette consommation.\n\nCôté environnement, pas d'hésitation. « Les fermes à insectes présentent de nombreux avantages par rapport aux élevages de porcs et de bovins, explique le chercheur. Les insectes ont besoin de beaucoup moins d'eau, de moins d'espace, ils produisent moins de gaz à effet de serre.\n\nRestent les coûts. « L'un des problèmes actuels est le coût du kilo de protéine d'insectes, encore trop élevé », souligne Patrick Borel. La filière est naissante, elle aurait besoin d'un coup de pouce pour devenir compétitive. L'Organisation des Nations Unies pour l'alimentation et l'agriculture, et l'Autorité européenne de sécurité des aliments encouragent l'utilisation des insectes qui peuvent contribuer à la sécurité alimentaire et présentent des bénéfices pour l'environnement. &lt;&lt; Mais sur le plan gouvernemental, en France, c'est encore hésitant », conclut Patrick Borel.\n\n</p>\n",
+    "correct_index": 1,
+    "correct_text": "présente un intérêt écologique évident."
+  },
+  {
+    "number": 37,
+    "prompt": "37.L’accès en ligne aux services administratifs",
+    "passage": "Maltraitance institutionnelle Conduite à marche forcée, la numérisation de l’accès aux services publics s’applique désormais à des démarches aussi indispensables qu’une demande d’état civil, le règlement d’un impôt, l’obtention d’un permis de séjour. Pourtant, l’obligation de recourir à Internet quotidiennement implique un effort particulier pour ceux qui sont les moins en mesure de le fournir faute de matériel, de savoirs informatiques ou d’assistance des proches. Dès les premiers mots du rapport qu’elle consacre au rôle croissant du numérique dans la relation entre l’administration et ses usagers, la défenseuse des droits Claire Hédon donne le ton: « Dans les permanences de nos délégués territoriaux arrivent des personnes épuisées et désespérées, qui font part de leur soulagement à pouvoir, enfin parler à quelqu’un en chair et en os. » Les plus en difficulté sont souvent les personnes âgées, les ruraux, les non diplômés, les étrangers. Inversement les cadres, hauts revenus et diplômés du supérieur sont bien équipés en ordinateurs, smartphones et recourent volontiers à l’administration numérique. En somme, plus une personne affronte une situation de précarité sociale, plus il lui est difficile d’accéder à ses droits, à ses prestations, aux services publics. Observant que la situation tend à se dégrader, Mme Hédon rappelle que nul ne peut être privé de ses droits au motif qu’il ne recourt pas au numérique lors de ses échanges avec l’administration. Car pour beaucoup, la dématérialisation forcée n’a pas représenté une simplification mais une forme de maltraitance institutionnelle.",
+    "passageHtml": "<p>Maltraitance institutionnelle</p>\n<p>Conduite à marche forcée, la numérisation de l’accès aux services publics s’applique désormais à des démarches aussi indispensables qu’une demande d’état civil, le règlement d’un impôt, l’obtention d’un permis de séjour. Pourtant, l’obligation de recourir à Internet quotidiennement implique un effort particulier pour ceux qui sont les moins en mesure de le fournir faute de matériel, de savoirs informatiques ou d’assistance des proches.</p>\n<p>Dès les premiers mots du rapport qu’elle consacre au rôle croissant du numérique dans la relation entre l’administration et ses usagers, la défenseuse des droits Claire Hédon donne le ton: « Dans les permanences de nos délégués territoriaux arrivent des personnes épuisées et désespérées, qui font part de leur soulagement à pouvoir, enfin parler à quelqu’un en chair et en os. »</p>\n<p>Les plus en difficulté sont souvent les personnes âgées, les ruraux, les non diplômés, les étrangers. Inversement les cadres, hauts revenus et diplômés du supérieur sont bien équipés en ordinateurs, smartphones et recourent volontiers à l’administration numérique. En somme, plus une personne affronte une situation de précarité sociale, plus il lui est difficile d’accéder à ses droits, à ses prestations, aux services publics. Observant que la situation tend à se dégrader, Mme Hédon rappelle que nul ne peut être privé de ses droits au motif qu’il ne recourt pas au numérique lors de ses échanges avec l’administration. Car pour beaucoup, la dématérialisation forcée n’a pas représenté une simplification mais une forme de maltraitance institutionnelle.</p>\n",
+    "options": [
+      "est plébiscité par la plus grande partie de la population française.",
+      "complexifie les démarches pour certaines catégories d'usagers.",
+      "justifie des suppressions de postes dans la fonction publique.",
+      "motive les citoyens à développer leurs compétences informatiques."
+    ],
+    "correctIndex": 1,
+    "explanation": "Le texte insiste sur les difficultés rencontrées par les personnes âgées, les ruraux, les non diplômés et les étrangers face à la numérisation obligatoire des services publics, qui complique leur accès aux droits et services. Ce n'est donc pas un plébiscite général, mais un obstacle pour une partie de la population.",
+    "passage_html": "<p>Maltraitance institutionnelle</p>\n<p>Conduite à marche forcée, la numérisation de l’accès aux services publics s’applique désormais à des démarches aussi indispensables qu’une demande d’état civil, le règlement d’un impôt, l’obtention d’un permis de séjour. Pourtant, l’obligation de recourir à Internet quotidiennement implique un effort particulier pour ceux qui sont les moins en mesure de le fournir faute de matériel, de savoirs informatiques ou d’assistance des proches.</p>\n<p>Dès les premiers mots du rapport qu’elle consacre au rôle croissant du numérique dans la relation entre l’administration et ses usagers, la défenseuse des droits Claire Hédon donne le ton: « Dans les permanences de nos délégués territoriaux arrivent des personnes épuisées et désespérées, qui font part de leur soulagement à pouvoir, enfin parler à quelqu’un en chair et en os. »</p>\n<p>Les plus en difficulté sont souvent les personnes âgées, les ruraux, les non diplômés, les étrangers. Inversement les cadres, hauts revenus et diplômés du supérieur sont bien équipés en ordinateurs, smartphones et recourent volontiers à l’administration numérique. En somme, plus une personne affronte une situation de précarité sociale, plus il lui est difficile d’accéder à ses droits, à ses prestations, aux services publics. Observant que la situation tend à se dégrader, Mme Hédon rappelle que nul ne peut être privé de ses droits au motif qu’il ne recourt pas au numérique lors de ses échanges avec l’administration. Car pour beaucoup, la dématérialisation forcée n’a pas représenté une simplification mais une forme de maltraitance institutionnelle.</p>\n",
+    "correct_index": 1,
+    "correct_text": "complexifie les démarches pour certaines catégories d'usagers."
+  },
+  {
+    "number": 38,
+    "prompt": "38.La défenseure des droits dénonce",
+    "passage": "Maltraitance institutionnelle Conduite à marche forcée, la numérisation de l’accès aux services publics s’applique désormais à des démarches aussi indispensables qu’une demande d’état civil, le règlement d’un impôt, l’obtention d’un permis de séjour. Pourtant, l’obligation de recourir à Internet quotidiennement implique un effort particulier pour ceux qui sont les moins en mesure de le fournir faute de matériel, de savoirs informatiques ou d’assistance des proches. Dès les premiers mots du rapport qu’elle consacre au rôle croissant du numérique dans la relation entre l’administration et ses usagers, la défenseuse des droits Claire Hédon donne le ton: « Dans les permanences de nos délégués territoriaux arrivent des personnes épuisées et désespérées, qui font part de leur soulagement à pouvoir, enfin parler à quelqu’un en chair et en os. » Les plus en difficulté sont souvent les personnes âgées, les ruraux, les non diplômés, les étrangers. Inversement les cadres, hauts revenus et diplômés du supérieur sont bien équipés en ordinateurs, smartphones et recourent volontiers à l’administration numérique. En somme, plus une personne affronte une situation de précarité sociale, plus il lui est difficile d’accéder à ses droits, à ses prestations, aux services publics. Observant que la situation tend à se dégrader, Mme Hédon rappelle que nul ne peut être privé de ses droits au motif qu’il ne recourt pas au numérique lors de ses échanges avec l’administration. Car pour beaucoup, la dématérialisation forcée n’a pas représenté une simplification mais une forme de maltraitance institutionnelle.",
+    "passageHtml": "<p>Maltraitance institutionnelle</p>\n<p>Conduite à marche forcée, la numérisation de l’accès aux services publics s’applique désormais à des démarches aussi indispensables qu’une demande d’état civil, le règlement d’un impôt, l’obtention d’un permis de séjour. Pourtant, l’obligation de recourir à Internet quotidiennement implique un effort particulier pour ceux qui sont les moins en mesure de le fournir faute de matériel, de savoirs informatiques ou d’assistance des proches.</p>\n<p>Dès les premiers mots du rapport qu’elle consacre au rôle croissant du numérique dans la relation entre l’administration et ses usagers, la défenseuse des droits Claire Hédon donne le ton: « Dans les permanences de nos délégués territoriaux arrivent des personnes épuisées et désespérées, qui font part de leur soulagement à pouvoir, enfin parler à quelqu’un en chair et en os. »</p>\n<p>Les plus en difficulté sont souvent les personnes âgées, les ruraux, les non diplômés, les étrangers. Inversement les cadres, hauts revenus et diplômés du supérieur sont bien équipés en ordinateurs, smartphones et recourent volontiers à l’administration numérique. En somme, plus une personne affronte une situation de précarité sociale, plus il lui est difficile d’accéder à ses droits, à ses prestations, aux services publics. Observant que la situation tend à se dégrader, Mme Hédon rappelle que nul ne peut être privé de ses droits au motif qu’il ne recourt pas au numérique lors de ses échanges avec l’administration. Car pour beaucoup, la dématérialisation forcée n’a pas représenté une simplification mais une forme de maltraitance institutionnelle.</p>\n",
+    "options": [
+      "la fragilisation accrue des personnes en difficulté.",
+      "la complexité d'usage de la plateforme numérique.",
+      "l'insuffisance de l'accueil dans les centres administratifs.",
+      "les dépenses liées à l'achat de matériel pour les particuliers."
+    ],
+    "correctIndex": 0,
+    "explanation": "Claire Hédon met en avant que les plus précaires (personnes âgées, étrangers, non diplômés, ruraux) sont désavantagés par la dématérialisation. Elle parle même de maltraitance institutionnelle, car ces personnes ont plus de mal à accéder à leurs droits. Ce n’est donc pas seulement une question de technologie ou d’accueil, mais de fragilisation sociale accrue liée à l’exclusion numérique.",
+    "passage_html": "<p>Maltraitance institutionnelle</p>\n<p>Conduite à marche forcée, la numérisation de l’accès aux services publics s’applique désormais à des démarches aussi indispensables qu’une demande d’état civil, le règlement d’un impôt, l’obtention d’un permis de séjour. Pourtant, l’obligation de recourir à Internet quotidiennement implique un effort particulier pour ceux qui sont les moins en mesure de le fournir faute de matériel, de savoirs informatiques ou d’assistance des proches.</p>\n<p>Dès les premiers mots du rapport qu’elle consacre au rôle croissant du numérique dans la relation entre l’administration et ses usagers, la défenseuse des droits Claire Hédon donne le ton: « Dans les permanences de nos délégués territoriaux arrivent des personnes épuisées et désespérées, qui font part de leur soulagement à pouvoir, enfin parler à quelqu’un en chair et en os. »</p>\n<p>Les plus en difficulté sont souvent les personnes âgées, les ruraux, les non diplômés, les étrangers. Inversement les cadres, hauts revenus et diplômés du supérieur sont bien équipés en ordinateurs, smartphones et recourent volontiers à l’administration numérique. En somme, plus une personne affronte une situation de précarité sociale, plus il lui est difficile d’accéder à ses droits, à ses prestations, aux services publics. Observant que la situation tend à se dégrader, Mme Hédon rappelle que nul ne peut être privé de ses droits au motif qu’il ne recourt pas au numérique lors de ses échanges avec l’administration. Car pour beaucoup, la dématérialisation forcée n’a pas représenté une simplification mais une forme de maltraitance institutionnelle.</p>\n",
+    "correct_index": 0,
+    "correct_text": "la fragilisation accrue des personnes en difficulté."
+  },
+  {
+    "number": 39,
+    "prompt": "39.Pour endiguer la crise écologique",
+    "passage": "Face à l’urgence climatique, une sainte alliance mondiale s’est nouée autour d’une conviction. Celle d’un grand basculement du monde en ligne pour le bien de la planète. “À tel point que l’on considère de plus en plus qu’il ne sera pas possible de maîtriser le changement climatique sans un recours massif au numérique”, souligne l’association The Shift Project, qui ne partage pas ce point de vue. Une nouvelle doctrine promeut le salut par les villes “intelligentes”, bourrées de capteurs et de véhicules électriques autonomes. Cette croyance peut compter sur d’efficaces partisans pour qui « les émissions évitées via l’utilisation des technologies de l’information et de la communication sont près de dix fois plus importantes que celles générées par le déploiement de ces technologies ». Internet modèle un monde où l’activité humaine stricto sensu n’est plus la seule à animer l’univers numérique. « Les ordinateurs et objets communiquent entre eux sans intervention humaine. La production de données n’est plus cantonnée à une action de notre part », confirme Mike Hazas, professeur à l’université de Lancaster. Ce phénomène génère bien entendu un impact environnemental… sans que nous soyons capables de le calculer, voire de le contrôler. Une question dérangeante se pose : en fait d’activité numérique, les robots pourraient-ils laisser un jour une trace écologique plus profonde encore que celle des humains ? Quels seront les impacts écologiques d’un monde dans lequel des essaims de véhicules autonomes marauderont, vides, à travers des cités endormies, et où des armadas de logiciels en découdront sur le Web, vingt-quatre heures par jour, tandis que nous vaquerons à nos loisirs ? Ils seront colossaux – probablement plus considérables que l’ensemble de la pollution numérique d’origine humaine. Aussi, se concentrer sur les répercussions de nos comportements numériques risque de s’avérer vain et illusoire.",
+    "passageHtml": "<p>Face à l’urgence climatique, une sainte alliance mondiale s’est nouée autour d’une conviction. Celle d’un grand basculement du monde en ligne pour le bien de la planète. “À tel point que l’on considère de plus en plus qu’il ne sera pas possible de maîtriser le changement climatique sans un recours massif au numérique”, souligne l’association The Shift Project, qui ne partage pas ce point de vue. Une nouvelle doctrine promeut le salut par les villes “intelligentes”, bourrées de capteurs et de véhicules électriques autonomes. Cette croyance peut compter sur d’efficaces partisans pour qui « les émissions évitées via l’utilisation des technologies de l’information et de la communication sont près de dix fois plus importantes que celles générées par le déploiement de ces technologies ».</p>\n<p>Internet modèle un monde où l’activité humaine stricto sensu n’est plus la seule à animer l’univers numérique. « Les ordinateurs et objets communiquent entre eux sans intervention humaine. La production de données n’est plus cantonnée à une action de notre part », confirme Mike Hazas, professeur à l’université de Lancaster. Ce phénomène génère bien entendu un impact environnemental… sans que nous soyons capables de le calculer, voire de le contrôler. Une question dérangeante se pose : en fait d’activité numérique, les robots pourraient-ils laisser un jour une trace écologique plus profonde encore que celle des humains ?</p>\n<p>Quels seront les impacts écologiques d’un monde dans lequel des essaims de véhicules autonomes marauderont, vides, à travers des cités endormies, et où des armadas de logiciels en découdront sur le Web, vingt-quatre heures par jour, tandis que nous vaquerons à nos loisirs ? Ils seront colossaux – probablement plus considérables que l’ensemble de la pollution numérique d’origine humaine. Aussi, se concentrer sur les répercussions de nos comportements numériques risque de s’avérer vain et illusoire.</p>\n",
+    "options": [
+      "L'intelligence artificielle est porteuse d'espoir.",
+      "L'usage des nouvelles technologies est un leurre.",
+      "La mise en retrait de l'homme est indispensable.",
+      "Les pratiques numériques sont à reconsidérer."
+    ],
+    "correctIndex": 3,
+    "explanation": "Le texte souligne que le recours massif au numérique ne suffit pas à régler la crise climatique et que l’impact écologique des technologies est important et difficile à contrôler. Il invite donc à repenser et ajuster nos usages numériques pour limiter cet impact.",
+    "passage_html": "<p>Face à l’urgence climatique, une sainte alliance mondiale s’est nouée autour d’une conviction. Celle d’un grand basculement du monde en ligne pour le bien de la planète. “À tel point que l’on considère de plus en plus qu’il ne sera pas possible de maîtriser le changement climatique sans un recours massif au numérique”, souligne l’association The Shift Project, qui ne partage pas ce point de vue. Une nouvelle doctrine promeut le salut par les villes “intelligentes”, bourrées de capteurs et de véhicules électriques autonomes. Cette croyance peut compter sur d’efficaces partisans pour qui « les émissions évitées via l’utilisation des technologies de l’information et de la communication sont près de dix fois plus importantes que celles générées par le déploiement de ces technologies ».</p>\n<p>Internet modèle un monde où l’activité humaine stricto sensu n’est plus la seule à animer l’univers numérique. « Les ordinateurs et objets communiquent entre eux sans intervention humaine. La production de données n’est plus cantonnée à une action de notre part », confirme Mike Hazas, professeur à l’université de Lancaster. Ce phénomène génère bien entendu un impact environnemental… sans que nous soyons capables de le calculer, voire de le contrôler. Une question dérangeante se pose : en fait d’activité numérique, les robots pourraient-ils laisser un jour une trace écologique plus profonde encore que celle des humains ?</p>\n<p>Quels seront les impacts écologiques d’un monde dans lequel des essaims de véhicules autonomes marauderont, vides, à travers des cités endormies, et où des armadas de logiciels en découdront sur le Web, vingt-quatre heures par jour, tandis que nous vaquerons à nos loisirs ? Ils seront colossaux – probablement plus considérables que l’ensemble de la pollution numérique d’origine humaine. Aussi, se concentrer sur les répercussions de nos comportements numériques risque de s’avérer vain et illusoire.</p>\n",
+    "correct_index": 3,
+    "correct_text": "Les pratiques numériques sont à reconsidérer."
+  },
+  {
+    "number": 40,
+    "prompt": "40.L’auteur dénonce :",
+    "passage": "Face à l’urgence climatique, une sainte alliance mondiale s’est nouée autour d’une conviction. Celle d’un grand basculement du monde en ligne pour le bien de la planète. “À tel point que l’on considère de plus en plus qu’il ne sera pas possible de maîtriser le changement climatique sans un recours massif au numérique”, souligne l’association The Shift Project, qui ne partage pas ce point de vue. Une nouvelle doctrine promeut le salut par les villes “intelligentes”, bourrées de capteurs et de véhicules électriques autonomes. Cette croyance peut compter sur d’efficaces partisans pour qui « les émissions évitées via l’utilisation des technologies de l’information et de la communication sont près de dix fois plus importantes que celles générées par le déploiement de ces technologies ». Internet modèle un monde où l’activité humaine stricto sensu n’est plus la seule à animer l’univers numérique. « Les ordinateurs et objets communiquent entre eux sans intervention humaine. La production de données n’est plus cantonnée à une action de notre part », confirme Mike Hazas, professeur à l’université de Lancaster. Ce phénomène génère bien entendu un impact environnemental… sans que nous soyons capables de le calculer, voire de le contrôler. Une question dérangeante se pose : en fait d’activité numérique, les robots pourraient-ils laisser un jour une trace écologique plus profonde encore que celle des humains ? Quels seront les impacts écologiques d’un monde dans lequel des essaims de véhicules autonomes marauderont, vides, à travers des cités endormies, et où des armadas de logiciels en découdront sur le Web, vingt-quatre heures par jour, tandis que nous vaquerons à nos loisirs ? Ils seront colossaux – probablement plus considérables que l’ensemble de la pollution numérique d’origine humaine. Aussi, se concentrer sur les répercussions de nos comportements numériques risque de s’avérer vain et illusoire.",
+    "passageHtml": "<p>Face à l’urgence climatique, une sainte alliance mondiale s’est nouée autour d’une conviction. Celle d’un grand basculement du monde en ligne pour le bien de la planète. “À tel point que l’on considère de plus en plus qu’il ne sera pas possible de maîtriser le changement climatique sans un recours massif au numérique”, souligne l’association The Shift Project, qui ne partage pas ce point de vue. Une nouvelle doctrine promeut le salut par les villes “intelligentes”, bourrées de capteurs et de véhicules électriques autonomes. Cette croyance peut compter sur d’efficaces partisans pour qui « les émissions évitées via l’utilisation des technologies de l’information et de la communication sont près de dix fois plus importantes que celles générées par le déploiement de ces technologies ».</p>\n<p>Internet modèle un monde où l’activité humaine stricto sensu n’est plus la seule à animer l’univers numérique. « Les ordinateurs et objets communiquent entre eux sans intervention humaine. La production de données n’est plus cantonnée à une action de notre part », confirme Mike Hazas, professeur à l’université de Lancaster. Ce phénomène génère bien entendu un impact environnemental… sans que nous soyons capables de le calculer, voire de le contrôler. Une question dérangeante se pose : en fait d’activité numérique, les robots pourraient-ils laisser un jour une trace écologique plus profonde encore que celle des humains ?</p>\n<p>Quels seront les impacts écologiques d’un monde dans lequel des essaims de véhicules autonomes marauderont, vides, à travers des cités endormies, et où des armadas de logiciels en découdront sur le Web, vingt-quatre heures par jour, tandis que nous vaquerons à nos loisirs ? Ils seront colossaux – probablement plus considérables que l’ensemble de la pollution numérique d’origine humaine. Aussi, se concentrer sur les répercussions de nos comportements numériques risque de s’avérer vain et illusoire.</p>\n",
+    "options": [
+      "la pollution générée par les intelligences artificielles.",
+      "l'usage immoral fait des intelligences artificielles.",
+      "les contradictions dans les études sur les intelligences artificielles.",
+      "la pensée unique sur les intelligences artificielles."
+    ],
+    "correctIndex": 0,
+    "explanation": "Le texte critique l’impact environnemental du numérique, en particulier des technologies autonomes comme les véhicules intelligents et les logiciels tournant en continu. Il remet en question l’idée que le numérique soit automatiquement bénéfique pour le climat, et alerte sur la pollution invisible et incontrôlée que pourraient engendrer ces systèmes, y compris l’IA.",
+    "passage_html": "<p>Face à l’urgence climatique, une sainte alliance mondiale s’est nouée autour d’une conviction. Celle d’un grand basculement du monde en ligne pour le bien de la planète. “À tel point que l’on considère de plus en plus qu’il ne sera pas possible de maîtriser le changement climatique sans un recours massif au numérique”, souligne l’association The Shift Project, qui ne partage pas ce point de vue. Une nouvelle doctrine promeut le salut par les villes “intelligentes”, bourrées de capteurs et de véhicules électriques autonomes. Cette croyance peut compter sur d’efficaces partisans pour qui « les émissions évitées via l’utilisation des technologies de l’information et de la communication sont près de dix fois plus importantes que celles générées par le déploiement de ces technologies ».</p>\n<p>Internet modèle un monde où l’activité humaine stricto sensu n’est plus la seule à animer l’univers numérique. « Les ordinateurs et objets communiquent entre eux sans intervention humaine. La production de données n’est plus cantonnée à une action de notre part », confirme Mike Hazas, professeur à l’université de Lancaster. Ce phénomène génère bien entendu un impact environnemental… sans que nous soyons capables de le calculer, voire de le contrôler. Une question dérangeante se pose : en fait d’activité numérique, les robots pourraient-ils laisser un jour une trace écologique plus profonde encore que celle des humains ?</p>\n<p>Quels seront les impacts écologiques d’un monde dans lequel des essaims de véhicules autonomes marauderont, vides, à travers des cités endormies, et où des armadas de logiciels en découdront sur le Web, vingt-quatre heures par jour, tandis que nous vaquerons à nos loisirs ? Ils seront colossaux – probablement plus considérables que l’ensemble de la pollution numérique d’origine humaine. Aussi, se concentrer sur les répercussions de nos comportements numériques risque de s’avérer vain et illusoire.</p>\n",
+    "correct_index": 0,
+    "correct_text": "la pollution générée par les intelligences artificielles."
+  }
+]

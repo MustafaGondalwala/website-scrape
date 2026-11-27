@@ -1,0 +1,682 @@
+[
+  {
+    "number": 1,
+    "prompt": "1.Ce document est…",
+    "passage": "John Smith Gérant Connor’s Café 021 123 4567 0800 475 477 john@connorscafe.co.nz 55 rue Colombo, centre-ville connorscafe.com",
+    "passageHtml": "<p>John Smith</p>\n<p> Gérant<br>\n Connor’s Café<br>\n 021 123 4567<br>\n 0800 475 477<br>\n john@connorscafe.co.nz<br>\n 55 rue Colombo, centre-ville<br>\n connorscafe.com</p>\n",
+    "options": [
+      "une petite annonce.",
+      "une carte de visite.",
+      "un billet d'avion.",
+      "une carte d'invitation."
+    ],
+    "correctIndex": 1,
+    "explanation": "Le document contient des informations de contact professionnelles telles que le nom, le poste, le numéro de téléphone, l'adresse email et l'adresse physique d'un café. Cela correspond à une carte de visite.",
+    "passage_html": "<p>John Smith</p>\n<p> Gérant<br>\n Connor’s Café<br>\n 021 123 4567<br>\n 0800 475 477<br>\n john@connorscafe.co.nz<br>\n 55 rue Colombo, centre-ville<br>\n connorscafe.com</p>\n",
+    "correct_index": 1,
+    "correct_text": "une carte de visite."
+  },
+  {
+    "number": 2,
+    "prompt": "2.On peut lire cette information…",
+    "passage": "Confiture de fraise Ingrédients : fraises (50%), sucre (40%), pectine de fruits, acide citrique. Préparé en France par ConfiPot’ À conserver au frais après ouverture",
+    "passageHtml": "<p>Confiture de fraise</p>\n<p> Ingrédients : fraises (50%), sucre (40%), pectine de fruits, acide citrique.<br>\n Préparé en France par ConfiPot’<br>\n À conserver au frais après ouverture</p>\n",
+    "options": [
+      "sur une porte de magasin.",
+      "sur une carte de restaurant.",
+      "sur un billet de train.",
+      "sur un produit alimentaire."
+    ],
+    "correctIndex": 3,
+    "explanation": "Cette information est typiquement trouvée sur l'étiquette d'un produit alimentaire, comme un pot de confiture.",
+    "passage_html": "<p>Confiture de fraise</p>\n<p> Ingrédients : fraises (50%), sucre (40%), pectine de fruits, acide citrique.<br>\n Préparé en France par ConfiPot’<br>\n À conserver au frais après ouverture</p>\n",
+    "correct_index": 3,
+    "correct_text": "sur un produit alimentaire."
+  },
+  {
+    "number": 3,
+    "prompt": "3.L’auteur de ce courriel souhaite…",
+    "passage": "À partir de : a.darel@sgc-media.com A: Moi, 5 autres TEFCanada.info Bonjour Jacques, Je ne pourrai pas assister à la réunion de vendredi 26 janvier, car le directeur général souhaite me voir pour parler du bilan 2023. Peut-on la faire lundi 29 janvier ? J’ai aussi besoin de ton aide: pourrais-tu m’envoyer ton rapport sur la qualité du service à la clientèle ? Il me faut ces informations pour la réunion avec M. Bertrand. Aurélien Darel Directeur des relations clients",
+    "passageHtml": "<p>À partir de : a.darel@sgc-media.com<br>\n A: Moi, 5 autres</p>\n<p> TEFCanada.info</p>\n<p>Bonjour Jacques,</p>\n<p>Je ne pourrai pas assister à la réunion de vendredi 26 janvier, car le directeur général souhaite me voir pour parler du bilan 2023. Peut-on la faire lundi 29 janvier ?</p>\n<p>J’ai aussi besoin de ton aide: pourrais-tu m’envoyer ton rapport sur la qualité du service à la clientèle ? Il me faut ces informations pour la réunion avec M. Bertrand.</p>\n<p>Aurélien Darel<br>\n Directeur des relations clients</p>\n",
+    "options": [
+      "confirmer un rendez-vous.",
+      "donner accès à l'intranet.",
+      "confirmer la tenue d'une réunion.",
+      "reporter une réunion."
+    ],
+    "correctIndex": 3,
+    "explanation": "L'auteur indique qu'il ne pourra pas assister à la réunion du 26 janvier et propose de la reporter au 29 janvier, ce qui montre qu'il souhaite reporter une réunion.",
+    "passage_html": "<p>À partir de : a.darel@sgc-media.com<br>\n A: Moi, 5 autres</p>\n<p> TEFCanada.info</p>\n<p>Bonjour Jacques,</p>\n<p>Je ne pourrai pas assister à la réunion de vendredi 26 janvier, car le directeur général souhaite me voir pour parler du bilan 2023. Peut-on la faire lundi 29 janvier ?</p>\n<p>J’ai aussi besoin de ton aide: pourrais-tu m’envoyer ton rapport sur la qualité du service à la clientèle ? Il me faut ces informations pour la réunion avec M. Bertrand.</p>\n<p>Aurélien Darel<br>\n Directeur des relations clients</p>\n",
+    "correct_index": 3,
+    "correct_text": "reporter une réunion."
+  },
+  {
+    "number": 4,
+    "prompt": "4.Ce document annonce…",
+    "passage": "À partir du 15 février, nous introduisons un nouveau système de rotation des places de parking pour améliorer l’équité. Chaque semaine, vous disposerez d’une place réservée qui sera ensuite attribuée à un autre collègue. Cette mesure vise à optimiser l’utilisation des places disponibles. Merci d’avance pour votre compréhension et collaboration pendant cette transition. N’hésitez pas à nous contacter pour toute question.",
+    "passageHtml": "<p>À partir du 15 février, nous introduisons un nouveau système de rotation des places de parking pour améliorer l’équité. Chaque semaine, vous disposerez d’une place réservée qui sera ensuite attribuée à un autre collègue. Cette mesure vise à optimiser l’utilisation des places disponibles. Merci d’avance pour votre compréhension et collaboration pendant cette transition. N’hésitez pas à nous contacter pour toute question.</p>\n",
+    "options": [
+      "l'inauguration d'un nouveau parking.",
+      "l'augmentation des places de stationnement disponibles.",
+      "des changements dans la politique de stationnement.",
+      "la collaboration entre certains employés."
+    ],
+    "correctIndex": 2,
+    "explanation": "Le texte annonce l'introduction d'un nouveau système de rotation des places de parking, ce qui indique des changements dans la politique de stationnement.",
+    "passage_html": "<p>À partir du 15 février, nous introduisons un nouveau système de rotation des places de parking pour améliorer l’équité. Chaque semaine, vous disposerez d’une place réservée qui sera ensuite attribuée à un autre collègue. Cette mesure vise à optimiser l’utilisation des places disponibles. Merci d’avance pour votre compréhension et collaboration pendant cette transition. N’hésitez pas à nous contacter pour toute question.</p>\n",
+    "correct_index": 2,
+    "correct_text": "des changements dans la politique de stationnement."
+  },
+  {
+    "number": 5,
+    "prompt": "5.Faïza Bensaïd…",
+    "passage": "Félicitations à Faïza Bensaïd, lauréate 2023 du prix littéraire “Envol” ! Son roman intitulé “Hécatombe” a captivé le jury par sa créativité et sa profondeur. Nous applaudissons son talent remarquable et sa contribution significative à la littérature. Un grand merci à tous les participants pour leurs soumissions de qualité. Nous sommes ravis de célébrer l’excellence littéraire et nous sommes impatients de découvrir davantage de chefs-d’œuvre à l’avenir.",
+    "passageHtml": "<p>Félicitations à Faïza Bensaïd, lauréate 2023 du prix littéraire “Envol” ! Son roman intitulé “Hécatombe” a captivé le jury par sa créativité et sa profondeur. Nous applaudissons son talent remarquable et sa contribution significative à la littérature. Un grand merci à tous les participants pour leurs soumissions de qualité. Nous sommes ravis de célébrer l’excellence littéraire et nous sommes impatients de découvrir davantage de chefs-d’œuvre à l’avenir.</p>\n",
+    "options": [
+      "annonce la sortie de son roman.",
+      "a gagné un concours littéraire.",
+      "a écrit l'œuvre littéraire \"Envol\".",
+      "remercie les participants."
+    ],
+    "correctIndex": 1,
+    "explanation": "Le texte félicite Faïza Bensaïd pour avoir remporté le prix littéraire \"Envol\" en 2023, ce qui signifie qu'elle a gagné un concours littéraire.",
+    "passage_html": "<p>Félicitations à Faïza Bensaïd, lauréate 2023 du prix littéraire “Envol” ! Son roman intitulé “Hécatombe” a captivé le jury par sa créativité et sa profondeur. Nous applaudissons son talent remarquable et sa contribution significative à la littérature. Un grand merci à tous les participants pour leurs soumissions de qualité. Nous sommes ravis de célébrer l’excellence littéraire et nous sommes impatients de découvrir davantage de chefs-d’œuvre à l’avenir.</p>\n",
+    "correct_index": 1,
+    "correct_text": "a gagné un concours littéraire."
+  },
+  {
+    "number": 6,
+    "prompt": "6.Dans ce film, la réalisatrice décrit…",
+    "passage": "“Échos de l’Ombre” Enseignante dévouée, Madame Lambert défie le système éducatif défaillant pour inspirer ses élèves défavorisés. Alors qu’elle lutte pour éveiller leur potentiel, des forces extérieures menacent son engagement. Parviendra-t-elle à devenir le catalyseur d’une révolution silencieuse, unissant ses élèves pour leur forger un avenir meilleur ? La réalisatrice Jeanne Demarais explore les disparités éducatives et les défis rencontrés par les communautés marginalisées, mettant en lumière le pouvoir transformateur de l’éducation dans une société confrontée aux inégalités.",
+    "passageHtml": "<p>“Échos de l’Ombre”</p>\n<p>Enseignante dévouée, Madame Lambert défie le système éducatif défaillant pour inspirer ses élèves défavorisés. Alors qu’elle lutte pour éveiller leur potentiel, des forces extérieures menacent son engagement. Parviendra-t-elle à devenir le catalyseur d’une révolution silencieuse, unissant ses élèves pour leur forger un avenir meilleur ?</p>\n<p>La réalisatrice Jeanne Demarais explore les disparités éducatives et les défis rencontrés par les communautés marginalisées, mettant en lumière le pouvoir transformateur de l’éducation dans une société confrontée aux inégalités.</p>\n",
+    "options": [
+      "l'impact des discriminations sociales sur l'accès à l'éducation.",
+      "les jeunes à haut potentiel.",
+      "la disparition de l'éducation.",
+      "la révolte de Madame Lambert et de ses élèves."
+    ],
+    "correctIndex": 0,
+    "explanation": "Le film explore les disparités éducatives et les défis des communautés marginalisées, ce qui montre que la réalisatrice décrit l'impact des discriminations sociales sur l'accès à l'éducation.",
+    "passage_html": "<p>“Échos de l’Ombre”</p>\n<p>Enseignante dévouée, Madame Lambert défie le système éducatif défaillant pour inspirer ses élèves défavorisés. Alors qu’elle lutte pour éveiller leur potentiel, des forces extérieures menacent son engagement. Parviendra-t-elle à devenir le catalyseur d’une révolution silencieuse, unissant ses élèves pour leur forger un avenir meilleur ?</p>\n<p>La réalisatrice Jeanne Demarais explore les disparités éducatives et les défis rencontrés par les communautés marginalisées, mettant en lumière le pouvoir transformateur de l’éducation dans une société confrontée aux inégalités.</p>\n",
+    "correct_index": 0,
+    "correct_text": "l'impact des discriminations sociales sur l'accès à l'éducation."
+  },
+  {
+    "number": 7,
+    "prompt": "7.Cette association…",
+    "passage": "L’association “Cœurs Solidaires” lance un appel vibrant à tous ceux qui souhaitent faire une différence. Engagez-vous à nos côtés pour des maraudes nocturnes, offrant nourriture, réconfort et aide aux personnes vulnérables de nos rues. Chaque sourire que nous partageons illumine les nuits sombres. Aucune expérience préalable n’est requise, juste une volonté sincère d’apporter du réconfort. Ensemble, construisons des ponts d’empathie et d’espoir. Rejoignez-nous pour faire de chaque maraude une lueur d’amour dans le cœur de ceux qui en ont le plus besoin.",
+    "passageHtml": "<p>L’association “Cœurs Solidaires” lance un appel vibrant à tous ceux qui souhaitent faire une différence. Engagez-vous à nos côtés pour des maraudes nocturnes, offrant nourriture, réconfort et aide aux personnes vulnérables de nos rues. Chaque sourire que nous partageons illumine les nuits sombres. Aucune expérience préalable n’est requise, juste une volonté sincère d’apporter du réconfort. Ensemble, construisons des ponts d’empathie et d’espoir. </p>\n<p>Rejoignez-nous pour faire de chaque maraude une lueur d’amour dans le cœur de ceux qui en ont le plus besoin.</p>\n",
+    "options": [
+      "téléphone aux personnes qui veulent faire une différence.",
+      "offre un hébergement aux personnes vulnérables vivant dans la rue.",
+      "engage des personnes qui vivent dans la rue.",
+      "recherche des bénévoles pour distribuer de la nourriture aux sans-abri."
+    ],
+    "correctIndex": 3,
+    "explanation": "L'association cherche des bénévoles pour participer à des maraudes nocturnes, offrant nourriture, réconfort et aide aux personnes vulnérables, ce qui correspond à la recherche de bénévoles pour distribuer de la nourriture aux sans-abri.",
+    "passage_html": "<p>L’association “Cœurs Solidaires” lance un appel vibrant à tous ceux qui souhaitent faire une différence. Engagez-vous à nos côtés pour des maraudes nocturnes, offrant nourriture, réconfort et aide aux personnes vulnérables de nos rues. Chaque sourire que nous partageons illumine les nuits sombres. Aucune expérience préalable n’est requise, juste une volonté sincère d’apporter du réconfort. Ensemble, construisons des ponts d’empathie et d’espoir. </p>\n<p>Rejoignez-nous pour faire de chaque maraude une lueur d’amour dans le cœur de ceux qui en ont le plus besoin.</p>\n",
+    "correct_index": 3,
+    "correct_text": "recherche des bénévoles pour distribuer de la nourriture aux sans-abri."
+  },
+  {
+    "number": 8,
+    "prompt": "8.Il habite dans le même ________ que moi.",
+    "passage": "",
+    "passageHtml": "",
+    "options": [
+      "quartier",
+      "région",
+      "ville",
+      "province"
+    ],
+    "correctIndex": 0,
+    "explanation": "Le terme le plus approprié pour décrire un voisinage immédiat est \"quartier\", qui désigne un secteur spécifique dans une ville ou un village.",
+    "passage_html": "",
+    "correct_index": 0,
+    "correct_text": "quartier"
+  },
+  {
+    "number": 9,
+    "prompt": "9.J’ai un empêchement, je dois ________ notre rendez-vous, désolé.",
+    "passage": "",
+    "passageHtml": "",
+    "options": [
+      "reporteur",
+      "porter",
+      "affiche",
+      "reporter"
+    ],
+    "correctIndex": 3,
+    "explanation": "Le verbe \"reporter\" signifie \"remettre à plus tard\", ce qui est le sens recherché dans cette phrase.",
+    "passage_html": "",
+    "correct_index": 3,
+    "correct_text": "reporter"
+  },
+  {
+    "number": 10,
+    "prompt": "10.Je suis très ________ pour lui.",
+    "passage": "",
+    "passageHtml": "",
+    "options": [
+      "inquiété",
+      "concerne",
+      "concerné",
+      "inquiet"
+    ],
+    "correctIndex": 3,
+    "explanation": "La phrase complète serait : \"Je suis très inquiet pour lui.\" Le mot \"inquiet\" est l'adjectif qui décrit l'état émotionnel du locuteur.",
+    "passage_html": "",
+    "correct_index": 3,
+    "correct_text": "inquiet"
+  },
+  {
+    "number": 11,
+    "prompt": "11.Serais-tu ________ demain ? C’est pour une réunion.",
+    "passage": "",
+    "passageHtml": "",
+    "options": [
+      "valable",
+      "disponible",
+      "accessible",
+      "libéré"
+    ],
+    "correctIndex": 1,
+    "explanation": "L'option correcte est \"disponible\", qui signifie être libre ou prêt à participer à quelque chose, ici à une réunion.",
+    "passage_html": "",
+    "correct_index": 1,
+    "correct_text": "disponible"
+  },
+  {
+    "number": 12,
+    "prompt": "12.Il est toujours _______ au travail, c’est insupportable !",
+    "passage": "",
+    "passageHtml": "",
+    "options": [
+      "retard",
+      "en retard",
+      "tard",
+      "attardé"
+    ],
+    "correctIndex": 1,
+    "explanation": "La phrase correcte est \"en retard\", qui indique qu'il est en retard, ce qui est insupportable dans ce contexte.",
+    "passage_html": "",
+    "correct_index": 1,
+    "correct_text": "en retard"
+  },
+  {
+    "number": 13,
+    "prompt": "13.Ce logiciel de traitement de texte est une bonne ________ à Word.",
+    "passage": "",
+    "passageHtml": "",
+    "options": [
+      "opportunité",
+      "assistance",
+      "éventualité",
+      "alternative"
+    ],
+    "correctIndex": 3,
+    "explanation": "Le terme \"alternative\" est le plus approprié ici, car il désigne une option ou un choix différent à Word.",
+    "passage_html": "",
+    "correct_index": 3,
+    "correct_text": "alternative"
+  },
+  {
+    "number": 14,
+    "prompt": "14.(1)",
+    "passage": "Les politiques canadiennes (1)_______ délivrance de visas sont guidées par une approche équilibrée, privilégiant la sécurité nationale et la promotion de l’immigration économique et sociale. Le processus exige une évaluation (2) _______ des demandes, favorisant la diversité culturelle et le renforcement de l’économie. Des critères stricts assurent la qualité des candidats, tout en reflétant les valeurs d’ouverture et de tolérance du Canada.",
+    "passageHtml": "<p>Les politiques canadiennes (1)_______ délivrance de visas sont guidées par une approche équilibrée, privilégiant la sécurité nationale et la promotion de l’immigration économique et sociale. Le processus exige une évaluation (2) _______ des demandes, favorisant la diversité culturelle et le renforcement de l’économie. Des critères stricts assurent la qualité des candidats, tout en reflétant les valeurs d’ouverture et de tolérance du Canada.</p>\n",
+    "options": [
+      "en matière de",
+      "en rapport à",
+      "dans l'optique de",
+      "par rapport à"
+    ],
+    "correctIndex": 0,
+    "explanation": "L'expression correcte est \"en matière de\", qui signifie dans le domaine de, ce qui est adapté pour parler des politiques canadiennes concernant la délivrance des visas.",
+    "passage_html": "<p>Les politiques canadiennes (1)_______ délivrance de visas sont guidées par une approche équilibrée, privilégiant la sécurité nationale et la promotion de l’immigration économique et sociale. Le processus exige une évaluation (2) _______ des demandes, favorisant la diversité culturelle et le renforcement de l’économie. Des critères stricts assurent la qualité des candidats, tout en reflétant les valeurs d’ouverture et de tolérance du Canada.</p>\n",
+    "correct_index": 0,
+    "correct_text": "en matière de"
+  },
+  {
+    "number": 15,
+    "prompt": "15.(2)",
+    "passage": "Les politiques canadiennes (1)_______ délivrance de visas sont guidées par une approche équilibrée, privilégiant la sécurité nationale et la promotion de l’immigration économique et sociale. Le processus exige une évaluation (2)_______ des demandes, favorisant la diversité culturelle et le renforcement de l’économie. Des critères stricts assurent la qualité des candidats, tout en reflétant les valeurs d’ouverture et de tolérance du Canada.",
+    "passageHtml": "<p>Les politiques canadiennes (1)_______  délivrance de visas sont guidées par une approche équilibrée, privilégiant la sécurité nationale et la promotion de l’immigration économique et sociale. Le processus exige une évaluation (2)_______  des demandes, favorisant la diversité culturelle et le renforcement de l’économie. Des critères stricts assurent la qualité des candidats, tout en reflétant les valeurs d’ouverture et de tolérance du Canada.</p>\n",
+    "options": [
+      "sulfureuse",
+      "minutieuse",
+      "insidieuse",
+      "affectueuse"
+    ],
+    "correctIndex": 1,
+    "explanation": "Le mot \"minutieuse\" est le plus approprié, car il décrit une évaluation soignée, détaillée et approfondie, ce qui est le cas lors de l'examen des demandes de visas.",
+    "passage_html": "<p>Les politiques canadiennes (1)_______  délivrance de visas sont guidées par une approche équilibrée, privilégiant la sécurité nationale et la promotion de l’immigration économique et sociale. Le processus exige une évaluation (2)_______  des demandes, favorisant la diversité culturelle et le renforcement de l’économie. Des critères stricts assurent la qualité des candidats, tout en reflétant les valeurs d’ouverture et de tolérance du Canada.</p>\n",
+    "correct_index": 1,
+    "correct_text": "minutieuse"
+  },
+  {
+    "number": 16,
+    "prompt": "16.(1)",
+    "passage": "Bienvenue! Naviguer ici est simple et convivial. Utilisez (1)________ de menu intuitive pour explorer nos différentes sections. Trouvez rapidement ce que vous cherchez en utilisant la fonction de recherche. Nous avons optimisé la (2)________ pour une expérience fluide sur tous les appareils, que ce soit sur ordinateur, tablette ou mobile. Restez informé en consultant notre page d’accueil pour les dernières mises à jour. Pour des détails spécifiques, explorez nos rubriques dédiées. N’hésitez pas à nous contacter si vous avez des questions. Bonne navigation !",
+    "passageHtml": "<p>Bienvenue!</p>\n<p> Naviguer ici est simple et convivial. Utilisez (1)________ de menu intuitive pour explorer nos différentes sections. Trouvez rapidement ce que vous cherchez en utilisant la fonction de recherche. Nous avons optimisé la (2)________ pour une expérience fluide sur tous les appareils, que ce soit sur ordinateur, tablette ou mobile. Restez informé en consultant notre page d’accueil pour les dernières mises à jour. Pour des détails spécifiques, explorez nos rubriques dédiées. N’hésitez pas à nous contacter si vous avez des questions. Bonne navigation !</p>\n",
+    "options": [
+      "les barres",
+      "la boîte",
+      "le carré",
+      "le rectangle"
+    ],
+    "correctIndex": 0,
+    "explanation": "L'option correcte est \"les barres\", en référence à la barre de menu, qui est généralement utilisée pour naviguer dans différentes sections d'un site web.",
+    "passage_html": "<p>Bienvenue!</p>\n<p> Naviguer ici est simple et convivial. Utilisez (1)________ de menu intuitive pour explorer nos différentes sections. Trouvez rapidement ce que vous cherchez en utilisant la fonction de recherche. Nous avons optimisé la (2)________ pour une expérience fluide sur tous les appareils, que ce soit sur ordinateur, tablette ou mobile. Restez informé en consultant notre page d’accueil pour les dernières mises à jour. Pour des détails spécifiques, explorez nos rubriques dédiées. N’hésitez pas à nous contacter si vous avez des questions. Bonne navigation !</p>\n",
+    "correct_index": 0,
+    "correct_text": "les barres"
+  },
+  {
+    "number": 17,
+    "prompt": "17.(2)",
+    "passage": "Bienvenue! Naviguer ici est simple et convivial. Utilisez (1)________ de menu intuitive pour explorer nos différentes sections. Trouvez rapidement ce que vous cherchez en utilisant la fonction de recherche. Nous avons optimisé la (2)________ pour une expérience fluide sur tous les appareils, que ce soit sur ordinateur, tablette ou mobile. Restez informé en consultant notre page d’accueil pour les dernières mises à jour. Pour des détails spécifiques, explorez nos rubriques dédiées. N’hésitez pas à nous contacter si vous avez des questions. Bonne navigation !",
+    "passageHtml": "<p>Bienvenue!</p>\n<p> Naviguer ici est simple et convivial. Utilisez (1)________ de menu intuitive pour explorer nos différentes sections. Trouvez rapidement ce que vous cherchez en utilisant la fonction de recherche. Nous avons optimisé la (2)________ pour une expérience fluide sur tous les appareils, que ce soit sur ordinateur, tablette ou mobile. Restez informé en consultant notre page d’accueil pour les dernières mises à jour. Pour des détails spécifiques, explorez nos rubriques dédiées. N’hésitez pas à nous contacter si vous avez des questions. Bonne navigation !</p>\n",
+    "options": [
+      "conduite",
+      "voyage",
+      "navigation",
+      "direction"
+    ],
+    "correctIndex": 2,
+    "explanation": "Le terme \"navigation\" est le plus approprié ici, car il fait référence à l'acte de naviguer sur un site web, en utilisant des outils comme les menus et la recherche.",
+    "passage_html": "<p>Bienvenue!</p>\n<p> Naviguer ici est simple et convivial. Utilisez (1)________ de menu intuitive pour explorer nos différentes sections. Trouvez rapidement ce que vous cherchez en utilisant la fonction de recherche. Nous avons optimisé la (2)________ pour une expérience fluide sur tous les appareils, que ce soit sur ordinateur, tablette ou mobile. Restez informé en consultant notre page d’accueil pour les dernières mises à jour. Pour des détails spécifiques, explorez nos rubriques dédiées. N’hésitez pas à nous contacter si vous avez des questions. Bonne navigation !</p>\n",
+    "correct_index": 2,
+    "correct_text": "navigation"
+  },
+  {
+    "number": 18,
+    "prompt": "18.Quel reportage parle d’un projet avec des jeunes ?",
+    "passage": "Reportage 1 Bruxelles s’apprête à accueillir l’éclat du cinéma le 19 septembre. Un festival magique dévoilant des chefs-d’œuvre, des talents émergents et des émotions intenses. Une journée cinéphile époustouflante à ne pas manquer dans la capitale belge. Reportage 2 Le 9 octobre, une conférence captivante sur l’engagement des adolescents pour le climat a eu lieu dans l’auditorium de la ville. Offrant des visions novatrices et des appels à l’action, l’événement a eu un grand succès. Reportage 3 Le festival “Goûts du Monde” invite à un voyage gustatif unique, offrant des saveurs exotiques, des démonstrations de chefs renommés et une célébration éclectique de la diversité gastronomique mondiale. Reportage 4 L’association “Théâtre sans frontières” propose des cours de théâtre aux migrants. Cette initiative crée des liens culturels à travers le pouvoir transformateur du théâtre, offrant ainsi une plateforme inclusive et émancipatrice.",
+    "passageHtml": "<p>Reportage 1<br>\n Bruxelles s’apprête à accueillir l’éclat du cinéma le 19 septembre. Un festival magique dévoilant des chefs-d’œuvre, des talents émergents et des émotions intenses. Une journée cinéphile époustouflante à ne pas manquer dans la capitale belge.</p>\n<p>Reportage 2<br>\n Le 9 octobre, une conférence captivante sur l’engagement des adolescents pour le climat a eu lieu dans l’auditorium de la ville. Offrant des visions novatrices et des appels à l’action, l’événement a eu un grand succès.</p>\n<p>Reportage 3<br>\n Le festival “Goûts du Monde” invite à un voyage gustatif unique, offrant des saveurs exotiques, des démonstrations de chefs renommés et une célébration éclectique de la diversité gastronomique mondiale.</p>\n<p>Reportage 4<br>\n L’association “Théâtre sans frontières” propose des cours de théâtre aux migrants. Cette initiative crée des liens culturels à travers le pouvoir transformateur du théâtre, offrant ainsi une plateforme inclusive et émancipatrice.</p>\n",
+    "options": [
+      "Reportage 1",
+      "Reportage 2",
+      "Reportage 3",
+      "Reportage 4"
+    ],
+    "correctIndex": 1,
+    "explanation": "Le Reportage 2 parle de l'engagement des adolescents pour le climat, un projet impliquant des jeunes.",
+    "passage_html": "<p>Reportage 1<br>\n Bruxelles s’apprête à accueillir l’éclat du cinéma le 19 septembre. Un festival magique dévoilant des chefs-d’œuvre, des talents émergents et des émotions intenses. Une journée cinéphile époustouflante à ne pas manquer dans la capitale belge.</p>\n<p>Reportage 2<br>\n Le 9 octobre, une conférence captivante sur l’engagement des adolescents pour le climat a eu lieu dans l’auditorium de la ville. Offrant des visions novatrices et des appels à l’action, l’événement a eu un grand succès.</p>\n<p>Reportage 3<br>\n Le festival “Goûts du Monde” invite à un voyage gustatif unique, offrant des saveurs exotiques, des démonstrations de chefs renommés et une célébration éclectique de la diversité gastronomique mondiale.</p>\n<p>Reportage 4<br>\n L’association “Théâtre sans frontières” propose des cours de théâtre aux migrants. Cette initiative crée des liens culturels à travers le pouvoir transformateur du théâtre, offrant ainsi une plateforme inclusive et émancipatrice.</p>\n",
+    "correct_index": 1,
+    "correct_text": "Reportage 2"
+  },
+  {
+    "number": 19,
+    "prompt": "19.Quel club n’est pas ouvert aux débutants complets ?",
+    "passage": "Club 1 Rejoignez notre club de football de Menton ! Entraînements dynamiques, esprit d’équipe et compétitions captivantes. Ouvert à tous, novices ou experts. Adhésion facile, frais d’inscription gratuits pour les 5-6 ans. Faites partie d’un club dynamique et motivé ! Club 2 Plongez dans l’art noble de l’escrime avec notre club dynamique! Ouvert à tous les niveaux, du débutant à l’expert. Catégories adaptées: Enfants, Adolescents, Adultes. Des entraîneurs passionnés vous guideront vers la maîtrise de l’épée. Rejoignez-nous pour une aventure sportive exceptionnelle ! Club 3 Explorez le monde des échecs dans le club “La Tour du Roi”! Ouvert aux adolescents (à partir de 12 ans) et aux adultes. La connaissance des règles et la pratique du jeu d’échecs sont requises pour devenir membre. Des tournois passionnants et des leçons stratégiques vous attendent. Club 4 Le club de tennis “Coup droit” propose des leçons adaptées à tous les niveaux. Les enfants sont les bienvenus à partir de 6 ans. Rejoignez-nous pour une formation de qualité dans une ambiance sportive conviviale et des matchs passionnants lors des tournois.",
+    "passageHtml": "<p>Club 1<br>\n Rejoignez notre club de football de Menton ! Entraînements dynamiques, esprit d’équipe et compétitions captivantes. Ouvert à tous, novices ou experts. Adhésion facile, frais d’inscription gratuits pour les 5-6 ans. Faites partie d’un club dynamique et motivé !</p>\n<p>Club 2<br>\n Plongez dans l’art noble de l’escrime avec notre club dynamique! Ouvert à tous les niveaux, du débutant à l’expert. Catégories adaptées: Enfants, Adolescents, Adultes. Des entraîneurs passionnés vous guideront vers la maîtrise de l’épée. Rejoignez-nous pour une aventure sportive exceptionnelle !</p>\n<p>Club 3<br>\n Explorez le monde des échecs dans le club “La Tour du Roi”! Ouvert aux adolescents (à partir de 12 ans) et aux adultes. La connaissance des règles et la pratique du jeu d’échecs sont requises pour devenir membre. Des tournois passionnants et des leçons stratégiques vous attendent.</p>\n<p>Club 4<br>\n Le club de tennis “Coup droit” propose des leçons adaptées à tous les niveaux. Les enfants sont les bienvenus à partir de 6 ans. Rejoignez-nous pour une formation de qualité dans une ambiance sportive conviviale et des matchs passionnants lors des tournois.</p>\n",
+    "options": [
+      "Club 1",
+      "Club 2",
+      "Club 3",
+      "Club 4"
+    ],
+    "correctIndex": 2,
+    "explanation": "Le Club 3 (les échecs) exige la connaissance des règles et la pratique du jeu d'échecs, donc il n'est pas ouvert aux débutants complets.",
+    "passage_html": "<p>Club 1<br>\n Rejoignez notre club de football de Menton ! Entraînements dynamiques, esprit d’équipe et compétitions captivantes. Ouvert à tous, novices ou experts. Adhésion facile, frais d’inscription gratuits pour les 5-6 ans. Faites partie d’un club dynamique et motivé !</p>\n<p>Club 2<br>\n Plongez dans l’art noble de l’escrime avec notre club dynamique! Ouvert à tous les niveaux, du débutant à l’expert. Catégories adaptées: Enfants, Adolescents, Adultes. Des entraîneurs passionnés vous guideront vers la maîtrise de l’épée. Rejoignez-nous pour une aventure sportive exceptionnelle !</p>\n<p>Club 3<br>\n Explorez le monde des échecs dans le club “La Tour du Roi”! Ouvert aux adolescents (à partir de 12 ans) et aux adultes. La connaissance des règles et la pratique du jeu d’échecs sont requises pour devenir membre. Des tournois passionnants et des leçons stratégiques vous attendent.</p>\n<p>Club 4<br>\n Le club de tennis “Coup droit” propose des leçons adaptées à tous les niveaux. Les enfants sont les bienvenus à partir de 6 ans. Rejoignez-nous pour une formation de qualité dans une ambiance sportive conviviale et des matchs passionnants lors des tournois.</p>\n",
+    "correct_index": 2,
+    "correct_text": "Club 3"
+  },
+  {
+    "number": 20,
+    "prompt": "20.Quelle recette contient un produit laitier parmi ses ingrédients ?",
+    "passage": "Recette 1 – Tiramisu express1) Trempez des biscuits à la cuillère dans du café.2) Disposez-les dans des verrines.3) Superposez avec une crème mascarpone sucrée.4) Saupoudrez de cacao. Réfrigérez 2 heures.Dégustez ce délice instantané. Recette 2 – Glace Maison Express1) Mixez 2 bananes congelées.2) Ajoutez 1 cuillère de miel.3) Incorporez 200 ml de yaourt grec.4) Mixez à nouveau et congelez pendant 2 heures.Dégustez cette glace onctueuse en un clin d’œil ! Recette 3 – Gâteau Froid Facile1) Étalez 9 biscuits boudoirs dans un plat.2) Boire 5 cl de jus de fruit.3) Étalez une couche de crème fouettée.4) Ajoutez des fruits. Réfrigérez 3 heures. Un délicieux gâteau froid, prêt à régaler ! Recette 4 – Mousse au Chocolat Express1) Faites fondre 200 g de chocolat noir.2) Fouettez 3 œufs en neige.3) Incorporez le chocolat fondu délicatement.4) Réfrigérez 2 heures. Savourez cette mousse veloutée en un tour de main !",
+    "passageHtml": "<p>Recette 1 – Tiramisu express<br>1) Trempez des biscuits à la cuillère dans du café.<br>2) Disposez-les dans des verrines.<br>3) Superposez avec une crème mascarpone sucrée.<br>4) Saupoudrez de cacao. Réfrigérez 2 heures.<br>Dégustez ce délice instantané.</p>\n<p>Recette 2 – Glace Maison Express<br>1) Mixez 2 bananes congelées.<br>2) Ajoutez 1 cuillère de miel.<br>3) Incorporez 200 ml de yaourt grec.<br>4) Mixez à nouveau et congelez pendant 2 heures.<br>Dégustez cette glace onctueuse en un clin d’œil !</p>\n<p>Recette 3 – Gâteau Froid Facile<br>1) Étalez 9 biscuits boudoirs dans un plat.<br>2) Boire 5 cl de jus de fruit.<br>3) Étalez une couche de crème fouettée.<br>4) Ajoutez des fruits. Réfrigérez 3 heures. Un délicieux gâteau froid, prêt à régaler !</p>\n<p>Recette 4 – Mousse au Chocolat Express<br>1) Faites fondre 200 g de chocolat noir.<br>2) Fouettez 3 œufs en neige.<br>3) Incorporez le chocolat fondu délicatement.<br>4) Réfrigérez 2 heures. Savourez cette mousse veloutée en un tour de main !</p>\n",
+    "options": [
+      "Recette 1",
+      "Recette 2",
+      "Recette 3",
+      "Recette 4"
+    ],
+    "correctIndex": 3,
+    "explanation": "La recette 4 (Mousse au chocolat express) est la seule qui ne contient pas de produit laitier.Elle se compose uniquement de chocolat noir et d’œufs, contrairement aux autres recettes qui utilisent du mascarpone, du yaourt grec ou de la crème fouettée.",
+    "passage_html": "<p>Recette 1 – Tiramisu express<br>1) Trempez des biscuits à la cuillère dans du café.<br>2) Disposez-les dans des verrines.<br>3) Superposez avec une crème mascarpone sucrée.<br>4) Saupoudrez de cacao. Réfrigérez 2 heures.<br>Dégustez ce délice instantané.</p>\n<p>Recette 2 – Glace Maison Express<br>1) Mixez 2 bananes congelées.<br>2) Ajoutez 1 cuillère de miel.<br>3) Incorporez 200 ml de yaourt grec.<br>4) Mixez à nouveau et congelez pendant 2 heures.<br>Dégustez cette glace onctueuse en un clin d’œil !</p>\n<p>Recette 3 – Gâteau Froid Facile<br>1) Étalez 9 biscuits boudoirs dans un plat.<br>2) Boire 5 cl de jus de fruit.<br>3) Étalez une couche de crème fouettée.<br>4) Ajoutez des fruits. Réfrigérez 3 heures. Un délicieux gâteau froid, prêt à régaler !</p>\n<p>Recette 4 – Mousse au Chocolat Express<br>1) Faites fondre 200 g de chocolat noir.<br>2) Fouettez 3 œufs en neige.<br>3) Incorporez le chocolat fondu délicatement.<br>4) Réfrigérez 2 heures. Savourez cette mousse veloutée en un tour de main !</p>\n",
+    "correct_index": 3,
+    "correct_text": "Recette 4"
+  },
+  {
+    "number": 21,
+    "prompt": "21.Quel compte bancaire est accessible sous condition de ressources ?",
+    "passage": "Compte bancaire 1 • Pour qui : jeunes de 12 à 17 ans, de nationalité française. • Frais d’ouverture : 10 €. Pas de versement initial. • Carte de débit adaptée aux besoins des adolescents. • Taux d’intérêt attractif encourageant l’épargne précoce. Compte bancaire 2 • Pour qui : toute personne physique dont le revenu annuel est supérieur à 15 000 € net. • Frais d’ouverture : 30 €. Pas de versement initial. • Rémunération fixée réglementairement et garantie. • Retraits possibles à tout moment et sans frais. Compte bancaire 3 • Pour qui : toute personne physique ou morale. • Versement libre jusqu’à un plafond de 17 000 €. • Versement initial de 100 € minimum. • Rémunération : 2,5% net exonéré d’impôts. • Aucuns frais d’ouverture. Frais de gestion de compte : 15 € par an. Compte bancaire 4 • Pour qui : toute personne physique résidant en France. • Aucuns frais d’ouverture. Versement initial minimum de 20 €. • Carte de retrait gratuite. • Frais d’ouverture : 5 €.",
+    "passageHtml": "<p>Compte bancaire 1<br>\n• Pour qui : jeunes de 12 à 17 ans, de nationalité française.<br>\n • Frais d’ouverture : 10 €. Pas de versement initial.<br>\n • Carte de débit adaptée aux besoins des adolescents.<br>\n • Taux d’intérêt attractif encourageant l’épargne précoce.</p>\n<p>Compte bancaire 2<br>\n• Pour qui : toute personne physique dont le revenu annuel est supérieur à 15 000 € net.<br>\n • Frais d’ouverture : 30 €. Pas de versement initial.<br>\n • Rémunération fixée réglementairement et garantie.<br>\n • Retraits possibles à tout moment et sans frais.</p>\n<p>Compte bancaire 3<br>\n• Pour qui : toute personne physique ou morale.<br>\n • Versement libre jusqu’à un plafond de 17 000 €.<br>\n • Versement initial de 100 € minimum.<br>\n • Rémunération : 2,5% net exonéré d’impôts.<br>\n • Aucuns frais d’ouverture. Frais de gestion de compte : 15 € par an.</p>\n<p>Compte bancaire 4<br>\n• Pour qui : toute personne physique résidant en France.<br>\n • Aucuns frais d’ouverture. Versement initial minimum de 20 €.<br>\n • Carte de retrait gratuite.<br>\n • Frais d’ouverture : 5 €.</p>\n",
+    "options": [
+      "Compte bancaire 1",
+      "Compte bancaire 2",
+      "Compte bancaire 3",
+      "Compte bancaire 4"
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "passage_html": "<p>Compte bancaire 1<br>\n• Pour qui : jeunes de 12 à 17 ans, de nationalité française.<br>\n • Frais d’ouverture : 10 €. Pas de versement initial.<br>\n • Carte de débit adaptée aux besoins des adolescents.<br>\n • Taux d’intérêt attractif encourageant l’épargne précoce.</p>\n<p>Compte bancaire 2<br>\n• Pour qui : toute personne physique dont le revenu annuel est supérieur à 15 000 € net.<br>\n • Frais d’ouverture : 30 €. Pas de versement initial.<br>\n • Rémunération fixée réglementairement et garantie.<br>\n • Retraits possibles à tout moment et sans frais.</p>\n<p>Compte bancaire 3<br>\n• Pour qui : toute personne physique ou morale.<br>\n • Versement libre jusqu’à un plafond de 17 000 €.<br>\n • Versement initial de 100 € minimum.<br>\n • Rémunération : 2,5% net exonéré d’impôts.<br>\n • Aucuns frais d’ouverture. Frais de gestion de compte : 15 € par an.</p>\n<p>Compte bancaire 4<br>\n• Pour qui : toute personne physique résidant en France.<br>\n • Aucuns frais d’ouverture. Versement initial minimum de 20 €.<br>\n • Carte de retrait gratuite.<br>\n • Frais d’ouverture : 5 €.</p>\n",
+    "correct_index": 1,
+    "correct_text": "Compte bancaire 2"
+  },
+  {
+    "number": 22,
+    "prompt": "22.Quel graphique correspond au commentaire suivant ?",
+    "passage": "“Au premier trimestre, le nombre de chômeurs résidants en métropole et tenus de rechercher un emploi est resté stable pendant une période, puis il a brusquement augmenté pour atteindre 5 800 milliers.”",
+    "passageHtml": "<p>“Au premier trimestre, le nombre de chômeurs résidants en métropole et tenus de rechercher un emploi est resté stable pendant une période, puis il a brusquement augmenté pour atteindre 5 800 milliers.”</p>\n",
+    "options": [
+      "Graphique 1",
+      "Graphique 2",
+      "Graphique 3",
+      "Graphique 4"
+    ],
+    "correctIndex": 3,
+    "explanation": "",
+    "passage_html": "<p>“Au premier trimestre, le nombre de chômeurs résidants en métropole et tenus de rechercher un emploi est resté stable pendant une période, puis il a brusquement augmenté pour atteindre 5 800 milliers.”</p>\n",
+    "correct_index": 3,
+    "correct_text": "Graphique 4"
+  },
+  {
+    "number": 23,
+    "prompt": "23.Ce document donne…",
+    "passage": "Conditions d’entrée au Canada À compter du 1er octobre 2022, il n’est plus nécessaire d’utiliser l’application ArriveCAN, de fournir une preuve de vaccination ou de se soumettre à un test de dépistage de la Covid-19 pour entrer au Canada. Le port du masque n’est plus obligatoire, mais reste recommandé à bord des avions et des trains. Les voyageurs positifs à la COVID-19 doivent en informer un agent de bord ou un agent des services frontaliers à leur arrivée. Ils pourront ensuite être aiguillés vers un agent de quarantaine qui décidera si le voyageur a besoin d’une évaluation médicale plus poussée. Source : https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/canada",
+    "passageHtml": "<p>Conditions d’entrée au Canada</p>\n<p>À compter du 1er octobre 2022, il n’est plus nécessaire d’utiliser l’application ArriveCAN, de fournir une preuve de vaccination ou de se soumettre à un test de dépistage de la Covid-19 pour entrer au Canada. Le port du masque n’est plus obligatoire, mais reste recommandé à bord des avions et des trains. Les voyageurs positifs à la COVID-19 doivent en informer un agent de bord ou un agent des services frontaliers à leur arrivée. Ils pourront ensuite être aiguillés vers un agent de quarantaine qui décidera si le voyageur a besoin d’une évaluation médicale plus poussée.</p>\n<p>Source : https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/canada</p>\n",
+    "options": [
+      "des conseils sanitaires aux résidents canadiens.",
+      "des informations sur le vaccin contre la COVID-19.",
+      "des conseils pour obtenir la résidence canadienne.",
+      "des informations aux voyageurs concernant les règles sanitaires à respecter à l'entrée du territoire."
+    ],
+    "correctIndex": 3,
+    "explanation": "Le document explique les règles relatives à l'entrée au Canada, en particulier en ce qui concerne la COVID-19, comme l'utilisation de l'application ArriveCAN, les exigences de vaccination, les tests de dépistage, et le port du masque.",
+    "passage_html": "<p>Conditions d’entrée au Canada</p>\n<p>À compter du 1er octobre 2022, il n’est plus nécessaire d’utiliser l’application ArriveCAN, de fournir une preuve de vaccination ou de se soumettre à un test de dépistage de la Covid-19 pour entrer au Canada. Le port du masque n’est plus obligatoire, mais reste recommandé à bord des avions et des trains. Les voyageurs positifs à la COVID-19 doivent en informer un agent de bord ou un agent des services frontaliers à leur arrivée. Ils pourront ensuite être aiguillés vers un agent de quarantaine qui décidera si le voyageur a besoin d’une évaluation médicale plus poussée.</p>\n<p>Source : https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/canada</p>\n",
+    "correct_index": 3,
+    "correct_text": "des informations aux voyageurs concernant les règles sanitaires à respecter à l'entrée du territoire."
+  },
+  {
+    "number": 24,
+    "prompt": "24.Selon ce document…",
+    "passage": "Conditions d’entrée au Canada À compter du 1er octobre 2022, il n’est plus nécessaire d’utiliser l’application ArriveCAN, de fournir une preuve de vaccination ou de se soumettre à un test de dépistage de la Covid-19 pour entrer au Canada. Le port du masque n’est plus obligatoire, mais reste recommandé à bord des avions et des trains. Les voyageurs positifs à la COVID-19 doivent en informer un agent de bord ou un agent des services frontaliers à leur arrivée. Ils pourront ensuite être aiguillés vers un agent de quarantaine qui décidera si le voyageur a besoin d’une évaluation médicale plus poussée. Source : https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/canada",
+    "passageHtml": "<p>Conditions d’entrée au Canada</p>\n<p>À compter du 1er octobre 2022, il n’est plus nécessaire d’utiliser l’application ArriveCAN, de fournir une preuve de vaccination ou de se soumettre à un test de dépistage de la Covid-19 pour entrer au Canada. Le port du masque n’est plus obligatoire, mais reste recommandé à bord des avions et des trains. Les voyageurs positifs à la COVID-19 doivent en informer un agent de bord ou un agent des services frontaliers à leur arrivée. Ils pourront ensuite être aiguillés vers un agent de quarantaine qui décidera si le voyageur a besoin d’une évaluation médicale plus poussée.</p>\n<p>Source : https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/canada</p>\n",
+    "options": [
+      "les voyageurs positifs à la COVID-19 sont mis en quarantaine.",
+      "le port du masque n'est plus requis dans l'avion pour ceux qui se rendent au Canada.",
+      "les voyageurs positifs à la COVID-19 seront vaccinés.",
+      "les résidents permanents doivent consulter le site web de leur province."
+    ],
+    "correctIndex": 0,
+    "explanation": "Le document indique que les voyageurs positifs doivent informer un agent et pourraient être dirigés vers un agent de quarantaine pour une évaluation médicale.",
+    "passage_html": "<p>Conditions d’entrée au Canada</p>\n<p>À compter du 1er octobre 2022, il n’est plus nécessaire d’utiliser l’application ArriveCAN, de fournir une preuve de vaccination ou de se soumettre à un test de dépistage de la Covid-19 pour entrer au Canada. Le port du masque n’est plus obligatoire, mais reste recommandé à bord des avions et des trains. Les voyageurs positifs à la COVID-19 doivent en informer un agent de bord ou un agent des services frontaliers à leur arrivée. Ils pourront ensuite être aiguillés vers un agent de quarantaine qui décidera si le voyageur a besoin d’une évaluation médicale plus poussée.</p>\n<p>Source : https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/canada</p>\n",
+    "correct_index": 0,
+    "correct_text": "les voyageurs positifs à la COVID-19 sont mis en quarantaine."
+  },
+  {
+    "number": 25,
+    "prompt": "25.Un des buts du séminaire est de…",
+    "passage": "Séminaire “Action Vente” Ce séminaire exclusif pour responsables de vente aura lieu le 20 mars. Trois objectifs clés guideront cette journée immersive : • Vous aider à affiner vos compétences de leadership pour inspirer des équipes performantes. • Vous donner des stratégies innovantes de vente pour stimuler les résultats et rester compétitif. • Explorer des méthodes éprouvées pour fidéliser la clientèle et bâtir des relations durables. Des experts de renom animeront des sessions interactives, favorisant les échanges entre pairs. Le nombre de places est limité. Ne manquez pas cette opportunité de perfectionnement professionnel et de réseautage. Inscrivez-vous avant le 10 février pour réserver votre place afin de bénéficier de perspectives précieuses et de propulser votre carrière dans la vente vers de nouveaux sommets.",
+    "passageHtml": "<p>Séminaire “Action Vente”</p>\n<p>Ce séminaire exclusif pour responsables de vente aura lieu le 20 mars. Trois objectifs clés guideront cette journée immersive :<br>\n• Vous aider à affiner vos compétences de leadership pour inspirer des équipes performantes.<br>\n• Vous donner des stratégies innovantes de vente pour stimuler les résultats et rester compétitif.<br>\n• Explorer des méthodes éprouvées pour fidéliser la clientèle et bâtir des relations durables.</p>\n<p>Des experts de renom animeront des sessions interactives, favorisant les échanges entre pairs. Le nombre de places est limité. Ne manquez pas cette opportunité de perfectionnement professionnel et de réseautage. Inscrivez-vous avant le 10 février pour réserver votre place afin de bénéficier de perspectives précieuses et de propulser votre carrière dans la vente vers de nouveaux sommets.</p>\n",
+    "options": [
+      "créer des entreprises performantes.",
+      "donner des informations sur les compétiteurs.",
+      "découvrir des procédés testés qui permettent de garder sa clientèle.",
+      "former des leaders qui travaillent dans le domaine de l'innovation."
+    ],
+    "correctIndex": 2,
+    "explanation": "Le texte mentionne que le séminaire se concentre sur l'affinement des compétences en leadership et sur des méthodes pour fidéliser la clientèle, ce qui correspond à l'option c.",
+    "passage_html": "<p>Séminaire “Action Vente”</p>\n<p>Ce séminaire exclusif pour responsables de vente aura lieu le 20 mars. Trois objectifs clés guideront cette journée immersive :<br>\n• Vous aider à affiner vos compétences de leadership pour inspirer des équipes performantes.<br>\n• Vous donner des stratégies innovantes de vente pour stimuler les résultats et rester compétitif.<br>\n• Explorer des méthodes éprouvées pour fidéliser la clientèle et bâtir des relations durables.</p>\n<p>Des experts de renom animeront des sessions interactives, favorisant les échanges entre pairs. Le nombre de places est limité. Ne manquez pas cette opportunité de perfectionnement professionnel et de réseautage. Inscrivez-vous avant le 10 février pour réserver votre place afin de bénéficier de perspectives précieuses et de propulser votre carrière dans la vente vers de nouveaux sommets.</p>\n",
+    "correct_index": 2,
+    "correct_text": "découvrir des procédés testés qui permettent de garder sa clientèle."
+  },
+  {
+    "number": 26,
+    "prompt": "26.Ce document précise que…",
+    "passage": "Séminaire “Action Vente” Ce séminaire exclusif pour responsables de vente aura lieu le 20 mars. Trois objectifs clés guideront cette journée immersive : • Vous aider à affiner vos compétences de leadership pour inspirer des équipes performantes. • Vous donner des stratégies innovantes de vente pour stimuler les résultats et rester compétitif. • Explorer des méthodes éprouvées pour fidéliser la clientèle et bâtir des relations durables. Des experts de renom animeront des sessions interactives, favorisant les échanges entre pairs. Le nombre de places est limité. Ne manquez pas cette opportunité de perfectionnement professionnel et de réseautage. Inscrivez-vous avant le 10 février pour réserver votre place afin de bénéficier de perspectives précieuses et de propulser votre carrière dans la vente vers de nouveaux sommets.",
+    "passageHtml": "<p>Séminaire “Action Vente”</p>\n<p>Ce séminaire exclusif pour responsables de vente aura lieu le 20 mars. Trois objectifs clés guideront cette journée immersive :<br>\n• Vous aider à affiner vos compétences de leadership pour inspirer des équipes performantes.<br>\n• Vous donner des stratégies innovantes de vente pour stimuler les résultats et rester compétitif.<br>\n• Explorer des méthodes éprouvées pour fidéliser la clientèle et bâtir des relations durables.</p>\n<p>Des experts de renom animeront des sessions interactives, favorisant les échanges entre pairs. Le nombre de places est limité. Ne manquez pas cette opportunité de perfectionnement professionnel et de réseautage. Inscrivez-vous avant le 10 février pour réserver votre place afin de bénéficier de perspectives précieuses et de propulser votre carrière dans la vente vers de nouveaux sommets.</p>\n",
+    "options": [
+      "des spécialistes reconnus animeront la formation.",
+      "les participants doivent faire partie d'un réseau pour s'inscrire.",
+      "le séminaire est ouvert aux personnes souhaitant devenir responsable de vente.",
+      "les places sont disponibles jusqu'au 20 mars."
+    ],
+    "correctIndex": 0,
+    "explanation": "Le texte indique que des experts de renom animeront les sessions, ce qui confirme que la réponse a est correcte.",
+    "passage_html": "<p>Séminaire “Action Vente”</p>\n<p>Ce séminaire exclusif pour responsables de vente aura lieu le 20 mars. Trois objectifs clés guideront cette journée immersive :<br>\n• Vous aider à affiner vos compétences de leadership pour inspirer des équipes performantes.<br>\n• Vous donner des stratégies innovantes de vente pour stimuler les résultats et rester compétitif.<br>\n• Explorer des méthodes éprouvées pour fidéliser la clientèle et bâtir des relations durables.</p>\n<p>Des experts de renom animeront des sessions interactives, favorisant les échanges entre pairs. Le nombre de places est limité. Ne manquez pas cette opportunité de perfectionnement professionnel et de réseautage. Inscrivez-vous avant le 10 février pour réserver votre place afin de bénéficier de perspectives précieuses et de propulser votre carrière dans la vente vers de nouveaux sommets.</p>\n",
+    "correct_index": 0,
+    "correct_text": "des spécialistes reconnus animeront la formation."
+  },
+  {
+    "number": 27,
+    "prompt": "27.Selon ce document, …",
+    "passage": "AVIS IMPORTANT AUX EMPLOYÉS À compter du 8 juin, notre politique de stationnement sera modifiée pour améliorer l’efficacité et promouvoir des choix de transports plus durables. Désormais, toutes les places de stationnement (qui sont limitées comparées au nombre d’employés véhiculés) seront attribuées sur une base de rotation hebdomadaire, garantissant une distribution équitable. De plus, pour encourager le covoiturage, nous lançons également un programme dédié avec des avantages exclusifs pour les participants, tels que des bons d’achat et une prime covoiturage de 150 € par an. Nous introduisons ces changements dans un souci de durabilité environnementale et de gestion équitable des ressources. Votre coopération est essentielle pour le succès de ces initiatives. Pour plus d’informations, veuillez consulter l’intranet, rubrique “Annonces politiques”.",
+    "passageHtml": "<p>AVIS IMPORTANT AUX EMPLOYÉS</p>\n<p>À compter du 8 juin, notre politique de stationnement sera modifiée pour améliorer l’efficacité et promouvoir des choix de transports plus durables. Désormais, toutes les places de stationnement (qui sont limitées comparées au nombre d’employés véhiculés) seront attribuées sur une base de rotation hebdomadaire, garantissant une distribution équitable.</p>\n<p>De plus, pour encourager le covoiturage, nous lançons également un programme dédié avec des avantages exclusifs pour les participants, tels que des bons d’achat et une prime covoiturage de 150 € par an.</p>\n<p>Nous introduisons ces changements dans un souci de durabilité environnementale et de gestion équitable des ressources. Votre coopération est essentielle pour le succès de ces initiatives. Pour plus d’informations, veuillez consulter l’intranet, rubrique “Annonces politiques”.</p>\n",
+    "options": [
+      "tous les employés doivent faire du covoiturage.",
+      "chaque semaine, les employés sauront s'ils ont une place de stationnement.",
+      "les places de stationnement seront réservées pour les employés.",
+      "les places de parking coûteront 150 €."
+    ],
+    "correctIndex": 1,
+    "explanation": "Le texte indique que les places de stationnement seront attribuées sur une base de rotation hebdomadaire, ce qui signifie que les employés sauront chaque semaine s'ils auront une place de stationnement, ce qui correspond à l'option b.",
+    "passage_html": "<p>AVIS IMPORTANT AUX EMPLOYÉS</p>\n<p>À compter du 8 juin, notre politique de stationnement sera modifiée pour améliorer l’efficacité et promouvoir des choix de transports plus durables. Désormais, toutes les places de stationnement (qui sont limitées comparées au nombre d’employés véhiculés) seront attribuées sur une base de rotation hebdomadaire, garantissant une distribution équitable.</p>\n<p>De plus, pour encourager le covoiturage, nous lançons également un programme dédié avec des avantages exclusifs pour les participants, tels que des bons d’achat et une prime covoiturage de 150 € par an.</p>\n<p>Nous introduisons ces changements dans un souci de durabilité environnementale et de gestion équitable des ressources. Votre coopération est essentielle pour le succès de ces initiatives. Pour plus d’informations, veuillez consulter l’intranet, rubrique “Annonces politiques”.</p>\n",
+    "correct_index": 1,
+    "correct_text": "chaque semaine, les employés sauront s'ils ont une place de stationnement."
+  },
+  {
+    "number": 28,
+    "prompt": "28.Ce document précise…",
+    "passage": "AVIS IMPORTANT AUX EMPLOYÉS À compter du 8 juin, notre politique de stationnement sera modifiée pour améliorer l’efficacité et promouvoir des choix de transports plus durables. Désormais, toutes les places de stationnement (qui sont limitées comparées au nombre d’employés véhiculés) seront attribuées sur une base de rotation hebdomadaire, garantissant une distribution équitable. De plus, pour encourager le covoiturage, nous lançons également un programme dédié avec des avantages exclusifs pour les participants, tels que des bons d’achat et une prime covoiturage de 150 € par an. Nous introduisons ces changements dans un souci de durabilité environnementale et de gestion équitable des ressources. Votre coopération est essentielle pour le succès de ces initiatives. Pour plus d’informations, veuillez consulter l’intranet, rubrique “Annonces politiques”.",
+    "passageHtml": "<p>AVIS IMPORTANT AUX EMPLOYÉS</p>\n<p>À compter du 8 juin, notre politique de stationnement sera modifiée pour améliorer l’efficacité et promouvoir des choix de transports plus durables. Désormais, toutes les places de stationnement (qui sont limitées comparées au nombre d’employés véhiculés) seront attribuées sur une base de rotation hebdomadaire, garantissant une distribution équitable.</p>\n<p>De plus, pour encourager le covoiturage, nous lançons également un programme dédié avec des avantages exclusifs pour les participants, tels que des bons d’achat et une prime covoiturage de 150 € par an.</p>\n<p>Nous introduisons ces changements dans un souci de durabilité environnementale et de gestion équitable des ressources. Votre coopération est essentielle pour le succès de ces initiatives. Pour plus d’informations, veuillez consulter l’intranet, rubrique “Annonces politiques”.</p>\n",
+    "options": [
+      "que les voitures des employés doivent être neuves.",
+      "qu'il y aura plus de places de stationnement.",
+      "que le changement de politique permettra à l'entreprise de faire des économies.",
+      "que les employés qui font du covoiturage pourront bénéficier d'avantages financiers."
+    ],
+    "correctIndex": 3,
+    "explanation": "Le texte mentionne que les employés qui participent au programme de covoiturage bénéficieront de \"bons d'achat et une prime covoiturage de 150 € par an\", ce qui indique que l'option d est correcte.",
+    "passage_html": "<p>AVIS IMPORTANT AUX EMPLOYÉS</p>\n<p>À compter du 8 juin, notre politique de stationnement sera modifiée pour améliorer l’efficacité et promouvoir des choix de transports plus durables. Désormais, toutes les places de stationnement (qui sont limitées comparées au nombre d’employés véhiculés) seront attribuées sur une base de rotation hebdomadaire, garantissant une distribution équitable.</p>\n<p>De plus, pour encourager le covoiturage, nous lançons également un programme dédié avec des avantages exclusifs pour les participants, tels que des bons d’achat et une prime covoiturage de 150 € par an.</p>\n<p>Nous introduisons ces changements dans un souci de durabilité environnementale et de gestion équitable des ressources. Votre coopération est essentielle pour le succès de ces initiatives. Pour plus d’informations, veuillez consulter l’intranet, rubrique “Annonces politiques”.</p>\n",
+    "correct_index": 3,
+    "correct_text": "que les employés qui font du covoiturage pourront bénéficier d'avantages financiers."
+  },
+  {
+    "number": 29,
+    "prompt": "29.Les auteurs de ce document annoncent que…",
+    "passage": "Fermeture de “Chauss” C’est avec regret que nous annonçons la fermeture de Chauss, due à des défis financiers et opérationnels insurmontables. Nous remercions nos employés, partenaires et clients pour leur dévouement et leur soutien exceptionnels tout au long de cette aventure. La cessation d’activité définitive prendra effet le 20 mai. Nous travaillons déjà activement pour soutenir nos employés dans cette transition difficile, et continuerons de le faire en accompagnant chacun d’eux vers une reconversion professionnelle ou la recherche d’un emploi similaire. Pour nos clients, nous vous remercions de votre fidélité. Les commandes en cours seront honorées dans la mesure du possible, et les remboursements seront traités selon nos politiques établies. Chauss a été une source de fierté, et nous sommes reconnaissants envers tous ceux qui ont contribué à cette expérience. Les souvenirs chaleureux de notre entreprise resteront à jamais dans nos cœurs.",
+    "passageHtml": "<p>Fermeture de “Chauss”</p>\n<p>C’est avec regret que nous annonçons la fermeture de Chauss, due à des défis financiers et opérationnels insurmontables. Nous remercions nos employés, partenaires et clients pour leur dévouement et leur soutien exceptionnels tout au long de cette aventure. La cessation d’activité définitive prendra effet le 20 mai. Nous travaillons déjà activement pour soutenir nos employés dans cette transition difficile, et continuerons de le faire en accompagnant chacun d’eux vers une reconversion professionnelle ou la recherche d’un emploi similaire.</p>\n<p>Pour nos clients, nous vous remercions de votre fidélité. Les commandes en cours seront honorées dans la mesure du possible, et les remboursements seront traités selon nos politiques établies.</p>\n<p>Chauss a été une source de fierté, et nous sommes reconnaissants envers tous ceux qui ont contribué à cette expérience. Les souvenirs chaleureux de notre entreprise resteront à jamais dans nos cœurs.</p>\n",
+    "options": [
+      "les employés commenceront une formation le 20 mai.",
+      "l'arrêt définitif de l'activité de l'entreprise Chauss est reporté.",
+      "la grève au sein de leur entreprise est finie.",
+      "Chauss aidera tous les employés à retrouver un emploi ou à se former à un autre métier."
+    ],
+    "correctIndex": 3,
+    "explanation": "Le texte précise que Chauss va accompagner ses employés vers une reconversion professionnelle ou la recherche d'un emploi similaire, ce qui correspond à l'option d.",
+    "passage_html": "<p>Fermeture de “Chauss”</p>\n<p>C’est avec regret que nous annonçons la fermeture de Chauss, due à des défis financiers et opérationnels insurmontables. Nous remercions nos employés, partenaires et clients pour leur dévouement et leur soutien exceptionnels tout au long de cette aventure. La cessation d’activité définitive prendra effet le 20 mai. Nous travaillons déjà activement pour soutenir nos employés dans cette transition difficile, et continuerons de le faire en accompagnant chacun d’eux vers une reconversion professionnelle ou la recherche d’un emploi similaire.</p>\n<p>Pour nos clients, nous vous remercions de votre fidélité. Les commandes en cours seront honorées dans la mesure du possible, et les remboursements seront traités selon nos politiques établies.</p>\n<p>Chauss a été une source de fierté, et nous sommes reconnaissants envers tous ceux qui ont contribué à cette expérience. Les souvenirs chaleureux de notre entreprise resteront à jamais dans nos cœurs.</p>\n",
+    "correct_index": 3,
+    "correct_text": "Chauss aidera tous les employés à retrouver un emploi ou à se former à un autre métier."
+  },
+  {
+    "number": 30,
+    "prompt": "30.Ils précisent également que…",
+    "passage": "Fermeture de “Chauss” C’est avec regret que nous annonçons la fermeture de Chauss, due à des défis financiers et opérationnels insurmontables. Nous remercions nos employés, partenaires et clients pour leur dévouement et leur soutien exceptionnels tout au long de cette aventure. La cessation d’activité définitive prendra effet le 20 mai. Nous travaillons déjà activement pour soutenir nos employés dans cette transition difficile, et continuerons de le faire en accompagnant chacun d’eux vers une reconversion professionnelle ou la recherche d’un emploi similaire. Pour nos clients, nous vous remercions de votre fidélité. Les commandes en cours seront honorées dans la mesure du possible, et les remboursements seront traités selon nos politiques établies. Chauss a été une source de fierté, et nous sommes reconnaissants envers tous ceux qui ont contribué à cette expérience. Les souvenirs chaleureux de notre entreprise resteront à jamais dans nos cœurs.",
+    "passageHtml": "<p>Fermeture de “Chauss”</p>\n<p>C’est avec regret que nous annonçons la fermeture de Chauss, due à des défis financiers et opérationnels insurmontables. Nous remercions nos employés, partenaires et clients pour leur dévouement et leur soutien exceptionnels tout au long de cette aventure. La cessation d’activité définitive prendra effet le 20 mai. Nous travaillons déjà activement pour soutenir nos employés dans cette transition difficile, et continuerons de le faire en accompagnant chacun d’eux vers une reconversion professionnelle ou la recherche d’un emploi similaire.</p>\n<p>Pour nos clients, nous vous remercions de votre fidélité. Les commandes en cours seront honorées dans la mesure du possible, et les remboursements seront traités selon nos politiques établies.</p>\n<p>Chauss a été une source de fierté, et nous sommes reconnaissants envers tous ceux qui ont contribué à cette expérience. Les souvenirs chaleureux de notre entreprise resteront à jamais dans nos cœurs.</p>\n",
+    "options": [
+      "les remboursements sont politiques.",
+      "Chauss fera son maximum pour traiter les commandes en cours des clients.",
+      "les clients doivent respecter les lois en vigueur concernant les remboursements.",
+      "les clients ayant une carte fidélité seront remboursés."
+    ],
+    "correctIndex": 1,
+    "explanation": "Le texte indique que les commandes en cours seront honorées dans la mesure du possible, et les remboursements seront traités selon les politiques de l'entreprise, ce qui correspond à l'option b.",
+    "passage_html": "<p>Fermeture de “Chauss”</p>\n<p>C’est avec regret que nous annonçons la fermeture de Chauss, due à des défis financiers et opérationnels insurmontables. Nous remercions nos employés, partenaires et clients pour leur dévouement et leur soutien exceptionnels tout au long de cette aventure. La cessation d’activité définitive prendra effet le 20 mai. Nous travaillons déjà activement pour soutenir nos employés dans cette transition difficile, et continuerons de le faire en accompagnant chacun d’eux vers une reconversion professionnelle ou la recherche d’un emploi similaire.</p>\n<p>Pour nos clients, nous vous remercions de votre fidélité. Les commandes en cours seront honorées dans la mesure du possible, et les remboursements seront traités selon nos politiques établies.</p>\n<p>Chauss a été une source de fierté, et nous sommes reconnaissants envers tous ceux qui ont contribué à cette expérience. Les souvenirs chaleureux de notre entreprise resteront à jamais dans nos cœurs.</p>\n",
+    "correct_index": 1,
+    "correct_text": "Chauss fera son maximum pour traiter les commandes en cours des clients."
+  },
+  {
+    "number": 31,
+    "prompt": "31.Ce programme a pour objectif…",
+    "passage": "Ma Santé Le ministère de la Santé est ravi de lancer “Ma Santé”, un nouveau programme axé sur la promotion de la santé mentale. Ce programme vise à sensibiliser, informer et fournir des ressources pour soutenir la santé mentale de la population. À travers des ateliers éducatifs, des campagnes de sensibilisation et des initiatives communautaires, le programme encourage la compréhension des enjeux liés à la santé mentale et offre des outils pour renforcer la résilience mentale. Ce programme inclura des séances interactives en ligne pour atteindre un public plus large et favoriser une participation active. Des professionnels de la santé mentale seront disponibles pour dispenser des conseils et des ressources accessibles. Le lancement officiel aura lieu le 17 avril à Paris, et s’étendra dans 10 villes de France tout au long de l’année. La communauté est chaleureusement invitée à participer et à s’engager dans ce programme vital. Ensemble, construisons une société plus consciente et solidaire en matière de santé mentale, promouvant ainsi le bien-être global de chacun.",
+    "passageHtml": "<p>Ma Santé</p>\n<p>Le ministère de la Santé est ravi de lancer “Ma Santé”, un nouveau programme axé sur la promotion de la santé mentale. Ce programme vise à sensibiliser, informer et fournir des ressources pour soutenir la santé mentale de la population.</p>\n<p>À travers des ateliers éducatifs, des campagnes de sensibilisation et des initiatives communautaires, le programme encourage la compréhension des enjeux liés à la santé mentale et offre des outils pour renforcer la résilience mentale. Ce programme inclura des séances interactives en ligne pour atteindre un public plus large et favoriser une participation active. Des professionnels de la santé mentale seront disponibles pour dispenser des conseils et des ressources accessibles.</p>\n<p>Le lancement officiel aura lieu le 17 avril à Paris, et s’étendra dans 10 villes de France tout au long de l’année. La communauté est chaleureusement invitée à participer et à s’engager dans ce programme vital. Ensemble, construisons une société plus consciente et solidaire en matière de santé mentale, promouvant ainsi le bien-être global de chacun.</p>\n",
+    "options": [
+      "de donner des conseils aux professionnels.",
+      "de sensibiliser les professionnels de santé.",
+      "de soigner toutes les maladies des citoyens.",
+      "d'éclairer la population sur la santé mentale."
+    ],
+    "correctIndex": 3,
+    "explanation": "Le texte mentionne que le programme vise à sensibiliser, informer et fournir des ressources pour soutenir la santé mentale de la population, ce qui correspond à l'option d.",
+    "passage_html": "<p>Ma Santé</p>\n<p>Le ministère de la Santé est ravi de lancer “Ma Santé”, un nouveau programme axé sur la promotion de la santé mentale. Ce programme vise à sensibiliser, informer et fournir des ressources pour soutenir la santé mentale de la population.</p>\n<p>À travers des ateliers éducatifs, des campagnes de sensibilisation et des initiatives communautaires, le programme encourage la compréhension des enjeux liés à la santé mentale et offre des outils pour renforcer la résilience mentale. Ce programme inclura des séances interactives en ligne pour atteindre un public plus large et favoriser une participation active. Des professionnels de la santé mentale seront disponibles pour dispenser des conseils et des ressources accessibles.</p>\n<p>Le lancement officiel aura lieu le 17 avril à Paris, et s’étendra dans 10 villes de France tout au long de l’année. La communauté est chaleureusement invitée à participer et à s’engager dans ce programme vital. Ensemble, construisons une société plus consciente et solidaire en matière de santé mentale, promouvant ainsi le bien-être global de chacun.</p>\n",
+    "correct_index": 3,
+    "correct_text": "d'éclairer la population sur la santé mentale."
+  },
+  {
+    "number": 32,
+    "prompt": "32.Ce programme …",
+    "passage": "Ma Santé Le ministère de la Santé est ravi de lancer “Ma Santé”, un nouveau programme axé sur la promotion de la santé mentale. Ce programme vise à sensibiliser, informer et fournir des ressources pour soutenir la santé mentale de la population. À travers des ateliers éducatifs, des campagnes de sensibilisation et des initiatives communautaires, le programme encourage la compréhension des enjeux liés à la santé mentale et offre des outils pour renforcer la résilience mentale. Ce programme inclura des séances interactives en ligne pour atteindre un public plus large et favoriser une participation active. Des professionnels de la santé mentale seront disponibles pour dispenser des conseils et des ressources accessibles. Le lancement officiel aura lieu le 17 avril à Paris, et s’étendra dans 10 villes de France tout au long de l’année. La communauté est chaleureusement invitée à participer et à s’engager dans ce programme vital. Ensemble, construisons une société plus consciente et solidaire en matière de santé mentale, promouvant ainsi le bien-être global de chacun.",
+    "passageHtml": "<p>Ma Santé</p>\n<p>Le ministère de la Santé est ravi de lancer “Ma Santé”, un nouveau programme axé sur la promotion de la santé mentale. Ce programme vise à sensibiliser, informer et fournir des ressources pour soutenir la santé mentale de la population.</p>\n<p>À travers des ateliers éducatifs, des campagnes de sensibilisation et des initiatives communautaires, le programme encourage la compréhension des enjeux liés à la santé mentale et offre des outils pour renforcer la résilience mentale. Ce programme inclura des séances interactives en ligne pour atteindre un public plus large et favoriser une participation active. Des professionnels de la santé mentale seront disponibles pour dispenser des conseils et des ressources accessibles.</p>\n<p>Le lancement officiel aura lieu le 17 avril à Paris, et s’étendra dans 10 villes de France tout au long de l’année. La communauté est chaleureusement invitée à participer et à s’engager dans ce programme vital. Ensemble, construisons une société plus consciente et solidaire en matière de santé mentale, promouvant ainsi le bien-être global de chacun.</p>\n",
+    "options": [
+      "vise à sensibiliser sur les problèmes de santé physique.",
+      "sera accessible sur internet également.",
+      "est pour les professionnels de santé.",
+      "a lieu dans 10 villes."
+    ],
+    "correctIndex": 1,
+    "explanation": "Le texte indique que des séances interactives en ligne seront proposées, et que le programme s'étendra dans 10 villes de France, ce qui correspond à l'option b.",
+    "passage_html": "<p>Ma Santé</p>\n<p>Le ministère de la Santé est ravi de lancer “Ma Santé”, un nouveau programme axé sur la promotion de la santé mentale. Ce programme vise à sensibiliser, informer et fournir des ressources pour soutenir la santé mentale de la population.</p>\n<p>À travers des ateliers éducatifs, des campagnes de sensibilisation et des initiatives communautaires, le programme encourage la compréhension des enjeux liés à la santé mentale et offre des outils pour renforcer la résilience mentale. Ce programme inclura des séances interactives en ligne pour atteindre un public plus large et favoriser une participation active. Des professionnels de la santé mentale seront disponibles pour dispenser des conseils et des ressources accessibles.</p>\n<p>Le lancement officiel aura lieu le 17 avril à Paris, et s’étendra dans 10 villes de France tout au long de l’année. La communauté est chaleureusement invitée à participer et à s’engager dans ce programme vital. Ensemble, construisons une société plus consciente et solidaire en matière de santé mentale, promouvant ainsi le bien-être global de chacun.</p>\n",
+    "correct_index": 1,
+    "correct_text": "sera accessible sur internet également."
+  },
+  {
+    "number": 33,
+    "prompt": "33.Selon cet article, …",
+    "passage": "Les JO de Paris: une célébration assombrie par le manque criant de logements Paris, la Ville Lumière, s’apprête à accueillir les Jeux olympiques de 2024 avec un mélange d’enthousiasme et d’inquiétude. Cependant, le manque criant de logements pour participants et visiteurs jette une ombre sur les festivités olympiques. Avec des milliers d’athlètes, entraîneurs, journalistes et spectateurs attendus, la demande de logements temporaires a atteint des niveaux records. Les hôtels sont complets depuis des mois, et les alternatives comme les locations de courte durée se font rares et chères. Les habitants parisiens redoutent également l’impact à long terme sur le marché immobilier, les prix des logements ayant déjà connu une hausse notable, excluant de nombreux locaux de la possibilité d’achat ou de location. Les organisations de défense des droits du logement exhortent les autorités à prendre des mesures pour atténuer cette crise qui perdure depuis des décennies et que les JO mettent en lumière. Alors que Paris se prépare à briller sous les feux des Jeux olympiques, il est essentiel de ne pas oublier les retombées sociales et économiques de cet événement mondial. Les défis liés au logement soulignent l’importance d’une planification urbaine réfléchie et de solutions durables pour garantir un héritage positif pour tous les Parisiens.",
+    "passageHtml": "<p>Les JO de Paris: une célébration assombrie par le manque criant de logements</p>\n<p>Paris, la Ville Lumière, s’apprête à accueillir les Jeux olympiques de 2024 avec un mélange d’enthousiasme et d’inquiétude. Cependant, le manque criant de logements pour participants et visiteurs jette une ombre sur les festivités olympiques.</p>\n<p>Avec des milliers d’athlètes, entraîneurs, journalistes et spectateurs attendus, la demande de logements temporaires a atteint des niveaux records. Les hôtels sont complets depuis des mois, et les alternatives comme les locations de courte durée se font rares et chères.</p>\n<p>Les habitants parisiens redoutent également l’impact à long terme sur le marché immobilier, les prix des logements ayant déjà connu une hausse notable, excluant de nombreux locaux de la possibilité d’achat ou de location. Les organisations de défense des droits du logement exhortent les autorités à prendre des mesures pour atténuer cette crise qui perdure depuis des décennies et que les JO mettent en lumière.</p>\n<p>Alors que Paris se prépare à briller sous les feux des Jeux olympiques, il est essentiel de ne pas oublier les retombées sociales et économiques de cet événement mondial. Les défis liés au logement soulignent l’importance d’une planification urbaine réfléchie et de solutions durables pour garantir un héritage positif pour tous les Parisiens.</p>\n",
+    "options": [
+      "les locations de courte durée sont plus nombreuses.",
+      "il n'y a plus de chambres d'hôtel parisiennes disponibles pour la période des Jeux olympiques.",
+      "les logements temporaires sont accessibles.",
+      "tous les Parisiens sont heureux d'accueillir les JO."
+    ],
+    "correctIndex": 1,
+    "explanation": "Le texte mentionne que les hôtels sont complets depuis des mois et que les alternatives comme les locations de courte durée sont rares et chères, ce qui fait de l'option b la bonne réponse.",
+    "passage_html": "<p>Les JO de Paris: une célébration assombrie par le manque criant de logements</p>\n<p>Paris, la Ville Lumière, s’apprête à accueillir les Jeux olympiques de 2024 avec un mélange d’enthousiasme et d’inquiétude. Cependant, le manque criant de logements pour participants et visiteurs jette une ombre sur les festivités olympiques.</p>\n<p>Avec des milliers d’athlètes, entraîneurs, journalistes et spectateurs attendus, la demande de logements temporaires a atteint des niveaux records. Les hôtels sont complets depuis des mois, et les alternatives comme les locations de courte durée se font rares et chères.</p>\n<p>Les habitants parisiens redoutent également l’impact à long terme sur le marché immobilier, les prix des logements ayant déjà connu une hausse notable, excluant de nombreux locaux de la possibilité d’achat ou de location. Les organisations de défense des droits du logement exhortent les autorités à prendre des mesures pour atténuer cette crise qui perdure depuis des décennies et que les JO mettent en lumière.</p>\n<p>Alors que Paris se prépare à briller sous les feux des Jeux olympiques, il est essentiel de ne pas oublier les retombées sociales et économiques de cet événement mondial. Les défis liés au logement soulignent l’importance d’une planification urbaine réfléchie et de solutions durables pour garantir un héritage positif pour tous les Parisiens.</p>\n",
+    "correct_index": 1,
+    "correct_text": "il n'y a plus de chambres d'hôtel parisiennes disponibles pour la période des Jeux olympiques."
+  },
+  {
+    "number": 34,
+    "prompt": "34.D’après l’article,",
+    "passage": "Les JO de Paris: une célébration assombrie par le manque criant de logements Paris, la Ville Lumière, s’apprête à accueillir les Jeux olympiques de 2024 avec un mélange d’enthousiasme et d’inquiétude. Cependant, le manque criant de logements pour participants et visiteurs jette une ombre sur les festivités olympiques. Avec des milliers d’athlètes, entraîneurs, journalistes et spectateurs attendus, la demande de logements temporaires a atteint des niveaux records. Les hôtels sont complets depuis des mois, et les alternatives comme les locations de courte durée se font rares et chères. Les habitants parisiens redoutent également l’impact à long terme sur le marché immobilier, les prix des logements ayant déjà connu une hausse notable, excluant de nombreux locaux de la possibilité d’achat ou de location. Les organisations de défense des droits du logement exhortent les autorités à prendre des mesures pour atténuer cette crise qui perdure depuis des décennies et que les JO mettent en lumière. Alors que Paris se prépare à briller sous les feux des Jeux olympiques, il est essentiel de ne pas oublier les retombées sociales et économiques de cet événement mondial. Les défis liés au logement soulignent l’importance d’une planification urbaine réfléchie et de solutions durables pour garantir un héritage positif pour tous les Parisiens.",
+    "passageHtml": "<p>Les JO de Paris: une célébration assombrie par le manque criant de logements</p>\n<p>Paris, la Ville Lumière, s’apprête à accueillir les Jeux olympiques de 2024 avec un mélange d’enthousiasme et d’inquiétude. Cependant, le manque criant de logements pour participants et visiteurs jette une ombre sur les festivités olympiques.</p>\n<p>Avec des milliers d’athlètes, entraîneurs, journalistes et spectateurs attendus, la demande de logements temporaires a atteint des niveaux records. Les hôtels sont complets depuis des mois, et les alternatives comme les locations de courte durée se font rares et chères.</p>\n<p>Les habitants parisiens redoutent également l’impact à long terme sur le marché immobilier, les prix des logements ayant déjà connu une hausse notable, excluant de nombreux locaux de la possibilité d’achat ou de location. Les organisations de défense des droits du logement exhortent les autorités à prendre des mesures pour atténuer cette crise qui perdure depuis des décennies et que les JO mettent en lumière.</p>\n<p>Alors que Paris se prépare à briller sous les feux des Jeux olympiques, il est essentiel de ne pas oublier les retombées sociales et économiques de cet événement mondial. Les défis liés au logement soulignent l’importance d’une planification urbaine réfléchie et de solutions durables pour garantir un héritage positif pour tous les Parisiens.</p>\n",
+    "options": [
+      "les JO ont provoqué la crise du logement à Paris.",
+      "le marché immobilier est avantageux grâce aux JO.",
+      "les JO ont exacerbé la crise du logement à Paris.",
+      "les Parisiens pouvaient se loger sans problème avant l'annonce des JO de Paris."
+    ],
+    "correctIndex": 2,
+    "explanation": "L'article indique que les JO ont exacerbé la crise du logement à Paris en mettant en lumière des problèmes existants, ce qui rend l'option c correcte.",
+    "passage_html": "<p>Les JO de Paris: une célébration assombrie par le manque criant de logements</p>\n<p>Paris, la Ville Lumière, s’apprête à accueillir les Jeux olympiques de 2024 avec un mélange d’enthousiasme et d’inquiétude. Cependant, le manque criant de logements pour participants et visiteurs jette une ombre sur les festivités olympiques.</p>\n<p>Avec des milliers d’athlètes, entraîneurs, journalistes et spectateurs attendus, la demande de logements temporaires a atteint des niveaux records. Les hôtels sont complets depuis des mois, et les alternatives comme les locations de courte durée se font rares et chères.</p>\n<p>Les habitants parisiens redoutent également l’impact à long terme sur le marché immobilier, les prix des logements ayant déjà connu une hausse notable, excluant de nombreux locaux de la possibilité d’achat ou de location. Les organisations de défense des droits du logement exhortent les autorités à prendre des mesures pour atténuer cette crise qui perdure depuis des décennies et que les JO mettent en lumière.</p>\n<p>Alors que Paris se prépare à briller sous les feux des Jeux olympiques, il est essentiel de ne pas oublier les retombées sociales et économiques de cet événement mondial. Les défis liés au logement soulignent l’importance d’une planification urbaine réfléchie et de solutions durables pour garantir un héritage positif pour tous les Parisiens.</p>\n",
+    "correct_index": 2,
+    "correct_text": "les JO ont exacerbé la crise du logement à Paris."
+  },
+  {
+    "number": 35,
+    "prompt": "35.D’après cet article, les émotions négatives…",
+    "passage": "Gestion des émotions négatives: conseils précieux d’un psychologue Dans le tumulte de la vie quotidienne, les émotions négatives peuvent parfois submerger notre bien-être émotionnel. Pour aider à naviguer dans ces eaux turbulentes, les conseils de la psychologue Dr. Marie Dubois peuvent être précieux. Selon elle, la première étape consiste à reconnaître ces émotions sans les juger. “Accepter ses sentiments est essentiel pour les comprendre et les gérer efficacement”, souligne-t-elle. Ensuite, elle recommande de prendre du recul et de respirer profondément pour calmer le système nerveux. Le Dr. Dubois insiste également sur l’importance de s’exprimer. “Parler de ses émotions avec un proche ou un professionnel peut libérer une charge émotionnelle significative”, explique-t-elle. Elle encourage également l’utilisation de techniques de relaxation, telles que la méditation ou le yoga, pour apaiser l’esprit. En fin de compte, la gestion des émotions négatives demande du temps et de la pratique, mais avec ces conseils simples, chacun peut progressivement cultiver un état d’esprit plus serein et résilient.",
+    "passageHtml": "<p>Gestion des émotions négatives: conseils précieux d’un psychologue</p>\n<p>Dans le tumulte de la vie quotidienne, les émotions négatives peuvent parfois submerger notre bien-être émotionnel. Pour aider à naviguer dans ces eaux turbulentes, les conseils de la psychologue Dr. Marie Dubois peuvent être précieux.</p>\n<p>Selon elle, la première étape consiste à reconnaître ces émotions sans les juger. “Accepter ses sentiments est essentiel pour les comprendre et les gérer efficacement”, souligne-t-elle. Ensuite, elle recommande de prendre du recul et de respirer profondément pour calmer le système nerveux.</p>\n<p>Le Dr. Dubois insiste également sur l’importance de s’exprimer. “Parler de ses émotions avec un proche ou un professionnel peut libérer une charge émotionnelle significative”, explique-t-elle. Elle encourage également l’utilisation de techniques de relaxation, telles que la méditation ou le yoga, pour apaiser l’esprit.</p>\n<p>En fin de compte, la gestion des émotions négatives demande du temps et de la pratique, mais avec ces conseils simples, chacun peut progressivement cultiver un état d’esprit plus serein et résilient.</p>\n",
+    "options": [
+      "sont quotidiennes et anormales.",
+      "peuvent avoir un impact significatif sur la santé.",
+      "peuvent faire du bien à notre être.",
+      "doivent être traitées par un psychologue."
+    ],
+    "correctIndex": 1,
+    "explanation": "L'article mentionne que les émotions négatives peuvent submerger notre bien-être émotionnel et qu'elles peuvent avoir un impact important sur la santé, ce qui rend l'option b correcte.",
+    "passage_html": "<p>Gestion des émotions négatives: conseils précieux d’un psychologue</p>\n<p>Dans le tumulte de la vie quotidienne, les émotions négatives peuvent parfois submerger notre bien-être émotionnel. Pour aider à naviguer dans ces eaux turbulentes, les conseils de la psychologue Dr. Marie Dubois peuvent être précieux.</p>\n<p>Selon elle, la première étape consiste à reconnaître ces émotions sans les juger. “Accepter ses sentiments est essentiel pour les comprendre et les gérer efficacement”, souligne-t-elle. Ensuite, elle recommande de prendre du recul et de respirer profondément pour calmer le système nerveux.</p>\n<p>Le Dr. Dubois insiste également sur l’importance de s’exprimer. “Parler de ses émotions avec un proche ou un professionnel peut libérer une charge émotionnelle significative”, explique-t-elle. Elle encourage également l’utilisation de techniques de relaxation, telles que la méditation ou le yoga, pour apaiser l’esprit.</p>\n<p>En fin de compte, la gestion des émotions négatives demande du temps et de la pratique, mais avec ces conseils simples, chacun peut progressivement cultiver un état d’esprit plus serein et résilient.</p>\n",
+    "correct_index": 1,
+    "correct_text": "peuvent avoir un impact significatif sur la santé."
+  },
+  {
+    "number": 36,
+    "prompt": "36.Selon la psychologue, …",
+    "passage": "Gestion des émotions négatives: conseils précieux d’un psychologue Dans le tumulte de la vie quotidienne, les émotions négatives peuvent parfois submerger notre bien-être émotionnel. Pour aider à naviguer dans ces eaux turbulentes, les conseils de la psychologue Dr. Marie Dubois peuvent être précieux. Selon elle, la première étape consiste à reconnaître ces émotions sans les juger. “Accepter ses sentiments est essentiel pour les comprendre et les gérer efficacement”, souligne-t-elle. Ensuite, elle recommande de prendre du recul et de respirer profondément pour calmer le système nerveux. Le Dr. Dubois insiste également sur l’importance de s’exprimer. “Parler de ses émotions avec un proche ou un professionnel peut libérer une charge émotionnelle significative”, explique-t-elle. Elle encourage également l’utilisation de techniques de relaxation, telles que la méditation ou le yoga, pour apaiser l’esprit. En fin de compte, la gestion des émotions négatives demande du temps et de la pratique, mais avec ces conseils simples, chacun peut progressivement cultiver un état d’esprit plus serein et résilient.",
+    "passageHtml": "<p>Gestion des émotions négatives: conseils précieux d’un psychologue</p>\n<p>Dans le tumulte de la vie quotidienne, les émotions négatives peuvent parfois submerger notre bien-être émotionnel. Pour aider à naviguer dans ces eaux turbulentes, les conseils de la psychologue Dr. Marie Dubois peuvent être précieux.</p>\n<p>Selon elle, la première étape consiste à reconnaître ces émotions sans les juger. “Accepter ses sentiments est essentiel pour les comprendre et les gérer efficacement”, souligne-t-elle. Ensuite, elle recommande de prendre du recul et de respirer profondément pour calmer le système nerveux.</p>\n<p>Le Dr. Dubois insiste également sur l’importance de s’exprimer. “Parler de ses émotions avec un proche ou un professionnel peut libérer une charge émotionnelle significative”, explique-t-elle. Elle encourage également l’utilisation de techniques de relaxation, telles que la méditation ou le yoga, pour apaiser l’esprit.</p>\n<p>En fin de compte, la gestion des émotions négatives demande du temps et de la pratique, mais avec ces conseils simples, chacun peut progressivement cultiver un état d’esprit plus serein et résilient.</p>\n",
+    "options": [
+      "il faut parler de ses émotions négatives à n'importe qui.",
+      "on respire mal quand on a des émotions négatives.",
+      "le yoga est la seule solution pour gérer ses émotions négatives.",
+      "il faut identifier ses émotions négatives et ne pas les juger afin de les comprendre et de les gérer."
+    ],
+    "correctIndex": 3,
+    "explanation": "La psychologue insiste sur l'importance de reconnaître ses émotions négatives sans jugement afin de mieux les comprendre et les gérer, ce qui correspond à l'option d.",
+    "passage_html": "<p>Gestion des émotions négatives: conseils précieux d’un psychologue</p>\n<p>Dans le tumulte de la vie quotidienne, les émotions négatives peuvent parfois submerger notre bien-être émotionnel. Pour aider à naviguer dans ces eaux turbulentes, les conseils de la psychologue Dr. Marie Dubois peuvent être précieux.</p>\n<p>Selon elle, la première étape consiste à reconnaître ces émotions sans les juger. “Accepter ses sentiments est essentiel pour les comprendre et les gérer efficacement”, souligne-t-elle. Ensuite, elle recommande de prendre du recul et de respirer profondément pour calmer le système nerveux.</p>\n<p>Le Dr. Dubois insiste également sur l’importance de s’exprimer. “Parler de ses émotions avec un proche ou un professionnel peut libérer une charge émotionnelle significative”, explique-t-elle. Elle encourage également l’utilisation de techniques de relaxation, telles que la méditation ou le yoga, pour apaiser l’esprit.</p>\n<p>En fin de compte, la gestion des émotions négatives demande du temps et de la pratique, mais avec ces conseils simples, chacun peut progressivement cultiver un état d’esprit plus serein et résilient.</p>\n",
+    "correct_index": 3,
+    "correct_text": "il faut identifier ses émotions négatives et ne pas les juger afin de les comprendre et de les gérer."
+  },
+  {
+    "number": 37,
+    "prompt": "37.Selon cet article, …",
+    "passage": "La magie médiévale aux portes de Paris Provins, située à une heure de Paris, prospère en capitalisant sur son riche passé médiéval, devenant un exemple inspirant pour d’autres villes franciliennes. La ville tire avantage de son héritage historique, attirant ainsi les visiteurs grâce aux festivités médiévales organisées régulièrement. Les spectacles vivants, les joutes et les marchés d’artisans créent une atmosphère immersive, attirant les visiteurs avides d’une expérience temporelle unique. Ces événements contribuent significativement au chiffre d’affaires local, témoignant du succès financier de la ville. De plus, Provins a réussi à capitaliser sur son statut de site classé au patrimoine mondial de l’UNESCO. La ville investit dans la préservation de ses monuments médiévaux, créant ainsi une attraction durable pour les visiteurs et préservant son histoire pour les générations futures. L’approche réussie de Provins en matière de valorisation de son patrimoine médiéval inspire d’autres villes franciliennes. Ces municipalités cherchent à reproduire cette formule, transformant leur propre héritage en une ressource précieuse pour le tourisme et le développement économique local. Provins se positionne ainsi comme un guide inspirant pour les villes de la région Île-de-France, montrant que la préservation intelligente du passé peut être un moteur puissant pour l’avenir, avec des retombées financières notables.",
+    "passageHtml": "<p>La magie médiévale aux portes de Paris</p>\n<p>Provins, située à une heure de Paris, prospère en capitalisant sur son riche passé médiéval, devenant un exemple inspirant pour d’autres villes franciliennes. La ville tire avantage de son héritage historique, attirant ainsi les visiteurs grâce aux festivités médiévales organisées régulièrement. Les spectacles vivants, les joutes et les marchés d’artisans créent une atmosphère immersive, attirant les visiteurs avides d’une expérience temporelle unique. Ces événements contribuent significativement au chiffre d’affaires local, témoignant du succès financier de la ville.</p>\n<p>De plus, Provins a réussi à capitaliser sur son statut de site classé au patrimoine mondial de l’UNESCO. La ville investit dans la préservation de ses monuments médiévaux, créant ainsi une attraction durable pour les visiteurs et préservant son histoire pour les générations futures.</p>\n<p>L’approche réussie de Provins en matière de valorisation de son patrimoine médiéval inspire d’autres villes franciliennes. Ces municipalités cherchent à reproduire cette formule, transformant leur propre héritage en une ressource précieuse pour le tourisme et le développement économique local. Provins se positionne ainsi comme un guide inspirant pour les villes de la région Île-de-France, montrant que la préservation intelligente du passé peut être un moteur puissant pour l’avenir, avec des retombées financières notables.</p>\n",
+    "options": [
+      "l'entrée au patrimoine mondial de l'UNESCO est payante.",
+      "les dépenses de la ville pour conserver les monuments historiques sont une des raisons de son succès financier.",
+      "Provins arrive à peine à financer la ville.",
+      "Provins inspire toutes les villes médiévales de France."
+    ],
+    "correctIndex": 1,
+    "explanation": "L'article indique que Provins a investi dans la préservation de ses monuments médiévaux, ce qui contribue à son succès financier, ce qui fait de l'option b la bonne réponse.",
+    "passage_html": "<p>La magie médiévale aux portes de Paris</p>\n<p>Provins, située à une heure de Paris, prospère en capitalisant sur son riche passé médiéval, devenant un exemple inspirant pour d’autres villes franciliennes. La ville tire avantage de son héritage historique, attirant ainsi les visiteurs grâce aux festivités médiévales organisées régulièrement. Les spectacles vivants, les joutes et les marchés d’artisans créent une atmosphère immersive, attirant les visiteurs avides d’une expérience temporelle unique. Ces événements contribuent significativement au chiffre d’affaires local, témoignant du succès financier de la ville.</p>\n<p>De plus, Provins a réussi à capitaliser sur son statut de site classé au patrimoine mondial de l’UNESCO. La ville investit dans la préservation de ses monuments médiévaux, créant ainsi une attraction durable pour les visiteurs et préservant son histoire pour les générations futures.</p>\n<p>L’approche réussie de Provins en matière de valorisation de son patrimoine médiéval inspire d’autres villes franciliennes. Ces municipalités cherchent à reproduire cette formule, transformant leur propre héritage en une ressource précieuse pour le tourisme et le développement économique local. Provins se positionne ainsi comme un guide inspirant pour les villes de la région Île-de-France, montrant que la préservation intelligente du passé peut être un moteur puissant pour l’avenir, avec des retombées financières notables.</p>\n",
+    "correct_index": 1,
+    "correct_text": "les dépenses de la ville pour conserver les monuments historiques sont une des raisons de son succès financier."
+  },
+  {
+    "number": 38,
+    "prompt": "38.L’auteur met en lumière…",
+    "passage": "La magie médiévale aux portes de Paris Provins, située à une heure de Paris, prospère en capitalisant sur son riche passé médiéval, devenant un exemple inspirant pour d’autres villes franciliennes. La ville tire avantage de son héritage historique, attirant ainsi les visiteurs grâce aux festivités médiévales organisées régulièrement. Les spectacles vivants, les joutes et les marchés d’artisans créent une atmosphère immersive, attirant les visiteurs avides d’une expérience temporelle unique. Ces événements contribuent significativement au chiffre d’affaires local, témoignant du succès financier de la ville. De plus, Provins a réussi à capitaliser sur son statut de site classé au patrimoine mondial de l’UNESCO. La ville investit dans la préservation de ses monuments médiévaux, créant ainsi une attraction durable pour les visiteurs et préservant son histoire pour les générations futures. L’approche réussie de Provins en matière de valorisation de son patrimoine médiéval inspire d’autres villes franciliennes. Ces municipalités cherchent à reproduire cette formule, transformant leur propre héritage en une ressource précieuse pour le tourisme et le développement économique local. Provins se positionne ainsi comme un guide inspirant pour les villes de la région Île-de-France, montrant que la préservation intelligente du passé peut être un moteur puissant pour l’avenir, avec des retombées financières notables.",
+    "passageHtml": "<p>La magie médiévale aux portes de Paris</p>\n<p>Provins, située à une heure de Paris, prospère en capitalisant sur son riche passé médiéval, devenant un exemple inspirant pour d’autres villes franciliennes. La ville tire avantage de son héritage historique, attirant ainsi les visiteurs grâce aux festivités médiévales organisées régulièrement. Les spectacles vivants, les joutes et les marchés d’artisans créent une atmosphère immersive, attirant les visiteurs avides d’une expérience temporelle unique. Ces événements contribuent significativement au chiffre d’affaires local, témoignant du succès financier de la ville.</p>\n<p>De plus, Provins a réussi à capitaliser sur son statut de site classé au patrimoine mondial de l’UNESCO. La ville investit dans la préservation de ses monuments médiévaux, créant ainsi une attraction durable pour les visiteurs et préservant son histoire pour les générations futures.</p>\n<p>L’approche réussie de Provins en matière de valorisation de son patrimoine médiéval inspire d’autres villes franciliennes. Ces municipalités cherchent à reproduire cette formule, transformant leur propre héritage en une ressource précieuse pour le tourisme et le développement économique local. Provins se positionne ainsi comme un guide inspirant pour les villes de la région Île-de-France, montrant que la préservation intelligente du passé peut être un moteur puissant pour l’avenir, avec des retombées financières notables.</p>\n",
+    "options": [
+      "le patrimoine mondial de l'UNESCO.",
+      "la stratégie économique réussie de Provins, basée sur la valorisation de son patrimoine historique.",
+      "les villes françaises qui veulent imiter Provins.",
+      "toutes les villes médiévales de France."
+    ],
+    "correctIndex": 1,
+    "explanation": "L'auteur se concentre sur la stratégie réussie de Provins pour valoriser son patrimoine médiéval, ce qui en fait une référence pour d'autres villes. L'option b est donc la bonne réponse.",
+    "passage_html": "<p>La magie médiévale aux portes de Paris</p>\n<p>Provins, située à une heure de Paris, prospère en capitalisant sur son riche passé médiéval, devenant un exemple inspirant pour d’autres villes franciliennes. La ville tire avantage de son héritage historique, attirant ainsi les visiteurs grâce aux festivités médiévales organisées régulièrement. Les spectacles vivants, les joutes et les marchés d’artisans créent une atmosphère immersive, attirant les visiteurs avides d’une expérience temporelle unique. Ces événements contribuent significativement au chiffre d’affaires local, témoignant du succès financier de la ville.</p>\n<p>De plus, Provins a réussi à capitaliser sur son statut de site classé au patrimoine mondial de l’UNESCO. La ville investit dans la préservation de ses monuments médiévaux, créant ainsi une attraction durable pour les visiteurs et préservant son histoire pour les générations futures.</p>\n<p>L’approche réussie de Provins en matière de valorisation de son patrimoine médiéval inspire d’autres villes franciliennes. Ces municipalités cherchent à reproduire cette formule, transformant leur propre héritage en une ressource précieuse pour le tourisme et le développement économique local. Provins se positionne ainsi comme un guide inspirant pour les villes de la région Île-de-France, montrant que la préservation intelligente du passé peut être un moteur puissant pour l’avenir, avec des retombées financières notables.</p>\n",
+    "correct_index": 1,
+    "correct_text": "la stratégie économique réussie de Provins, basée sur la valorisation de son patrimoine historique."
+  },
+  {
+    "number": 39,
+    "prompt": "39.L’auteur de cet article préconise…",
+    "passage": "Pénurie de main-d’œuvre informatique en France: un défi pressant La France est confrontée à une pénurie croissante de main-d’œuvre dans le secteur informatique, créant un défi majeur pour les entreprises et le développement technologique du pays. Avec l’essor rapide des technologies de l’information, la demande de professionnels qualifiés excède l’offre. Les raisons de cette pénurie sont diverses. D’une part, la rapide évolution des compétences requises crée un écart entre les besoins du marché et les compétences disponibles. D’autre part, la concurrence mondiale attire de nombreux talents vers des marchés étrangers, exacerbant le problème. Les entreprises, en particulier les start-ups et les PME, ressentent l’impact direct de cette pénurie. Les délais de recrutement s’allongent, les projets stagnent, et la compétitivité est menacée. Les efforts pour encourager les jeunes à s’orienter vers des carrières informatiques et les programmes de reconversion sont en cours, mais les résultats nécessitent du temps. Il devient impératif pour la France de mettre en œuvre des stratégies à long terme, notamment en renforçant les liens entre l’éducation et l’industrie pour promouvoir les métiers de l’informatique, en facilitant l’immigration de talents et en investissant dans la formation continue. La résolution de cette pénurie est essentielle pour maintenir la compétitivité de la France dans le paysage technologique mondial en constante évolution.",
+    "passageHtml": "<p>Pénurie de main-d’œuvre informatique en France: un défi pressant</p>\n<p>La France est confrontée à une pénurie croissante de main-d’œuvre dans le secteur informatique, créant un défi majeur pour les entreprises et le développement technologique du pays. Avec l’essor rapide des technologies de l’information, la demande de professionnels qualifiés excède l’offre. Les raisons de cette pénurie sont diverses. D’une part, la rapide évolution des compétences requises crée un écart entre les besoins du marché et les compétences disponibles. D’autre part, la concurrence mondiale attire de nombreux talents vers des marchés étrangers, exacerbant le problème.</p>\n<p>Les entreprises, en particulier les start-ups et les PME, ressentent l’impact direct de cette pénurie. Les délais de recrutement s’allongent, les projets stagnent, et la compétitivité est menacée. Les efforts pour encourager les jeunes à s’orienter vers des carrières informatiques et les programmes de reconversion sont en cours, mais les résultats nécessitent du temps.</p>\n<p>Il devient impératif pour la France de mettre en œuvre des stratégies à long terme, notamment en renforçant les liens entre l’éducation et l’industrie pour promouvoir les métiers de l’informatique, en facilitant l’immigration de talents et en investissant dans la formation continue. La résolution de cette pénurie est essentielle pour maintenir la compétitivité de la France dans le paysage technologique mondial en constante évolution.</p>\n",
+    "options": [
+      "que les entreprises aient des relations plus étroites avec le système éducatif.",
+      "que les jeunes Français immigrent.",
+      "qu'on interdise l'immigration.",
+      "qu'on oblige les jeunes à suivre des études informatiques."
+    ],
+    "correctIndex": 0,
+    "explanation": "L'article parle de la nécessité de renforcer les liens entre l'éducation et l'industrie pour promouvoir les métiers de l'informatique, ce qui fait de l'option a la bonne réponse.",
+    "passage_html": "<p>Pénurie de main-d’œuvre informatique en France: un défi pressant</p>\n<p>La France est confrontée à une pénurie croissante de main-d’œuvre dans le secteur informatique, créant un défi majeur pour les entreprises et le développement technologique du pays. Avec l’essor rapide des technologies de l’information, la demande de professionnels qualifiés excède l’offre. Les raisons de cette pénurie sont diverses. D’une part, la rapide évolution des compétences requises crée un écart entre les besoins du marché et les compétences disponibles. D’autre part, la concurrence mondiale attire de nombreux talents vers des marchés étrangers, exacerbant le problème.</p>\n<p>Les entreprises, en particulier les start-ups et les PME, ressentent l’impact direct de cette pénurie. Les délais de recrutement s’allongent, les projets stagnent, et la compétitivité est menacée. Les efforts pour encourager les jeunes à s’orienter vers des carrières informatiques et les programmes de reconversion sont en cours, mais les résultats nécessitent du temps.</p>\n<p>Il devient impératif pour la France de mettre en œuvre des stratégies à long terme, notamment en renforçant les liens entre l’éducation et l’industrie pour promouvoir les métiers de l’informatique, en facilitant l’immigration de talents et en investissant dans la formation continue. La résolution de cette pénurie est essentielle pour maintenir la compétitivité de la France dans le paysage technologique mondial en constante évolution.</p>\n",
+    "correct_index": 0,
+    "correct_text": "que les entreprises aient des relations plus étroites avec le système éducatif."
+  },
+  {
+    "number": 40,
+    "prompt": "40.Selon cet article, une des raisons de la pénurie est que…",
+    "passage": "Pénurie de main-d’œuvre informatique en France: un défi pressant La France est confrontée à une pénurie croissante de main-d’œuvre dans le secteur informatique, créant un défi majeur pour les entreprises et le développement technologique du pays. Avec l’essor rapide des technologies de l’information, la demande de professionnels qualifiés excède l’offre. Les raisons de cette pénurie sont diverses. D’une part, la rapide évolution des compétences requises crée un écart entre les besoins du marché et les compétences disponibles. D’autre part, la concurrence mondiale attire de nombreux talents vers des marchés étrangers, exacerbant le problème. Les entreprises, en particulier les start-ups et les PME, ressentent l’impact direct de cette pénurie. Les délais de recrutement s’allongent, les projets stagnent, et la compétitivité est menacée. Les efforts pour encourager les jeunes à s’orienter vers des carrières informatiques et les programmes de reconversion sont en cours, mais les résultats nécessitent du temps. Il devient impératif pour la France de mettre en œuvre des stratégies à long terme, notamment en renforçant les liens entre l’éducation et l’industrie pour promouvoir les métiers de l’informatique, en facilitant l’immigration de talents et en investissant dans la formation continue. La résolution de cette pénurie est essentielle pour maintenir la compétitivité de la France dans le paysage technologique mondial en constante évolution.",
+    "passageHtml": "<p>Pénurie de main-d’œuvre informatique en France: un défi pressant</p>\n<p>La France est confrontée à une pénurie croissante de main-d’œuvre dans le secteur informatique, créant un défi majeur pour les entreprises et le développement technologique du pays. Avec l’essor rapide des technologies de l’information, la demande de professionnels qualifiés excède l’offre. Les raisons de cette pénurie sont diverses. D’une part, la rapide évolution des compétences requises crée un écart entre les besoins du marché et les compétences disponibles. D’autre part, la concurrence mondiale attire de nombreux talents vers des marchés étrangers, exacerbant le problème.</p>\n<p>Les entreprises, en particulier les start-ups et les PME, ressentent l’impact direct de cette pénurie. Les délais de recrutement s’allongent, les projets stagnent, et la compétitivité est menacée. Les efforts pour encourager les jeunes à s’orienter vers des carrières informatiques et les programmes de reconversion sont en cours, mais les résultats nécessitent du temps.</p>\n<p>Il devient impératif pour la France de mettre en œuvre des stratégies à long terme, notamment en renforçant les liens entre l’éducation et l’industrie pour promouvoir les métiers de l’informatique, en facilitant l’immigration de talents et en investissant dans la formation continue. La résolution de cette pénurie est essentielle pour maintenir la compétitivité de la France dans le paysage technologique mondial en constante évolution.</p>\n",
+    "options": [
+      "les projets des entreprises françaises sont moins intéressants.",
+      "les offres d'emplois sur le marché des technologies informatiques sont plus nombreuses que le nombre de candidats qualifiés.",
+      "la France ne fait pas la promotion des métiers de l'informatique.",
+      "il n'y a pas assez de professeurs informatiques."
+    ],
+    "correctIndex": 1,
+    "explanation": "L'article indique que la demande de professionnels qualifiés excède l'offre, ce qui fait de l'option b la bonne réponse.",
+    "passage_html": "<p>Pénurie de main-d’œuvre informatique en France: un défi pressant</p>\n<p>La France est confrontée à une pénurie croissante de main-d’œuvre dans le secteur informatique, créant un défi majeur pour les entreprises et le développement technologique du pays. Avec l’essor rapide des technologies de l’information, la demande de professionnels qualifiés excède l’offre. Les raisons de cette pénurie sont diverses. D’une part, la rapide évolution des compétences requises crée un écart entre les besoins du marché et les compétences disponibles. D’autre part, la concurrence mondiale attire de nombreux talents vers des marchés étrangers, exacerbant le problème.</p>\n<p>Les entreprises, en particulier les start-ups et les PME, ressentent l’impact direct de cette pénurie. Les délais de recrutement s’allongent, les projets stagnent, et la compétitivité est menacée. Les efforts pour encourager les jeunes à s’orienter vers des carrières informatiques et les programmes de reconversion sont en cours, mais les résultats nécessitent du temps.</p>\n<p>Il devient impératif pour la France de mettre en œuvre des stratégies à long terme, notamment en renforçant les liens entre l’éducation et l’industrie pour promouvoir les métiers de l’informatique, en facilitant l’immigration de talents et en investissant dans la formation continue. La résolution de cette pénurie est essentielle pour maintenir la compétitivité de la France dans le paysage technologique mondial en constante évolution.</p>\n",
+    "correct_index": 1,
+    "correct_text": "les offres d'emplois sur le marché des technologies informatiques sont plus nombreuses que le nombre de candidats qualifiés."
+  }
+]

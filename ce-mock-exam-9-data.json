@@ -1,0 +1,682 @@
+[
+  {
+    "number": 1,
+    "prompt": "1.Où peut-on lire cette information ?",
+    "passage": "Les téléphones doivent être éteints pendant toute la durée de la séance.",
+    "passageHtml": "<p>Les téléphones doivent être éteints pendant toute la durée de la séance.</p>\n",
+    "options": [
+      "Un cinéma",
+      "Un restaurant",
+      "Une école",
+      "Un magasin"
+    ],
+    "correctIndex": 0,
+    "explanation": "La mention de devoir éteindre son téléphone pendant \"la durée de la séance\" est typiquement trouvée dans un cinéma, où les films sont projetés et où l'utilisation des téléphones est interdite pour ne pas déranger les autres spectateurs.",
+    "passage_html": "<p>Les téléphones doivent être éteints pendant toute la durée de la séance.</p>\n",
+    "correct_index": 0,
+    "correct_text": "Un cinéma"
+  },
+  {
+    "number": 2,
+    "prompt": "2.À qui l’entrée est-elle réservée selon la phrase ?",
+    "passage": "Entrée réservée au personnel",
+    "passageHtml": "<p>Entrée réservée au personnel</p>\n",
+    "options": [
+      "Aux clients",
+      "Aux visiteurs",
+      "Aux employés",
+      "Aux fournisseurs"
+    ],
+    "correctIndex": 2,
+    "explanation": "L'expression \"Entrée réservée au personnel\" indique que l'accès est exclusivement destiné aux personnes qui font partie du personnel de l'établissement, comme les employés.",
+    "passage_html": "<p>Entrée réservée au personnel</p>\n",
+    "correct_index": 2,
+    "correct_text": "Aux employés"
+  },
+  {
+    "number": 3,
+    "prompt": "3.Quelle est la nature de ce document ?",
+    "passage": "Adresse: 123 RUE DES CHÊNES. CONTACT: 555-1234. VENTE DE GARAGE Vous êtes invités à notre vente de garage ce samedi de 8 h à 14 h. Nous vendons des vêtements, des meubles, des jouets, et bien plus encore. Les prix sont très bas! Venez faire des bonnes affaires et trouver des trésors cachés.",
+    "passageHtml": "<p>Adresse: 123 RUE DES CHÊNES. CONTACT: 555-1234.</p>\n<p>VENTE DE GARAGE</p>\n<p>Vous êtes invités à notre vente de garage ce samedi de 8 h à 14 h. Nous vendons des vêtements, des meubles, des jouets, et bien plus encore. Les prix sont très bas! Venez faire des bonnes affaires et trouver des trésors cachés.</p>\n",
+    "options": [
+      "Une invitation à un événement",
+      "Un avis de réunion",
+      "La vente d'une place de parking",
+      "Une offre d'emploi"
+    ],
+    "correctIndex": 0,
+    "explanation": "Le document invite les personnes à participer à une vente de garage, ce qui en fait une invitation à un événement, plutôt qu'un avis de réunion, une vente de parking ou une offre d'emploi.",
+    "passage_html": "<p>Adresse: 123 RUE DES CHÊNES. CONTACT: 555-1234.</p>\n<p>VENTE DE GARAGE</p>\n<p>Vous êtes invités à notre vente de garage ce samedi de 8 h à 14 h. Nous vendons des vêtements, des meubles, des jouets, et bien plus encore. Les prix sont très bas! Venez faire des bonnes affaires et trouver des trésors cachés.</p>\n",
+    "correct_index": 0,
+    "correct_text": "Une invitation à un événement"
+  },
+  {
+    "number": 4,
+    "prompt": "4.Quel est le but principal de ce document ?",
+    "passage": "AVIS DE FERMETURE TEMPORAIRE NOUS VOUS INFORMONS QUE NOTRE BOUTIQUE SERA FERMÉE DU 15 AU 30 SEPTEMBRE. PENDANT CETTE PÉRIODE, AUCUNE TRANSACTION NE SERA POSSIBLE. NOUS VOUS REMERCIONS DE VOTRE COMPRÉHENSION ET NOUS NOUS RÉJOUISSONS DE VOUS ACCUEILLIR DE NOUVEAU À PARTIR DU 1ER OCTOBRE.",
+    "passageHtml": "<p>AVIS DE FERMETURE TEMPORAIRE</p>\n<p>NOUS VOUS INFORMONS QUE NOTRE BOUTIQUE SERA FERMÉE DU 15 AU 30 SEPTEMBRE. PENDANT CETTE PÉRIODE, AUCUNE TRANSACTION NE SERA POSSIBLE. NOUS VOUS REMERCIONS DE VOTRE COMPRÉHENSION ET NOUS NOUS RÉJOUISSONS DE VOUS ACCUEILLIR DE NOUVEAU À PARTIR DU 1ER OCTOBRE.</p>\n",
+    "options": [
+      "Informer sur des changements dans les horaires d'ouverture",
+      "Annoncer des rénovations dans la boutique",
+      "Annoncer la fermeture permanente du magasin",
+      "Annoncer l'ouverture d'une nouvelle succursale"
+    ],
+    "correctIndex": 0,
+    "explanation": "Le document informe que la boutique sera fermée temporairement pendant une période précise, ce qui concerne un changement dans les horaires d'ouverture, et non une fermeture permanente ou l'ouverture d'une nouvelle succursale.",
+    "passage_html": "<p>AVIS DE FERMETURE TEMPORAIRE</p>\n<p>NOUS VOUS INFORMONS QUE NOTRE BOUTIQUE SERA FERMÉE DU 15 AU 30 SEPTEMBRE. PENDANT CETTE PÉRIODE, AUCUNE TRANSACTION NE SERA POSSIBLE. NOUS VOUS REMERCIONS DE VOTRE COMPRÉHENSION ET NOUS NOUS RÉJOUISSONS DE VOUS ACCUEILLIR DE NOUVEAU À PARTIR DU 1ER OCTOBRE.</p>\n",
+    "correct_index": 0,
+    "correct_text": "Informer sur des changements dans les horaires d'ouverture"
+  },
+  {
+    "number": 5,
+    "prompt": "5.Quel est le but principal de ce document ?",
+    "passage": "À: JULIE.DURAND@TECGINNOVATIONS.COM, MARC.LEFEVRE@TECGINNOVATIONS.COM ET 18 AUTRES OBJET: RÉUNION D’ÉQUIPE DU 12 CHER(E.S ÉQUIPIER(ÈRE.S) LA RÉUNION PRÉVUE POUR LE 12 SEPTEMBRE EST ANNULÉE. VEUILLEZ NOTER QUE LA NOUVELLE DATE EST LE 20 SEPTEMBRE. NOUS NOUS EXCUSONS POUR TOUT INCONVENIENT ET VOUS REMERCIONS DE VOTRE COMPRÉHENSION. CORDIALEMENT, SOPGIE MARTIN, DIRECTRICE AUX RESSOURCES HUMAINES",
+    "passageHtml": "<p>À: JULIE.DURAND@TECGINNOVATIONS.COM, MARC.LEFEVRE@TECGINNOVATIONS.COM ET 18 AUTRES</p>\n<p>OBJET: RÉUNION D’ÉQUIPE DU 12</p>\n<p>CHER(E.S ÉQUIPIER(ÈRE.S)</p>\n<p>LA RÉUNION PRÉVUE POUR LE 12 SEPTEMBRE EST ANNULÉE. VEUILLEZ NOTER QUE LA NOUVELLE DATE EST LE 20 SEPTEMBRE. NOUS NOUS EXCUSONS POUR TOUT INCONVENIENT ET VOUS REMERCIONS DE VOTRE COMPRÉHENSION.</p>\n<p>CORDIALEMENT,<br>\n SOPGIE MARTIN, DIRECTRICE AUX RESSOURCES HUMAINES</p>\n",
+    "options": [
+      "Confirmer la date de réunion",
+      "Annoncer le report d'une réunion",
+      "Déléguer la gestion de la réunion à un autre participant",
+      "Modifier l'ordre du jour de la réunion"
+    ],
+    "correctIndex": 1,
+    "explanation": "Le document informe que la réunion initialement prévue pour le 12 septembre est annulée et reportée au 20 septembre, ce qui annonce clairement le report de la réunion.",
+    "passage_html": "<p>À: JULIE.DURAND@TECGINNOVATIONS.COM, MARC.LEFEVRE@TECGINNOVATIONS.COM ET 18 AUTRES</p>\n<p>OBJET: RÉUNION D’ÉQUIPE DU 12</p>\n<p>CHER(E.S ÉQUIPIER(ÈRE.S)</p>\n<p>LA RÉUNION PRÉVUE POUR LE 12 SEPTEMBRE EST ANNULÉE. VEUILLEZ NOTER QUE LA NOUVELLE DATE EST LE 20 SEPTEMBRE. NOUS NOUS EXCUSONS POUR TOUT INCONVENIENT ET VOUS REMERCIONS DE VOTRE COMPRÉHENSION.</p>\n<p>CORDIALEMENT,<br>\n SOPGIE MARTIN, DIRECTRICE AUX RESSOURCES HUMAINES</p>\n",
+    "correct_index": 1,
+    "correct_text": "Annoncer le report d'une réunion"
+  },
+  {
+    "number": 6,
+    "prompt": "6.Quel est l’objectif principal de l’annonce ?",
+    "passage": "Ouverture exceptionnelle Notre café sera ouvert ce dimanche de 10 h à 16 h pour une journée spéciale. Venez nombreux!",
+    "passageHtml": "<p>Ouverture exceptionnelle</p>\n<p>Notre café sera ouvert ce dimanche de 10 h à 16 h pour une journée spéciale. Venez nombreux!</p>\n",
+    "options": [
+      "Offrir des réductions",
+      "Informer d'un évènement",
+      "Changer les heures d'ouverture régulières",
+      "Annoncer des changements de menu"
+    ],
+    "correctIndex": 1,
+    "explanation": "L'annonce indique que le café sera ouvert exceptionnellement ce dimanche pour une journée spéciale, ce qui vise à informer les clients d'un événement particulier, plutôt que de changer les heures d'ouverture régulières ou d'annoncer des réductions ou un changement de menu.",
+    "passage_html": "<p>Ouverture exceptionnelle</p>\n<p>Notre café sera ouvert ce dimanche de 10 h à 16 h pour une journée spéciale. Venez nombreux!</p>\n",
+    "correct_index": 1,
+    "correct_text": "Informer d'un évènement"
+  },
+  {
+    "number": 7,
+    "prompt": "7.Que représente ce document ?",
+    "passage": "Message Aujourd’hui 12:53 Alerte covid 19: Le Président de la République a annoncé des règles strictes que vous devez impérativement respecter pour lutter contre la propagation du virus et sauver des vies. Les sorties sont autorisées avec attestation et uniquement pour votre travail, si vous ne pouvez pas télétravailler, votre santé ou vos courses essentielles. Toutes les informations sur www.gouvernement.fr",
+    "passageHtml": "<p>Message Aujourd’hui 12:53</p>\n<p>Alerte covid 19: Le Président de la République a annoncé des règles strictes que vous devez impérativement respecter pour lutter contre la propagation du virus et sauver des vies. Les sorties sont autorisées avec attestation et uniquement pour votre travail, si vous ne pouvez pas télétravailler, votre santé ou vos courses essentielles. Toutes les informations</p>\n<p>sur www.gouvernement.fr</p>\n",
+    "options": [
+      "Une lettre",
+      "Une publicité",
+      "Un courriel",
+      "Un texte"
+    ],
+    "correctIndex": 2,
+    "explanation": "Ce document est un message envoyé par voie électronique, probablement dans le cadre d'une alerte ou d'une communication officielle, d'où l'option \"courriel\".",
+    "passage_html": "<p>Message Aujourd’hui 12:53</p>\n<p>Alerte covid 19: Le Président de la République a annoncé des règles strictes que vous devez impérativement respecter pour lutter contre la propagation du virus et sauver des vies. Les sorties sont autorisées avec attestation et uniquement pour votre travail, si vous ne pouvez pas télétravailler, votre santé ou vos courses essentielles. Toutes les informations</p>\n<p>sur www.gouvernement.fr</p>\n",
+    "correct_index": 2,
+    "correct_text": "Un courriel"
+  },
+  {
+    "number": 8,
+    "prompt": "8.Ce matin, je suis allé _______ le médecin pour un contrôle.",
+    "passage": "",
+    "passageHtml": "",
+    "options": [
+      "consulter",
+      "prendre",
+      "rendre",
+      "visiter"
+    ],
+    "correctIndex": 0,
+    "explanation": "On utilise le verbe \"consulter\" lorsque l'on parle de voir un médecin pour un contrôle ou un examen.",
+    "passage_html": "",
+    "correct_index": 0,
+    "correct_text": "consulter"
+  },
+  {
+    "number": 9,
+    "prompt": "9.La voiture a freiné brusquement et s’est _______ contre le mur.",
+    "passage": "",
+    "passageHtml": "",
+    "options": [
+      "bousculée",
+      "touchée",
+      "heurtée",
+      "abattue"
+    ],
+    "correctIndex": 2,
+    "explanation": "Le verbe \"heurter\" signifie percuter ou entrer en collision avec quelque chose, ce qui correspond à la situation de la voiture qui frappe le mur.",
+    "passage_html": "",
+    "correct_index": 2,
+    "correct_text": "heurtée"
+  },
+  {
+    "number": 10,
+    "prompt": "10.Elle a les yeux _______ pour s’habituer à lumière trop forte.",
+    "passage": "",
+    "passageHtml": "",
+    "options": [
+      "fermé",
+      "plissé",
+      "couvert",
+      "baissé"
+    ],
+    "correctIndex": 1,
+    "explanation": "\"Plisser\" les yeux signifie les fermer partiellement pour s'adapter à une lumière trop forte.",
+    "passage_html": "",
+    "correct_index": 1,
+    "correct_text": "plissé"
+  },
+  {
+    "number": 11,
+    "prompt": "11.Un _______ de fumée est visible au-dessus du bâtiment en raison de la pollution.",
+    "passage": "",
+    "passageHtml": "",
+    "options": [
+      "fleuve",
+      "bloc",
+      "écran",
+      "voile"
+    ],
+    "correctIndex": 3,
+    "explanation": "Le terme \"voile de fumée\" décrit une fine couche de fumée qui peut être vue au-dessus d'un bâtiment en raison de la pollution.",
+    "passage_html": "",
+    "correct_index": 3,
+    "correct_text": "voile"
+  },
+  {
+    "number": 12,
+    "prompt": "12.Le président a _______ un discours important ce matin.",
+    "passage": "",
+    "passageHtml": "",
+    "options": [
+      "délivré",
+      "prononcé",
+      "exposé",
+      "partagé"
+    ],
+    "correctIndex": 1,
+    "explanation": "Le verbe \"prononcer\" est utilisé lorsqu'une personne fait un discours, notamment dans des contextes formels comme celui du président.",
+    "passage_html": "",
+    "correct_index": 1,
+    "correct_text": "prononcé"
+  },
+  {
+    "number": 13,
+    "prompt": "13.Elle a été _______ après avoir inhalé beaucoup de fumée.",
+    "passage": "",
+    "passageHtml": "",
+    "options": [
+      "brûlée",
+      "intoxiquée",
+      "blessée",
+      "heurtée"
+    ],
+    "correctIndex": 1,
+    "explanation": "L'inhalation de beaucoup de fumée peut entraîner une intoxication, ce qui correspond à l'effet décrit dans la phrase.",
+    "passage_html": "",
+    "correct_index": 1,
+    "correct_text": "intoxiquée"
+  },
+  {
+    "number": 14,
+    "prompt": "14.(1)",
+    "passage": "Les Podcasts Les podcasts sont devenus très populaires ces dernières années. Ils peuvent être (1) ______ allant des interviews d’experts aux récits de voyage. Les (2) _______ disponibles sont variés, permettant à chacun de trouver quelque chose qui l’intéresse.",
+    "passageHtml": "<p>Les Podcasts</p>\n<p>Les podcasts sont devenus très populaires ces dernières années. Ils peuvent être (1) ______ allant des interviews d’experts aux récits de voyage. Les (2) _______ disponibles sont variés, permettant à chacun de trouver quelque chose qui l’intéresse.</p>\n",
+    "options": [
+      "gratuits",
+      "plongeurs",
+      "innovants",
+      "nombreux"
+    ],
+    "correctIndex": 3,
+    "explanation": "Le mot \"nombreux\" est approprié ici, car il désigne la grande variété de types de podcasts qui existent, allant des interviews aux récits.",
+    "passage_html": "<p>Les Podcasts</p>\n<p>Les podcasts sont devenus très populaires ces dernières années. Ils peuvent être (1) ______ allant des interviews d’experts aux récits de voyage. Les (2) _______ disponibles sont variés, permettant à chacun de trouver quelque chose qui l’intéresse.</p>\n",
+    "correct_index": 3,
+    "correct_text": "nombreux"
+  },
+  {
+    "number": 15,
+    "prompt": "15.(2)",
+    "passage": "Les Podcasts Les podcasts sont devenus très populaires ces dernières années. Ils peuvent être (1) ______ allant des interviews d’experts aux récits de voyage. Les (2) _______ disponibles sont variés, permettant à chacun de trouver quelque chose qui l’intéresse.",
+    "passageHtml": "<p>Les Podcasts</p>\n<p>Les podcasts sont devenus très populaires ces dernières années. Ils peuvent être (1) ______ allant des interviews d’experts aux récits de voyage. Les (2) _______ disponibles sont variés, permettant à chacun de trouver quelque chose qui l’intéresse.</p>\n",
+    "options": [
+      "abonnements",
+      "épisodes",
+      "articles",
+      "annonces"
+    ],
+    "correctIndex": 1,
+    "explanation": "Les podcasts sont généralement constitués d'épisodes, qui peuvent être écoutés individuellement, ce qui correspond parfaitement au contexte de la phrase.",
+    "passage_html": "<p>Les Podcasts</p>\n<p>Les podcasts sont devenus très populaires ces dernières années. Ils peuvent être (1) ______ allant des interviews d’experts aux récits de voyage. Les (2) _______ disponibles sont variés, permettant à chacun de trouver quelque chose qui l’intéresse.</p>\n",
+    "correct_index": 1,
+    "correct_text": "épisodes"
+  },
+  {
+    "number": 16,
+    "prompt": "16.(1)",
+    "passage": "L’alimentation équilibrée Adopter une alimentation équilibrée est essentiel pour maintenir une bonne santé. Il faut (1) ______ une grande variété d’aliments riches en nutriments. Les fruits sont une excellente source de vitamines et de fibres, mais il est important de les associer à d’autres groupes alimentaires comme les légumes et et les (2) ______ pour un régime équilibré.",
+    "passageHtml": "<p>L’alimentation équilibrée</p>\n<p>Adopter une alimentation équilibrée est essentiel pour maintenir une bonne santé. Il faut (1) ______ une grande variété d’aliments riches en nutriments. Les fruits sont une excellente source de vitamines et de fibres, mais il est important de les associer à d’autres groupes alimentaires comme les légumes et et les (2) ______ pour un régime équilibré.</p>\n",
+    "options": [
+      "consommer",
+      "absorbeur",
+      "dévorer",
+      "ingurgiter"
+    ],
+    "correctIndex": 0,
+    "explanation": "Le verbe \"consommer\" est le plus approprié ici, car il signifie manger ou utiliser des aliments de manière équilibrée pour la santé.",
+    "passage_html": "<p>L’alimentation équilibrée</p>\n<p>Adopter une alimentation équilibrée est essentiel pour maintenir une bonne santé. Il faut (1) ______ une grande variété d’aliments riches en nutriments. Les fruits sont une excellente source de vitamines et de fibres, mais il est important de les associer à d’autres groupes alimentaires comme les légumes et et les (2) ______ pour un régime équilibré.</p>\n",
+    "correct_index": 0,
+    "correct_text": "consommer"
+  },
+  {
+    "number": 17,
+    "prompt": "17.(2)",
+    "passage": "L’alimentation équilibrée Adopter une alimentation équilibrée est essentiel pour maintenir une bonne santé. Il faut (1) ______ une grande variété d’aliments riches en nutriments. Les fruits sont une excellente source de vitamines et de fibres, mais il est important de les associer à d’autres groupes alimentaires comme les légumes et et les (2) ______ pour un régime équilibré.",
+    "passageHtml": "<p>L’alimentation équilibrée</p>\n<p>Adopter une alimentation équilibrée est essentiel pour maintenir une bonne santé. Il faut (1) ______ une grande variété d’aliments riches en nutriments. Les fruits sont une excellente source de vitamines et de fibres, mais il est important de les associer à d’autres groupes alimentaires comme les légumes et et les (2) ______ pour un régime équilibré.</p>\n",
+    "options": [
+      "nutriments",
+      "aliments",
+      "ingrédients",
+      "sources"
+    ],
+    "correctIndex": 1,
+    "explanation": "Dans ce contexte, \"aliments\" est le terme approprié, car il fait référence aux différents types de nourriture à associer pour un régime équilibré, comme les fruits, les légumes, etc.",
+    "passage_html": "<p>L’alimentation équilibrée</p>\n<p>Adopter une alimentation équilibrée est essentiel pour maintenir une bonne santé. Il faut (1) ______ une grande variété d’aliments riches en nutriments. Les fruits sont une excellente source de vitamines et de fibres, mais il est important de les associer à d’autres groupes alimentaires comme les légumes et et les (2) ______ pour un régime équilibré.</p>\n",
+    "correct_index": 1,
+    "correct_text": "aliments"
+  },
+  {
+    "number": 18,
+    "prompt": "18.Quel texte décrit un café où des auteurs célèbres ont l’habitude de se retrouver ?",
+    "passage": "Café 1 Le Café de Flore est un lieu emblématique à Paris, connu pour son atmosphère élégante et ses discussions littéraires. Les tables en terrasse offrent une vue charmante sur le boulevard Saint-Germain, idéal pour savourer un café en toute tranquillité. Café 2 Le Café des Deux Magots, situé dans le quartier de Saint-Germain-des-Prés, est célèbre pour son histoire littéraire. Autrefois fréquenté par des écrivains comme Simone de Beauvoir et Jean-Paul Sartre, il reste un symbole de la culture parisienne. Café 3 Le Café Le Procope est le plus vieux café de Paris, ouvert depuis 1686. Avec son décor ancien et ses murs chargés d’histoire, il propose des spécialités traditionnelles dans une ambiance d’époque unique, offrant un véritable voyage dans le temps. Café 4 Le Café du Musée d’Orsay, situé dans le musée du même nom, est parfait pour une pause après la visite des expositions. Sa décoration élégante rappelle l’époque des impressionnistes, créant un cadre artistique pour déguster un café.",
+    "passageHtml": "<p>Café 1<br>\n Le Café de Flore est un lieu emblématique à Paris, connu pour son atmosphère élégante et ses discussions littéraires. Les tables en terrasse offrent une vue charmante sur le boulevard Saint-Germain, idéal pour savourer un café en toute tranquillité.</p>\n<p>Café 2<br>\n Le Café des Deux Magots, situé dans le quartier de Saint-Germain-des-Prés, est célèbre pour son histoire littéraire. Autrefois fréquenté par des écrivains comme Simone de Beauvoir et Jean-Paul Sartre, il reste un symbole de la culture parisienne.</p>\n<p>Café 3<br>\n Le Café Le Procope est le plus vieux café de Paris, ouvert depuis 1686. Avec son décor ancien et ses murs chargés d’histoire, il propose des spécialités traditionnelles dans une ambiance d’époque unique, offrant un véritable voyage dans le temps.</p>\n<p>Café 4<br>\n Le Café du Musée d’Orsay, situé dans le musée du même nom, est parfait pour une pause après la visite des expositions. Sa décoration élégante rappelle l’époque des impressionnistes, créant un cadre artistique pour déguster un café.</p>\n",
+    "options": [
+      "Le café de Flore",
+      "Le café des Deux Magots",
+      "Le café Le Procope",
+      "Le café du Musée d'Orsay"
+    ],
+    "correctIndex": 1,
+    "explanation": "Le Café des Deux Magots est célèbre pour son histoire littéraire, notamment en tant que lieu de rencontre de célèbres écrivains comme Simone de Beauvoir et Jean-Paul Sartre.",
+    "passage_html": "<p>Café 1<br>\n Le Café de Flore est un lieu emblématique à Paris, connu pour son atmosphère élégante et ses discussions littéraires. Les tables en terrasse offrent une vue charmante sur le boulevard Saint-Germain, idéal pour savourer un café en toute tranquillité.</p>\n<p>Café 2<br>\n Le Café des Deux Magots, situé dans le quartier de Saint-Germain-des-Prés, est célèbre pour son histoire littéraire. Autrefois fréquenté par des écrivains comme Simone de Beauvoir et Jean-Paul Sartre, il reste un symbole de la culture parisienne.</p>\n<p>Café 3<br>\n Le Café Le Procope est le plus vieux café de Paris, ouvert depuis 1686. Avec son décor ancien et ses murs chargés d’histoire, il propose des spécialités traditionnelles dans une ambiance d’époque unique, offrant un véritable voyage dans le temps.</p>\n<p>Café 4<br>\n Le Café du Musée d’Orsay, situé dans le musée du même nom, est parfait pour une pause après la visite des expositions. Sa décoration élégante rappelle l’époque des impressionnistes, créant un cadre artistique pour déguster un café.</p>\n",
+    "correct_index": 1,
+    "correct_text": "Le café des Deux Magots"
+  },
+  {
+    "number": 19,
+    "prompt": "19.Quel texte décrit un marché de Noël offrant une immersion dans les traditions et l’artisanat régional avec une histoire marquante ?",
+    "passage": "Marché 1 Le marché de Noël des Champs-Élysées se distingue par ses illuminations scintillantes et ses stands de produits artisanaux. Les visiteurs y découvrent des créations uniques et des gourmandises variées, tout en profitant d’une ambiance festive au cœur de Paris. Marché 2 Le marché de Noël de Montmartre, avec ses chalets pittoresques et ses animations familiales, invite à une expérience authentique. Niché sous les toits parisiens, il offre une gamme éclectique de produits locaux et de décorations artisanales. Marché 3 Le marché de Noël de Strasbourg, reconnu pour sa longévité historique, est un véritable écrin de traditions alsaciennes. Avec ses multiples chapiteaux, il propose une immersion dans l’artisanat local et des spécialités culinaires uniques en Europe. Marché 4 Le marché de Noël de Lyon est réputé pour son authenticité et ses traditions. Il offre une atmosphère enchâssée dans des chapiteaux décorés, présentant des spécialités internationales adorées par les amateurs de culture et de gastronomie.",
+    "passageHtml": "<p>Marché 1<br>\n Le marché de Noël des Champs-Élysées se distingue par ses illuminations scintillantes et ses stands de produits artisanaux. Les visiteurs y découvrent des créations uniques et des gourmandises variées, tout en profitant d’une ambiance festive au cœur de Paris.</p>\n<p>Marché 2<br>\n Le marché de Noël de Montmartre, avec ses chalets pittoresques et ses animations familiales, invite à une expérience authentique. Niché sous les toits parisiens, il offre une gamme éclectique de produits locaux et de décorations artisanales.</p>\n<p>Marché 3<br>\n Le marché de Noël de Strasbourg, reconnu pour sa longévité historique, est un véritable écrin de traditions alsaciennes. Avec ses multiples chapiteaux, il propose une immersion dans l’artisanat local et des spécialités culinaires uniques en Europe.</p>\n<p>Marché 4<br>\n Le marché de Noël de Lyon est réputé pour son authenticité et ses traditions. Il offre une atmosphère enchâssée dans des chapiteaux décorés, présentant des spécialités internationales adorées par les amateurs de culture et de gastronomie.</p>\n",
+    "options": [
+      "Marché de Noël des Champs-Élysées",
+      "Marché de Noël de Montmartre",
+      "Marché de Noël de Strasbourg",
+      "Marché de Noël de Lyon"
+    ],
+    "correctIndex": 2,
+    "explanation": "Le marché de Noël de Strasbourg est reconnu pour sa longévité historique et son immersion dans les traditions alsaciennes, ce qui le distingue par son histoire marquante et son artisanat régional.",
+    "passage_html": "<p>Marché 1<br>\n Le marché de Noël des Champs-Élysées se distingue par ses illuminations scintillantes et ses stands de produits artisanaux. Les visiteurs y découvrent des créations uniques et des gourmandises variées, tout en profitant d’une ambiance festive au cœur de Paris.</p>\n<p>Marché 2<br>\n Le marché de Noël de Montmartre, avec ses chalets pittoresques et ses animations familiales, invite à une expérience authentique. Niché sous les toits parisiens, il offre une gamme éclectique de produits locaux et de décorations artisanales.</p>\n<p>Marché 3<br>\n Le marché de Noël de Strasbourg, reconnu pour sa longévité historique, est un véritable écrin de traditions alsaciennes. Avec ses multiples chapiteaux, il propose une immersion dans l’artisanat local et des spécialités culinaires uniques en Europe.</p>\n<p>Marché 4<br>\n Le marché de Noël de Lyon est réputé pour son authenticité et ses traditions. Il offre une atmosphère enchâssée dans des chapiteaux décorés, présentant des spécialités internationales adorées par les amateurs de culture et de gastronomie.</p>\n",
+    "correct_index": 2,
+    "correct_text": "Marché de Noël de Strasbourg"
+  },
+  {
+    "number": 20,
+    "prompt": "20.Quel film est considéré comme un peu ennuyant ?",
+    "passage": "Programme 1 Ce soir à 20h, ne manquez pas “L’Aventure Inattendue”, un film d’action palpitant où des héros doivent sauver le monde d’une catastrophe imminente. Avec des scènes époustouflantes et une intrigue captivante, ce film promet de vous tenir en haleine. Programme 2 À 22h, regardez “Les Étoiles de Paris”, une comédie romantique qui suit les péripéties d’un couple qui se rencontre par hasard dans la Ville Lumière. Avec des dialogues pleins d’esprit et des moments touchants, ce film est idéal pour une soirée détendue. Programme 3 À 18h retrouvez “Les Mystères du Passé”, un drame historique qui explore les secrets d’une famille aristocratique. Les performances des acteurs et la reconstitution d’époque sont remarquables et vous plongeront dans une autre époque mais le film reste monotone. Programme 4 À 21h, découvrez “L’Enquête du Siècle”, un thriller intense où un détective résout un crime complexe dans une ville moderne. Les rebondissements surprenants et l’atmosphère intrigante feront de ce film une expérience inoubliable pour les amateurs de suspense.",
+    "passageHtml": "<p>Programme 1<br>\n Ce soir à 20h, ne manquez pas “L’Aventure Inattendue”, un film d’action palpitant où des héros doivent sauver le monde d’une catastrophe imminente. Avec des scènes époustouflantes et une intrigue captivante, ce film promet de vous tenir en haleine.</p>\n<p>Programme 2<br>\n À 22h, regardez “Les Étoiles de Paris”, une comédie romantique qui suit les péripéties d’un couple qui se rencontre par hasard dans la Ville Lumière. Avec des dialogues pleins d’esprit et des moments touchants, ce film est idéal pour une soirée détendue.</p>\n<p>Programme 3<br>\n À 18h retrouvez “Les Mystères du Passé”, un drame historique qui explore les secrets d’une famille aristocratique. Les performances des acteurs et la reconstitution d’époque sont remarquables et vous plongeront dans une autre époque mais le film reste monotone.</p>\n<p>Programme 4<br>\n À 21h, découvrez “L’Enquête du Siècle”, un thriller intense où un détective résout un crime complexe dans une ville moderne. Les rebondissements surprenants et l’atmosphère intrigante feront de ce film une expérience inoubliable pour les amateurs de suspense.</p>\n",
+    "options": [
+      "L'aventure Inattendue",
+      "Les Étoiles de Paris",
+      "Les Mystères du passé",
+      "L'enquête du Siècle"
+    ],
+    "correctIndex": 2,
+    "explanation": "Bien que le film \"Les Mystères du Passé\" présente une excellente reconstitution d'époque et de bonnes performances d'acteurs, il est décrit comme monotone, ce qui le rend un peu ennuyant par rapport aux autres films.",
+    "passage_html": "<p>Programme 1<br>\n Ce soir à 20h, ne manquez pas “L’Aventure Inattendue”, un film d’action palpitant où des héros doivent sauver le monde d’une catastrophe imminente. Avec des scènes époustouflantes et une intrigue captivante, ce film promet de vous tenir en haleine.</p>\n<p>Programme 2<br>\n À 22h, regardez “Les Étoiles de Paris”, une comédie romantique qui suit les péripéties d’un couple qui se rencontre par hasard dans la Ville Lumière. Avec des dialogues pleins d’esprit et des moments touchants, ce film est idéal pour une soirée détendue.</p>\n<p>Programme 3<br>\n À 18h retrouvez “Les Mystères du Passé”, un drame historique qui explore les secrets d’une famille aristocratique. Les performances des acteurs et la reconstitution d’époque sont remarquables et vous plongeront dans une autre époque mais le film reste monotone.</p>\n<p>Programme 4<br>\n À 21h, découvrez “L’Enquête du Siècle”, un thriller intense où un détective résout un crime complexe dans une ville moderne. Les rebondissements surprenants et l’atmosphère intrigante feront de ce film une expérience inoubliable pour les amateurs de suspense.</p>\n",
+    "correct_index": 2,
+    "correct_text": "Les Mystères du passé"
+  },
+  {
+    "number": 21,
+    "prompt": "21.Quel texte décrit le parc le plus approprié pour un sportif ?",
+    "passage": "Parc 1 Le parc Monceau est un havre de paix en plein cœur de Paris. Avec ses allées bordées de statues et ses espaces verts luxuriants, il offre un cadre idyllique pour une promenade ou un pique-nique en famille. Parc 2 Le parc des Buttes-Chaumont est connu pour ses paysages escarpés et son lac pittoresque. Les sentiers sinueux et les vues panoramiques en font un lieu populaire pour les amateurs de nature et les randonneurs urbains. Parc 3 Le parc de la Villette se distingue par ses structures modernes et ses vastes espaces ouverts. Il abrite également des installations culturelles comme la Cité des Sciences et de l’Industrie, offrant une expérience culturelle enrichissante en plus de ses espaces verts. Parc 4 Le parc de Belleville, perché sur une colline, offre une vue imprenable sur Paris. Ses jardins en terrasses et ses aires de jeux font de cet espace un lieu de détente apprécié des familles et des promeneurs.",
+    "passageHtml": "<p>Parc 1<br>\n Le parc Monceau est un havre de paix en plein cœur de Paris. Avec ses allées bordées de statues et ses espaces verts luxuriants, il offre un cadre idyllique pour une promenade ou un pique-nique en famille.</p>\n<p>Parc 2<br>\n Le parc des Buttes-Chaumont est connu pour ses paysages escarpés et son lac pittoresque. Les sentiers sinueux et les vues panoramiques en font un lieu populaire pour les amateurs de nature et les randonneurs urbains.</p>\n<p>Parc 3<br>\n Le parc de la Villette se distingue par ses structures modernes et ses vastes espaces ouverts. Il abrite également des installations culturelles comme la Cité des Sciences et de l’Industrie, offrant une expérience culturelle enrichissante en plus de ses espaces verts.</p>\n<p>Parc 4<br>\n Le parc de Belleville, perché sur une colline, offre une vue imprenable sur Paris. Ses jardins en terrasses et ses aires de jeux font de cet espace un lieu de détente apprécié des familles et des promeneurs.</p>\n",
+    "options": [
+      "Le parc Monceau",
+      "Le parc des Buttes-Chaumont",
+      "Le parc de la Villette",
+      "Le parc de Belleville"
+    ],
+    "correctIndex": 1,
+    "explanation": "Le parc des Buttes-Chaumont, avec ses paysages escarpés, ses sentiers sinueux et ses vues panoramiques, est particulièrement adapté pour les amateurs de nature et les sportifs, notamment ceux qui aiment la randonnée.",
+    "passage_html": "<p>Parc 1<br>\n Le parc Monceau est un havre de paix en plein cœur de Paris. Avec ses allées bordées de statues et ses espaces verts luxuriants, il offre un cadre idyllique pour une promenade ou un pique-nique en famille.</p>\n<p>Parc 2<br>\n Le parc des Buttes-Chaumont est connu pour ses paysages escarpés et son lac pittoresque. Les sentiers sinueux et les vues panoramiques en font un lieu populaire pour les amateurs de nature et les randonneurs urbains.</p>\n<p>Parc 3<br>\n Le parc de la Villette se distingue par ses structures modernes et ses vastes espaces ouverts. Il abrite également des installations culturelles comme la Cité des Sciences et de l’Industrie, offrant une expérience culturelle enrichissante en plus de ses espaces verts.</p>\n<p>Parc 4<br>\n Le parc de Belleville, perché sur une colline, offre une vue imprenable sur Paris. Ses jardins en terrasses et ses aires de jeux font de cet espace un lieu de détente apprécié des familles et des promeneurs.</p>\n",
+    "correct_index": 1,
+    "correct_text": "Le parc des Buttes-Chaumont"
+  },
+  {
+    "number": 22,
+    "prompt": "22.Quel graphique correspond au commentaire suivant ?",
+    "passage": "Les allocations budgétaires les plus conséquentes sont consacrées à l’alimentation, suivies par les postes relatifs au logement et aux frais de transport. Les dépenses dédiées aux loisirs constituent la fraction la plus modeste du budget.",
+    "passageHtml": "<p>Les allocations budgétaires les plus conséquentes sont consacrées à l’alimentation, suivies par les postes relatifs au logement et aux frais de transport. Les dépenses dédiées aux loisirs constituent la fraction la plus modeste du budget.</p>\n",
+    "options": [
+      "Graphique 1",
+      "Graphique 2",
+      "Graphique 3",
+      "Graphique 4"
+    ],
+    "correctIndex": 3,
+    "explanation": "Le commentaire décrit une répartition du budget où l'alimentation a la plus grande part, suivie par le logement, les frais de transport, et enfin les loisirs, qui occupent la plus petite part. Le graphique d. Graphique 4 montre cette répartition dans l'ordre correct : alimentation, logement, transport, puis loisirs.",
+    "passage_html": "<p>Les allocations budgétaires les plus conséquentes sont consacrées à l’alimentation, suivies par les postes relatifs au logement et aux frais de transport. Les dépenses dédiées aux loisirs constituent la fraction la plus modeste du budget.</p>\n",
+    "correct_index": 3,
+    "correct_text": "Graphique 4"
+  },
+  {
+    "number": 23,
+    "prompt": "23.L’objectif de cette réunion est …",
+    "passage": "Depuis: atfmontrealmarketing@outlook.com Sujet : Convocation à une Réunion d’Équipe de Marketing Chère Équipe, Je vous informe que nous tiendrons une réunion importante de notre équipe de marketing le mardi 15 juillet à 10h00. Cette réunion a pour but de discuter des stratégies pour le lancement de notre nouveau produit prévu pour le mois prochain. Nous ciblerons particulièrement les jeunes actifs et aborderons les canaux de diffusion les plus efficaces pour atteindre ce segment de marché. Nous passerons en revue les objectifs spécifiques de la campagne, les messages clés, ainsi que les rôles et responsabilités de chacun afin de garantir le succès de ce lancement. Votre présence est indispensable afin que nous puissions coordonner nos efforts et assurer une communication fluide entre tous les membres de l’équipe. Veuillez confirmer votre présence au plus tard le vendredi 12 juillet. Je vous remercie par avance, Jacques Bédard Coordonnateur de l’équipe de Marketing",
+    "passageHtml": "<p>Depuis: atfmontrealmarketing@outlook.com<br>\n Sujet : Convocation à une Réunion d’Équipe de Marketing</p>\n<p>Chère Équipe,</p>\n<p>Je vous informe que nous tiendrons une réunion importante de notre équipe de marketing le mardi 15 juillet à 10h00.</p>\n<p>Cette réunion a pour but de discuter des stratégies pour le lancement de notre nouveau produit prévu pour le mois prochain. Nous ciblerons particulièrement les jeunes actifs et aborderons les canaux de diffusion les plus efficaces pour atteindre ce segment de marché.</p>\n<p>Nous passerons en revue les objectifs spécifiques de la campagne, les messages clés, ainsi que les rôles et responsabilités de chacun afin de garantir le succès de ce lancement. Votre présence est indispensable afin que nous puissions coordonner nos efforts et assurer une communication fluide entre tous les membres de l’équipe.</p>\n<p>Veuillez confirmer votre présence au plus tard le vendredi 12 juillet. Je vous remercie par avance,<br>\n Jacques Bédard<br>\n Coordonnateur de l’équipe de Marketing</p>\n",
+    "options": [
+      "Déterminer le public cible d'un nouveau produit en développement",
+      "Déterminer des stratégies de marketing pour un nouveau produit",
+      "Discuter des statistiques liées aux ventes du mois précédent",
+      "Déterminer le rôle de chaque membre de l'équipe"
+    ],
+    "correctIndex": 1,
+    "explanation": "La réunion a pour but de discuter des stratégies pour le lancement d'un nouveau produit, ce qui inclut les canaux de diffusion et les messages clés pour le succès du lancement. Il ne s'agit pas uniquement de déterminer le public cible ou les rôles, mais plutôt de définir des stratégies globales.",
+    "passage_html": "<p>Depuis: atfmontrealmarketing@outlook.com<br>\n Sujet : Convocation à une Réunion d’Équipe de Marketing</p>\n<p>Chère Équipe,</p>\n<p>Je vous informe que nous tiendrons une réunion importante de notre équipe de marketing le mardi 15 juillet à 10h00.</p>\n<p>Cette réunion a pour but de discuter des stratégies pour le lancement de notre nouveau produit prévu pour le mois prochain. Nous ciblerons particulièrement les jeunes actifs et aborderons les canaux de diffusion les plus efficaces pour atteindre ce segment de marché.</p>\n<p>Nous passerons en revue les objectifs spécifiques de la campagne, les messages clés, ainsi que les rôles et responsabilités de chacun afin de garantir le succès de ce lancement. Votre présence est indispensable afin que nous puissions coordonner nos efforts et assurer une communication fluide entre tous les membres de l’équipe.</p>\n<p>Veuillez confirmer votre présence au plus tard le vendredi 12 juillet. Je vous remercie par avance,<br>\n Jacques Bédard<br>\n Coordonnateur de l’équipe de Marketing</p>\n",
+    "correct_index": 1,
+    "correct_text": "Déterminer des stratégies de marketing pour un nouveau produit"
+  },
+  {
+    "number": 24,
+    "prompt": "24.Qui sont les clients cibles du nouveau produit ?",
+    "passage": "Depuis: atfmontrealmarketing@outlook.com Sujet : Convocation à une Réunion d’Équipe de Marketing Chère Équipe, Je vous informe que nous tiendrons une réunion importante de notre équipe de marketing le mardi 15 juillet à 10h00. Cette réunion a pour but de discuter des stratégies pour le lancement de notre nouveau produit prévu pour le mois prochain. Nous ciblerons particulièrement les jeunes actifs et aborderons les canaux de diffusion les plus efficaces pour atteindre ce segment de marché. Nous passerons en revue les objectifs spécifiques de la campagne, les messages clés, ainsi que les rôles et responsabilités de chacun afin de garantir le succès de ce lancement. Votre présence est indispensable afin que nous puissions coordonner nos efforts et assurer une communication fluide entre tous les membres de l’équipe. Veuillez confirmer votre présence au plus tard le vendredi 12 juillet. Je vous remercie par avance, Jacques Bédard Coordonnateur de l’équipe de Marketing",
+    "passageHtml": "<p>Depuis: atfmontrealmarketing@outlook.com<br>\n Sujet : Convocation à une Réunion d’Équipe de Marketing</p>\n<p>Chère Équipe,</p>\n<p>Je vous informe que nous tiendrons une réunion importante de notre équipe de marketing le mardi 15 juillet à 10h00.</p>\n<p>Cette réunion a pour but de discuter des stratégies pour le lancement de notre nouveau produit prévu pour le mois prochain. Nous ciblerons particulièrement les jeunes actifs et aborderons les canaux de diffusion les plus efficaces pour atteindre ce segment de marché.</p>\n<p>Nous passerons en revue les objectifs spécifiques de la campagne, les messages clés, ainsi que les rôles et responsabilités de chacun afin de garantir le succès de ce lancement. Votre présence est indispensable afin que nous puissions coordonner nos efforts et assurer une communication fluide entre tous les membres de l’équipe.</p>\n<p>Veuillez confirmer votre présence au plus tard le vendredi 12 juillet. Je vous remercie par avance,<br>\n Jacques Bédard<br>\n Coordonnateur de l’équipe de Marketing</p>\n",
+    "options": [
+      "Les jeunes chômeurs",
+      "Les retraités",
+      "Les adolescents",
+      "Les travailleurs en début de carrière"
+    ],
+    "correctIndex": 3,
+    "explanation": "Le texte mentionne que le produit cible particulièrement les \"jeunes actifs\", ce qui fait référence aux travailleurs en début de carrière, et non aux autres groupes comme les chômeurs, retraités ou adolescents.",
+    "passage_html": "<p>Depuis: atfmontrealmarketing@outlook.com<br>\n Sujet : Convocation à une Réunion d’Équipe de Marketing</p>\n<p>Chère Équipe,</p>\n<p>Je vous informe que nous tiendrons une réunion importante de notre équipe de marketing le mardi 15 juillet à 10h00.</p>\n<p>Cette réunion a pour but de discuter des stratégies pour le lancement de notre nouveau produit prévu pour le mois prochain. Nous ciblerons particulièrement les jeunes actifs et aborderons les canaux de diffusion les plus efficaces pour atteindre ce segment de marché.</p>\n<p>Nous passerons en revue les objectifs spécifiques de la campagne, les messages clés, ainsi que les rôles et responsabilités de chacun afin de garantir le succès de ce lancement. Votre présence est indispensable afin que nous puissions coordonner nos efforts et assurer une communication fluide entre tous les membres de l’équipe.</p>\n<p>Veuillez confirmer votre présence au plus tard le vendredi 12 juillet. Je vous remercie par avance,<br>\n Jacques Bédard<br>\n Coordonnateur de l’équipe de Marketing</p>\n",
+    "correct_index": 3,
+    "correct_text": "Les travailleurs en début de carrière"
+  },
+  {
+    "number": 25,
+    "prompt": "25.Quelle tâche fait partie des responsabilités du poste ?",
+    "passage": "ON RECRUTE ! – Assistant administratif Nous recherchons un(e) Assistant(e) Administratif(ve) dynamique pour rejoindre notre équipe. Vous serez responsable de la gestion des appels, de la réception des produits, de la coordination des réunions, du traitement des courriers et de la gestion des dossiers. Une maîtrise des outils bureautiques (Word, Excel, etc.) est essentielle, ainsi qu’une excellente capacité d’organisation et de communication. Vous travaillerez en collaboration avec divers départements pour assurer un flux d’informations efficace. Une première expérience dans un poste similaire est un atout. Si vous êtes motivé(e) et aimez les environnements dynamiques, envoyez votre candidature à c.bellevue@courriel.com Type de contrat: CDI Lieu: Paris Disponibilité: Immédiate",
+    "passageHtml": "<p>ON RECRUTE ! – Assistant administratif</p>\n<p>Nous recherchons un(e) Assistant(e) Administratif(ve) dynamique pour rejoindre notre équipe. Vous serez responsable de la gestion des appels, de la réception des produits, de la coordination des réunions, du traitement des courriers et de la gestion des dossiers. Une maîtrise des outils bureautiques (Word, Excel, etc.) est essentielle, ainsi qu’une excellente capacité d’organisation et de communication. Vous travaillerez en collaboration avec divers départements pour assurer un flux d’informations efficace. Une première expérience dans un poste similaire est un atout.<br>\nSi vous êtes motivé(e) et aimez les environnements dynamiques, envoyez votre candidature à c.bellevue@courriel.com</p>\n<p>Type de contrat: CDI<br>\n Lieu: Paris<br>\n Disponibilité: Immédiate</p>\n",
+    "options": [
+      "Gérer le standard",
+      "Concevoir des produits",
+      "Réaliser des audits financiers",
+      "Gérer les réseaux sociaux"
+    ],
+    "correctIndex": 0,
+    "explanation": "Parmi les responsabilités mentionnées dans l'offre d'emploi, la gestion des appels (qui inclut la gestion du standard) est explicitement mentionnée. Les autres options ne sont pas liées aux tâches décrites dans le texte.",
+    "passage_html": "<p>ON RECRUTE ! – Assistant administratif</p>\n<p>Nous recherchons un(e) Assistant(e) Administratif(ve) dynamique pour rejoindre notre équipe. Vous serez responsable de la gestion des appels, de la réception des produits, de la coordination des réunions, du traitement des courriers et de la gestion des dossiers. Une maîtrise des outils bureautiques (Word, Excel, etc.) est essentielle, ainsi qu’une excellente capacité d’organisation et de communication. Vous travaillerez en collaboration avec divers départements pour assurer un flux d’informations efficace. Une première expérience dans un poste similaire est un atout.<br>\nSi vous êtes motivé(e) et aimez les environnements dynamiques, envoyez votre candidature à c.bellevue@courriel.com</p>\n<p>Type de contrat: CDI<br>\n Lieu: Paris<br>\n Disponibilité: Immédiate</p>\n",
+    "correct_index": 0,
+    "correct_text": "Gérer le standard"
+  },
+  {
+    "number": 26,
+    "prompt": "26.Quelle qualité est recherchée pour ce poste ?",
+    "passage": "ON RECRUTE ! – Assistant administratif Nous recherchons un(e) Assistant(e) Administratif(ve) dynamique pour rejoindre notre équipe. Vous serez responsable de la gestion des appels, de la réception des produits, de la coordination des réunions, du traitement des courriers et de la gestion des dossiers. Une maîtrise des outils bureautiques (Word, Excel, etc.) est essentielle, ainsi qu’une excellente capacité d’organisation et de communication. Vous travaillerez en collaboration avec divers départements pour assurer un flux d’informations efficace. Une première expérience dans un poste similaire est un atout. Si vous êtes motivé(e) et aimez les environnements dynamiques, envoyez votre candidature à c.bellevue@courriel.com Type de contrat: CDI Lieu: Paris Disponibilité: Immédiate",
+    "passageHtml": "<p>ON RECRUTE ! – Assistant administratif</p>\n<p>Nous recherchons un(e) Assistant(e) Administratif(ve) dynamique pour rejoindre notre équipe. Vous serez responsable de la gestion des appels, de la réception des produits, de la coordination des réunions, du traitement des courriers et de la gestion des dossiers. Une maîtrise des outils bureautiques (Word, Excel, etc.) est essentielle, ainsi qu’une excellente capacité d’organisation et de communication. Vous travaillerez en collaboration avec divers départements pour assurer un flux d’informations efficace. Une première expérience dans un poste similaire est un atout.<br>\nSi vous êtes motivé(e) et aimez les environnements dynamiques, envoyez votre candidature à c.bellevue@courriel.com</p>\n<p>Type de contrat: CDI<br>\n Lieu: Paris<br>\n Disponibilité: Immédiate</p>\n",
+    "options": [
+      "Créativité",
+      "La communication",
+      "Compétences en design",
+      "Expertise juridique"
+    ],
+    "correctIndex": 1,
+    "explanation": "L'annonce mentionne qu'une excellente capacité de communication est essentielle pour le poste. Les autres qualités ne sont pas spécifiquement requises pour ce rôle.",
+    "passage_html": "<p>ON RECRUTE ! – Assistant administratif</p>\n<p>Nous recherchons un(e) Assistant(e) Administratif(ve) dynamique pour rejoindre notre équipe. Vous serez responsable de la gestion des appels, de la réception des produits, de la coordination des réunions, du traitement des courriers et de la gestion des dossiers. Une maîtrise des outils bureautiques (Word, Excel, etc.) est essentielle, ainsi qu’une excellente capacité d’organisation et de communication. Vous travaillerez en collaboration avec divers départements pour assurer un flux d’informations efficace. Une première expérience dans un poste similaire est un atout.<br>\nSi vous êtes motivé(e) et aimez les environnements dynamiques, envoyez votre candidature à c.bellevue@courriel.com</p>\n<p>Type de contrat: CDI<br>\n Lieu: Paris<br>\n Disponibilité: Immédiate</p>\n",
+    "correct_index": 1,
+    "correct_text": "La communication"
+  },
+  {
+    "number": 27,
+    "prompt": "27.Quel est le poste du salarié dans ce contrat ?",
+    "passage": "Contrat d’Embauche Entre les soussignés, Tech Services+, située au 45 rue des Entrepreneurs, 75010 Paris, représentée par Mme Claire Dupont, Directrice des Ressources Humaines, d’une part, et Mr Lison Barrios domicilié au 12 avenue des Tilleuls, 75015 Paris, d’autre part, il est convenu ce qui suit : Le salarié est embauché en qualité de Programmeur Java pour aider à piloter notre nouveau projet “Décode ton code” à compter du 1er octobre 2024. Le salaire mensuel brut pour ce CDI s’élève à 3000 euros, avec une période d’essai de 3 mois. Les horaires de travail sont fixés à 37.5 heures par semaine. Fait à Paris, le 7 septembre 2024. Signatures : Mme Claire Dupont – Mr Lison Barrios",
+    "passageHtml": "<p>Contrat d’Embauche</p>\n<p>Entre les soussignés, Tech Services+, située au 45 rue des Entrepreneurs, 75010 Paris, représentée par Mme Claire Dupont, Directrice des Ressources Humaines, d’une part, et Mr Lison Barrios domicilié au 12 avenue des Tilleuls, 75015 Paris, d’autre part, il est convenu ce qui suit :</p>\n<p>Le salarié est embauché en qualité de Programmeur Java pour aider à piloter notre nouveau projet “Décode ton code” à compter du 1er octobre 2024. Le salaire mensuel brut pour ce CDI s’élève à 3000 euros, avec une période d’essai de 3 mois. Les horaires de travail sont fixés à 37.5 heures par semaine.</p>\n<p>Fait à Paris, le 7 septembre 2024.</p>\n<p>Signatures :<br>\n Mme Claire Dupont – Mr Lison Barrios</p>\n",
+    "options": [
+      "Gestionnaire de projets",
+      "Comptable",
+      "Directeur des ressources humaines",
+      "Programmeur Java"
+    ],
+    "correctIndex": 3,
+    "explanation": "Le texte indique clairement que le salarié est embauché en tant que Programmeur Java, un rôle qui consiste à aider à piloter le projet \"Décode ton code\".",
+    "passage_html": "<p>Contrat d’Embauche</p>\n<p>Entre les soussignés, Tech Services+, située au 45 rue des Entrepreneurs, 75010 Paris, représentée par Mme Claire Dupont, Directrice des Ressources Humaines, d’une part, et Mr Lison Barrios domicilié au 12 avenue des Tilleuls, 75015 Paris, d’autre part, il est convenu ce qui suit :</p>\n<p>Le salarié est embauché en qualité de Programmeur Java pour aider à piloter notre nouveau projet “Décode ton code” à compter du 1er octobre 2024. Le salaire mensuel brut pour ce CDI s’élève à 3000 euros, avec une période d’essai de 3 mois. Les horaires de travail sont fixés à 37.5 heures par semaine.</p>\n<p>Fait à Paris, le 7 septembre 2024.</p>\n<p>Signatures :<br>\n Mme Claire Dupont – Mr Lison Barrios</p>\n",
+    "correct_index": 3,
+    "correct_text": "Programmeur Java"
+  },
+  {
+    "number": 28,
+    "prompt": "28.Le contrat…",
+    "passage": "Contrat d’Embauche Entre les soussignés, Tech Services+, située au 45 rue des Entrepreneurs, 75010 Paris, représentée par Mme Claire Dupont, Directrice des Ressources Humaines, d’une part, et Mr Lison Barrios domicilié au 12 avenue des Tilleuls, 75015 Paris, d’autre part, il est convenu ce qui suit : Le salarié est embauché en qualité de Programmeur Java pour aider à piloter notre nouveau projet “Décode ton code” à compter du 1er octobre 2024. Le salaire mensuel brut pour ce CDI s’élève à 3000 euros, avec une période d’essai de 3 mois. Les horaires de travail sont fixés à 37.5 heures par semaine. Fait à Paris, le 7 septembre 2024. Signatures : Mme Claire Dupont – Mr Lison Barrios",
+    "passageHtml": "<p>Contrat d’Embauche</p>\n<p>Entre les soussignés, Tech Services+, située au 45 rue des Entrepreneurs, 75010 Paris, représentée par Mme Claire Dupont, Directrice des Ressources Humaines, d’une part, et Mr Lison Barrios domicilié au 12 avenue des Tilleuls, 75015 Paris, d’autre part, il est convenu ce qui suit :</p>\n<p>Le salarié est embauché en qualité de Programmeur Java pour aider à piloter notre nouveau projet “Décode ton code” à compter du 1er octobre 2024. Le salaire mensuel brut pour ce CDI s’élève à 3000 euros, avec une période d’essai de 3 mois. Les horaires de travail sont fixés à 37.5 heures par semaine.</p>\n<p>Fait à Paris, le 7 septembre 2024.</p>\n<p>Signatures :<br>\n Mme Claire Dupont – Mr Lison Barrios</p>\n",
+    "options": [
+      "à une durée de 3 mois",
+      "à une durée indéterminée",
+      "commencera le 7 septembre",
+      "dure du 7 septembre au 1er octobre"
+    ],
+    "correctIndex": 1,
+    "explanation": "Le contrat est un CDI (contrat à durée indéterminée), ce qui signifie qu'il n'a pas de date de fin prédéfinie. La période d'essai de 3 mois est mentionnée, mais cela ne définit pas la durée totale du contrat.",
+    "passage_html": "<p>Contrat d’Embauche</p>\n<p>Entre les soussignés, Tech Services+, située au 45 rue des Entrepreneurs, 75010 Paris, représentée par Mme Claire Dupont, Directrice des Ressources Humaines, d’une part, et Mr Lison Barrios domicilié au 12 avenue des Tilleuls, 75015 Paris, d’autre part, il est convenu ce qui suit :</p>\n<p>Le salarié est embauché en qualité de Programmeur Java pour aider à piloter notre nouveau projet “Décode ton code” à compter du 1er octobre 2024. Le salaire mensuel brut pour ce CDI s’élève à 3000 euros, avec une période d’essai de 3 mois. Les horaires de travail sont fixés à 37.5 heures par semaine.</p>\n<p>Fait à Paris, le 7 septembre 2024.</p>\n<p>Signatures :<br>\n Mme Claire Dupont – Mr Lison Barrios</p>\n",
+    "correct_index": 1,
+    "correct_text": "à une durée indéterminée"
+  },
+  {
+    "number": 29,
+    "prompt": "29.Quel rôle principal sera attribué à Monsieur Beaudry en tant que chargé de projet ?",
+    "passage": "Nouveau message Depuis : atfmontreal-drh@outlook.com Sujet : Promotion au poste de Chargé de Projet Cher Alex Beaudry, J’ai le plaisir de vous informer de votre promotion au poste de Chargé de Projet au sein de notre division des technologies médicales, à compter du 12 Janvier 2025. Votre expertise technique et votre rigueur ont considérablement contribué au bon déroulement nos projets. En plus de la gestion de production que vous exercez actuellement, cette évolution vous confiera la responsabilité de la gestion d’équipes et de la coordination des initiatives de développement, en lien avec nos partenaires stratégiques. Nous vous félicitons pour cette progression méritée et avons toute confiance en votre capacité à mener nos projets vers de nouveaux succès. Cordialement, M. Philippe Lemoine Directeur des Ressources Humaines MediTech Solutions",
+    "passageHtml": "<p>Nouveau message</p>\n<p>Depuis : atfmontreal-drh@outlook.com<br>\nSujet : Promotion au poste de Chargé de Projet</p>\n<p>Cher Alex Beaudry,</p>\n<p>J’ai le plaisir de vous informer de votre promotion au poste de Chargé de Projet au sein de notre division des technologies médicales, à compter du 12 Janvier 2025.</p>\n<p>Votre expertise technique et votre rigueur ont considérablement contribué au bon déroulement nos projets. En plus de la gestion de production que vous exercez actuellement, cette évolution vous confiera la responsabilité de la gestion d’équipes et de la coordination des initiatives de développement, en lien avec nos partenaires stratégiques.</p>\n<p>Nous vous félicitons pour cette progression méritée et avons toute confiance en votre capacité à mener nos projets vers de nouveaux succès.</p>\n<p>Cordialement,<br>\n M. Philippe Lemoine<br>\n Directeur des Ressources Humaines<br>\n MediTech Solutions</p>\n",
+    "options": [
+      "Gestion de la production",
+      "Pilotage des initiatives de développement",
+      "Conception de nouveaux produits",
+      "Analyse des données"
+    ],
+    "correctIndex": 1,
+    "explanation": "Le texte mentionne que la promotion de Monsieur Beaudry impliquera la gestion d'équipes et la coordination des initiatives de développement. C'est ce rôle qui lui est principalement attribué dans sa nouvelle fonction.",
+    "passage_html": "<p>Nouveau message</p>\n<p>Depuis : atfmontreal-drh@outlook.com<br>\nSujet : Promotion au poste de Chargé de Projet</p>\n<p>Cher Alex Beaudry,</p>\n<p>J’ai le plaisir de vous informer de votre promotion au poste de Chargé de Projet au sein de notre division des technologies médicales, à compter du 12 Janvier 2025.</p>\n<p>Votre expertise technique et votre rigueur ont considérablement contribué au bon déroulement nos projets. En plus de la gestion de production que vous exercez actuellement, cette évolution vous confiera la responsabilité de la gestion d’équipes et de la coordination des initiatives de développement, en lien avec nos partenaires stratégiques.</p>\n<p>Nous vous félicitons pour cette progression méritée et avons toute confiance en votre capacité à mener nos projets vers de nouveaux succès.</p>\n<p>Cordialement,<br>\n M. Philippe Lemoine<br>\n Directeur des Ressources Humaines<br>\n MediTech Solutions</p>\n",
+    "correct_index": 1,
+    "correct_text": "Pilotage des initiatives de développement"
+  },
+  {
+    "number": 30,
+    "prompt": "30.Quelle est la principale qualité lui ayant permis d’obtenir cette promotion ?",
+    "passage": "Nouveau message Depuis : atfmontreal-drh@outlook.com Sujet : Promotion au poste de Chargé de Projet Cher Alex Beaudry, J’ai le plaisir de vous informer de votre promotion au poste de Chargé de Projet au sein de notre division des technologies médicales, à compter du 12 Janvier 2025. Votre expertise technique et votre rigueur ont considérablement contribué au bon déroulement nos projets. En plus de la gestion de production que vous exercez actuellement, cette évolution vous confiera la responsabilité de la gestion d’équipes et de la coordination des initiatives de développement, en lien avec nos partenaires stratégiques. Nous vous félicitons pour cette progression méritée et avons toute confiance en votre capacité à mener nos projets vers de nouveaux succès. Cordialement, M. Philippe Lemoine Directeur des Ressources Humaines MediTech Solutions",
+    "passageHtml": "<p>Nouveau message</p>\n<p>Depuis : atfmontreal-drh@outlook.com<br>\nSujet : Promotion au poste de Chargé de Projet</p>\n<p>Cher Alex Beaudry,</p>\n<p>J’ai le plaisir de vous informer de votre promotion au poste de Chargé de Projet au sein de notre division des technologies médicales, à compter du 12 Janvier 2025.</p>\n<p>Votre expertise technique et votre rigueur ont considérablement contribué au bon déroulement nos projets. En plus de la gestion de production que vous exercez actuellement, cette évolution vous confiera la responsabilité de la gestion d’équipes et de la coordination des initiatives de développement, en lien avec nos partenaires stratégiques.</p>\n<p>Nous vous félicitons pour cette progression méritée et avons toute confiance en votre capacité à mener nos projets vers de nouveaux succès.</p>\n<p>Cordialement,<br>\n M. Philippe Lemoine<br>\n Directeur des Ressources Humaines<br>\n MediTech Solutions</p>\n",
+    "options": [
+      "Sa capacité à diriger des équipes",
+      "Sa précision dans son travail",
+      "Son aptitude à la communication",
+      "Son expérience en marketing"
+    ],
+    "correctIndex": 1,
+    "explanation": "Le texte souligne que l'expertise technique et la rigueur de Monsieur Beaudry ont été des facteurs clés dans sa promotion. Sa précision dans son travail est donc la qualité principale qui lui a permis de gravir ce poste.",
+    "passage_html": "<p>Nouveau message</p>\n<p>Depuis : atfmontreal-drh@outlook.com<br>\nSujet : Promotion au poste de Chargé de Projet</p>\n<p>Cher Alex Beaudry,</p>\n<p>J’ai le plaisir de vous informer de votre promotion au poste de Chargé de Projet au sein de notre division des technologies médicales, à compter du 12 Janvier 2025.</p>\n<p>Votre expertise technique et votre rigueur ont considérablement contribué au bon déroulement nos projets. En plus de la gestion de production que vous exercez actuellement, cette évolution vous confiera la responsabilité de la gestion d’équipes et de la coordination des initiatives de développement, en lien avec nos partenaires stratégiques.</p>\n<p>Nous vous félicitons pour cette progression méritée et avons toute confiance en votre capacité à mener nos projets vers de nouveaux succès.</p>\n<p>Cordialement,<br>\n M. Philippe Lemoine<br>\n Directeur des Ressources Humaines<br>\n MediTech Solutions</p>\n",
+    "correct_index": 1,
+    "correct_text": "Sa précision dans son travail"
+  },
+  {
+    "number": 31,
+    "prompt": "31.Selon ce document, quel est le rôle du centre de formation en langue ?",
+    "passage": "Université de BORDEAUX Extrait du Guide d’inscription à l’Université de Bordeaux (UB) Pour être admis à l’Université de Bordeaux, les candidats doivent prouver leur maîtrise de la langue française, conformément aux exigences du programme choisi. Plusieurs filières sont ouvertes aux étudiants internationaux, notamment dans les domaines de la science et de la technologie. L’Université propose également des aides financières et des programmes de soutien pour faciliter l’intégration des étudiants étrangers. Des stages en entreprise sont souvent requis, mais ils ne sont pas obligatoires pour tous les programmes. L’Université met à disposition un centre de formation en langue pour ceux qui souhaitent renforcer leurs compétences linguistiques avant de débuter leurs études.",
+    "passageHtml": "<p>Université de BORDEAUX</p>\n<p>Extrait du Guide d’inscription à l’Université de Bordeaux (UB)<br>\n Pour être admis à l’Université de Bordeaux, les candidats doivent prouver leur maîtrise de la langue française, conformément aux exigences du programme choisi. Plusieurs filières sont ouvertes aux étudiants internationaux, notamment dans les domaines de la science et de la technologie. L’Université propose également des aides financières et des programmes de soutien pour faciliter l’intégration des étudiants étrangers. Des stages en entreprise sont souvent requis, mais ils ne sont pas obligatoires pour tous les programmes. L’Université met à disposition un centre de formation en langue pour ceux qui souhaitent renforcer leurs compétences linguistiques avant de débuter leurs études.</p>\n",
+    "options": [
+      "Tous les programmes exigent un stage en entreprise",
+      "Seuls les étudiants français peuvent postuler à ces programmes",
+      "Des cours de langue sont proposés pour améliorer les compétences linguistiques",
+      "La maîtrise de l'anglais est obligatoire"
+    ],
+    "correctIndex": 2,
+    "explanation": "Le document précise que l'Université de Bordeaux offre un centre de formation en langue pour les étudiants qui souhaitent améliorer leurs compétences linguistiques avant de commencer leurs études.",
+    "passage_html": "<p>Université de BORDEAUX</p>\n<p>Extrait du Guide d’inscription à l’Université de Bordeaux (UB)<br>\n Pour être admis à l’Université de Bordeaux, les candidats doivent prouver leur maîtrise de la langue française, conformément aux exigences du programme choisi. Plusieurs filières sont ouvertes aux étudiants internationaux, notamment dans les domaines de la science et de la technologie. L’Université propose également des aides financières et des programmes de soutien pour faciliter l’intégration des étudiants étrangers. Des stages en entreprise sont souvent requis, mais ils ne sont pas obligatoires pour tous les programmes. L’Université met à disposition un centre de formation en langue pour ceux qui souhaitent renforcer leurs compétences linguistiques avant de débuter leurs études.</p>\n",
+    "correct_index": 2,
+    "correct_text": "Des cours de langue sont proposés pour améliorer les compétences linguistiques"
+  },
+  {
+    "number": 32,
+    "prompt": "32.Que précise ce document concernant l’intégration des étudiants étrangers ?",
+    "passage": "Université de BORDEAUX Extrait du Guide d’inscription à l’Université de Bordeaux (UB) Pour être admis à l’Université de Bordeaux, les candidats doivent prouver leur maîtrise de la langue française, conformément aux exigences du programme choisi. Plusieurs filières sont ouvertes aux étudiants internationaux, notamment dans les domaines de la science et de la technologie. L’Université propose également des aides financières et des programmes de soutien pour faciliter l’intégration des étudiants étrangers. Des stages en entreprise sont souvent requis, mais ils ne sont pas obligatoires pour tous les programmes. L’Université met à disposition un centre de formation en langue pour ceux qui souhaitent renforcer leurs compétences linguistiques avant de débuter leurs études.",
+    "passageHtml": "<p>Université de BORDEAUX</p>\n<p>Extrait du Guide d’inscription à l’Université de Bordeaux (UB)<br>\n Pour être admis à l’Université de Bordeaux, les candidats doivent prouver leur maîtrise de la langue française, conformément aux exigences du programme choisi. Plusieurs filières sont ouvertes aux étudiants internationaux, notamment dans les domaines de la science et de la technologie. L’Université propose également des aides financières et des programmes de soutien pour faciliter l’intégration des étudiants étrangers. Des stages en entreprise sont souvent requis, mais ils ne sont pas obligatoires pour tous les programmes. L’Université met à disposition un centre de formation en langue pour ceux qui souhaitent renforcer leurs compétences linguistiques avant de débuter leurs études.</p>\n",
+    "options": [
+      "L'Université propose des aides pour faciliter l'intégration des étudiants étrangers",
+      "Il n'y a pas de centre de formation pour les étudiants étrangers",
+      "Tous les étudiants doivent avoir une expérience professionnelle",
+      "Les programmes sont exclusivement réservés aux étudiants internationaux"
+    ],
+    "correctIndex": 0,
+    "explanation": "Le texte mentionne que l'Université de Bordeaux propose des aides financières et des programmes de soutien pour aider les étudiants étrangers à s'intégrer.",
+    "passage_html": "<p>Université de BORDEAUX</p>\n<p>Extrait du Guide d’inscription à l’Université de Bordeaux (UB)<br>\n Pour être admis à l’Université de Bordeaux, les candidats doivent prouver leur maîtrise de la langue française, conformément aux exigences du programme choisi. Plusieurs filières sont ouvertes aux étudiants internationaux, notamment dans les domaines de la science et de la technologie. L’Université propose également des aides financières et des programmes de soutien pour faciliter l’intégration des étudiants étrangers. Des stages en entreprise sont souvent requis, mais ils ne sont pas obligatoires pour tous les programmes. L’Université met à disposition un centre de formation en langue pour ceux qui souhaitent renforcer leurs compétences linguistiques avant de débuter leurs études.</p>\n",
+    "correct_index": 0,
+    "correct_text": "L'Université propose des aides pour faciliter l'intégration des étudiants étrangers"
+  },
+  {
+    "number": 33,
+    "prompt": "33.Qu’est-ce que l’étude a montré ?",
+    "passage": "L’IA sait différencier le cerveau des hommes et des femmes! Le fonctionnement cérébral des hommes et des femmes connaît-il des différences notables? La question fait l’objet depuis des décennies d’un vaste débat dans la communauté neuroscientifique. De nouveaux éléments sur ce fascinant sujet viennent d’être apportés par des chercheurs de l’université de Stanford, qui ont développé un modèle d’intelligence artificielle capable d’identifier le sexe d’une personne en se basant sur le schéma d’activation de son cerveau avec une fiabilité de 90%. “Notre étude fournit des preuves irréfutables de l’existence de différences sexuelles reproductibles et généralisables dans l’organisation fonctionnelle du cerveau humain”, affirme le professeur en psychiatrie et sciences du comportement Vinod Menon, qui a dirigé ces travaux récemment publiés dans la revue PNAS. Une première qui pourrait se révéler utile dans le traitement de certains troubles neurologiques ou psychiatriques dont les caractéristiques diffèrent avec le sexe du patient. Par exemple, des maladies comme la schizophrénie ou le Parkinson se présentent différemment selon que le patient est une femme ou un homme. Science et cerveau, #22, Été 2024, p.10",
+    "passageHtml": "<p> L’IA sait différencier le cerveau des hommes et des femmes!</p>\n<p>Le fonctionnement cérébral des hommes et des femmes connaît-il des différences notables? La question fait l’objet depuis des décennies d’un vaste débat dans la communauté neuroscientifique. De nouveaux éléments sur ce fascinant sujet viennent d’être apportés par des chercheurs de l’université de Stanford, qui ont développé un modèle d’intelligence artificielle capable d’identifier le sexe d’une personne en se basant sur le schéma d’activation de son cerveau avec une fiabilité de 90%. “Notre étude fournit des preuves irréfutables de l’existence de différences sexuelles reproductibles et généralisables dans l’organisation fonctionnelle du cerveau humain”, affirme le professeur en psychiatrie et sciences du comportement Vinod Menon, qui a dirigé ces travaux récemment publiés dans la revue PNAS. Une première qui pourrait se révéler utile dans le traitement de certains troubles neurologiques ou psychiatriques dont les caractéristiques diffèrent avec le sexe du patient. Par exemple, des maladies comme la schizophrénie ou le Parkinson se présentent différemment selon que le patient est une femme ou un homme.</p>\n<p>Science et cerveau, #22, Été 2024, p.10</p>\n",
+    "options": [
+      "Que les femmes sont plus intelligentes que les hommes",
+      "Que les hommes sont plus intelligents que les femmes",
+      "Que le cerveau fonctionne différemment en fonction du sexe",
+      "Qu'il n'existe pas de différence notable entre le fonctionnement du cerveau d'un homme et celui d'une femme"
+    ],
+    "correctIndex": 2,
+    "explanation": "L'étude a montré que le modèle d'intelligence artificielle peut identifier les différences fonctionnelles dans l'organisation du cerveau humain en fonction du sexe, prouvant que le cerveau des hommes et des femmes fonctionne différemment.",
+    "passage_html": "<p> L’IA sait différencier le cerveau des hommes et des femmes!</p>\n<p>Le fonctionnement cérébral des hommes et des femmes connaît-il des différences notables? La question fait l’objet depuis des décennies d’un vaste débat dans la communauté neuroscientifique. De nouveaux éléments sur ce fascinant sujet viennent d’être apportés par des chercheurs de l’université de Stanford, qui ont développé un modèle d’intelligence artificielle capable d’identifier le sexe d’une personne en se basant sur le schéma d’activation de son cerveau avec une fiabilité de 90%. “Notre étude fournit des preuves irréfutables de l’existence de différences sexuelles reproductibles et généralisables dans l’organisation fonctionnelle du cerveau humain”, affirme le professeur en psychiatrie et sciences du comportement Vinod Menon, qui a dirigé ces travaux récemment publiés dans la revue PNAS. Une première qui pourrait se révéler utile dans le traitement de certains troubles neurologiques ou psychiatriques dont les caractéristiques diffèrent avec le sexe du patient. Par exemple, des maladies comme la schizophrénie ou le Parkinson se présentent différemment selon que le patient est une femme ou un homme.</p>\n<p>Science et cerveau, #22, Été 2024, p.10</p>\n",
+    "correct_index": 2,
+    "correct_text": "Que le cerveau fonctionne différemment en fonction du sexe"
+  },
+  {
+    "number": 34,
+    "prompt": "34.D’après cet article, quelle est la principale implication des résultats de cette étude ?",
+    "passage": "L’IA sait différencier le cerveau des hommes et des femmes! Le fonctionnement cérébral des hommes et des femmes connaît-il des différences notables? La question fait l’objet depuis des décennies d’un vaste débat dans la communauté neuroscientifique. De nouveaux éléments sur ce fascinant sujet viennent d’être apportés par des chercheurs de l’université de Stanford, qui ont développé un modèle d’intelligence artificielle capable d’identifier le sexe d’une personne en se basant sur le schéma d’activation de son cerveau avec une fiabilité de 90%. “Notre étude fournit des preuves irréfutables de l’existence de différences sexuelles reproductibles et généralisables dans l’organisation fonctionnelle du cerveau humain”, affirme le professeur en psychiatrie et sciences du comportement Vinod Menon, qui a dirigé ces travaux récemment publiés dans la revue PNAS. Une première qui pourrait se révéler utile dans le traitement de certains troubles neurologiques ou psychiatriques dont les caractéristiques diffèrent avec le sexe du patient. Par exemple, des maladies comme la schizophrénie ou le Parkinson se présentent différemment selon que le patient est une femme ou un homme. Science et cerveau, #22, Été 2024, p.10",
+    "passageHtml": "<p> L’IA sait différencier le cerveau des hommes et des femmes!</p>\n<p>Le fonctionnement cérébral des hommes et des femmes connaît-il des différences notables? La question fait l’objet depuis des décennies d’un vaste débat dans la communauté neuroscientifique. De nouveaux éléments sur ce fascinant sujet viennent d’être apportés par des chercheurs de l’université de Stanford, qui ont développé un modèle d’intelligence artificielle capable d’identifier le sexe d’une personne en se basant sur le schéma d’activation de son cerveau avec une fiabilité de 90%. “Notre étude fournit des preuves irréfutables de l’existence de différences sexuelles reproductibles et généralisables dans l’organisation fonctionnelle du cerveau humain”, affirme le professeur en psychiatrie et sciences du comportement Vinod Menon, qui a dirigé ces travaux récemment publiés dans la revue PNAS. Une première qui pourrait se révéler utile dans le traitement de certains troubles neurologiques ou psychiatriques dont les caractéristiques diffèrent avec le sexe du patient. Par exemple, des maladies comme la schizophrénie ou le Parkinson se présentent différemment selon que le patient est une femme ou un homme.</p>\n<p>Science et cerveau, #22, Été 2024, p.10</p>\n",
+    "options": [
+      "Elle permet de montrer la supériorité d'un sexe sur l'autre",
+      "Elle permet de faire avancer l'intelligence artificielle",
+      "Elle permettra d'améliorer les traitements pour les conditions médicales dont les symptômes varient selon le sexe",
+      "Elle permettra de mettre un frein au traitement différentiel de conditions médicales selon le sexe, puisqu'il n'y a pas vraiment de différence entre hommes et femmes"
+    ],
+    "correctIndex": 2,
+    "explanation": "L'étude pourrait améliorer les traitements de certaines conditions médicales, comme la schizophrénie ou le Parkinson, dont les symptômes peuvent différer en fonction du sexe du patient.",
+    "passage_html": "<p> L’IA sait différencier le cerveau des hommes et des femmes!</p>\n<p>Le fonctionnement cérébral des hommes et des femmes connaît-il des différences notables? La question fait l’objet depuis des décennies d’un vaste débat dans la communauté neuroscientifique. De nouveaux éléments sur ce fascinant sujet viennent d’être apportés par des chercheurs de l’université de Stanford, qui ont développé un modèle d’intelligence artificielle capable d’identifier le sexe d’une personne en se basant sur le schéma d’activation de son cerveau avec une fiabilité de 90%. “Notre étude fournit des preuves irréfutables de l’existence de différences sexuelles reproductibles et généralisables dans l’organisation fonctionnelle du cerveau humain”, affirme le professeur en psychiatrie et sciences du comportement Vinod Menon, qui a dirigé ces travaux récemment publiés dans la revue PNAS. Une première qui pourrait se révéler utile dans le traitement de certains troubles neurologiques ou psychiatriques dont les caractéristiques diffèrent avec le sexe du patient. Par exemple, des maladies comme la schizophrénie ou le Parkinson se présentent différemment selon que le patient est une femme ou un homme.</p>\n<p>Science et cerveau, #22, Été 2024, p.10</p>\n",
+    "correct_index": 2,
+    "correct_text": "Elle permettra d'améliorer les traitements pour les conditions médicales dont les symptômes varient selon le sexe"
+  },
+  {
+    "number": 35,
+    "prompt": "35.Quelles mesures ont été prises après l’attaque ?",
+    "passage": "Samedi, une synagogue de La Grande-Motte a été ciblée par une attaque qualifiée d’<< acte terroriste >> par le président Emmanuel Macron. Un individu, arborant un drapeau palestinien, a incendié deux voitures, provoquant l’explosion d’une bouteille de gaz, qui a endommagé le bâtiment et blessé légèrement un policier. Cinq personnes, dont le rabbin, se trouvaient à l’intérieur, mais aucune n’a été blessée. Le RAID a arrêté le principal suspect après un échange de tirs, et deux autres personnes ont été placées en garde à vue. Le ministre démissionnaire Gérald Darmanin a annoncé le renforcement immédiat de la sécurité autour des lieux de culte et des établissements scolaires juifs. Cette attaque survient alors que la France connaît une recrudescence des actes antisémites, avec une nette augmentation des incidents depuis le début de l’année. Le président du CRIF et plusieurs figures politiques ont condamné avec force cet acte, soulignant la gravité de la situation actuelle en France.",
+    "passageHtml": "<p>Samedi, une synagogue de La Grande-Motte a été ciblée par une attaque qualifiée d’&lt;&lt; acte terroriste &gt;&gt; par le président Emmanuel Macron. Un individu, arborant un drapeau palestinien, a incendié deux voitures, provoquant l’explosion d’une bouteille de gaz, qui a endommagé le bâtiment et blessé légèrement un policier. Cinq personnes, dont le rabbin, se trouvaient à l’intérieur, mais aucune n’a été blessée. Le RAID a arrêté le principal suspect après un échange de tirs, et deux autres personnes ont été placées en garde à vue. Le ministre démissionnaire Gérald Darmanin a annoncé le renforcement immédiat de la sécurité autour des lieux de culte et des établissements scolaires juifs. Cette attaque survient alors que la France connaît une recrudescence des actes antisémites, avec une nette augmentation des incidents depuis le début de l’année. Le président du CRIF et plusieurs figures politiques ont condamné avec force cet acte, soulignant la gravité de la situation actuelle en France.</p>\n",
+    "options": [
+      "La sécurité autour des lieux religieux juifs a été renforcée",
+      "La sécurité des lieux publics a été renforcée",
+      "Un couvre-feu a été mis en place dans la ville",
+      "Une manifestation a été organisée"
+    ],
+    "correctIndex": 0,
+    "explanation": "Après l'attaque, le ministre a annoncé un renforcement immédiat de la sécurité autour des lieux de culte et des établissements scolaires juifs.",
+    "passage_html": "<p>Samedi, une synagogue de La Grande-Motte a été ciblée par une attaque qualifiée d’&lt;&lt; acte terroriste &gt;&gt; par le président Emmanuel Macron. Un individu, arborant un drapeau palestinien, a incendié deux voitures, provoquant l’explosion d’une bouteille de gaz, qui a endommagé le bâtiment et blessé légèrement un policier. Cinq personnes, dont le rabbin, se trouvaient à l’intérieur, mais aucune n’a été blessée. Le RAID a arrêté le principal suspect après un échange de tirs, et deux autres personnes ont été placées en garde à vue. Le ministre démissionnaire Gérald Darmanin a annoncé le renforcement immédiat de la sécurité autour des lieux de culte et des établissements scolaires juifs. Cette attaque survient alors que la France connaît une recrudescence des actes antisémites, avec une nette augmentation des incidents depuis le début de l’année. Le président du CRIF et plusieurs figures politiques ont condamné avec force cet acte, soulignant la gravité de la situation actuelle en France.</p>\n",
+    "correct_index": 0,
+    "correct_text": "La sécurité autour des lieux religieux juifs a été renforcée"
+  },
+  {
+    "number": 36,
+    "prompt": "36.Pourquoi cette attaque est-elle particulièrement inquiétante ?",
+    "passage": "Samedi, une synagogue de La Grande-Motte a été ciblée par une attaque qualifiée d’<< acte terroriste >> par le président Emmanuel Macron. Un individu, arborant un drapeau palestinien, a incendié deux voitures, provoquant l’explosion d’une bouteille de gaz, qui a endommagé le bâtiment et blessé légèrement un policier. Cinq personnes, dont le rabbin, se trouvaient à l’intérieur, mais aucune n’a été blessée. Le RAID a arrêté le principal suspect après un échange de tirs, et deux autres personnes ont été placées en garde à vue. Le ministre démissionnaire Gérald Darmanin a annoncé le renforcement immédiat de la sécurité autour des lieux de culte et des établissements scolaires juifs. Cette attaque survient alors que la France connaît une recrudescence des actes antisémites, avec une nette augmentation des incidents depuis le début de l’année. Le président du CRIF et plusieurs figures politiques ont condamné avec force cet acte, soulignant la gravité de la situation actuelle en France.",
+    "passageHtml": "<p>Samedi, une synagogue de La Grande-Motte a été ciblée par une attaque qualifiée d’&lt;&lt; acte terroriste &gt;&gt; par le président Emmanuel Macron. Un individu, arborant un drapeau palestinien, a incendié deux voitures, provoquant l’explosion d’une bouteille de gaz, qui a endommagé le bâtiment et blessé légèrement un policier. Cinq personnes, dont le rabbin, se trouvaient à l’intérieur, mais aucune n’a été blessée. Le RAID a arrêté le principal suspect après un échange de tirs, et deux autres personnes ont été placées en garde à vue. Le ministre démissionnaire Gérald Darmanin a annoncé le renforcement immédiat de la sécurité autour des lieux de culte et des établissements scolaires juifs. Cette attaque survient alors que la France connaît une recrudescence des actes antisémites, avec une nette augmentation des incidents depuis le début de l’année. Le président du CRIF et plusieurs figures politiques ont condamné avec force cet acte, soulignant la gravité de la situation actuelle en France.</p>\n",
+    "options": [
+      "Elle s'est produite pendant une fête nationale",
+      "Elle montre une montée de l'antisémitisme en France",
+      "Elle a causé de nombreux décès",
+      "Elle s'est produite dans une grande ville"
+    ],
+    "correctIndex": 1,
+    "explanation": "Cette attaque survient dans un contexte de recrudescence des actes antisémites en France, ce qui rend l'incident particulièrement inquiétant.",
+    "passage_html": "<p>Samedi, une synagogue de La Grande-Motte a été ciblée par une attaque qualifiée d’&lt;&lt; acte terroriste &gt;&gt; par le président Emmanuel Macron. Un individu, arborant un drapeau palestinien, a incendié deux voitures, provoquant l’explosion d’une bouteille de gaz, qui a endommagé le bâtiment et blessé légèrement un policier. Cinq personnes, dont le rabbin, se trouvaient à l’intérieur, mais aucune n’a été blessée. Le RAID a arrêté le principal suspect après un échange de tirs, et deux autres personnes ont été placées en garde à vue. Le ministre démissionnaire Gérald Darmanin a annoncé le renforcement immédiat de la sécurité autour des lieux de culte et des établissements scolaires juifs. Cette attaque survient alors que la France connaît une recrudescence des actes antisémites, avec une nette augmentation des incidents depuis le début de l’année. Le président du CRIF et plusieurs figures politiques ont condamné avec force cet acte, soulignant la gravité de la situation actuelle en France.</p>\n",
+    "correct_index": 1,
+    "correct_text": "Elle montre une montée de l'antisémitisme en France"
+  },
+  {
+    "number": 37,
+    "prompt": "37.Quelles modifications apporte le projet de loi C-16 à la législation existante ?",
+    "passage": "Le Sénat a adopté hier soir le projet de loi C-16 interdisant la discrimination visant les personnes transgenres. Soixante-sept sénateurs ont voté en sa faveur, onze ont voté contre. Il ne reste plus à C-16 qu’à recevoir la sanction royale pour entrer en vigueur. Le texte de loi modifie la Loi canadienne sur les droits de la personne en ajoutant à la liste des motifs interdits de discrimination « l’identité ou l’expression de genre >>. Il modifie de la même manière les dispositions du Code criminel portant sur l’incitation à la haine. Une poignée de sénateurs avaient manifesté leur malaise avec ce projet de loi au motif qu’il pourrait, à leur avis, forcer l’utilisation d’un certain langage pour désigner les personnes transgenres, en particulier des pronoms inventés non sexués.",
+    "passageHtml": "<p>Le Sénat a adopté hier soir le projet de loi C-16 interdisant la discrimination visant les personnes transgenres. Soixante-sept sénateurs ont voté en sa faveur, onze ont voté contre. Il ne reste plus à C-16 qu’à recevoir la sanction royale pour entrer en vigueur. Le texte de loi modifie la Loi canadienne sur les droits de la personne en ajoutant à la liste des motifs interdits de discrimination « l’identité ou l’expression de genre &gt;&gt;. Il modifie de la même manière les dispositions du Code criminel portant sur l’incitation à la haine. Une poignée de sénateurs avaient manifesté leur malaise avec ce projet de loi au motif qu’il pourrait, à leur avis, forcer l’utilisation d’un certain langage pour désigner les personnes transgenres, en particulier des pronoms inventés non sexués.</p>\n",
+    "options": [
+      "Il ajoute l'identité de genre à la liste des motifs interdits de discrimination",
+      "Il criminalise l'utilisation de certains pronoms",
+      "Il change la définition de la haine dans le Code criminel",
+      "Il interdit la discrimination fondée sur l'âge"
+    ],
+    "correctIndex": 0,
+    "explanation": "Le projet de loi C-16 modifie la Loi canadienne sur les droits de la personne en ajoutant l'identité ou l'expression de genre à la liste des motifs interdits de discrimination, comme le précise le texte.",
+    "passage_html": "<p>Le Sénat a adopté hier soir le projet de loi C-16 interdisant la discrimination visant les personnes transgenres. Soixante-sept sénateurs ont voté en sa faveur, onze ont voté contre. Il ne reste plus à C-16 qu’à recevoir la sanction royale pour entrer en vigueur. Le texte de loi modifie la Loi canadienne sur les droits de la personne en ajoutant à la liste des motifs interdits de discrimination « l’identité ou l’expression de genre &gt;&gt;. Il modifie de la même manière les dispositions du Code criminel portant sur l’incitation à la haine. Une poignée de sénateurs avaient manifesté leur malaise avec ce projet de loi au motif qu’il pourrait, à leur avis, forcer l’utilisation d’un certain langage pour désigner les personnes transgenres, en particulier des pronoms inventés non sexués.</p>\n",
+    "correct_index": 0,
+    "correct_text": "Il ajoute l'identité de genre à la liste des motifs interdits de discrimination"
+  },
+  {
+    "number": 38,
+    "prompt": "38.Quel est le prochain processus nécessaire pour que le projet de loi C-16 entre en vigueur ?",
+    "passage": "Le Sénat a adopté hier soir le projet de loi C-16 interdisant la discrimination visant les personnes transgenres. Soixante-sept sénateurs ont voté en sa faveur, onze ont voté contre. Il ne reste plus à C-16 qu’à recevoir la sanction royale pour entrer en vigueur. Le texte de loi modifie la Loi canadienne sur les droits de la personne en ajoutant à la liste des motifs interdits de discrimination « l’identité ou l’expression de genre >>. Il modifie de la même manière les dispositions du Code criminel portant sur l’incitation à la haine. Une poignée de sénateurs avaient manifesté leur malaise avec ce projet de loi au motif qu’il pourrait, à leur avis, forcer l’utilisation d’un certain langage pour désigner les personnes transgenres, en particulier des pronoms inventés non sexués.",
+    "passageHtml": "<p>Le Sénat a adopté hier soir le projet de loi C-16 interdisant la discrimination visant les personnes transgenres. Soixante-sept sénateurs ont voté en sa faveur, onze ont voté contre. Il ne reste plus à C-16 qu’à recevoir la sanction royale pour entrer en vigueur. Le texte de loi modifie la Loi canadienne sur les droits de la personne en ajoutant à la liste des motifs interdits de discrimination « l’identité ou l’expression de genre &gt;&gt;. Il modifie de la même manière les dispositions du Code criminel portant sur l’incitation à la haine. Une poignée de sénateurs avaient manifesté leur malaise avec ce projet de loi au motif qu’il pourrait, à leur avis, forcer l’utilisation d’un certain langage pour désigner les personnes transgenres, en particulier des pronoms inventés non sexués.</p>\n",
+    "options": [
+      "Une révision par la Chambre des communes",
+      "L'approbation du Premier ministre",
+      "La sanction royale",
+      "Un vote public"
+    ],
+    "correctIndex": 2,
+    "explanation": "Après son adoption par le Sénat, le projet de loi C-16 doit encore recevoir la sanction royale pour entrer en vigueur, comme mentionné dans l'article.",
+    "passage_html": "<p>Le Sénat a adopté hier soir le projet de loi C-16 interdisant la discrimination visant les personnes transgenres. Soixante-sept sénateurs ont voté en sa faveur, onze ont voté contre. Il ne reste plus à C-16 qu’à recevoir la sanction royale pour entrer en vigueur. Le texte de loi modifie la Loi canadienne sur les droits de la personne en ajoutant à la liste des motifs interdits de discrimination « l’identité ou l’expression de genre &gt;&gt;. Il modifie de la même manière les dispositions du Code criminel portant sur l’incitation à la haine. Une poignée de sénateurs avaient manifesté leur malaise avec ce projet de loi au motif qu’il pourrait, à leur avis, forcer l’utilisation d’un certain langage pour désigner les personnes transgenres, en particulier des pronoms inventés non sexués.</p>\n",
+    "correct_index": 2,
+    "correct_text": "La sanction royale"
+  },
+  {
+    "number": 39,
+    "prompt": "39.Où seront envoyés les ossements pour être préservés jusqu’à leur exposition au public ?",
+    "passage": "Lors de fouilles archéologiques entreprises pour la construction de la station de métro Toots-Thielemans à Bruxelles, des archéologues ont fait une découverte rare: des ossements d’un mammouth vieux de plus de 11 000 ans. Non loin de la rue midi, à une profondeur de 8 à 9 mètres dans des couches sédimentaires datant de la dernière période glaciaire, ils ont trouvé deux fémurs d’un mètre de long, un fragment de défense, ainsi que des bois et une mandibule de cerf géant. Ces ossements sont actuellement analysés en laboratoire, puis seront envoyés à l’Institut royal des sciences naturelles de Belgique pour être préservés et éventuellement exposés au public dans des collections régionales ou au Muséum des sciences naturelles. Bien que rare en milieu urbain, ce n’est pas la première fois que des restes de mammouth sont découverts dans la région; en 2018, un fragment de défense avait été trouvé à Schaerbeek lors de la construction d’un parking. Ces découvertes, bien que peu fréquentes, fournissent des informations précieuses sur la présence d’animaux préhistoriques en Europe, à une époque où ils étaient plus nombreux que les humains.",
+    "passageHtml": "<p>Lors de fouilles archéologiques entreprises pour la construction de la station de métro Toots-Thielemans à Bruxelles, des archéologues ont fait une découverte rare: des ossements d’un mammouth vieux de plus de 11 000 ans. Non loin de la rue midi, à une profondeur de 8 à 9 mètres dans des couches sédimentaires datant de la dernière période glaciaire, ils ont trouvé deux fémurs d’un mètre de long, un fragment de défense, ainsi que des bois et une mandibule de cerf géant. Ces ossements sont actuellement analysés en laboratoire, puis seront envoyés à l’Institut royal des sciences naturelles de Belgique pour être préservés et éventuellement exposés au public dans des collections régionales ou au Muséum des sciences naturelles.</p>\n<p>Bien que rare en milieu urbain, ce n’est pas la première fois que des restes de mammouth sont découverts dans la région; en 2018, un fragment de défense avait été trouvé à Schaerbeek lors de la construction d’un parking. Ces découvertes, bien que peu fréquentes, fournissent des informations précieuses sur la présence d’animaux préhistoriques en Europe, à une époque où ils étaient plus nombreux que les humains.</p>\n",
+    "options": [
+      "À l'Institut royal des sciences naturelles de Belgique",
+      "Au Musée d'histoire naturelle",
+      "Vers la rue midi",
+      "À la station de métro Toots-Thielemans à Bruxelles"
+    ],
+    "correctIndex": 0,
+    "explanation": "Les ossements découverts seront envoyés à l'Institut royal des sciences naturelles de Belgique pour être préservés et éventuellement exposés au public.",
+    "passage_html": "<p>Lors de fouilles archéologiques entreprises pour la construction de la station de métro Toots-Thielemans à Bruxelles, des archéologues ont fait une découverte rare: des ossements d’un mammouth vieux de plus de 11 000 ans. Non loin de la rue midi, à une profondeur de 8 à 9 mètres dans des couches sédimentaires datant de la dernière période glaciaire, ils ont trouvé deux fémurs d’un mètre de long, un fragment de défense, ainsi que des bois et une mandibule de cerf géant. Ces ossements sont actuellement analysés en laboratoire, puis seront envoyés à l’Institut royal des sciences naturelles de Belgique pour être préservés et éventuellement exposés au public dans des collections régionales ou au Muséum des sciences naturelles.</p>\n<p>Bien que rare en milieu urbain, ce n’est pas la première fois que des restes de mammouth sont découverts dans la région; en 2018, un fragment de défense avait été trouvé à Schaerbeek lors de la construction d’un parking. Ces découvertes, bien que peu fréquentes, fournissent des informations précieuses sur la présence d’animaux préhistoriques en Europe, à une époque où ils étaient plus nombreux que les humains.</p>\n",
+    "correct_index": 0,
+    "correct_text": "À l'Institut royal des sciences naturelles de Belgique"
+  },
+  {
+    "number": 40,
+    "prompt": "40.Quelle découverte similaire a été faite en 2018 ?",
+    "passage": "Lors de fouilles archéologiques entreprises pour la construction de la station de métro Toots-Thielemans à Bruxelles, des archéologues ont fait une découverte rare: des ossements d’un mammouth vieux de plus de 11 000 ans. Non loin de la rue midi, à une profondeur de 8 à 9 mètres dans des couches sédimentaires datant de la dernière période glaciaire, ils ont trouvé deux fémurs d’un mètre de long, un fragment de défense, ainsi que des bois et une mandibule de cerf géant. Ces ossements sont actuellement analysés en laboratoire, puis seront envoyés à l’Institut royal des sciences naturelles de Belgique pour être préservés et éventuellement exposés au public dans des collections régionales ou au Muséum des sciences naturelles. Bien que rare en milieu urbain, ce n’est pas la première fois que des restes de mammouth sont découverts dans la région; en 2018, un fragment de défense avait été trouvé à Schaerbeek lors de la construction d’un parking. Ces découvertes, bien que peu fréquentes, fournissent des informations précieuses sur la présence d’animaux préhistoriques en Europe, à une époque où ils étaient plus nombreux que les humains.",
+    "passageHtml": "<p>Lors de fouilles archéologiques entreprises pour la construction de la station de métro Toots-Thielemans à Bruxelles, des archéologues ont fait une découverte rare: des ossements d’un mammouth vieux de plus de 11 000 ans. Non loin de la rue midi, à une profondeur de 8 à 9 mètres dans des couches sédimentaires datant de la dernière période glaciaire, ils ont trouvé deux fémurs d’un mètre de long, un fragment de défense, ainsi que des bois et une mandibule de cerf géant. Ces ossements sont actuellement analysés en laboratoire, puis seront envoyés à l’Institut royal des sciences naturelles de Belgique pour être préservés et éventuellement exposés au public dans des collections régionales ou au Muséum des sciences naturelles.</p>\n<p>Bien que rare en milieu urbain, ce n’est pas la première fois que des restes de mammouth sont découverts dans la région; en 2018, un fragment de défense avait été trouvé à Schaerbeek lors de la construction d’un parking. Ces découvertes, bien que peu fréquentes, fournissent des informations précieuses sur la présence d’animaux préhistoriques en Europe, à une époque où ils étaient plus nombreux que les humains.</p>\n",
+    "options": [
+      "Une défense de mammouth",
+      "Un morceau de défense de mammouth",
+      "Des outils préhistoriques",
+      "Des os de dinosaures"
+    ],
+    "correctIndex": 1,
+    "explanation": "En 2018, un fragment de défense de mammouth a été découvert à Schaerbeek lors de la construction d'un parking, comme mentionné dans l'article.",
+    "passage_html": "<p>Lors de fouilles archéologiques entreprises pour la construction de la station de métro Toots-Thielemans à Bruxelles, des archéologues ont fait une découverte rare: des ossements d’un mammouth vieux de plus de 11 000 ans. Non loin de la rue midi, à une profondeur de 8 à 9 mètres dans des couches sédimentaires datant de la dernière période glaciaire, ils ont trouvé deux fémurs d’un mètre de long, un fragment de défense, ainsi que des bois et une mandibule de cerf géant. Ces ossements sont actuellement analysés en laboratoire, puis seront envoyés à l’Institut royal des sciences naturelles de Belgique pour être préservés et éventuellement exposés au public dans des collections régionales ou au Muséum des sciences naturelles.</p>\n<p>Bien que rare en milieu urbain, ce n’est pas la première fois que des restes de mammouth sont découverts dans la région; en 2018, un fragment de défense avait été trouvé à Schaerbeek lors de la construction d’un parking. Ces découvertes, bien que peu fréquentes, fournissent des informations précieuses sur la présence d’animaux préhistoriques en Europe, à une époque où ils étaient plus nombreux que les humains.</p>\n",
+    "correct_index": 1,
+    "correct_text": "Un morceau de défense de mammouth"
+  }
+]

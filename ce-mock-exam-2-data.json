@@ -1,0 +1,682 @@
+[
+  {
+    "number": 1,
+    "prompt": "1.Ce document concerne :",
+    "passage": "Marcel DELAFOSSE, Nous sommes heureux de vous confirmer votre présence au “Salon des Entrepreneurs Nantes Grand-Ouest” les 29 et 30 novembre 2022 à la Cité des Congrès de Nantes. Dans l’attente de vous accueillir, nous restons à votre disposition par email pour tout renseignement complémentaire. Cordialement, L’Équipe du Salon des Entrepreneurs",
+    "passageHtml": "<p> Marcel DELAFOSSE,</p>\n<p> Nous sommes heureux de vous confirmer votre présence au “Salon des Entrepreneurs Nantes Grand-Ouest” les 29 et 30 novembre 2022 à la Cité des Congrès de Nantes.</p>\n<p> Dans l’attente de vous accueillir, nous restons à votre disposition par email pour tout renseignement complémentaire.</p>\n<p> Cordialement,<br>\n L’Équipe du Salon des Entrepreneurs</p>\n",
+    "options": [
+      "la préparation d'une réunion en ligne",
+      "la participation à un évènement professionnel",
+      "l'annulation d'un rendez-vous d'affaires",
+      "l'organisation d'un entretien d'embauche"
+    ],
+    "correctIndex": 1,
+    "explanation": "Ce document est une confirmation de participation à un salon professionnel, ce qui exclut une réunion en ligne, une annulation ou un entretien d'embauche. Il s'agit donc clairement de la participation à un évènement professionnel.",
+    "passage_html": "<p> Marcel DELAFOSSE,</p>\n<p> Nous sommes heureux de vous confirmer votre présence au “Salon des Entrepreneurs Nantes Grand-Ouest” les 29 et 30 novembre 2022 à la Cité des Congrès de Nantes.</p>\n<p> Dans l’attente de vous accueillir, nous restons à votre disposition par email pour tout renseignement complémentaire.</p>\n<p> Cordialement,<br>\n L’Équipe du Salon des Entrepreneurs</p>\n",
+    "correct_index": 1,
+    "correct_text": "la participation à un évènement professionnel"
+  },
+  {
+    "number": 2,
+    "prompt": "2.Ce document est :",
+    "passage": "Offre à durée limitée dans les rayons femme et enfant ! Rabais supplémentaire de 20% sur tous les pantalons et vestes avec le code Style. Magasinez dès maintenant sur www.lamode.com ou dans votre magasin !",
+    "passageHtml": "<p>Offre à durée limitée dans les rayons femme et enfant !</p>\n<p> Rabais supplémentaire de 20% sur tous les pantalons et vestes avec le code Style.</p>\n<p> Magasinez dès maintenant sur www.lamode.com ou dans votre magasin !</p>\n",
+    "options": [
+      "une offre d'emploi",
+      "un menu de restaurant",
+      "un courriel professionnel",
+      "une annonce publicitaire"
+    ],
+    "correctIndex": 3,
+    "explanation": "Ce document promeut une réduction sur des articles vestimentaires, incitant à l'achat en ligne ou en magasin. Il ne s'agit ni d'une offre d'emploi, ni d'un menu, ni d'un courriel professionnel formel. Il s'agit donc clairement d’une annonce publicitaire.",
+    "passage_html": "<p>Offre à durée limitée dans les rayons femme et enfant !</p>\n<p> Rabais supplémentaire de 20% sur tous les pantalons et vestes avec le code Style.</p>\n<p> Magasinez dès maintenant sur www.lamode.com ou dans votre magasin !</p>\n",
+    "correct_index": 3,
+    "correct_text": "une annonce publicitaire"
+  },
+  {
+    "number": 3,
+    "prompt": "3.Ce message a pour but :",
+    "passage": "Bonjour, Nous vous remercions de votre visite sur notre site. Votre commande n°AEG7654 a bien été enregistrée. La date de livraison est estimée au 31 mai. Pour toute question, vous pouvez contacter notre service client, par courriel ou par téléphone. Cordialement,",
+    "passageHtml": "<p>Bonjour,</p>\n<p> Nous vous remercions de votre visite sur notre site. Votre commande n°AEG7654 a bien été enregistrée. La date de livraison est estimée au 31 mai.</p>\n<p> Pour toute question, vous pouvez contacter notre service client, par courriel ou par téléphone.</p>\n<p> Cordialement,</p>\n",
+    "options": [
+      "de proposer un rendez-vous",
+      "d'informer d'une promotion",
+      "de répondre à une invitation",
+      "de confirmer un achat"
+    ],
+    "correctIndex": 3,
+    "explanation": "Le message confirme que la commande du client a été enregistrée et fournit une date de livraison. Il ne propose ni rendez-vous, ni promotion, ni réponse à une invitation. Il s'agit donc d’une confirmation d’achat.",
+    "passage_html": "<p>Bonjour,</p>\n<p> Nous vous remercions de votre visite sur notre site. Votre commande n°AEG7654 a bien été enregistrée. La date de livraison est estimée au 31 mai.</p>\n<p> Pour toute question, vous pouvez contacter notre service client, par courriel ou par téléphone.</p>\n<p> Cordialement,</p>\n",
+    "correct_index": 3,
+    "correct_text": "de confirmer un achat"
+  },
+  {
+    "number": 4,
+    "prompt": "4.Ce document propose :",
+    "passage": "Professeur au Conservatoire de Montréal donne des COURS DE CHANT Techniques italienne et française Opéra – Chanson française – Opérette Sessions d’une semaine à six mois Progrès rapides garantis ! Tel. : 514-873-4283",
+    "passageHtml": "<p>Professeur au Conservatoire de Montréal donne des<br>\n COURS DE CHANT</p>\n<p> Techniques italienne et française<br>\n Opéra – Chanson française – Opérette<br>\n Sessions d’une semaine à six mois<br>\n Progrès rapides garantis !</p>\n<p> Tel. : 514-873-4283</p>\n",
+    "options": [
+      "une semaine de concerts",
+      "un poste en Italie",
+      "un enseignement de qualité",
+      "une place à l'Opéra"
+    ],
+    "correctIndex": 2,
+    "explanation": "Ce document est une annonce pour des cours de chant donnés par un professeur qualifié. Il ne s'agit pas d'une programmation de concerts, d'un emploi, ni d'une offre pour chanter à l'opéra. Le texte met en avant les progrès rapides et les techniques reconnues, ce qui indique qu’il s’agit d’un enseignement de qualité.",
+    "passage_html": "<p>Professeur au Conservatoire de Montréal donne des<br>\n COURS DE CHANT</p>\n<p> Techniques italienne et française<br>\n Opéra – Chanson française – Opérette<br>\n Sessions d’une semaine à six mois<br>\n Progrès rapides garantis !</p>\n<p> Tel. : 514-873-4283</p>\n",
+    "correct_index": 2,
+    "correct_text": "un enseignement de qualité"
+  },
+  {
+    "number": 5,
+    "prompt": "5.Ce document propose de :",
+    "passage": "Viens passer une audition ! L’Orchestre des jeunes de Laval est une compagnie artistique qui rassemble des musiciens de 12 à 24 ans. L’ensemble est dirigé par un chef d’orchestre expérimenté. Chaque année, ce groupe offre plusieurs concerts accompagné de l’Ensemble symphonique de Laval. À la recherche d’un orchestre jeune ? Avide de musique classique ? Nous t’attendons pour ta prochaine audition à nos côtés ! Violon Alto Violoncelle Contrebasse Flûte Hautbois Clarinette. Pour plus d’informations, contacte le 450 978 5666 !",
+    "passageHtml": "<p>Viens passer une audition !</p>\n<p> L’Orchestre des jeunes de Laval est une compagnie artistique qui rassemble des musiciens de 12 à 24 ans.</p>\n<p> L’ensemble est dirigé par un chef d’orchestre expérimenté. Chaque année, ce groupe offre plusieurs concerts accompagné de l’Ensemble symphonique de Laval.</p>\n<p> À la recherche d’un orchestre jeune ? Avide de musique classique ? Nous t’attendons pour ta prochaine audition à nos côtés !</p>\n<p> Violon Alto Violoncelle Contrebasse Flûte Hautbois Clarinette.<br>\n Pour plus d’informations, contacte le 450 978 5666 !</p>\n",
+    "options": [
+      "postuler pour intégrer un groupe",
+      "assister à une série de concerts",
+      "suivre une formation musicale",
+      "devenir chef d'orchestre"
+    ],
+    "correctIndex": 0,
+    "explanation": "Ce document invite des jeunes musiciens à passer une audition pour rejoindre un orchestre. Il ne s'agit pas d'une publicité pour des concerts, d'une formation structurée, ni d'une offre pour devenir chef d'orchestre. Il propose donc bien de postuler pour intégrer un groupe.",
+    "passage_html": "<p>Viens passer une audition !</p>\n<p> L’Orchestre des jeunes de Laval est une compagnie artistique qui rassemble des musiciens de 12 à 24 ans.</p>\n<p> L’ensemble est dirigé par un chef d’orchestre expérimenté. Chaque année, ce groupe offre plusieurs concerts accompagné de l’Ensemble symphonique de Laval.</p>\n<p> À la recherche d’un orchestre jeune ? Avide de musique classique ? Nous t’attendons pour ta prochaine audition à nos côtés !</p>\n<p> Violon Alto Violoncelle Contrebasse Flûte Hautbois Clarinette.<br>\n Pour plus d’informations, contacte le 450 978 5666 !</p>\n",
+    "correct_index": 0,
+    "correct_text": "postuler pour intégrer un groupe"
+  },
+  {
+    "number": 6,
+    "prompt": "6.D’après la cuisinière, bien se nourrir :",
+    "passage": "La cuisinière et nouvellement auteure Loubna Tazi publie 365 recettes originales et solidaires. Pour cette restauratrice, qui œuvre socialement et localement pour le bien-manger, se nourrir est un acte politique. C’est dans cette optique qu’elle a monté la Cantine Vagabonde à Paris. Elle y propose une cuisine bio, végétarienne et de saison, soutenant les artisans producteurs d’aliments de qualité. Son livre offre des recettes tout en apportant des informations sur les aliments, les pratiques de consommation pour diminuer l’empreinte carbone, et autres conseils judicieux. D’après Le Chef",
+    "passageHtml": "<p>La cuisinière et nouvellement auteure Loubna Tazi publie 365 recettes originales et solidaires. Pour cette restauratrice, qui œuvre socialement et localement pour le bien-manger, se nourrir est un acte politique. C’est dans cette optique qu’elle a monté la Cantine Vagabonde à Paris. Elle y propose une cuisine bio, végétarienne et de saison, soutenant les artisans producteurs d’aliments de qualité. Son livre offre des recettes tout en apportant des informations sur les aliments, les pratiques de consommation pour diminuer l’empreinte carbone, et autres conseils judicieux.</p>\n<p> D’après Le Chef</p>\n",
+    "options": [
+      "est une préoccupation récente",
+      "répond à une démarche écologique",
+      "est réservé à une clientèle aisée",
+      "demande beaucoup d'investissement"
+    ],
+    "correctIndex": 1,
+    "explanation": "Le texte met en avant une cuisine bio, locale, de saison, et un engagement envers des pratiques de consommation responsables. Il est aussi mentionné que \"se nourrir est un acte politique\", ce qui renvoie à une démarche écologique et engagée. Il ne s'agit ni d'une nouveauté, ni d'un luxe, ni d'un effort coûteux. La bonne réponse est donc que cela répond à une démarche écologique.",
+    "passage_html": "<p>La cuisinière et nouvellement auteure Loubna Tazi publie 365 recettes originales et solidaires. Pour cette restauratrice, qui œuvre socialement et localement pour le bien-manger, se nourrir est un acte politique. C’est dans cette optique qu’elle a monté la Cantine Vagabonde à Paris. Elle y propose une cuisine bio, végétarienne et de saison, soutenant les artisans producteurs d’aliments de qualité. Son livre offre des recettes tout en apportant des informations sur les aliments, les pratiques de consommation pour diminuer l’empreinte carbone, et autres conseils judicieux.</p>\n<p> D’après Le Chef</p>\n",
+    "correct_index": 1,
+    "correct_text": "répond à une démarche écologique"
+  },
+  {
+    "number": 7,
+    "prompt": "7.Le service civique permet aux jeunes :",
+    "passage": "Service civique En France, vous pouvez effectuer un service civique. Il s’agit d’un engagement volontaire de six à douze mois au service de l’intérêt général. D’une durée hebdomadaire de vingt-quatre heures minimum, il est indemnisé 580 € par mois. Le service civique est une expérience unique ouverte à tous les jeunes de 16 à 25 ans, et jusqu’à 30 ans en situation de handicap, sans condition de diplôme. Seule votre motivation compte ! Vous pouvez réaliser votre mission de service civique auprès d’une association, d’une collectivité territoriale, d’un établissement public, d’un bailleur de logement social ou des services de l’État.",
+    "passageHtml": "<p>Service civique</p>\n<p> En France, vous pouvez effectuer un service civique. Il s’agit d’un engagement volontaire de six à douze mois au service de l’intérêt général. D’une durée hebdomadaire de vingt-quatre heures minimum, il est indemnisé 580 € par mois.</p>\n<p> Le service civique est une expérience unique ouverte à tous les jeunes de 16 à 25 ans, et jusqu’à 30 ans en situation de handicap, sans condition de diplôme. Seule votre motivation compte !</p>\n<p> Vous pouvez réaliser votre mission de service civique auprès d’une association, d’une collectivité territoriale, d’un établissement public, d’un bailleur de logement social ou des services de l’État.</p>\n",
+    "options": [
+      "de bénéficier d'un emploi pendant 2 ans",
+      "d'obtenir un diplôme à l'issue de leur engagement",
+      "de participer au bon fonctionnement de la société",
+      "de prouver leurs compétences à l'international"
+    ],
+    "correctIndex": 2,
+    "explanation": "Le texte insiste sur l'idée de s'engager au service de l'intérêt général, ce qui signifie contribuer à la société. Il ne parle pas d’un emploi à long terme, ni de diplôme ou de reconnaissance à l'international. La bonne réponse est donc que le service civique permet aux jeunes de participer au bon fonctionnement de la société.",
+    "passage_html": "<p>Service civique</p>\n<p> En France, vous pouvez effectuer un service civique. Il s’agit d’un engagement volontaire de six à douze mois au service de l’intérêt général. D’une durée hebdomadaire de vingt-quatre heures minimum, il est indemnisé 580 € par mois.</p>\n<p> Le service civique est une expérience unique ouverte à tous les jeunes de 16 à 25 ans, et jusqu’à 30 ans en situation de handicap, sans condition de diplôme. Seule votre motivation compte !</p>\n<p> Vous pouvez réaliser votre mission de service civique auprès d’une association, d’une collectivité territoriale, d’un établissement public, d’un bailleur de logement social ou des services de l’État.</p>\n",
+    "correct_index": 2,
+    "correct_text": "de participer au bon fonctionnement de la société"
+  },
+  {
+    "number": 8,
+    "prompt": "8.Prévisions météo : il va ______ très chaud demain, 30 °c annoncés !",
+    "passage": "",
+    "passageHtml": "",
+    "options": [
+      "sentir",
+      "être",
+      "faire",
+      "avoir"
+    ],
+    "correctIndex": 2,
+    "explanation": "Pour parler de la météo en français, on utilise généralement le verbe faire (faire chaud). Les autres verbes ne conviennent pas ici.",
+    "passage_html": "",
+    "correct_index": 2,
+    "correct_text": "faire"
+  },
+  {
+    "number": 9,
+    "prompt": "9.L’entreprise doit ______, car tous les salariés sont tombés malades et ne peuvent pas travailler.",
+    "passage": "",
+    "passageHtml": "",
+    "options": [
+      "fermer",
+      "éteindre",
+      "sortir",
+      "quitter"
+    ],
+    "correctIndex": 0,
+    "explanation": "L’entreprise doit fermer parce que les salariés sont malades et ne peuvent pas travailler. Les autres verbes ne conviennent pas au contexte.",
+    "passage_html": "",
+    "correct_index": 0,
+    "correct_text": "fermer"
+  },
+  {
+    "number": 10,
+    "prompt": "10.Je ______ des cours de piano deux fois par semaine depuis mes 8 ans.",
+    "passage": "",
+    "passageHtml": "",
+    "options": [
+      "commence",
+      "cherche",
+      "trouve",
+      "prends"
+    ],
+    "correctIndex": 3,
+    "explanation": "Le verbe prends est utilisé pour exprimer la fréquence d'une activité régulière comme suivre des cours. Les autres verbes ne conviennent pas dans ce contexte.",
+    "passage_html": "",
+    "correct_index": 3,
+    "correct_text": "prends"
+  },
+  {
+    "number": 11,
+    "prompt": "11.J’ai besoin de 20 euros. Tu pourrais me les ______ ?",
+    "passage": "",
+    "passageHtml": "",
+    "options": [
+      "prêter",
+      "offrir",
+      "emprunter",
+      "vendre"
+    ],
+    "correctIndex": 0,
+    "explanation": "Le verbe prêter est correct ici car il signifie donner temporairement de l'argent à quelqu'un. Offrir serait un cadeau, emprunter signifie demander à recevoir, et vendre ne convient pas.",
+    "passage_html": "",
+    "correct_index": 0,
+    "correct_text": "prêter"
+  },
+  {
+    "number": 12,
+    "prompt": "12.Économisons l’eau ! Prenons des mesures contre ______.",
+    "passage": "",
+    "passageHtml": "",
+    "options": [
+      "le déchet",
+      "le gaspillage",
+      "le rejet",
+      "la pollution"
+    ],
+    "correctIndex": 1,
+    "explanation": "Dans le contexte de l'eau, il est important de lutter contre le gaspillage, c’est-à-dire l’utilisation excessive ou inutile des ressources. Les autres options sont moins adaptées ici.",
+    "passage_html": "",
+    "correct_index": 1,
+    "correct_text": "le gaspillage"
+  },
+  {
+    "number": 13,
+    "prompt": "13.Pour continuer à défendre l’environnement, votre ______ nous est indispensable : sachez que les manières d’agir sont multiples !",
+    "passage": "",
+    "passageHtml": "",
+    "options": [
+      "service",
+      "sécurité",
+      "support",
+      "soutien"
+    ],
+    "correctIndex": 3,
+    "explanation": "Le mot soutien est approprié ici car il signifie appui ou aide nécessaire pour une cause. Les autres mots ne correspondent pas au sens de la phrase.",
+    "passage_html": "",
+    "correct_index": 3,
+    "correct_text": "soutien"
+  },
+  {
+    "number": 14,
+    "prompt": "14.(1)",
+    "passage": "Des chercheurs auraient trouvé un antibiotique permettant de soigner la maladie de Lyme sans développer d’effets secondaires. Cette maladie (1) ________ par certaines tiques peut provoquer des symptômes cutanés ou articulaires très graves. En France, 50 000 personnes sont (2) ________ chaque année.",
+    "passageHtml": "<p>Des chercheurs auraient trouvé un antibiotique permettant de soigner la maladie de Lyme sans développer d’effets secondaires. Cette maladie (1) ________ par certaines tiques peut provoquer des symptômes cutanés ou articulaires très graves. En France, 50 000 personnes sont (2) ________ chaque année.</p>\n",
+    "options": [
+      "distribuée",
+      "envoyée",
+      "transmise",
+      "diffusée"
+    ],
+    "correctIndex": 2,
+    "explanation": "Le mot transmise est correct pour parler d'une maladie que l’on peut contracter via un vecteur comme une tique.",
+    "passage_html": "<p>Des chercheurs auraient trouvé un antibiotique permettant de soigner la maladie de Lyme sans développer d’effets secondaires. Cette maladie (1) ________ par certaines tiques peut provoquer des symptômes cutanés ou articulaires très graves. En France, 50 000 personnes sont (2) ________ chaque année.</p>\n",
+    "correct_index": 2,
+    "correct_text": "transmise"
+  },
+  {
+    "number": 15,
+    "prompt": "15.(2)",
+    "passage": "Des chercheurs auraient trouvé un antibiotique permettant de soigner la maladie de Lyme sans développer d’effets secondaires. Cette maladie (1) ________ par certaines tiques peut provoquer des symptômes cutanés ou articulaires très graves. En France, 50 000 personnes sont (2) ________ chaque année.",
+    "passageHtml": "<p>Des chercheurs auraient trouvé un antibiotique permettant de soigner la maladie de Lyme sans développer d’effets secondaires. Cette maladie (1) ________ par certaines tiques peut provoquer des symptômes cutanés ou articulaires très graves. En France, 50 000 personnes sont (2) ________ chaque année.</p>\n",
+    "options": [
+      "marquées",
+      "contaminées",
+      "attaquées",
+      "dérangées"
+    ],
+    "correctIndex": 1,
+    "explanation": "Pour le deuxième mot, contaminées est le plus approprié car il s'agit d'une infection. Les autres options ne conviennent pas dans un contexte médical.",
+    "passage_html": "<p>Des chercheurs auraient trouvé un antibiotique permettant de soigner la maladie de Lyme sans développer d’effets secondaires. Cette maladie (1) ________ par certaines tiques peut provoquer des symptômes cutanés ou articulaires très graves. En France, 50 000 personnes sont (2) ________ chaque année.</p>\n",
+    "correct_index": 1,
+    "correct_text": "contaminées"
+  },
+  {
+    "number": 16,
+    "prompt": "16.(1)",
+    "passage": "Atelier de « street art » L’artiste Badria El Hassani a mené le projet « Peindre sa ville » avec les enfants d’Asilah. En décorant leur ville, ils apprennent à aimer le mobilier urbain. L’objectif est de valoriser le patrimoine et de (1) _______ des vocations pour un art engagé et percutant. L’artiste transmet de façon ludique son (2) _______ aux petits stagiaires.",
+    "passageHtml": "<p>Atelier de « street art »</p>\n<p>L’artiste Badria El Hassani a mené le projet « Peindre sa ville » avec les enfants d’Asilah. En décorant leur ville, ils apprennent à aimer le mobilier urbain. L’objectif est de valoriser le patrimoine et de (1) _______ des vocations pour un art engagé et percutant. L’artiste transmet de façon ludique son (2) _______ aux petits stagiaires.</p>\n",
+    "options": [
+      "susciter",
+      "réclamer",
+      "matérialiser",
+      "satisfaire"
+    ],
+    "correctIndex": 0,
+    "explanation": "Le verbe susciter signifie « faire naître » ou « éveiller », ce qui convient parfaitement pour parler de vocations.",
+    "passage_html": "<p>Atelier de « street art »</p>\n<p>L’artiste Badria El Hassani a mené le projet « Peindre sa ville » avec les enfants d’Asilah. En décorant leur ville, ils apprennent à aimer le mobilier urbain. L’objectif est de valoriser le patrimoine et de (1) _______ des vocations pour un art engagé et percutant. L’artiste transmet de façon ludique son (2) _______ aux petits stagiaires.</p>\n",
+    "correct_index": 0,
+    "correct_text": "susciter"
+  },
+  {
+    "number": 17,
+    "prompt": "17.(2)",
+    "passage": "Atelier de « street art » L’artiste Badria El Hassani a mené le projet « Peindre sa ville » avec les enfants d’Asilah. En décorant leur ville, ils apprennent à aimer le mobilier urbain. L’objectif est de valoriser le patrimoine et de (1) _______ des vocations pour un art engagé et percutant. L’artiste transmet de façon ludique son (2) _______ aux petits stagiaires.",
+    "passageHtml": "<p>Atelier de « street art »</p>\n<p>L’artiste Badria El Hassani a mené le projet « Peindre sa ville » avec les enfants d’Asilah. En décorant leur ville, ils apprennent à aimer le mobilier urbain. L’objectif est de valoriser le patrimoine et de (1) _______ des vocations pour un art engagé et percutant. L’artiste transmet de façon ludique son (2) _______ aux petits stagiaires.</p>\n",
+    "options": [
+      "mode de vie",
+      "tour de main",
+      "état des lieux",
+      "savoir-faire"
+    ],
+    "correctIndex": 3,
+    "explanation": "Pour le second blanc, savoir-faire correspond bien à ce qu’un artiste transmet dans un cadre pédagogique. Les autres options sont soit hors contexte, soit mal adaptées.",
+    "passage_html": "<p>Atelier de « street art »</p>\n<p>L’artiste Badria El Hassani a mené le projet « Peindre sa ville » avec les enfants d’Asilah. En décorant leur ville, ils apprennent à aimer le mobilier urbain. L’objectif est de valoriser le patrimoine et de (1) _______ des vocations pour un art engagé et percutant. L’artiste transmet de façon ludique son (2) _______ aux petits stagiaires.</p>\n",
+    "correct_index": 3,
+    "correct_text": "savoir-faire"
+  },
+  {
+    "number": 18,
+    "prompt": "18.Quelle offre s’adresse à des personnes travaillant dans les médias ?",
+    "passage": "Offre 1 ADILEB recrute un(e) gestionnaire de clientèle. Vos missions consisteront à créer des offres commerciales et à nouer une relation de confiance avec nos clients. Si vous possédez un excellent relationnel et maîtrisez les outils bureautiques, postez votre CV et votre lettre de motivation sur www.ADILEB.com. Offre 2 Pour compléter notre équipe de conseillers financiers, nous vous proposons un poste d’expert-comptable à pourvoir immédiatement. Votre parcours en analyse bancaire sera un avantage pour notre entreprise, Banka. Venez nous voir avec votre CV au Salon des métiers de l’économie ! Offre 3 L’Alliance française de Vancouver recrute des professeurs ayant de l’expérience dans l’enseignement pour un public adulte et adolescent. Grâce à vos qualités pédagogiques, nous resterons le leader sur le marché des cours de français. Envoyez-nous votre CV ! Offre 4 Vous êtes connecté(e), intéressé(e) par le monde digital ? RTNC recherche un(e) journaliste spécialisé(e) dans l’étude des nouvelles technologies pour animer sa chronique quotidienne. Envoyez-nous une vidéo de présentation : www.RTNCrecrute.ca",
+    "passageHtml": "<p>Offre 1<br>\n ADILEB recrute un(e) gestionnaire de clientèle. Vos missions consisteront à créer des offres commerciales et à nouer une relation de confiance avec nos clients.<br>\n Si vous possédez un excellent relationnel et maîtrisez les outils bureautiques, postez votre CV et votre lettre de motivation sur www.ADILEB.com.</p>\n<p>Offre 2<br>\n Pour compléter notre équipe de conseillers financiers, nous vous proposons un poste d’expert-comptable à pourvoir immédiatement.<br>\n Votre parcours en analyse bancaire sera un avantage pour notre entreprise, Banka. Venez nous voir avec votre CV au Salon des métiers de l’économie !</p>\n<p>Offre 3<br>\n L’Alliance française de Vancouver recrute des professeurs ayant de l’expérience dans l’enseignement pour un public adulte et adolescent. Grâce à vos qualités pédagogiques, nous resterons le leader sur le marché des cours de français. Envoyez-nous votre CV !</p>\n<p>Offre 4<br>\n Vous êtes connecté(e), intéressé(e) par le monde digital ? RTNC recherche un(e) journaliste spécialisé(e) dans l’étude des nouvelles technologies pour animer sa chronique quotidienne. Envoyez-nous une vidéo de présentation : www.RTNCrecrute.ca</p>\n",
+    "options": [
+      "Offre 1",
+      "Offre 2",
+      "Offre 3",
+      "Offre 4"
+    ],
+    "correctIndex": 3,
+    "explanation": "Offre 4 est la seule qui mentionne un poste de journaliste chargé d’animer une chronique, ce qui relève du secteur des médias. Les autres offres concernent la gestion, la finance, et l'enseignement.",
+    "passage_html": "<p>Offre 1<br>\n ADILEB recrute un(e) gestionnaire de clientèle. Vos missions consisteront à créer des offres commerciales et à nouer une relation de confiance avec nos clients.<br>\n Si vous possédez un excellent relationnel et maîtrisez les outils bureautiques, postez votre CV et votre lettre de motivation sur www.ADILEB.com.</p>\n<p>Offre 2<br>\n Pour compléter notre équipe de conseillers financiers, nous vous proposons un poste d’expert-comptable à pourvoir immédiatement.<br>\n Votre parcours en analyse bancaire sera un avantage pour notre entreprise, Banka. Venez nous voir avec votre CV au Salon des métiers de l’économie !</p>\n<p>Offre 3<br>\n L’Alliance française de Vancouver recrute des professeurs ayant de l’expérience dans l’enseignement pour un public adulte et adolescent. Grâce à vos qualités pédagogiques, nous resterons le leader sur le marché des cours de français. Envoyez-nous votre CV !</p>\n<p>Offre 4<br>\n Vous êtes connecté(e), intéressé(e) par le monde digital ? RTNC recherche un(e) journaliste spécialisé(e) dans l’étude des nouvelles technologies pour animer sa chronique quotidienne. Envoyez-nous une vidéo de présentation : www.RTNCrecrute.ca</p>\n",
+    "correct_index": 3,
+    "correct_text": "Offre 4"
+  },
+  {
+    "number": 19,
+    "prompt": "19.Quelle formation peut être suivie de manière individuelle ?",
+    "passage": "Offre 1 Formez vos collaborateurs aux gestes qui sauvent : connaître les gestes basiques de premiers secours est déterminant pour les personnes en contact avec le public. Formation d’une demi-journée avec 10 participants maximum par groupe. En présentiel uniquement et adaptable à tout type d’entreprise. Offre 2 Nous proposons une formation qui permet à vos équipes d’enrichir leur expression écrite et d’améliorer leur orthographe, une compétence indispensable au quotidien : en effet, 70% des salariés écrivent chaque jour (courriels, présentations etc…). Tarif réduit pour les groupes. Contactez-nous pour un devis. Offre 3 Comment renforcer l’esprit d’équipe ? Notre programme de deux jours est conçu pour aider à améliorer les situations de travail en équipe dans l’entreprise. Après cette formation, vos collaborateurs seront capables de créer une ambiance saine et productive. Nombre de participants : minimum 3, maximum 8. Offre 4 Ateliers de relaxation en entreprise : l’objectif est que les employés apprennent à contrôler leur stress professionnel grâce à des techniques simples. Prise en charge de l’organisation par les formateurs. Ateliers en petits groupes jusqu’à 6 personnes. Exemple de programme sur demande.",
+    "passageHtml": "<p>Offre 1<br>\n Formez vos collaborateurs aux gestes qui sauvent : connaître les gestes basiques de premiers secours est déterminant pour les personnes en contact avec le public. Formation d’une demi-journée avec 10 participants maximum par groupe. En présentiel uniquement et adaptable à tout type d’entreprise.</p>\n<p>Offre 2<br>\n Nous proposons une formation qui permet à vos équipes d’enrichir leur expression écrite et d’améliorer leur orthographe, une compétence indispensable au quotidien : en effet, 70% des salariés écrivent chaque jour (courriels, présentations etc…). Tarif réduit pour les groupes. Contactez-nous pour un devis.</p>\n<p>Offre 3<br>\n Comment renforcer l’esprit d’équipe ? Notre programme de deux jours est conçu pour aider à améliorer les situations de travail en équipe dans l’entreprise. Après cette formation, vos collaborateurs seront capables de créer une ambiance saine et productive. Nombre de participants : minimum 3, maximum 8.</p>\n<p>Offre 4<br>\n Ateliers de relaxation en entreprise : l’objectif est que les employés apprennent à contrôler leur stress professionnel grâce à des techniques simples. Prise en charge de l’organisation par les formateurs. Ateliers en petits groupes jusqu’à 6 personnes. Exemple de programme sur demande.</p>\n",
+    "options": [
+      "Offre 1",
+      "Offre 2",
+      "Offre 3",
+      "Offre 4"
+    ],
+    "correctIndex": 1,
+    "explanation": "Offre 2 ne fixe pas de nombre minimum de participants et mentionne une formation personnalisable avec tarif réduit pour les groupes, ce qui implique qu’elle peut également être suivie individuellement. Les autres offres précisent toutes un nombre minimum ou des groupes définis.",
+    "passage_html": "<p>Offre 1<br>\n Formez vos collaborateurs aux gestes qui sauvent : connaître les gestes basiques de premiers secours est déterminant pour les personnes en contact avec le public. Formation d’une demi-journée avec 10 participants maximum par groupe. En présentiel uniquement et adaptable à tout type d’entreprise.</p>\n<p>Offre 2<br>\n Nous proposons une formation qui permet à vos équipes d’enrichir leur expression écrite et d’améliorer leur orthographe, une compétence indispensable au quotidien : en effet, 70% des salariés écrivent chaque jour (courriels, présentations etc…). Tarif réduit pour les groupes. Contactez-nous pour un devis.</p>\n<p>Offre 3<br>\n Comment renforcer l’esprit d’équipe ? Notre programme de deux jours est conçu pour aider à améliorer les situations de travail en équipe dans l’entreprise. Après cette formation, vos collaborateurs seront capables de créer une ambiance saine et productive. Nombre de participants : minimum 3, maximum 8.</p>\n<p>Offre 4<br>\n Ateliers de relaxation en entreprise : l’objectif est que les employés apprennent à contrôler leur stress professionnel grâce à des techniques simples. Prise en charge de l’organisation par les formateurs. Ateliers en petits groupes jusqu’à 6 personnes. Exemple de programme sur demande.</p>\n",
+    "correct_index": 1,
+    "correct_text": "Offre 2"
+  },
+  {
+    "number": 20,
+    "prompt": "20.Quelle offre de séjour correspond le mieux aux passionnés d’Histoire ?",
+    "passage": "Séjour 1 Troglodyte, rien que le terme est déjà un voyage. Habiter une maison creusée dans la roche est devenu un mode de vie insolite et minimaliste. Ainsi, plusieurs grottes de pêcheurs nichées dans les falaises ont été transformées en chambres d’hôtes. Un lieu idéal pour une introspection face à l’océan, bercé par le bruit des vagues et hypnotisé par le coucher du soleil. Séjour 2 Confiné dans une bulle, vous devenez l’incarnation de l’expression “être dans sa bulle”. Expérience idéale pour les loups solitaires qui souhaitent se retirer du monde pour vivre en forêt, protégés par une bulle en plastique recyclé. En harmonie avec la nature, l’être humain se laisse envoûter par la faune et la flore qui l’entourent. Attention toutefois à ne pas déranger l’ours qui hiberne… Séjour 3 Les chasseurs d’hôtels insolites vont se réjouir de cette nouvelle façon de vivre. Plongé dans le quotidien des Bourbons, le château de Fontainebleau ouvre grand ses portes. Les amoureux des forteresses seront les bienvenus pour y découvrir des façons de vivre ancestrales, des coutumes traditionnelles et des costumes d’époque. Un séjour dans ce lieu singulier saura vous satisfaire. Séjour 4 Au revoir les vacances à la mer, les coups de soleil et le sable qui s’infiltre partout ! Et bonjour les températures extrêmes! Amateurs de sport d’hiver et aventuriers qui n’ont pas froid aux yeux, cette destination unique est faite pour vous ! Dormir dans un igloo est devenu LA tendance écologique du moment: seul ou en couple, vous pouvez être sûrs de respirer un bon bol d’air frais!",
+    "passageHtml": "<p> Séjour 1<br>\n Troglodyte, rien que le terme est déjà un voyage. Habiter une maison creusée dans la roche est devenu un mode de vie insolite et minimaliste. Ainsi, plusieurs grottes de pêcheurs nichées dans les falaises ont été transformées en chambres d’hôtes. Un lieu idéal pour une introspection face à l’océan, bercé par le bruit des vagues et hypnotisé par le coucher du soleil.</p>\n<p>Séjour 2<br>\n Confiné dans une bulle, vous devenez l’incarnation de l’expression “être dans sa bulle”. Expérience idéale pour les loups solitaires qui souhaitent se retirer du monde pour vivre en forêt, protégés par une bulle en plastique recyclé. En harmonie avec la nature, l’être humain se laisse envoûter par la faune et la flore qui l’entourent. Attention toutefois à ne pas déranger l’ours qui hiberne…</p>\n<p>Séjour 3<br>\n Les chasseurs d’hôtels insolites vont se réjouir de cette nouvelle façon de vivre. Plongé dans le quotidien des Bourbons, le château de Fontainebleau ouvre grand ses portes. Les amoureux des forteresses seront les bienvenus pour y découvrir des façons de vivre ancestrales, des coutumes traditionnelles et des costumes d’époque. Un séjour dans ce lieu singulier saura vous satisfaire.</p>\n<p>Séjour 4<br>\n Au revoir les vacances à la mer, les coups de soleil et le sable qui s’infiltre partout ! Et bonjour les températures extrêmes! Amateurs de sport d’hiver et aventuriers qui n’ont pas froid aux yeux, cette destination unique est faite pour vous ! Dormir dans un igloo est devenu LA tendance écologique du moment: seul ou en couple, vous pouvez être sûrs de respirer un bon bol d’air frais!</p>\n",
+    "options": [
+      "Séjour 1",
+      "Séjour 2",
+      "Séjour 3",
+      "Séjour 4"
+    ],
+    "correctIndex": 2,
+    "explanation": "Le Séjour 3 dans le château de Fontainebleau est clairement destiné aux passionnés d'Histoire. Il permet de découvrir des coutumes traditionnelles, des costumes d'époque et l'histoire des Bourbons, ce qui correspond parfaitement aux intérêts des passionnés d'Histoire.",
+    "passage_html": "<p> Séjour 1<br>\n Troglodyte, rien que le terme est déjà un voyage. Habiter une maison creusée dans la roche est devenu un mode de vie insolite et minimaliste. Ainsi, plusieurs grottes de pêcheurs nichées dans les falaises ont été transformées en chambres d’hôtes. Un lieu idéal pour une introspection face à l’océan, bercé par le bruit des vagues et hypnotisé par le coucher du soleil.</p>\n<p>Séjour 2<br>\n Confiné dans une bulle, vous devenez l’incarnation de l’expression “être dans sa bulle”. Expérience idéale pour les loups solitaires qui souhaitent se retirer du monde pour vivre en forêt, protégés par une bulle en plastique recyclé. En harmonie avec la nature, l’être humain se laisse envoûter par la faune et la flore qui l’entourent. Attention toutefois à ne pas déranger l’ours qui hiberne…</p>\n<p>Séjour 3<br>\n Les chasseurs d’hôtels insolites vont se réjouir de cette nouvelle façon de vivre. Plongé dans le quotidien des Bourbons, le château de Fontainebleau ouvre grand ses portes. Les amoureux des forteresses seront les bienvenus pour y découvrir des façons de vivre ancestrales, des coutumes traditionnelles et des costumes d’époque. Un séjour dans ce lieu singulier saura vous satisfaire.</p>\n<p>Séjour 4<br>\n Au revoir les vacances à la mer, les coups de soleil et le sable qui s’infiltre partout ! Et bonjour les températures extrêmes! Amateurs de sport d’hiver et aventuriers qui n’ont pas froid aux yeux, cette destination unique est faite pour vous ! Dormir dans un igloo est devenu LA tendance écologique du moment: seul ou en couple, vous pouvez être sûrs de respirer un bon bol d’air frais!</p>\n",
+    "correct_index": 2,
+    "correct_text": "Séjour 3"
+  },
+  {
+    "number": 21,
+    "prompt": "21.Quelle offre permet de passer un séjour éco-responsable ?",
+    "passage": "Offre 1 Vous cherchez un logement luxueux et moderne pour vos vacances à New York ? Bravo, vous venez de trouver votre bonheur : niché au cœur de Manhattan, Penttech vous propose un appartement sans pareil au dernier étage. En plus d’offrir une vue imparable, la technologie intelligente de cette suite vous éblouira. Entre reconnaissance vocale et portes automatiques, tout le monde y trouvera son compte ! Offre 2 Le camping de Brétignolles-sur-Mer vous emmène dans un endroit familial truffé d’activités qui combleront vos journées. Déposez vos enfants dans les groupes jeunes et partez vous aérer près du rivage, là où les paysages sont à couper le souffle. Un verre de bienvenue sera servi dès votre arrivée pour vous plonger dans une ambiance conviviale à laquelle vous ne pourrez pas résister. Offre 3 Envie d’évasion et d’aventures… ? Rejoignez le Club Maldives vers une destination de rêve pour tous les amoureux d’eau cristalline et de sources enchanteresses. Massages, bains de boue, ateliers culinaires n’auront plus de secrets pour vous ! Vous succomberez au plaisir d’une maison sur pilotis aux services cinq étoiles, où chaque matin sera un vrai délice. Offre 4 À l’Hôtel Baobab, le choix de ne pas proposer le Wi-Fi serait une façon de vous rappeler que vous vous prélassez au beau milieu de la nature et que vous êtes priés de lui accorder toute votre attention. Un Eden à la végétation luxuriante, à l’architecture ancestrale, où chaque détail a été pensé pour minimiser l’impact sur l’environnement.",
+    "passageHtml": "<p> Offre 1<br>\n Vous cherchez un logement luxueux et moderne pour vos vacances à New York ? Bravo, vous venez de trouver votre bonheur : niché au cœur de Manhattan, Penttech vous propose un appartement sans pareil au dernier étage. En plus d’offrir une vue imparable, la technologie intelligente de cette suite vous éblouira. Entre reconnaissance vocale et portes automatiques, tout le monde y trouvera son compte !</p>\n<p>Offre 2<br>\n Le camping de Brétignolles-sur-Mer vous emmène dans un endroit familial truffé d’activités qui combleront vos journées. Déposez vos enfants dans les groupes jeunes et partez vous aérer près du rivage, là où les paysages sont à couper le souffle. Un verre de bienvenue sera servi dès votre arrivée pour vous plonger dans une ambiance conviviale à laquelle vous ne pourrez pas résister.</p>\n<p>Offre 3<br>\n Envie d’évasion et d’aventures… ? Rejoignez le Club Maldives vers une destination de rêve pour tous les amoureux d’eau cristalline et de sources enchanteresses. Massages, bains de boue, ateliers culinaires n’auront plus de secrets pour vous ! Vous succomberez au plaisir d’une maison sur pilotis aux services cinq étoiles, où chaque matin sera un vrai délice.</p>\n<p>Offre 4<br>\n À l’Hôtel Baobab, le choix de ne pas proposer le Wi-Fi serait une façon de vous rappeler que vous vous prélassez au beau milieu de la nature et que vous êtes priés de lui accorder toute votre attention. Un Eden à la végétation luxuriante, à l’architecture ancestrale, où chaque détail a été pensé pour minimiser l’impact sur l’environnement.</p>\n",
+    "options": [
+      "Offre 1",
+      "Offre 2",
+      "Offre 3",
+      "Offre 4"
+    ],
+    "correctIndex": 3,
+    "explanation": "Offre 4 met l'accent sur la nature, la déconnexion volontaire (sans Wi-Fi) et une architecture pensée pour minimiser l’impact environnemental, ce qui correspond parfaitement à un séjour éco-responsable. Les autres offres sont centrées sur le luxe, le divertissement ou la technologie.",
+    "passage_html": "<p> Offre 1<br>\n Vous cherchez un logement luxueux et moderne pour vos vacances à New York ? Bravo, vous venez de trouver votre bonheur : niché au cœur de Manhattan, Penttech vous propose un appartement sans pareil au dernier étage. En plus d’offrir une vue imparable, la technologie intelligente de cette suite vous éblouira. Entre reconnaissance vocale et portes automatiques, tout le monde y trouvera son compte !</p>\n<p>Offre 2<br>\n Le camping de Brétignolles-sur-Mer vous emmène dans un endroit familial truffé d’activités qui combleront vos journées. Déposez vos enfants dans les groupes jeunes et partez vous aérer près du rivage, là où les paysages sont à couper le souffle. Un verre de bienvenue sera servi dès votre arrivée pour vous plonger dans une ambiance conviviale à laquelle vous ne pourrez pas résister.</p>\n<p>Offre 3<br>\n Envie d’évasion et d’aventures… ? Rejoignez le Club Maldives vers une destination de rêve pour tous les amoureux d’eau cristalline et de sources enchanteresses. Massages, bains de boue, ateliers culinaires n’auront plus de secrets pour vous ! Vous succomberez au plaisir d’une maison sur pilotis aux services cinq étoiles, où chaque matin sera un vrai délice.</p>\n<p>Offre 4<br>\n À l’Hôtel Baobab, le choix de ne pas proposer le Wi-Fi serait une façon de vous rappeler que vous vous prélassez au beau milieu de la nature et que vous êtes priés de lui accorder toute votre attention. Un Eden à la végétation luxuriante, à l’architecture ancestrale, où chaque détail a été pensé pour minimiser l’impact sur l’environnement.</p>\n",
+    "correct_index": 3,
+    "correct_text": "Offre 4"
+  },
+  {
+    "number": 22,
+    "prompt": "22.Quel graphique correspond au commentaire suivant ?",
+    "passage": "« La population mondiale verra son nombre décroître régulièrement sur la deuxième moitié du siècle… »",
+    "passageHtml": "<p>« La population mondiale verra son nombre décroître régulièrement sur la deuxième moitié du siècle… »</p>\n",
+    "options": [
+      "Graphique 1",
+      "Graphique 2",
+      "Graphique 3",
+      "Graphique 4"
+    ],
+    "correctIndex": 0,
+    "explanation": "Le commentaire dit que la population mondiale diminue régulièrement sur la deuxième moitié du siècle. Seul le Graphique 1 montre cette baisse après un pic, donc c’est celui qui correspond au texte.",
+    "passage_html": "<p>« La population mondiale verra son nombre décroître régulièrement sur la deuxième moitié du siècle… »</p>\n",
+    "correct_index": 0,
+    "correct_text": "Graphique 1"
+  },
+  {
+    "number": 23,
+    "prompt": "23.La personne regrette",
+    "passage": "Chers collègues, Je m’adresse à vous à propos de la communication autour de la plateforme d’apprentissage que nous venons d’adopter. Il me semble important de mettre en commun nos efforts pour explorer ses possibilités d’utilisation; de même que nous devons continuer d’utiliser les médias déjà existants. De plus, il serait utile d’avoir une explication plus détaillée du fonctionnement de la plateforme. Malheureusement, cela ne nous a pas été présenté lors de nos derniers échanges. Parlons-en donc lors d’une prochaine réunion. Bien à vous, XX",
+    "passageHtml": "<p>Chers collègues,</p>\n<p>Je m’adresse à vous à propos de la communication autour de la plateforme d’apprentissage que nous venons d’adopter. Il me semble important de mettre en commun nos efforts pour explorer ses possibilités d’utilisation; de même que nous devons continuer d’utiliser les médias déjà existants.</p>\n<p>De plus, il serait utile d’avoir une explication plus détaillée du fonctionnement de la plateforme. Malheureusement, cela ne nous a pas été présenté lors de nos derniers échanges. Parlons-en donc lors d’une prochaine réunion.</p>\n<p>Bien à vous,<br>\n XX</p>\n",
+    "options": [
+      "l'absence de création de nouveaux médias.",
+      "le manque d'intérêt du personnel enseignant.",
+      "le peu d'information consacré au nouvel outil.",
+      "le soutien insuffisant de la direction."
+    ],
+    "correctIndex": 2,
+    "explanation": "Le message souligne un besoin d’explications plus détaillées sur la plateforme d’apprentissage, qui n’a pas été présenté lors des derniers échanges. Il ne mentionne pas l'absence de création de nouveaux médias, ni le manque d'intérêt du personnel ou un soutien insuffisant de la direction.",
+    "passage_html": "<p>Chers collègues,</p>\n<p>Je m’adresse à vous à propos de la communication autour de la plateforme d’apprentissage que nous venons d’adopter. Il me semble important de mettre en commun nos efforts pour explorer ses possibilités d’utilisation; de même que nous devons continuer d’utiliser les médias déjà existants.</p>\n<p>De plus, il serait utile d’avoir une explication plus détaillée du fonctionnement de la plateforme. Malheureusement, cela ne nous a pas été présenté lors de nos derniers échanges. Parlons-en donc lors d’une prochaine réunion.</p>\n<p>Bien à vous,<br>\n XX</p>\n",
+    "correct_index": 2,
+    "correct_text": "le peu d'information consacré au nouvel outil."
+  },
+  {
+    "number": 24,
+    "prompt": "24.La personne propose",
+    "passage": "Chers collègues, Je m’adresse à vous à propos de la communication autour de la plateforme d’apprentissage que nous venons d’adopter. Il me semble important de mettre en commun nos efforts pour explorer ses possibilités d’utilisation; de même que nous devons continuer d’utiliser les médias déjà existants. De plus, il serait utile d’avoir une explication plus détaillée du fonctionnement de la plateforme. Malheureusement, cela ne nous a pas été présenté lors de nos derniers échanges. Parlons-en donc lors d’une prochaine réunion. Bien à vous, XX",
+    "passageHtml": "<p>Chers collègues,</p>\n<p>Je m’adresse à vous à propos de la communication autour de la plateforme d’apprentissage que nous venons d’adopter. Il me semble important de mettre en commun nos efforts pour explorer ses possibilités d’utilisation; de même que nous devons continuer d’utiliser les médias déjà existants.</p>\n<p>De plus, il serait utile d’avoir une explication plus détaillée du fonctionnement de la plateforme. Malheureusement, cela ne nous a pas été présenté lors de nos derniers échanges. Parlons-en donc lors d’une prochaine réunion.</p>\n<p>Bien à vous,<br>\n XX</p>\n",
+    "options": [
+      "une validation de l'outil en réunion d'équipe.",
+      "une collaboration autour des usages de l'outil.",
+      "une formation intensive pour les enseignants.",
+      "un retour aux médias éducatifs habituels."
+    ],
+    "correctIndex": 1,
+    "explanation": "Le message insiste sur la nécessité de mettre en commun les efforts pour explorer les possibilités d’utilisation de la plateforme, ce qui correspond à une collaboration autour de ses usages. Il n’évoque pas une validation formelle, une formation intensive, ni un retour aux médias précédents.",
+    "passage_html": "<p>Chers collègues,</p>\n<p>Je m’adresse à vous à propos de la communication autour de la plateforme d’apprentissage que nous venons d’adopter. Il me semble important de mettre en commun nos efforts pour explorer ses possibilités d’utilisation; de même que nous devons continuer d’utiliser les médias déjà existants.</p>\n<p>De plus, il serait utile d’avoir une explication plus détaillée du fonctionnement de la plateforme. Malheureusement, cela ne nous a pas été présenté lors de nos derniers échanges. Parlons-en donc lors d’une prochaine réunion.</p>\n<p>Bien à vous,<br>\n XX</p>\n",
+    "correct_index": 1,
+    "correct_text": "une collaboration autour des usages de l'outil."
+  },
+  {
+    "number": 25,
+    "prompt": "25.Ce courrier",
+    "passage": "Madame, Nous avons étudié votre dossier et nous vous informons que celui-ci répond aux conditions d’admission pour occuper des emplois au sein du ministère de la culture. Toutefois, veuillez noter que cette décision demeure assujettie à l’envoi de l’attestation de réussite émise par votre université. Dans l’attente que votre profil soit considéré pour un emploi, il est de votre responsabilité de tenir votre dossier à jour en nous informant de tout changement à vos coordonnées. Nous vous prions d’agréer, Madame, nos salutations distinguées.",
+    "passageHtml": "<p>Madame,</p>\n<p>Nous avons étudié votre dossier et nous vous informons que celui-ci répond aux conditions d’admission pour occuper des emplois au sein du ministère de la culture.</p>\n<p>Toutefois, veuillez noter que cette décision demeure assujettie à l’envoi de l’attestation de réussite émise par votre université.</p>\n<p>Dans l’attente que votre profil soit considéré pour un emploi, il est de votre responsabilité de tenir votre dossier à jour en nous informant de tout changement à vos coordonnées.</p>\n<p>Nous vous prions d’agréer, Madame, nos salutations distinguées.</p>\n",
+    "options": [
+      "demande des précisions sur les coordonnées.",
+      "décrit l'état d'avancement d'une candidature.",
+      "informe de l'attribution d'un poste.",
+      "annonce le transfert du dossier à un autre service."
+    ],
+    "correctIndex": 1,
+    "explanation": "Le courrier informe que le dossier répond aux conditions d'admission, mais que la candidature n’est pas encore finalisée car une attestation est attendue. Il ne donne pas un poste attribué, ne demande pas directement des précisions, ni ne parle d’un transfert de dossier.",
+    "passage_html": "<p>Madame,</p>\n<p>Nous avons étudié votre dossier et nous vous informons que celui-ci répond aux conditions d’admission pour occuper des emplois au sein du ministère de la culture.</p>\n<p>Toutefois, veuillez noter que cette décision demeure assujettie à l’envoi de l’attestation de réussite émise par votre université.</p>\n<p>Dans l’attente que votre profil soit considéré pour un emploi, il est de votre responsabilité de tenir votre dossier à jour en nous informant de tout changement à vos coordonnées.</p>\n<p>Nous vous prions d’agréer, Madame, nos salutations distinguées.</p>\n",
+    "correct_index": 1,
+    "correct_text": "décrit l'état d'avancement d'une candidature."
+  },
+  {
+    "number": 26,
+    "prompt": "26.L’attribution d’un poste",
+    "passage": "Madame, Nous avons étudié votre dossier et nous vous informons que celui-ci répond aux conditions d’admission pour occuper des emplois au sein du ministère de la culture. Toutefois, veuillez noter que cette décision demeure assujettie à l’envoi de l’attestation de réussite émise par votre université. Dans l’attente que votre profil soit considéré pour un emploi, il est de votre responsabilité de tenir votre dossier à jour en nous informant de tout changement à vos coordonnées. Nous vous prions d’agréer, Madame, nos salutations distinguées.",
+    "passageHtml": "<p>Madame,</p>\n<p>Nous avons étudié votre dossier et nous vous informons que celui-ci répond aux conditions d’admission pour occuper des emplois au sein du ministère de la culture.</p>\n<p>Toutefois, veuillez noter que cette décision demeure assujettie à l’envoi de l’attestation de réussite émise par votre université.</p>\n<p>Dans l’attente que votre profil soit considéré pour un emploi, il est de votre responsabilité de tenir votre dossier à jour en nous informant de tout changement à vos coordonnées.</p>\n<p>Nous vous prions d’agréer, Madame, nos salutations distinguées.</p>\n",
+    "options": [
+      "garantit la poursuite de la carrière.",
+      "se réalise selon un calendrier précis.",
+      "engage la moralité du candidat.",
+      "nécessite la remise d'un justificatif."
+    ],
+    "correctIndex": 3,
+    "explanation": "Le texte précise que la décision d’admission dépend de l’envoi d’un justificatif (l’attestation de réussite). Cela montre que la remise d’un document est nécessaire avant l’attribution du poste. Les autres propositions ne sont pas mentionnées dans le texte.",
+    "passage_html": "<p>Madame,</p>\n<p>Nous avons étudié votre dossier et nous vous informons que celui-ci répond aux conditions d’admission pour occuper des emplois au sein du ministère de la culture.</p>\n<p>Toutefois, veuillez noter que cette décision demeure assujettie à l’envoi de l’attestation de réussite émise par votre université.</p>\n<p>Dans l’attente que votre profil soit considéré pour un emploi, il est de votre responsabilité de tenir votre dossier à jour en nous informant de tout changement à vos coordonnées.</p>\n<p>Nous vous prions d’agréer, Madame, nos salutations distinguées.</p>\n",
+    "correct_index": 3,
+    "correct_text": "nécessite la remise d'un justificatif."
+  },
+  {
+    "number": 27,
+    "prompt": "27.Le Canadien National",
+    "passage": "Au sein de notre compagnie de transport, Canadien National, offrir un cadre de travail sans danger est une priorité. Nous souhaitons devenir le meilleur chemin de fer de l’Amérique du Nord. Assurons-nous de mettre en œuvre quelques mesures préventives sur les voies: – enlever les obstacles qui risqueraient d’être dangereux – vérifier la stabilité du sol – éliminer la terre pour éviter qu’elle ne gèle en hiver Nous souhaitons que nos employés retournent chez eux sain et sauf après le travail. Ce principe s’applique aussi à nos clients: nous faisons tout pour que vos marchandises soient traitées avec soin.",
+    "passageHtml": "<p>Au sein de notre compagnie de transport, Canadien National, offrir un cadre de travail sans danger est une priorité. Nous souhaitons devenir le meilleur chemin de fer de l’Amérique du Nord.</p>\n<p>Assurons-nous de mettre en œuvre quelques mesures préventives sur les voies:</p>\n<p>– enlever les obstacles qui risqueraient d’être dangereux<br>\n– vérifier la stabilité du sol<br>\n– éliminer la terre pour éviter qu’elle ne gèle en hiver</p>\n<p>Nous souhaitons que nos employés retournent chez eux sain et sauf après le travail. Ce principe s’applique aussi à nos clients: nous faisons tout pour que vos marchandises soient traitées avec soin.</p>\n",
+    "options": [
+      "assure le bon fonctionnement des trains.",
+      "souhaite avoir le monopole du transport public.",
+      "compte sur la collaboration de ses clients.",
+      "fait de la sécurité une valeur fondamentale."
+    ],
+    "correctIndex": 3,
+    "explanation": "Le texte insiste sur la priorité donnée à la sécurité, tant pour les employés que pour les clients, ainsi que sur la mise en place de mesures préventives. Cela montre que la sécurité est une valeur fondamentale pour l’entreprise. Les autres options ne sont pas évoquées.",
+    "passage_html": "<p>Au sein de notre compagnie de transport, Canadien National, offrir un cadre de travail sans danger est une priorité. Nous souhaitons devenir le meilleur chemin de fer de l’Amérique du Nord.</p>\n<p>Assurons-nous de mettre en œuvre quelques mesures préventives sur les voies:</p>\n<p>– enlever les obstacles qui risqueraient d’être dangereux<br>\n– vérifier la stabilité du sol<br>\n– éliminer la terre pour éviter qu’elle ne gèle en hiver</p>\n<p>Nous souhaitons que nos employés retournent chez eux sain et sauf après le travail. Ce principe s’applique aussi à nos clients: nous faisons tout pour que vos marchandises soient traitées avec soin.</p>\n",
+    "correct_index": 3,
+    "correct_text": "fait de la sécurité une valeur fondamentale."
+  },
+  {
+    "number": 28,
+    "prompt": "28.Les mesures préventives",
+    "passage": "Au sein de notre compagnie de transport, Canadien National, offrir un cadre de travail sans danger est une priorité. Nous souhaitons devenir le meilleur chemin de fer de l’Amérique du Nord. Assurons-nous de mettre en œuvre quelques mesures préventives sur les voies: – enlever les obstacles qui risqueraient d’être dangereux – vérifier la stabilité du sol – éliminer la terre pour éviter qu’elle ne gèle en hiver Nous souhaitons que nos employés retournent chez eux sain et sauf après le travail. Ce principe s’applique aussi à nos clients: nous faisons tout pour que vos marchandises soient traitées avec soin.",
+    "passageHtml": "<p>Au sein de notre compagnie de transport, Canadien National, offrir un cadre de travail sans danger est une priorité. Nous souhaitons devenir le meilleur chemin de fer de l’Amérique du Nord.</p>\n<p>Assurons-nous de mettre en œuvre quelques mesures préventives sur les voies:</p>\n<p>– enlever les obstacles qui risqueraient d’être dangereux<br>\n– vérifier la stabilité du sol<br>\n– éliminer la terre pour éviter qu’elle ne gèle en hiver</p>\n<p>Nous souhaitons que nos employés retournent chez eux sain et sauf après le travail. Ce principe s’applique aussi à nos clients: nous faisons tout pour que vos marchandises soient traitées avec soin.</p>\n",
+    "options": [
+      "permettent un travail sécuritaire aux équipes.",
+      "servent à éviter les accidents entre trains.",
+      "aident à anticiper les phénomènes météorologiques.",
+      "ne concernent pas les colis des clients."
+    ],
+    "correctIndex": 0,
+    "explanation": "Les mesures décrites visent à garantir un cadre de travail sûr pour les équipes, ce qui correspond à la première option. Le texte ne parle pas directement de prévenir les accidents entre trains, d’anticiper la météo, ni d’exclure les colis des clients.",
+    "passage_html": "<p>Au sein de notre compagnie de transport, Canadien National, offrir un cadre de travail sans danger est une priorité. Nous souhaitons devenir le meilleur chemin de fer de l’Amérique du Nord.</p>\n<p>Assurons-nous de mettre en œuvre quelques mesures préventives sur les voies:</p>\n<p>– enlever les obstacles qui risqueraient d’être dangereux<br>\n– vérifier la stabilité du sol<br>\n– éliminer la terre pour éviter qu’elle ne gèle en hiver</p>\n<p>Nous souhaitons que nos employés retournent chez eux sain et sauf après le travail. Ce principe s’applique aussi à nos clients: nous faisons tout pour que vos marchandises soient traitées avec soin.</p>\n",
+    "correct_index": 0,
+    "correct_text": "permettent un travail sécuritaire aux équipes."
+  },
+  {
+    "number": 29,
+    "prompt": "29.Les auteurs de ce document",
+    "passage": "Pour un suivi psychologique Plusieurs départements et communes expérimentent actuellement la prise en charge des consultations de psychologues par la sécurité sociale avec des conditions restrictives: – sur prescription et contrôle du médecin traitant, – pour des troubles et des populations spécifiques préalablement déterminés, – avec un nombre de séances maximum imposé. Si ces mesures reconnaissent, enfin, le rôle essentiel des psychologues face à ces enjeux fondamentaux de santé publique, elles restent très décalées par rapport aux besoins réels de la population. Nous accueillons favorablement la prise en charge des consultations des psychologues par la sécurité sociale, et nous demandons à ce qu’elles aient lieu sans prescription médicale, pour tous et sur tout le territoire pour une durée qui corresponde aux besoins du patient!",
+    "passageHtml": "<p>Pour un suivi psychologique</p>\n<p>Plusieurs départements et communes expérimentent actuellement la prise en charge des consultations de psychologues par la sécurité sociale avec des conditions restrictives:</p>\n<p>– sur prescription et contrôle du médecin traitant,<br>\n– pour des troubles et des populations spécifiques préalablement déterminés,<br>\n– avec un nombre de séances maximum imposé.</p>\n<p>Si ces mesures reconnaissent, enfin, le rôle essentiel des psychologues face à ces enjeux fondamentaux de santé publique, elles restent très décalées par rapport aux besoins réels de la population.</p>\n<p>Nous accueillons favorablement la prise en charge des consultations des psychologues par la sécurité sociale, et nous demandons à ce qu’elles aient lieu sans prescription médicale, pour tous et sur tout le territoire pour une durée qui corresponde aux besoins du patient!</p>\n",
+    "options": [
+      "saluent un progrès limité.",
+      "dénigrent un programme pilote.",
+      "réprouvent un projet de loi.",
+      "ironisent sur la situation actuelle."
+    ],
+    "correctIndex": 0,
+    "explanation": "Le texte reconnaît positivement la prise en charge des consultations par la sécurité sociale, mais souligne que les conditions restrictives sont insuffisantes par rapport aux besoins réels, donc un progrès limité. Les auteurs ne dénigrent pas le programme ni ne réprouvent un projet de loi, ni ne font preuve d'ironie.",
+    "passage_html": "<p>Pour un suivi psychologique</p>\n<p>Plusieurs départements et communes expérimentent actuellement la prise en charge des consultations de psychologues par la sécurité sociale avec des conditions restrictives:</p>\n<p>– sur prescription et contrôle du médecin traitant,<br>\n– pour des troubles et des populations spécifiques préalablement déterminés,<br>\n– avec un nombre de séances maximum imposé.</p>\n<p>Si ces mesures reconnaissent, enfin, le rôle essentiel des psychologues face à ces enjeux fondamentaux de santé publique, elles restent très décalées par rapport aux besoins réels de la population.</p>\n<p>Nous accueillons favorablement la prise en charge des consultations des psychologues par la sécurité sociale, et nous demandons à ce qu’elles aient lieu sans prescription médicale, pour tous et sur tout le territoire pour une durée qui corresponde aux besoins du patient!</p>\n",
+    "correct_index": 0,
+    "correct_text": "saluent un progrès limité."
+  },
+  {
+    "number": 30,
+    "prompt": "30.Les auteurs de la pétition revendiquent",
+    "passage": "Pour un suivi psychologique Plusieurs départements et communes expérimentent actuellement la prise en charge des consultations de psychologues par la sécurité sociale avec des conditions restrictives: – sur prescription et contrôle du médecin traitant, – pour des troubles et des populations spécifiques préalablement déterminés, – avec un nombre de séances maximum imposé. Si ces mesures reconnaissent, enfin, le rôle essentiel des psychologues face à ces enjeux fondamentaux de santé publique, elles restent très décalées par rapport aux besoins réels de la population. Nous accueillons favorablement la prise en charge des consultations des psychologues par la sécurité sociale, et nous demandons à ce qu’elles aient lieu sans prescription médicale, pour tous et sur tout le territoire pour une durée qui corresponde aux besoins du patient!",
+    "passageHtml": "<p>Pour un suivi psychologique</p>\n<p>Plusieurs départements et communes expérimentent actuellement la prise en charge des consultations de psychologues par la sécurité sociale avec des conditions restrictives:</p>\n<p>– sur prescription et contrôle du médecin traitant,<br>\n– pour des troubles et des populations spécifiques préalablement déterminés,<br>\n– avec un nombre de séances maximum imposé.</p>\n<p>Si ces mesures reconnaissent, enfin, le rôle essentiel des psychologues face à ces enjeux fondamentaux de santé publique, elles restent très décalées par rapport aux besoins réels de la population.</p>\n<p>Nous accueillons favorablement la prise en charge des consultations des psychologues par la sécurité sociale, et nous demandons à ce qu’elles aient lieu sans prescription médicale, pour tous et sur tout le territoire pour une durée qui corresponde aux besoins du patient!</p>\n",
+    "options": [
+      "la reconnaissance de la psychologie comme discipline médicale.",
+      "l'assouplissement des critères d'accès aux consultations.",
+      "l'amélioration du dialogue entre médecins généralistes et psychologues.",
+      "l'augmentation des aides de l'État pour payer les consultations."
+    ],
+    "correctIndex": 1,
+    "explanation": "Les auteurs demandent que les consultations soient prises en charge sans prescription médicale, ce qui correspond à un assouplissement des critères d'accès aux consultations. Ils ne réclament pas spécifiquement la reconnaissance médicale, un meilleur dialogue, ni une augmentation des aides financières.",
+    "passage_html": "<p>Pour un suivi psychologique</p>\n<p>Plusieurs départements et communes expérimentent actuellement la prise en charge des consultations de psychologues par la sécurité sociale avec des conditions restrictives:</p>\n<p>– sur prescription et contrôle du médecin traitant,<br>\n– pour des troubles et des populations spécifiques préalablement déterminés,<br>\n– avec un nombre de séances maximum imposé.</p>\n<p>Si ces mesures reconnaissent, enfin, le rôle essentiel des psychologues face à ces enjeux fondamentaux de santé publique, elles restent très décalées par rapport aux besoins réels de la population.</p>\n<p>Nous accueillons favorablement la prise en charge des consultations des psychologues par la sécurité sociale, et nous demandons à ce qu’elles aient lieu sans prescription médicale, pour tous et sur tout le territoire pour une durée qui corresponde aux besoins du patient!</p>\n",
+    "correct_index": 1,
+    "correct_text": "l'assouplissement des critères d'accès aux consultations."
+  },
+  {
+    "number": 31,
+    "prompt": "31.Par ce communiqué, l’entreprise s’attache à",
+    "passage": "Création d’un nouveau fonds pour l’urgence climatique Nous avons le plaisir d’annoncer la création d’un nouveau fonds, doté de 15 millions d’euros, destiné à développer la capacité de résilience des populations vulnérables face aux catastrophes climatiques, en partenariat avec des organisations spécialisées. Les catastrophes liées au climat ont quintuplé au cours des 50 dernières années. Aujourd’hui, près de trois milliards de personnes vivent dans des zones à risques. Le fonds sera orienté vers la « prévention », pour contribuer à minimiser l’impact des catastrophes climatiques avant qu’elles ne surviennent grâce à des systèmes de planification et d’alerte précoce; et la « reconstruction », afin de restaurer après de telles catastrophes les infrastructures essentielles et les services vitaux tels que les soins de santé, le logement…",
+    "passageHtml": "<p>Création d’un nouveau fonds pour l’urgence climatique</p>\n<p>Nous avons le plaisir d’annoncer la création d’un nouveau fonds, doté de 15 millions d’euros, destiné à développer la capacité de résilience des populations vulnérables face aux catastrophes climatiques, en partenariat avec des organisations spécialisées.</p>\n<p>Les catastrophes liées au climat ont quintuplé au cours des 50 dernières années. Aujourd’hui, près de trois milliards de personnes vivent dans des zones à risques.</p>\n<p>Le fonds sera orienté vers la « prévention », pour contribuer à minimiser l’impact des catastrophes climatiques avant qu’elles ne surviennent grâce à des systèmes de planification et d’alerte précoce; et la « reconstruction », afin de restaurer après de telles catastrophes les infrastructures essentielles et les services vitaux tels que les soins de santé, le logement…</p>\n",
+    "options": [
+      "encourager les initiatives en faveur des populations à risque.",
+      "informer de potentielles organisations partenaires.",
+      "trouver des investisseurs pour son nouveau fonds.",
+      "montrer son engagement face au changement climatique."
+    ],
+    "correctIndex": 3,
+    "explanation": "Le communiqué met en avant la création d’un fonds pour répondre aux enjeux climatiques, ce qui montre clairement l’engagement de l’entreprise face au changement climatique. Les autres options sont moins directement évoquées.",
+    "passage_html": "<p>Création d’un nouveau fonds pour l’urgence climatique</p>\n<p>Nous avons le plaisir d’annoncer la création d’un nouveau fonds, doté de 15 millions d’euros, destiné à développer la capacité de résilience des populations vulnérables face aux catastrophes climatiques, en partenariat avec des organisations spécialisées.</p>\n<p>Les catastrophes liées au climat ont quintuplé au cours des 50 dernières années. Aujourd’hui, près de trois milliards de personnes vivent dans des zones à risques.</p>\n<p>Le fonds sera orienté vers la « prévention », pour contribuer à minimiser l’impact des catastrophes climatiques avant qu’elles ne surviennent grâce à des systèmes de planification et d’alerte précoce; et la « reconstruction », afin de restaurer après de telles catastrophes les infrastructures essentielles et les services vitaux tels que les soins de santé, le logement…</p>\n",
+    "correct_index": 3,
+    "correct_text": "montrer son engagement face au changement climatique."
+  },
+  {
+    "number": 32,
+    "prompt": "32.Ce fonds servira à",
+    "passage": "Création d’un nouveau fonds pour l’urgence climatique Nous avons le plaisir d’annoncer la création d’un nouveau fonds, doté de 15 millions d’euros, destiné à développer la capacité de résilience des populations vulnérables face aux catastrophes climatiques, en partenariat avec des organisations spécialisées. Les catastrophes liées au climat ont quintuplé au cours des 50 dernières années. Aujourd’hui, près de trois milliards de personnes vivent dans des zones à risques. Le fonds sera orienté vers la « prévention », pour contribuer à minimiser l’impact des catastrophes climatiques avant qu’elles ne surviennent grâce à des systèmes de planification et d’alerte précoce; et la « reconstruction », afin de restaurer après de telles catastrophes les infrastructures essentielles et les services vitaux tels que les soins de santé, le logement…",
+    "passageHtml": "<p>Création d’un nouveau fonds pour l’urgence climatique</p>\n<p>Nous avons le plaisir d’annoncer la création d’un nouveau fonds, doté de 15 millions d’euros, destiné à développer la capacité de résilience des populations vulnérables face aux catastrophes climatiques, en partenariat avec des organisations spécialisées.</p>\n<p>Les catastrophes liées au climat ont quintuplé au cours des 50 dernières années. Aujourd’hui, près de trois milliards de personnes vivent dans des zones à risques.</p>\n<p>Le fonds sera orienté vers la « prévention », pour contribuer à minimiser l’impact des catastrophes climatiques avant qu’elles ne surviennent grâce à des systèmes de planification et d’alerte précoce; et la « reconstruction », afin de restaurer après de telles catastrophes les infrastructures essentielles et les services vitaux tels que les soins de santé, le logement…</p>\n",
+    "options": [
+      "optimiser les projets environnementaux existants.",
+      "stimuler la croissance économique locale.",
+      "renforcer la résistance des populations fragiles.",
+      "encourager l'innovation technologique."
+    ],
+    "correctIndex": 2,
+    "explanation": "Le texte précise que le fonds vise à « développer la capacité de résilience des populations vulnérables » face aux catastrophes climatiques, ce qui correspond à renforcer leur résistance.",
+    "passage_html": "<p>Création d’un nouveau fonds pour l’urgence climatique</p>\n<p>Nous avons le plaisir d’annoncer la création d’un nouveau fonds, doté de 15 millions d’euros, destiné à développer la capacité de résilience des populations vulnérables face aux catastrophes climatiques, en partenariat avec des organisations spécialisées.</p>\n<p>Les catastrophes liées au climat ont quintuplé au cours des 50 dernières années. Aujourd’hui, près de trois milliards de personnes vivent dans des zones à risques.</p>\n<p>Le fonds sera orienté vers la « prévention », pour contribuer à minimiser l’impact des catastrophes climatiques avant qu’elles ne surviennent grâce à des systèmes de planification et d’alerte précoce; et la « reconstruction », afin de restaurer après de telles catastrophes les infrastructures essentielles et les services vitaux tels que les soins de santé, le logement…</p>\n",
+    "correct_index": 2,
+    "correct_text": "renforcer la résistance des populations fragiles."
+  },
+  {
+    "number": 33,
+    "prompt": "33.Pour le monde juridique, l’univers de la mode",
+    "passage": "Le droit, un défi majeur pour les jeunes designers de mode L’univers de la mode est un monde de rêves. Pourtant, derrière cette façade, et au-delà des enjeux liés à l’économie et aux industries créatives, le droit se révèle un défi majeur. En effet, si les défilés de mode sont, dans le milieu, des sortes de célébrations où l’on consacre les créations des plus grandes maisons de couture, pour le monde juridique ces événements rentrent plutôt dans la catégorie des spectacles vivants. Et ils réveillent ainsi un grand nombre de questionnements, qui vont des droits de l’homme jusqu’aux problématiques plus économiques comme le droit de la concurrence. Parmi eux, la question de la protection du droit d’auteur et de la propriété intellectuelle s’avère particulièrement sensible. Dans le monde de la mode, quelle est la définition de la création, et comment encadrer cette dernière ? Le droit d’auteur protège toute création quelle que soit sa forme dès lors qu’elle répond à deux critères: la concrétisation formelle de l’œuvre et son originalité. […] Et c’est surtout le critère d’originalité qui continue de cultiver une forme de flou, car même si la définition du terme s’applique à toutes les créations protégées par le droit d’auteur, l’originalité garde des caractéristiques qui sont propres au monde de la mode.",
+    "passageHtml": "<p>Le droit, un défi majeur pour les jeunes designers de mode</p>\n<p>L’univers de la mode est un monde de rêves. Pourtant, derrière cette façade, et au-delà des enjeux liés à l’économie et aux industries créatives, le droit se révèle un défi majeur. En effet, si les défilés de mode sont, dans le milieu, des sortes de célébrations où l’on consacre les créations des plus grandes maisons de couture, pour le monde juridique ces événements rentrent plutôt dans la catégorie des spectacles vivants. Et ils réveillent ainsi un grand nombre de questionnements, qui vont des droits de l’homme jusqu’aux problématiques plus économiques comme le droit de la concurrence. Parmi eux, la question de la protection du droit d’auteur et de la propriété intellectuelle s’avère particulièrement sensible. Dans le monde de la mode, quelle est la définition de la création, et comment encadrer cette dernière ? Le droit d’auteur protège toute création quelle que soit sa forme dès lors qu’elle répond à deux critères: la concrétisation formelle de l’œuvre et son originalité. […] Et c’est surtout le critère d’originalité qui continue de cultiver une forme de flou, car même si la définition du terme s’applique à toutes les créations protégées par le droit d’auteur, l’originalité garde des caractéristiques qui sont propres au monde de la mode.</p>\n",
+    "options": [
+      "se laisse facilement étudier.",
+      "se limite à la question des droits d'auteur.",
+      "suscite des débats variés.",
+      "est assimilé à un divertissement populaire."
+    ],
+    "correctIndex": 2,
+    "explanation": "Le texte souligne que pour le monde juridique, les défilés sont vus comme des spectacles vivants, et ils soulèvent de nombreuses questions allant des droits de l'homme au droit de la concurrence, ce qui indique que l'univers de la mode suscite des débats variés.",
+    "passage_html": "<p>Le droit, un défi majeur pour les jeunes designers de mode</p>\n<p>L’univers de la mode est un monde de rêves. Pourtant, derrière cette façade, et au-delà des enjeux liés à l’économie et aux industries créatives, le droit se révèle un défi majeur. En effet, si les défilés de mode sont, dans le milieu, des sortes de célébrations où l’on consacre les créations des plus grandes maisons de couture, pour le monde juridique ces événements rentrent plutôt dans la catégorie des spectacles vivants. Et ils réveillent ainsi un grand nombre de questionnements, qui vont des droits de l’homme jusqu’aux problématiques plus économiques comme le droit de la concurrence. Parmi eux, la question de la protection du droit d’auteur et de la propriété intellectuelle s’avère particulièrement sensible. Dans le monde de la mode, quelle est la définition de la création, et comment encadrer cette dernière ? Le droit d’auteur protège toute création quelle que soit sa forme dès lors qu’elle répond à deux critères: la concrétisation formelle de l’œuvre et son originalité. […] Et c’est surtout le critère d’originalité qui continue de cultiver une forme de flou, car même si la définition du terme s’applique à toutes les créations protégées par le droit d’auteur, l’originalité garde des caractéristiques qui sont propres au monde de la mode.</p>\n",
+    "correct_index": 2,
+    "correct_text": "suscite des débats variés."
+  },
+  {
+    "number": 34,
+    "prompt": "34.Dans le milieu de la mode, faire appliquer le droit d’auteur est complexe car",
+    "passage": "Le droit, un défi majeur pour les jeunes designers de mode L’univers de la mode est un monde de rêves. Pourtant, derrière cette façade, et au-delà des enjeux liés à l’économie et aux industries créatives, le droit se révèle un défi majeur. En effet, si les défilés de mode sont, dans le milieu, des sortes de célébrations où l’on consacre les créations des plus grandes maisons de couture, pour le monde juridique ces événements rentrent plutôt dans la catégorie des spectacles vivants. Et ils réveillent ainsi un grand nombre de questionnements, qui vont des droits de l’homme jusqu’aux problématiques plus économiques comme le droit de la concurrence. Parmi eux, la question de la protection du droit d’auteur et de la propriété intellectuelle s’avère particulièrement sensible. Dans le monde de la mode, quelle est la définition de la création, et comment encadrer cette dernière ? Le droit d’auteur protège toute création quelle que soit sa forme dès lors qu’elle répond à deux critères: la concrétisation formelle de l’œuvre et son originalité. […] Et c’est surtout le critère d’originalité qui continue de cultiver une forme de flou, car même si la définition du terme s’applique à toutes les créations protégées par le droit d’auteur, l’originalité garde des caractéristiques qui sont propres au monde de la mode.",
+    "passageHtml": "<p>Le droit, un défi majeur pour les jeunes designers de mode</p>\n<p>L’univers de la mode est un monde de rêves. Pourtant, derrière cette façade, et au-delà des enjeux liés à l’économie et aux industries créatives, le droit se révèle un défi majeur. En effet, si les défilés de mode sont, dans le milieu, des sortes de célébrations où l’on consacre les créations des plus grandes maisons de couture, pour le monde juridique ces événements rentrent plutôt dans la catégorie des spectacles vivants. Et ils réveillent ainsi un grand nombre de questionnements, qui vont des droits de l’homme jusqu’aux problématiques plus économiques comme le droit de la concurrence. Parmi eux, la question de la protection du droit d’auteur et de la propriété intellectuelle s’avère particulièrement sensible. Dans le monde de la mode, quelle est la définition de la création, et comment encadrer cette dernière ? Le droit d’auteur protège toute création quelle que soit sa forme dès lors qu’elle répond à deux critères: la concrétisation formelle de l’œuvre et son originalité. […] Et c’est surtout le critère d’originalité qui continue de cultiver une forme de flou, car même si la définition du terme s’applique à toutes les créations protégées par le droit d’auteur, l’originalité garde des caractéristiques qui sont propres au monde de la mode.</p>\n",
+    "options": [
+      "la concurrence doit jouer librement.",
+      "les créateurs ont des statuts variés.",
+      "l'œuvre peut rester abstraite.",
+      "la singularité de la réalisation doit être reconnue."
+    ],
+    "correctIndex": 3,
+    "explanation": "Le texte insiste sur le fait que l'application du droit d'auteur repose notamment sur le critère d'originalité, qui reste flou et difficile à définir dans le monde de la mode. Cela implique que la reconnaissance de la singularité de chaque création est un enjeu central et complexe.",
+    "passage_html": "<p>Le droit, un défi majeur pour les jeunes designers de mode</p>\n<p>L’univers de la mode est un monde de rêves. Pourtant, derrière cette façade, et au-delà des enjeux liés à l’économie et aux industries créatives, le droit se révèle un défi majeur. En effet, si les défilés de mode sont, dans le milieu, des sortes de célébrations où l’on consacre les créations des plus grandes maisons de couture, pour le monde juridique ces événements rentrent plutôt dans la catégorie des spectacles vivants. Et ils réveillent ainsi un grand nombre de questionnements, qui vont des droits de l’homme jusqu’aux problématiques plus économiques comme le droit de la concurrence. Parmi eux, la question de la protection du droit d’auteur et de la propriété intellectuelle s’avère particulièrement sensible. Dans le monde de la mode, quelle est la définition de la création, et comment encadrer cette dernière ? Le droit d’auteur protège toute création quelle que soit sa forme dès lors qu’elle répond à deux critères: la concrétisation formelle de l’œuvre et son originalité. […] Et c’est surtout le critère d’originalité qui continue de cultiver une forme de flou, car même si la définition du terme s’applique à toutes les créations protégées par le droit d’auteur, l’originalité garde des caractéristiques qui sont propres au monde de la mode.</p>\n",
+    "correct_index": 3,
+    "correct_text": "la singularité de la réalisation doit être reconnue."
+  },
+  {
+    "number": 35,
+    "prompt": "35.Les ONG en question,",
+    "passage": "Plainte à l’encontre d’une start-up Un groupe d’ONG a annoncé saisir les autorités de plusieurs pays d’Europe contre Coralis, start-up américaine à la technologie de reconnaissance faciale appréciée des polices mais controversée. Dans leurs plaintes, le groupe dévoile l’utilisation par Coralis d’un “dispositif automatisé de récupération d’images”, qui parcourt Internet et extrait toutes les images de visages humains détectées. À l’aide d’un algorithme, ces images sont ensuite traitées pour créer une base de données biométriques dont l’accès est vendu “à la police et à des sociétés privées dans divers pays”, déplorent les plaignants. Un juriste observe que la loi européenne sur la protection des données est très claire sur les finalités pour lesquelles une compagnie peut utiliser nos données. Selon lui, extraire nos caractéristiques faciales uniques, et les partager avec la police et d’autres groupes, va entièrement à l’encontre de ce à quoi un utilisateur d’internet peut s’attendre. Un rapport du Commissariat canadien à la protection de la vie privée avait estimé que Coralis a exercé au Canada une “surveillance de masse” illégale. Selon ce rapport, l’entreprise américaine avait constitué une base de données de “plus de trois milliards d’images de visages”. La société s’est retirée du marché canadien au cours de l’enquête. D’après RTBF.be",
+    "passageHtml": "<p>Plainte à l’encontre d’une start-up</p>\n<p>Un groupe d’ONG a annoncé saisir les autorités de plusieurs pays d’Europe contre Coralis, start-up américaine à la technologie de reconnaissance faciale appréciée des polices mais controversée.</p>\n<p>Dans leurs plaintes, le groupe dévoile l’utilisation par Coralis d’un “dispositif automatisé de récupération d’images”, qui parcourt Internet et extrait toutes les images de visages humains détectées.</p>\n<p>À l’aide d’un algorithme, ces images sont ensuite traitées pour créer une base de données biométriques dont l’accès est vendu “à la police et à des sociétés privées dans divers pays”, déplorent les plaignants.</p>\n<p>Un juriste observe que la loi européenne sur la protection des données est très claire sur les finalités pour lesquelles une compagnie peut utiliser nos données. Selon lui, extraire nos caractéristiques faciales uniques, et les partager avec la police et d’autres groupes, va entièrement à l’encontre de ce à quoi un utilisateur d’internet peut s’attendre.</p>\n<p>Un rapport du Commissariat canadien à la protection de la vie privée avait estimé que Coralis a exercé au Canada une “surveillance de masse” illégale. Selon ce rapport, l’entreprise américaine avait constitué une base de données de “plus de trois milliards d’images de visages”. La société s’est retirée du marché canadien au cours de l’enquête.</p>\n<p>D’après RTBF.be</p>\n",
+    "options": [
+      "s'inquiètent de l'utilisation politique de la reconnaissance faciale.",
+      "dénoncent une marchandisation des données personnelles.",
+      "demandent la suppression des fichiers biométriques constitués par la police.",
+      "réclament l'harmonisation de la législation de protection des données."
+    ],
+    "correctIndex": 1,
+    "explanation": "Les ONG dénoncent le fait que Coralis utilise les images de visages extraites d'Internet pour créer une base de données vendue ensuite à des polices et sociétés privées. Cette critique vise spécifiquement la commercialisation des données biométriques, ce qui correspond à une marchandisation des données personnelles.",
+    "passage_html": "<p>Plainte à l’encontre d’une start-up</p>\n<p>Un groupe d’ONG a annoncé saisir les autorités de plusieurs pays d’Europe contre Coralis, start-up américaine à la technologie de reconnaissance faciale appréciée des polices mais controversée.</p>\n<p>Dans leurs plaintes, le groupe dévoile l’utilisation par Coralis d’un “dispositif automatisé de récupération d’images”, qui parcourt Internet et extrait toutes les images de visages humains détectées.</p>\n<p>À l’aide d’un algorithme, ces images sont ensuite traitées pour créer une base de données biométriques dont l’accès est vendu “à la police et à des sociétés privées dans divers pays”, déplorent les plaignants.</p>\n<p>Un juriste observe que la loi européenne sur la protection des données est très claire sur les finalités pour lesquelles une compagnie peut utiliser nos données. Selon lui, extraire nos caractéristiques faciales uniques, et les partager avec la police et d’autres groupes, va entièrement à l’encontre de ce à quoi un utilisateur d’internet peut s’attendre.</p>\n<p>Un rapport du Commissariat canadien à la protection de la vie privée avait estimé que Coralis a exercé au Canada une “surveillance de masse” illégale. Selon ce rapport, l’entreprise américaine avait constitué une base de données de “plus de trois milliards d’images de visages”. La société s’est retirée du marché canadien au cours de l’enquête.</p>\n<p>D’après RTBF.be</p>\n",
+    "correct_index": 1,
+    "correct_text": "dénoncent une marchandisation des données personnelles."
+  },
+  {
+    "number": 36,
+    "prompt": "36.Suite aux poursuites, la société",
+    "passage": "Plainte à l’encontre d’une start-up Un groupe d’ONG a annoncé saisir les autorités de plusieurs pays d’Europe contre Coralis, start-up américaine à la technologie de reconnaissance faciale appréciée des polices mais controversée. Dans leurs plaintes, le groupe dévoile l’utilisation par Coralis d’un “dispositif automatisé de récupération d’images”, qui parcourt Internet et extrait toutes les images de visages humains détectées. À l’aide d’un algorithme, ces images sont ensuite traitées pour créer une base de données biométriques dont l’accès est vendu “à la police et à des sociétés privées dans divers pays”, déplorent les plaignants. Un juriste observe que la loi européenne sur la protection des données est très claire sur les finalités pour lesquelles une compagnie peut utiliser nos données. Selon lui, extraire nos caractéristiques faciales uniques, et les partager avec la police et d’autres groupes, va entièrement à l’encontre de ce à quoi un utilisateur d’internet peut s’attendre. Un rapport du Commissariat canadien à la protection de la vie privée avait estimé que Coralis a exercé au Canada une “surveillance de masse” illégale. Selon ce rapport, l’entreprise américaine avait constitué une base de données de “plus de trois milliards d’images de visages”. La société s’est retirée du marché canadien au cours de l’enquête. D’après RTBF.be",
+    "passageHtml": "<p>Plainte à l’encontre d’une start-up</p>\n<p>Un groupe d’ONG a annoncé saisir les autorités de plusieurs pays d’Europe contre Coralis, start-up américaine à la technologie de reconnaissance faciale appréciée des polices mais controversée.</p>\n<p>Dans leurs plaintes, le groupe dévoile l’utilisation par Coralis d’un “dispositif automatisé de récupération d’images”, qui parcourt Internet et extrait toutes les images de visages humains détectées.</p>\n<p>À l’aide d’un algorithme, ces images sont ensuite traitées pour créer une base de données biométriques dont l’accès est vendu “à la police et à des sociétés privées dans divers pays”, déplorent les plaignants.</p>\n<p>Un juriste observe que la loi européenne sur la protection des données est très claire sur les finalités pour lesquelles une compagnie peut utiliser nos données. Selon lui, extraire nos caractéristiques faciales uniques, et les partager avec la police et d’autres groupes, va entièrement à l’encontre de ce à quoi un utilisateur d’internet peut s’attendre.</p>\n<p>Un rapport du Commissariat canadien à la protection de la vie privée avait estimé que Coralis a exercé au Canada une “surveillance de masse” illégale. Selon ce rapport, l’entreprise américaine avait constitué une base de données de “plus de trois milliards d’images de visages”. La société s’est retirée du marché canadien au cours de l’enquête.</p>\n<p>D’après RTBF.be</p>\n",
+    "options": [
+      "a dû prouver qu'elle avait supprimé toutes les images.",
+      "a abandonné certaines de ses cibles commerciales.",
+      "a modifié toutes ses conditions d'utilisation.",
+      "a dû révéler les détails de son algorithme."
+    ],
+    "correctIndex": 1,
+    "explanation": "Le texte indique que Coralis s'est retirée du marché canadien à la suite de l'enquête menée contre elle, ce qui signifie qu'elle a abandonné ce marché comme cible commerciale. C’est cette action qui correspond à l’option correcte.",
+    "passage_html": "<p>Plainte à l’encontre d’une start-up</p>\n<p>Un groupe d’ONG a annoncé saisir les autorités de plusieurs pays d’Europe contre Coralis, start-up américaine à la technologie de reconnaissance faciale appréciée des polices mais controversée.</p>\n<p>Dans leurs plaintes, le groupe dévoile l’utilisation par Coralis d’un “dispositif automatisé de récupération d’images”, qui parcourt Internet et extrait toutes les images de visages humains détectées.</p>\n<p>À l’aide d’un algorithme, ces images sont ensuite traitées pour créer une base de données biométriques dont l’accès est vendu “à la police et à des sociétés privées dans divers pays”, déplorent les plaignants.</p>\n<p>Un juriste observe que la loi européenne sur la protection des données est très claire sur les finalités pour lesquelles une compagnie peut utiliser nos données. Selon lui, extraire nos caractéristiques faciales uniques, et les partager avec la police et d’autres groupes, va entièrement à l’encontre de ce à quoi un utilisateur d’internet peut s’attendre.</p>\n<p>Un rapport du Commissariat canadien à la protection de la vie privée avait estimé que Coralis a exercé au Canada une “surveillance de masse” illégale. Selon ce rapport, l’entreprise américaine avait constitué une base de données de “plus de trois milliards d’images de visages”. La société s’est retirée du marché canadien au cours de l’enquête.</p>\n<p>D’après RTBF.be</p>\n",
+    "correct_index": 1,
+    "correct_text": "a abandonné certaines de ses cibles commerciales."
+  },
+  {
+    "number": 37,
+    "prompt": "37.D’après le texte, l’être humain :",
+    "passage": "Avoir l’esprit tranquille est-il un pur fantasme ? Le niveau zéro stress est-il atteignable ou est-ce une publicité mensongère ? Les turpitudes de l’existence que nous ressentons à l’intérieur peuvent-elles disparaître un jour ? Cela paraît largement utopique. Aujourd’hui, chacun a en tête son éden, mais pour beaucoup, bien plus qu’un lieu de liberté, celui-ci ressemble davantage à un cocon de calme et de sérénité. Et, pour atteindre ce paradis, toutes sortes de moyens sont proposés : les bien nommés tranquillisants, mais aussi la méditation, le jogging qui libère des endorphines bienvenues pour s’apaiser. Dans cette course à la paix, certains sont plus radicaux, cherchant carrément à disparaître de la carte sociétale. Ces arpenteurs de déserts qui souvent ont construit une vie au milieu de nulle part ne sont en rien des vagabonds ou des fuyards mais bien plutôt les porteurs d’un réel projet d’autonomie. Un grand nombre d’entre eux recréent une communauté, et restent connectés à l’actualité via Internet! Leur intranquillité, qu’ils ont finalement emmenée avec eux, se transforme même parfois en une forme de légère paranoïa vis-à-vis de ce qui se passe dans le monde. Cependant, vivre, c’est être fondamentalement intranquille. Soit. Mais entre anxiété et acceptation passive de notre essentielle insécurité psychologique, comment s’en sortir ? En agissant aussi souvent que possible dans une forme d’empathie et de vigilance aux mouvements de la vie. Tout sauf l’inaction et le grand calme donc. C’est un équilibre à trouver, d’une certaine manière, nous devons à la fois lutter contre ce qui provoque de l’intranquillité en nous – nos représentations anxieuses, nos illusions tout en restant vivants.",
+    "passageHtml": "<p>Avoir l’esprit tranquille est-il un pur fantasme ?</p>\n<p>Le niveau zéro stress est-il atteignable ou est-ce une publicité mensongère ? Les turpitudes de l’existence que nous ressentons à l’intérieur peuvent-elles disparaître un jour ? Cela paraît largement utopique.</p>\n<p>Aujourd’hui, chacun a en tête son éden, mais pour beaucoup, bien plus qu’un lieu de liberté, celui-ci ressemble davantage à un cocon de calme et de sérénité. Et, pour atteindre ce paradis, toutes sortes de moyens sont proposés : les bien nommés tranquillisants, mais aussi la méditation, le jogging qui libère des endorphines bienvenues pour s’apaiser.</p>\n<p>Dans cette course à la paix, certains sont plus radicaux, cherchant carrément à disparaître de la carte sociétale.</p>\n<p>Ces arpenteurs de déserts qui souvent ont construit une vie au milieu de nulle part ne sont en rien des vagabonds ou des fuyards mais bien plutôt les porteurs d’un réel projet d’autonomie. Un grand nombre d’entre eux recréent une communauté, et restent connectés à l’actualité via Internet! Leur intranquillité, qu’ils ont finalement emmenée avec eux, se transforme même parfois en une forme de légère paranoïa vis-à-vis de ce qui se passe dans le monde.</p>\n<p>Cependant, vivre, c’est être fondamentalement intranquille. Soit. Mais entre anxiété et acceptation passive de notre essentielle insécurité psychologique, comment s’en sortir ? En agissant aussi souvent que possible dans une forme d’empathie et de vigilance aux mouvements de la vie. Tout sauf l’inaction et le grand calme donc.</p>\n<p>C’est un équilibre à trouver, d’une certaine manière, nous devons à la fois lutter contre ce qui provoque de l’intranquillité en nous – nos représentations anxieuses, nos illusions tout en restant vivants.</p>\n",
+    "options": [
+      "doit trouver son harmonie spirituelle.",
+      "se complait dans son anxiété.",
+      "s'épanouit dans ses relations humaines.",
+      "doit intérioriser ses tourments."
+    ],
+    "correctIndex": 0,
+    "explanation": "Le texte évoque l'idée que vivre, c'est être fondamentalement intranquille. Cependant, l'être humain doit trouver un équilibre en agissant avec empathie et vigilance, et en luttant contre ses représentations anxieuses. Ce processus implique de trouver une forme d'harmonie dans la gestion de son intranquillité. Ce n'est donc pas l'intériorisation passive ou le repli sur soi qui est encouragé, mais plutôt une quête active d'équilibre et de sérénité.",
+    "passage_html": "<p>Avoir l’esprit tranquille est-il un pur fantasme ?</p>\n<p>Le niveau zéro stress est-il atteignable ou est-ce une publicité mensongère ? Les turpitudes de l’existence que nous ressentons à l’intérieur peuvent-elles disparaître un jour ? Cela paraît largement utopique.</p>\n<p>Aujourd’hui, chacun a en tête son éden, mais pour beaucoup, bien plus qu’un lieu de liberté, celui-ci ressemble davantage à un cocon de calme et de sérénité. Et, pour atteindre ce paradis, toutes sortes de moyens sont proposés : les bien nommés tranquillisants, mais aussi la méditation, le jogging qui libère des endorphines bienvenues pour s’apaiser.</p>\n<p>Dans cette course à la paix, certains sont plus radicaux, cherchant carrément à disparaître de la carte sociétale.</p>\n<p>Ces arpenteurs de déserts qui souvent ont construit une vie au milieu de nulle part ne sont en rien des vagabonds ou des fuyards mais bien plutôt les porteurs d’un réel projet d’autonomie. Un grand nombre d’entre eux recréent une communauté, et restent connectés à l’actualité via Internet! Leur intranquillité, qu’ils ont finalement emmenée avec eux, se transforme même parfois en une forme de légère paranoïa vis-à-vis de ce qui se passe dans le monde.</p>\n<p>Cependant, vivre, c’est être fondamentalement intranquille. Soit. Mais entre anxiété et acceptation passive de notre essentielle insécurité psychologique, comment s’en sortir ? En agissant aussi souvent que possible dans une forme d’empathie et de vigilance aux mouvements de la vie. Tout sauf l’inaction et le grand calme donc.</p>\n<p>C’est un équilibre à trouver, d’une certaine manière, nous devons à la fois lutter contre ce qui provoque de l’intranquillité en nous – nos représentations anxieuses, nos illusions tout en restant vivants.</p>\n",
+    "correct_index": 0,
+    "correct_text": "doit trouver son harmonie spirituelle."
+  },
+  {
+    "number": 38,
+    "prompt": "38.D’après le texte, la technologie :",
+    "passage": "Avoir l’esprit tranquille est-il un pur fantasme ? Le niveau zéro stress est-il atteignable ou est-ce une publicité mensongère ? Les turpitudes de l’existence que nous ressentons à l’intérieur peuvent-elles disparaître un jour ? Cela paraît largement utopique. Aujourd’hui, chacun a en tête son éden, mais pour beaucoup, bien plus qu’un lieu de liberté, celui-ci ressemble davantage à un cocon de calme et de sérénité. Et, pour atteindre ce paradis, toutes sortes de moyens sont proposés : les bien nommés tranquillisants, mais aussi la méditation, le jogging qui libère des endorphines bienvenues pour s’apaiser. Dans cette course à la paix, certains sont plus radicaux, cherchant carrément à disparaître de la carte sociétale. Ces arpenteurs de déserts qui souvent ont construit une vie au milieu de nulle part ne sont en rien des vagabonds ou des fuyards mais bien plutôt les porteurs d’un réel projet d’autonomie. Un grand nombre d’entre eux recréent une communauté, et restent connectés à l’actualité via Internet! Leur intranquillité, qu’ils ont finalement emmenée avec eux, se transforme même parfois en une forme de légère paranoïa vis-à-vis de ce qui se passe dans le monde. Cependant, vivre, c’est être fondamentalement intranquille. Soit. Mais entre anxiété et acceptation passive de notre essentielle insécurité psychologique, comment s’en sortir ? En agissant aussi souvent que possible dans une forme d’empathie et de vigilance aux mouvements de la vie. Tout sauf l’inaction et le grand calme donc. C’est un équilibre à trouver, d’une certaine manière, nous devons à la fois lutter contre ce qui provoque de l’intranquillité en nous – nos représentations anxieuses, nos illusions tout en restant vivants.",
+    "passageHtml": "<p>Avoir l’esprit tranquille est-il un pur fantasme ?</p>\n<p>Le niveau zéro stress est-il atteignable ou est-ce une publicité mensongère ? Les turpitudes de l’existence que nous ressentons à l’intérieur peuvent-elles disparaître un jour ? Cela paraît largement utopique.</p>\n<p>Aujourd’hui, chacun a en tête son éden, mais pour beaucoup, bien plus qu’un lieu de liberté, celui-ci ressemble davantage à un cocon de calme et de sérénité. Et, pour atteindre ce paradis, toutes sortes de moyens sont proposés : les bien nommés tranquillisants, mais aussi la méditation, le jogging qui libère des endorphines bienvenues pour s’apaiser.</p>\n<p>Dans cette course à la paix, certains sont plus radicaux, cherchant carrément à disparaître de la carte sociétale.</p>\n<p>Ces arpenteurs de déserts qui souvent ont construit une vie au milieu de nulle part ne sont en rien des vagabonds ou des fuyards mais bien plutôt les porteurs d’un réel projet d’autonomie. Un grand nombre d’entre eux recréent une communauté, et restent connectés à l’actualité via Internet! Leur intranquillité, qu’ils ont finalement emmenée avec eux, se transforme même parfois en une forme de légère paranoïa vis-à-vis de ce qui se passe dans le monde.</p>\n<p>Cependant, vivre, c’est être fondamentalement intranquille. Soit. Mais entre anxiété et acceptation passive de notre essentielle insécurité psychologique, comment s’en sortir ? En agissant aussi souvent que possible dans une forme d’empathie et de vigilance aux mouvements de la vie. Tout sauf l’inaction et le grand calme donc.</p>\n<p>C’est un équilibre à trouver, d’une certaine manière, nous devons à la fois lutter contre ce qui provoque de l’intranquillité en nous – nos représentations anxieuses, nos illusions tout en restant vivants.</p>\n",
+    "options": [
+      "favorise la paix intérieure.",
+      "représente un moyen de méditation.",
+      "incarne une extension de l'Homme.",
+      "symbolise un retour à la réalité."
+    ],
+    "correctIndex": 2,
+    "explanation": "Le texte mentionne que les \"arpenteurs de déserts\" restent connectés à l'actualité via Internet, ce qui indique que la technologie, loin d'être un facteur de paix intérieure, fait plutôt partie d'un projet de vie autonome où les individus utilisent des outils technologiques pour rester informés, même dans des lieux isolés. Cela suggère que la technologie est perçue comme une extension de l'Homme, permettant une connexion au monde extérieur, même en dehors des sociétés traditionnelles.",
+    "passage_html": "<p>Avoir l’esprit tranquille est-il un pur fantasme ?</p>\n<p>Le niveau zéro stress est-il atteignable ou est-ce une publicité mensongère ? Les turpitudes de l’existence que nous ressentons à l’intérieur peuvent-elles disparaître un jour ? Cela paraît largement utopique.</p>\n<p>Aujourd’hui, chacun a en tête son éden, mais pour beaucoup, bien plus qu’un lieu de liberté, celui-ci ressemble davantage à un cocon de calme et de sérénité. Et, pour atteindre ce paradis, toutes sortes de moyens sont proposés : les bien nommés tranquillisants, mais aussi la méditation, le jogging qui libère des endorphines bienvenues pour s’apaiser.</p>\n<p>Dans cette course à la paix, certains sont plus radicaux, cherchant carrément à disparaître de la carte sociétale.</p>\n<p>Ces arpenteurs de déserts qui souvent ont construit une vie au milieu de nulle part ne sont en rien des vagabonds ou des fuyards mais bien plutôt les porteurs d’un réel projet d’autonomie. Un grand nombre d’entre eux recréent une communauté, et restent connectés à l’actualité via Internet! Leur intranquillité, qu’ils ont finalement emmenée avec eux, se transforme même parfois en une forme de légère paranoïa vis-à-vis de ce qui se passe dans le monde.</p>\n<p>Cependant, vivre, c’est être fondamentalement intranquille. Soit. Mais entre anxiété et acceptation passive de notre essentielle insécurité psychologique, comment s’en sortir ? En agissant aussi souvent que possible dans une forme d’empathie et de vigilance aux mouvements de la vie. Tout sauf l’inaction et le grand calme donc.</p>\n<p>C’est un équilibre à trouver, d’une certaine manière, nous devons à la fois lutter contre ce qui provoque de l’intranquillité en nous – nos représentations anxieuses, nos illusions tout en restant vivants.</p>\n",
+    "correct_index": 2,
+    "correct_text": "incarne une extension de l'Homme."
+  },
+  {
+    "number": 39,
+    "prompt": "39.Cet article traite",
+    "passage": "La cantine, nouveau lieu d’affrontement Depuis qu’elle est mise en scène par la télé-réalité, la cuisine s’est ennoblie au point de devenir une pratique distinctive. À l’autre extrémité de l’espace social et symbolique, la cantine scolaire semble condamnée à la médiocrité. Pourtant, dans tous les établissements scolaires de France, les chefs de cantine ont le droit et le pouvoir de proposer à leur direction des fournisseurs locaux qu’ils ont choisi au lieu de s’en remettre aux industriels de l’agroalimentaire. Des diététiciens participent à l’élaboration des menus et arbitrent entre les produits et saveurs plébiscités par les enfants et des pratiques nutritionnelles vertueuses. En effet, chez certains jeunes le surpoids voire l’obésité se combinent à des carences nutritionnelles. Confrontés à ce problème de santé, les industriels du secteur, la main sur le cœur, créent des labels, signent des chartes et des engagements avec les élus. Un travail de communication et de marketing installe la confusion en jouant sur les mots: parler de « qualité » et de « durabilité » pour ne pas aborder l’agriculture biologique, évoquer le « local » en l’appliquant à la France entière plutôt qu’à de vrais circuits courts. La restauration scolaire pose des questions inextricablement sanitaires et environnementales. Il s’agit de choisir entre une production industrielle appauvrissant les sols et nécessitant un transport routier aussi long que polluant et une production locale et artisanale. Très loin du verdissement artificiel des menus, des diététiciens et des cuisiniers recourent à des circuits locaux. Aller chercher dans sa région des producteurs fiables constitue une première étape, mais cette démarche ne prend vraiment sens que si elle s’articule à un travail en cuisine. Si les usages en matière de produits et d’approvisionnement restent cependant difficiles à infléchir, c’est parce que la restauration collective représente un marché gigantesque aux rouages bien huilés.",
+    "passageHtml": "<p>La cantine, nouveau lieu d’affrontement</p>\n<p> Depuis qu’elle est mise en scène par la télé-réalité, la cuisine s’est ennoblie au point de devenir une pratique distinctive. À l’autre extrémité de l’espace social et symbolique, la cantine scolaire semble condamnée à la médiocrité.</p>\n<p>Pourtant, dans tous les établissements scolaires de France, les chefs de cantine ont le droit et le pouvoir de proposer à leur direction des fournisseurs locaux qu’ils ont choisi au lieu de s’en remettre aux industriels de l’agroalimentaire. Des diététiciens participent à l’élaboration des menus et arbitrent entre les produits et saveurs plébiscités par les enfants et des pratiques nutritionnelles vertueuses. En effet, chez certains jeunes le surpoids voire l’obésité se combinent à des carences nutritionnelles.</p>\n<p>Confrontés à ce problème de santé, les industriels du secteur, la main sur le cœur, créent des labels, signent des chartes et des engagements avec les élus. Un travail de communication et de marketing installe la confusion en jouant sur les mots: parler de « qualité » et de « durabilité » pour ne pas aborder l’agriculture biologique, évoquer le « local » en l’appliquant à la France entière plutôt qu’à de vrais circuits courts. La restauration scolaire pose des questions inextricablement sanitaires et environnementales. Il s’agit de choisir entre une production industrielle appauvrissant les sols et nécessitant un transport routier aussi long que polluant et une production locale et artisanale.</p>\n<p>Très loin du verdissement artificiel des menus, des diététiciens et des cuisiniers recourent à des circuits locaux. Aller chercher dans sa région des producteurs fiables constitue une première étape, mais cette démarche ne prend vraiment sens que si elle s’articule à un travail en cuisine. Si les usages en matière de produits et d’approvisionnement restent cependant difficiles à infléchir, c’est parce que la restauration collective représente un marché gigantesque aux rouages bien huilés.</p>\n",
+    "options": [
+      "des obstacles à l'évolution de la restauration collective durable.",
+      "de l'incapacité des cantines à proposer une nouvelle offre culinaire.",
+      "des difficultés à modifier les habitudes alimentaires des enfants.",
+      "des abus du secteur agroalimentaire dans son offre de produits."
+    ],
+    "correctIndex": 0,
+    "explanation": "L’article met en avant les efforts de certains acteurs pour améliorer la restauration scolaire mais souligne aussi les difficultés structurelles, économiques et industrielles qui freinent une réelle évolution vers une alimentation plus durable.",
+    "passage_html": "<p>La cantine, nouveau lieu d’affrontement</p>\n<p> Depuis qu’elle est mise en scène par la télé-réalité, la cuisine s’est ennoblie au point de devenir une pratique distinctive. À l’autre extrémité de l’espace social et symbolique, la cantine scolaire semble condamnée à la médiocrité.</p>\n<p>Pourtant, dans tous les établissements scolaires de France, les chefs de cantine ont le droit et le pouvoir de proposer à leur direction des fournisseurs locaux qu’ils ont choisi au lieu de s’en remettre aux industriels de l’agroalimentaire. Des diététiciens participent à l’élaboration des menus et arbitrent entre les produits et saveurs plébiscités par les enfants et des pratiques nutritionnelles vertueuses. En effet, chez certains jeunes le surpoids voire l’obésité se combinent à des carences nutritionnelles.</p>\n<p>Confrontés à ce problème de santé, les industriels du secteur, la main sur le cœur, créent des labels, signent des chartes et des engagements avec les élus. Un travail de communication et de marketing installe la confusion en jouant sur les mots: parler de « qualité » et de « durabilité » pour ne pas aborder l’agriculture biologique, évoquer le « local » en l’appliquant à la France entière plutôt qu’à de vrais circuits courts. La restauration scolaire pose des questions inextricablement sanitaires et environnementales. Il s’agit de choisir entre une production industrielle appauvrissant les sols et nécessitant un transport routier aussi long que polluant et une production locale et artisanale.</p>\n<p>Très loin du verdissement artificiel des menus, des diététiciens et des cuisiniers recourent à des circuits locaux. Aller chercher dans sa région des producteurs fiables constitue une première étape, mais cette démarche ne prend vraiment sens que si elle s’articule à un travail en cuisine. Si les usages en matière de produits et d’approvisionnement restent cependant difficiles à infléchir, c’est parce que la restauration collective représente un marché gigantesque aux rouages bien huilés.</p>\n",
+    "correct_index": 0,
+    "correct_text": "des obstacles à l'évolution de la restauration collective durable."
+  },
+  {
+    "number": 40,
+    "prompt": "40.L’auteur dénonce :",
+    "passage": "La cantine, nouveau lieu d’affrontement Depuis qu’elle est mise en scène par la télé-réalité, la cuisine s’est ennoblie au point de devenir une pratique distinctive. À l’autre extrémité de l’espace social et symbolique, la cantine scolaire semble condamnée à la médiocrité. Pourtant, dans tous les établissements scolaires de France, les chefs de cantine ont le droit et le pouvoir de proposer à leur direction des fournisseurs locaux qu’ils ont choisi au lieu de s’en remettre aux industriels de l’agroalimentaire. Des diététiciens participent à l’élaboration des menus et arbitrent entre les produits et saveurs plébiscités par les enfants et des pratiques nutritionnelles vertueuses. En effet, chez certains jeunes le surpoids voire l’obésité se combinent à des carences nutritionnelles. Confrontés à ce problème de santé, les industriels du secteur, la main sur le cœur, créent des labels, signent des chartes et des engagements avec les élus. Un travail de communication et de marketing installe la confusion en jouant sur les mots: parler de « qualité » et de « durabilité » pour ne pas aborder l’agriculture biologique, évoquer le « local » en l’appliquant à la France entière plutôt qu’à de vrais circuits courts. La restauration scolaire pose des questions inextricablement sanitaires et environnementales. Il s’agit de choisir entre une production industrielle appauvrissant les sols et nécessitant un transport routier aussi long que polluant et une production locale et artisanale. Très loin du verdissement artificiel des menus, des diététiciens et des cuisiniers recourent à des circuits locaux. Aller chercher dans sa région des producteurs fiables constitue une première étape, mais cette démarche ne prend vraiment sens que si elle s’articule à un travail en cuisine. Si les usages en matière de produits et d’approvisionnement restent cependant difficiles à infléchir, c’est parce que la restauration collective représente un marché gigantesque aux rouages bien huilés.",
+    "passageHtml": "<p>La cantine, nouveau lieu d’affrontement</p>\n<p> Depuis qu’elle est mise en scène par la télé-réalité, la cuisine s’est ennoblie au point de devenir une pratique distinctive. À l’autre extrémité de l’espace social et symbolique, la cantine scolaire semble condamnée à la médiocrité.</p>\n<p>Pourtant, dans tous les établissements scolaires de France, les chefs de cantine ont le droit et le pouvoir de proposer à leur direction des fournisseurs locaux qu’ils ont choisi au lieu de s’en remettre aux industriels de l’agroalimentaire. Des diététiciens participent à l’élaboration des menus et arbitrent entre les produits et saveurs plébiscités par les enfants et des pratiques nutritionnelles vertueuses. En effet, chez certains jeunes le surpoids voire l’obésité se combinent à des carences nutritionnelles.</p>\n<p>Confrontés à ce problème de santé, les industriels du secteur, la main sur le cœur, créent des labels, signent des chartes et des engagements avec les élus. Un travail de communication et de marketing installe la confusion en jouant sur les mots: parler de « qualité » et de « durabilité » pour ne pas aborder l’agriculture biologique, évoquer le « local » en l’appliquant à la France entière plutôt qu’à de vrais circuits courts. La restauration scolaire pose des questions inextricablement sanitaires et environnementales. Il s’agit de choisir entre une production industrielle appauvrissant les sols et nécessitant un transport routier aussi long que polluant et une production locale et artisanale.</p>\n<p>Très loin du verdissement artificiel des menus, des diététiciens et des cuisiniers recourent à des circuits locaux. Aller chercher dans sa région des producteurs fiables constitue une première étape, mais cette démarche ne prend vraiment sens que si elle s’articule à un travail en cuisine. Si les usages en matière de produits et d’approvisionnement restent cependant difficiles à infléchir, c’est parce que la restauration collective représente un marché gigantesque aux rouages bien huilés.</p>\n",
+    "options": [
+      "les artifices commerciaux utilisés par l'industrie agroalimentaire.",
+      "le désengagement des chefs d'établissement face à la gestion des cantines.",
+      "le manque de traçabilité des produits biologiques.",
+      "la main mise des producteurs locaux sur les cantines scolaires."
+    ],
+    "correctIndex": 0,
+    "explanation": "L’auteur critique clairement les stratégies de communication et de marketing des industriels, qui utilisent des termes comme « qualité », « durabilité » ou « local » de manière trompeuse pour masquer la réalité de leur production.",
+    "passage_html": "<p>La cantine, nouveau lieu d’affrontement</p>\n<p> Depuis qu’elle est mise en scène par la télé-réalité, la cuisine s’est ennoblie au point de devenir une pratique distinctive. À l’autre extrémité de l’espace social et symbolique, la cantine scolaire semble condamnée à la médiocrité.</p>\n<p>Pourtant, dans tous les établissements scolaires de France, les chefs de cantine ont le droit et le pouvoir de proposer à leur direction des fournisseurs locaux qu’ils ont choisi au lieu de s’en remettre aux industriels de l’agroalimentaire. Des diététiciens participent à l’élaboration des menus et arbitrent entre les produits et saveurs plébiscités par les enfants et des pratiques nutritionnelles vertueuses. En effet, chez certains jeunes le surpoids voire l’obésité se combinent à des carences nutritionnelles.</p>\n<p>Confrontés à ce problème de santé, les industriels du secteur, la main sur le cœur, créent des labels, signent des chartes et des engagements avec les élus. Un travail de communication et de marketing installe la confusion en jouant sur les mots: parler de « qualité » et de « durabilité » pour ne pas aborder l’agriculture biologique, évoquer le « local » en l’appliquant à la France entière plutôt qu’à de vrais circuits courts. La restauration scolaire pose des questions inextricablement sanitaires et environnementales. Il s’agit de choisir entre une production industrielle appauvrissant les sols et nécessitant un transport routier aussi long que polluant et une production locale et artisanale.</p>\n<p>Très loin du verdissement artificiel des menus, des diététiciens et des cuisiniers recourent à des circuits locaux. Aller chercher dans sa région des producteurs fiables constitue une première étape, mais cette démarche ne prend vraiment sens que si elle s’articule à un travail en cuisine. Si les usages en matière de produits et d’approvisionnement restent cependant difficiles à infléchir, c’est parce que la restauration collective représente un marché gigantesque aux rouages bien huilés.</p>\n",
+    "correct_index": 0,
+    "correct_text": "les artifices commerciaux utilisés par l'industrie agroalimentaire."
+  }
+]

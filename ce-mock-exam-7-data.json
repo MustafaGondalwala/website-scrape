@@ -1,0 +1,682 @@
+[
+  {
+    "number": 1,
+    "prompt": "1.Ce document est…",
+    "passage": "BOUCHERIE DU VEAU 22 rue mandajors 30100 ALES VEAU CUIT 300g INGREDIENTS: SEL POIVRE EPICES TRIPES DE BOEUF OIGNONS CAROTTES TOMATES PIEDS DE VEAU AROMES Kilogrammes 0,125 €/Kg 1,00 TOTAL 0,13 € Emballé le: 12SEPT11 D.L.C. : 120CT11 Découpé le: 10/09/2011 Tué le : 09/01/2011 Lieu d’abattage: France A conserver entre 2 et 6 degrés",
+    "passageHtml": "<p>BOUCHERIE DU VEAU<br>\n22 rue mandajors 30100 ALES</p>\n<p>VEAU CUIT 300g</p>\n<p>INGREDIENTS: SEL POIVRE EPICES TRIPES DE BOEUF OIGNONS CAROTTES TOMATES PIEDS DE VEAU AROMES</p>\n<p>Kilogrammes<br>\n 0,125<br>\n €/Kg 1,00<br>\n TOTAL<br>\n 0,13 €</p>\n<p>Emballé le: 12SEPT11<br>\n D.L.C. : 120CT11<br>\n Découpé le: 10/09/2011<br>\n Tué le : 09/01/2011<br>\n Lieu d’abattage: France<br>\n A conserver entre 2 et 6 degrés</p>\n",
+    "options": [
+      "La composition d'un produit.",
+      "L'étiquette d'un produit.",
+      "Une notice d'utilisation.",
+      "Un guide pratique."
+    ],
+    "correctIndex": 1,
+    "explanation": "Ce document contient des informations essentielles sur un produit alimentaire, telles que les ingrédients, la date limite de consommation, le lieu d'abattage, et les conditions de conservation, ce qui correspond à une étiquette de produit.",
+    "passage_html": "<p>BOUCHERIE DU VEAU<br>\n22 rue mandajors 30100 ALES</p>\n<p>VEAU CUIT 300g</p>\n<p>INGREDIENTS: SEL POIVRE EPICES TRIPES DE BOEUF OIGNONS CAROTTES TOMATES PIEDS DE VEAU AROMES</p>\n<p>Kilogrammes<br>\n 0,125<br>\n €/Kg 1,00<br>\n TOTAL<br>\n 0,13 €</p>\n<p>Emballé le: 12SEPT11<br>\n D.L.C. : 120CT11<br>\n Découpé le: 10/09/2011<br>\n Tué le : 09/01/2011<br>\n Lieu d’abattage: France<br>\n A conserver entre 2 et 6 degrés</p>\n",
+    "correct_index": 1,
+    "correct_text": "L'étiquette d'un produit."
+  },
+  {
+    "number": 2,
+    "prompt": "2.Ce panneau …",
+    "passage": "SANS PERMIS, TOUT N’EST PAS PERMIS ! TROTTINETTES ET VÉLOS VOUS ENTREZ DANS UNE ZONE PIÉTONNE VITESSE LIMITÉE À 6 KM/H 6 PRUDENCE",
+    "passageHtml": "<p>SANS PERMIS, TOUT N’EST PAS PERMIS !</p>\n<p>TROTTINETTES ET VÉLOS</p>\n<p>VOUS ENTREZ DANS UNE ZONE PIÉTONNE</p>\n<p>VITESSE LIMITÉE À 6 KM/H</p>\n<p>6 PRUDENCE</p>\n",
+    "options": [
+      "Indique un sens interdit.",
+      "Indique un virage dangereux.",
+      "Invite à réduire sa vitesse.",
+      "Impose de rouler au-delà de 6 KM/H."
+    ],
+    "correctIndex": 2,
+    "explanation": "Le panneau indique que la vitesse est limitée à 6 km/h dans une zone piétonne, ce qui invite les conducteurs de trottinettes et de vélos à réduire leur vitesse pour être prudents.",
+    "passage_html": "<p>SANS PERMIS, TOUT N’EST PAS PERMIS !</p>\n<p>TROTTINETTES ET VÉLOS</p>\n<p>VOUS ENTREZ DANS UNE ZONE PIÉTONNE</p>\n<p>VITESSE LIMITÉE À 6 KM/H</p>\n<p>6 PRUDENCE</p>\n",
+    "correct_index": 2,
+    "correct_text": "Invite à réduire sa vitesse."
+  },
+  {
+    "number": 3,
+    "prompt": "3.Ce document présente…",
+    "passage": "Pour sauver la planète, chaque petit geste compte : – Réduire les déchets plastiques. – Opter pour une alimentation plus végétale. – Utiliser des sacs réutilisables. – Privilégier les transports durables. – Économiser l’énergie en éteignant les appareils. – Soutenir la reforestation et consommer local.",
+    "passageHtml": "<p>Pour sauver la planète, chaque petit geste compte :</p>\n<p>– Réduire les déchets plastiques.<br>\n– Opter pour une alimentation plus végétale.<br>\n– Utiliser des sacs réutilisables.<br>\n– Privilégier les transports durables.<br>\n– Économiser l’énergie en éteignant les appareils.<br>\n– Soutenir la reforestation et consommer local.</p>\n",
+    "options": [
+      "Des conseils pratiques.",
+      "Des activités de loisir.",
+      "Des idées pour économiser.",
+      "Des idées pour mieux manger."
+    ],
+    "correctIndex": 0,
+    "explanation": "Le document présente des actions concrètes et pratiques à adopter pour contribuer à la protection de l'environnement.",
+    "passage_html": "<p>Pour sauver la planète, chaque petit geste compte :</p>\n<p>– Réduire les déchets plastiques.<br>\n– Opter pour une alimentation plus végétale.<br>\n– Utiliser des sacs réutilisables.<br>\n– Privilégier les transports durables.<br>\n– Économiser l’énergie en éteignant les appareils.<br>\n– Soutenir la reforestation et consommer local.</p>\n",
+    "correct_index": 0,
+    "correct_text": "Des conseils pratiques."
+  },
+  {
+    "number": 4,
+    "prompt": "4.Ce document est…",
+    "passage": "Cours particuliers de Piano & Solfège Région de Any City Enfants-adultes • Tous niveaux À domicile • Préparation aux concours 25€ T’heure Professeur Audrey Moreau Étudiante au conservatoire de Any City Renseignements et inscriptions +123-456-7890",
+    "passageHtml": "<p>Cours particuliers de Piano &amp; Solfège</p>\n<p> Région de Any City<br>\n Enfants-adultes<br>\n • Tous niveaux<br>\n À domicile<br>\n • Préparation aux concours<br>\n 25€ T’heure<br>\n Professeur<br>\n Audrey Moreau<br>\n Étudiante au conservatoire de Any City</p>\n<p>Renseignements et inscriptions +123-456-7890</p>\n",
+    "options": [
+      "Une carte de visite.",
+      "Une offre d'emploi.",
+      "Une petite annonce.",
+      "Une annonce publicitaire."
+    ],
+    "correctIndex": 2,
+    "explanation": "Ce document présente une offre de services pour des cours particuliers de piano et solfège, ce qui correspond à une petite annonce.",
+    "passage_html": "<p>Cours particuliers de Piano &amp; Solfège</p>\n<p> Région de Any City<br>\n Enfants-adultes<br>\n • Tous niveaux<br>\n À domicile<br>\n • Préparation aux concours<br>\n 25€ T’heure<br>\n Professeur<br>\n Audrey Moreau<br>\n Étudiante au conservatoire de Any City</p>\n<p>Renseignements et inscriptions +123-456-7890</p>\n",
+    "correct_index": 2,
+    "correct_text": "Une petite annonce."
+  },
+  {
+    "number": 5,
+    "prompt": "5.Cette formation s’adresse à …",
+    "passage": "Microprogramme de 2º cycle Temps plein, Temps partiel Montréal 2-259-6-0 Administration sociale Bénéficiez d’une formation courte pour bonifier votre expérience professionnelle en intervention ou en gestion dans le milieu sociocommunautaire et le réseau de la santé.",
+    "passageHtml": "<p>Microprogramme de 2º cycle</p>\n<p> Temps plein, Temps partiel<br>\n Montréal<br>\n 2-259-6-0<br>\n Administration sociale</p>\n<p>Bénéficiez d’une formation courte pour bonifier votre expérience professionnelle en intervention ou en gestion dans le milieu sociocommunautaire et le réseau de la santé.</p>\n",
+    "options": [
+      "Des diplômés de la santé sans expérience professionnelle.",
+      "Tout individu ayant un diplôme dans le domaine de la santé.",
+      "Des professionnels désireux d'améliorer leurs compétences.",
+      "Tout individu désireux d'acquérir de l'expérience en intervention."
+    ],
+    "correctIndex": 2,
+    "explanation": "Le texte précise que la formation est destinée à ceux qui souhaitent améliorer leurs compétences professionnelles, en particulier ceux dans le domaine de l'intervention ou de la gestion dans le milieu sociocommunautaire et le réseau de la santé. Donc, la réponse correcte est c. Des professionnels désireux d'améliorer leurs compétences.",
+    "passage_html": "<p>Microprogramme de 2º cycle</p>\n<p> Temps plein, Temps partiel<br>\n Montréal<br>\n 2-259-6-0<br>\n Administration sociale</p>\n<p>Bénéficiez d’une formation courte pour bonifier votre expérience professionnelle en intervention ou en gestion dans le milieu sociocommunautaire et le réseau de la santé.</p>\n",
+    "correct_index": 2,
+    "correct_text": "Des professionnels désireux d'améliorer leurs compétences."
+  },
+  {
+    "number": 6,
+    "prompt": "6.La personne a écrit cette lettre pour…",
+    "passage": "Pierre Deschamps Groupe EXE Nantes Nantes 123345 156453 Le 15 2024 Objet: Résiliation de mon assurance habitation. Madame, Par cette lettre, je vous informe de mon déménagement. Pour cette raison, je souhaite résilier mon assurance logement contractée dans votre établissement sous le numéro FA20342654. Je vous remercie donc de prendre en compte ma demande dès sa réception et de me confirmer ma résiliation par retour écrit. Dans cette attente, je vous prie de recevoir, Madame, mes salutations respectueuses.",
+    "passageHtml": "<p>Pierre Deschamps<br>\n Groupe EXE<br>\n Nantes<br>\n Nantes<br>\n 123345<br>\n 156453</p>\n<p>Le 15 2024</p>\n<p>Objet: Résiliation de mon assurance habitation.</p>\n<p>Madame,</p>\n<p>Par cette lettre, je vous informe de mon déménagement. Pour cette raison, je souhaite résilier mon assurance logement contractée dans votre établissement sous le numéro FA20342654.</p>\n<p>Je vous remercie donc de prendre en compte ma demande dès sa réception et de me confirmer ma résiliation par retour écrit.</p>\n<p>Dans cette attente, je vous prie de recevoir, Madame, mes salutations respectueuses.</p>\n",
+    "options": [
+      "Rompre son contrat d'assurance.",
+      "Signaler son déménagement.",
+      "Souscrire à une assurance.",
+      "Plafonner sa police d'assurance."
+    ],
+    "correctIndex": 0,
+    "explanation": "La lettre mentionne spécifiquement que la personne souhaite résilier son contrat d'assurance en raison de son déménagement. La réponse correcte est donc a. Rompre son contrat d'assurance.",
+    "passage_html": "<p>Pierre Deschamps<br>\n Groupe EXE<br>\n Nantes<br>\n Nantes<br>\n 123345<br>\n 156453</p>\n<p>Le 15 2024</p>\n<p>Objet: Résiliation de mon assurance habitation.</p>\n<p>Madame,</p>\n<p>Par cette lettre, je vous informe de mon déménagement. Pour cette raison, je souhaite résilier mon assurance logement contractée dans votre établissement sous le numéro FA20342654.</p>\n<p>Je vous remercie donc de prendre en compte ma demande dès sa réception et de me confirmer ma résiliation par retour écrit.</p>\n<p>Dans cette attente, je vous prie de recevoir, Madame, mes salutations respectueuses.</p>\n",
+    "correct_index": 0,
+    "correct_text": "Rompre son contrat d'assurance."
+  },
+  {
+    "number": 7,
+    "prompt": "7.Cette œuvre est…",
+    "passage": "Gregor Samsa, un homme ordinaire, s’est réveillé un matin et s’est transformé en un monstrueux insecte. Cette métamorphose soudaine et inexplicable bouleverse son existence et le contraint à se confronter à une réalité cauchemardesque. Rejeté par sa famille et ses amis, il se retrouve isolé et voué à une vie misérable. Kafka nous emmène dans l’esprit de Gregor, nous faisant ressentir son angoisse, sa confusion et sa honte face à sa nouvelle condition. La transformation physique de Gregor devient une métaphore frappante de l’aliénation et de la perte d’identité que les individus peuvent ressentir dans une société indifférente et hostile.",
+    "passageHtml": "<p>Gregor Samsa, un homme ordinaire, s’est réveillé un matin et s’est transformé en un monstrueux insecte. Cette métamorphose soudaine et inexplicable bouleverse son existence et le contraint à se confronter à une réalité cauchemardesque. Rejeté par sa famille et ses amis, il se retrouve isolé et voué à une vie misérable. Kafka nous emmène dans l’esprit de Gregor, nous faisant ressentir son angoisse, sa confusion et sa honte face à sa nouvelle condition. La transformation physique de Gregor devient une métaphore frappante de l’aliénation et de la perte d’identité que les individus peuvent ressentir dans une société indifférente et hostile.</p>\n",
+    "options": [
+      "Une histoire d'amour.",
+      "Un appel à plus de vigilance.",
+      "Une critique du monde animal.",
+      "Une fable interrogeant sur l'humanité."
+    ],
+    "correctIndex": 3,
+    "explanation": "\"La Métamorphose\" de Franz Kafka traite de l'aliénation, de l'isolement et de la perte d'identité dans une société froide et indifférente. La transformation de Gregor Samsa en insecte symbolise cette déshumanisation, ce qui fait de l'œuvre une réflexion sur l'humanité. La réponse correcte est d. Une fable interrogeant sur l'humanité.",
+    "passage_html": "<p>Gregor Samsa, un homme ordinaire, s’est réveillé un matin et s’est transformé en un monstrueux insecte. Cette métamorphose soudaine et inexplicable bouleverse son existence et le contraint à se confronter à une réalité cauchemardesque. Rejeté par sa famille et ses amis, il se retrouve isolé et voué à une vie misérable. Kafka nous emmène dans l’esprit de Gregor, nous faisant ressentir son angoisse, sa confusion et sa honte face à sa nouvelle condition. La transformation physique de Gregor devient une métaphore frappante de l’aliénation et de la perte d’identité que les individus peuvent ressentir dans une société indifférente et hostile.</p>\n",
+    "correct_index": 3,
+    "correct_text": "Une fable interrogeant sur l'humanité."
+  },
+  {
+    "number": 8,
+    "prompt": "8.La vie en ville est ______ que la vie en campagne.",
+    "passage": "",
+    "passageHtml": "",
+    "options": [
+      "Mieux",
+      "Bonne",
+      "Meilleure",
+      "Différente"
+    ],
+    "correctIndex": 2,
+    "explanation": "Dans cette phrase, l'adjectif \"mieux\" serait incorrect car il est utilisé pour comparer des verbes ou des adverbes, tandis que \"meilleure\" est le bon choix pour comparer des noms comme \"la vie en ville\" et \"la vie en campagne\".",
+    "passage_html": "",
+    "correct_index": 2,
+    "correct_text": "Meilleure"
+  },
+  {
+    "number": 9,
+    "prompt": "9.Elles ont ______ plus de deux jours pour trouver la solution au problème.",
+    "passage": "",
+    "passageHtml": "",
+    "options": [
+      "Mon",
+      "Duré",
+      "Fourni",
+      "Complété"
+    ],
+    "correctIndex": 1,
+    "explanation": "Le verbe \"duré\" convient ici car il fait référence à une période de temps pendant laquelle elles ont eu pour résoudre un problème. La phrase implique que \"plus de deux jours\" est la durée dont elles disposent. Les autres options ne s'intègrent pas correctement dans ce contexte.",
+    "passage_html": "",
+    "correct_index": 1,
+    "correct_text": "Duré"
+  },
+  {
+    "number": 10,
+    "prompt": "10.Ses chances de récupérer ses biens ______.",
+    "passage": "",
+    "passageHtml": "",
+    "options": [
+      "Implorer",
+      "Imploser",
+      "Tergiversent",
+      "S'amenuisent"
+    ],
+    "correctIndex": 3,
+    "explanation": "\"S'amenuisent\" signifie que les chances diminuent progressivement, ce qui est logique dans ce contexte. Les autres options ne conviennent pas : \"implorer\" (supplier), \"imploser\" (exploser), et \"tergiverser\" (hésiter) ne correspondent pas à l'idée de réduction des chances.",
+    "passage_html": "",
+    "correct_index": 3,
+    "correct_text": "S'amenuisent"
+  },
+  {
+    "number": 11,
+    "prompt": "11.Gina organisera une pendaison de crémaillère dès l’intégration de sa nouvelle ______.",
+    "passage": "",
+    "passageHtml": "",
+    "options": [
+      "Mission",
+      "Contrée",
+      "Voiture",
+      "Demeure"
+    ],
+    "correctIndex": 3,
+    "explanation": "Une \"pendaison de crémaillère\" est une fête organisée lorsqu'une personne s'installe dans une nouvelle maison ou un nouvel appartement. Le mot \"demeure\" signifie \"maison\", ce qui est le bon choix ici. Les autres options (mission, contrée, voiture) ne correspondent pas au contexte de l'emménagement dans une nouvelle maison.",
+    "passage_html": "",
+    "correct_index": 3,
+    "correct_text": "Demeure"
+  },
+  {
+    "number": 12,
+    "prompt": "12.Les apprenants ont du mal à ______ le sens de cette phrase.",
+    "passage": "",
+    "passageHtml": "",
+    "options": [
+      "Tarir",
+      "Saisir",
+      "Lire",
+      "Clore"
+    ],
+    "correctIndex": 1,
+    "explanation": "Le verbe \"saisir\" signifie \"comprendre\" ou \"attraper\", ce qui convient ici pour indiquer que les apprenants ont du mal à comprendre le sens de la phrase. Les autres verbes (tarir, lire, clore) n'ont pas le même sens et ne s'appliquent pas dans ce contexte.",
+    "passage_html": "",
+    "correct_index": 1,
+    "correct_text": "Saisir"
+  },
+  {
+    "number": 13,
+    "prompt": "13.Ce fut une année ______ en raison de l’ampleur de la grève.",
+    "passage": "",
+    "passageHtml": "",
+    "options": [
+      "Hautaine",
+      "Intrusif",
+      "Élancée",
+      "Blanche"
+    ],
+    "correctIndex": 3,
+    "explanation": "Dans ce contexte, \"blanche\" fait référence à une année marquée par l'absence ou l'interruption de certaines activités, ici en raison de la grève. Cela peut aussi évoquer une année où l'absence de progrès ou d'actions est notable. Les autres options ne correspondent pas au contexte.",
+    "passage_html": "",
+    "correct_index": 3,
+    "correct_text": "Blanche"
+  },
+  {
+    "number": 14,
+    "prompt": "14.(1)",
+    "passage": "La transition écologique et énergétique est un sujet (1) ………………qui a poussé les métiers existants à évoluer et qui en a même fait naître de nouveaux. On parle désormais de métiers « verts » et de métiers « verdissants » qui représentent les activités (2) ………de ce secteur employant plus d’un million d’actifs.",
+    "passageHtml": "<p>La transition écologique et énergétique est un sujet (1) ………………qui a poussé les métiers existants à évoluer et qui en a même fait naître de nouveaux. On parle désormais de métiers « verts » et de métiers « verdissants » qui représentent les activités (2) ………de ce secteur employant plus d’un million d’actifs.</p>\n",
+    "options": [
+      "Espiègle",
+      "Casanier",
+      "Destructeur",
+      "Brûlant"
+    ],
+    "correctIndex": 3,
+    "explanation": "Pour la question 14, \"brûlant\" est le terme approprié, car il désigne un sujet urgent et d'actualité, notamment la transition énergétique et écologique.",
+    "passage_html": "<p>La transition écologique et énergétique est un sujet (1) ………………qui a poussé les métiers existants à évoluer et qui en a même fait naître de nouveaux. On parle désormais de métiers « verts » et de métiers « verdissants » qui représentent les activités (2) ………de ce secteur employant plus d’un million d’actifs.</p>\n",
+    "correct_index": 3,
+    "correct_text": "Brûlant"
+  },
+  {
+    "number": 15,
+    "prompt": "15.(2)",
+    "passage": "La transition écologique et énergétique est un sujet (1) ………………qui a poussé les métiers existants à évoluer et qui en a même fait naître de nouveaux. On parle désormais de métiers « verts » et de métiers « verdissants » qui représentent les activités (2) ………de ce secteur employant plus d’un million d’actifs.",
+    "passageHtml": "<p>La transition écologique et énergétique est un sujet (1) ………………qui a poussé les métiers existants à évoluer et qui en a même fait naître de nouveaux. On parle désormais de métiers « verts » et de métiers « verdissants » qui représentent les activités (2) ………de ce secteur employant plus d’un million d’actifs.</p>\n",
+    "options": [
+      "Dangereuses",
+      "Périphériques",
+      "Louches",
+      "Véreuses"
+    ],
+    "correctIndex": 1,
+    "explanation": "Pour la question 15, l'adjectif \"périphériques\" convient, car il fait référence à des activités qui sont directement liées à ce secteur en pleine évolution. Les autres options ne correspondent pas au contexte.",
+    "passage_html": "<p>La transition écologique et énergétique est un sujet (1) ………………qui a poussé les métiers existants à évoluer et qui en a même fait naître de nouveaux. On parle désormais de métiers « verts » et de métiers « verdissants » qui représentent les activités (2) ………de ce secteur employant plus d’un million d’actifs.</p>\n",
+    "correct_index": 1,
+    "correct_text": "Périphériques"
+  },
+  {
+    "number": 16,
+    "prompt": "16.(1)",
+    "passage": "Malheureusement, notre humanité voit encore aujourd’hui des millions de personnes vivre dans des conditions (1) …… en raison de la guerre et de la violence, qui les empêchent de vivre leur condition humaine dans la dignité. Des millions de gens meurent en raison de l’absence de paix, de la guerre et de la violence dues à (2) ……, la cupidité, la corruption, ainsi qu’à l’exploitation illégale des ressources naturelles.",
+    "passageHtml": "<p>Malheureusement, notre humanité voit encore aujourd’hui des millions de personnes vivre dans des conditions (1) …… en raison de la guerre et de la violence, qui les empêchent de vivre leur condition humaine dans la dignité. Des millions de gens meurent en raison de l’absence de paix, de la guerre et de la violence dues à (2) ……, la cupidité, la corruption, ainsi qu’à l’exploitation illégale des ressources naturelles.</p>\n",
+    "options": [
+      "épanouissantes",
+      "Désastreuses",
+      "Confortables",
+      "Agréables"
+    ],
+    "correctIndex": 1,
+    "explanation": "Pour la question 16, \"désastreuses\" est le mot approprié, car il décrit des conditions de vie très mauvaises dues à des conflits violents.",
+    "passage_html": "<p>Malheureusement, notre humanité voit encore aujourd’hui des millions de personnes vivre dans des conditions (1) …… en raison de la guerre et de la violence, qui les empêchent de vivre leur condition humaine dans la dignité. Des millions de gens meurent en raison de l’absence de paix, de la guerre et de la violence dues à (2) ……, la cupidité, la corruption, ainsi qu’à l’exploitation illégale des ressources naturelles.</p>\n",
+    "correct_index": 1,
+    "correct_text": "Désastreuses"
+  },
+  {
+    "number": 17,
+    "prompt": "17.(2)",
+    "passage": "Malheureusement, notre humanité voit encore aujourd’hui des millions de personnes vivre dans des conditions (1) …… en raison de la guerre et de la violence, qui les empêchent de vivre leur condition humaine dans la dignité. Des millions de gens meurent en raison de l’absence de paix, de la guerre et de la violence dues à (2) ……, la cupidité, la corruption, ainsi qu’à l’exploitation illégale des ressources naturelles.",
+    "passageHtml": "<p>Malheureusement, notre humanité voit encore aujourd’hui des millions de personnes vivre dans des conditions (1) …… en raison de la guerre et de la violence, qui les empêchent de vivre leur condition humaine dans la dignité. Des millions de gens meurent en raison de l’absence de paix, de la guerre et de la violence dues à (2) ……, la cupidité, la corruption, ainsi qu’à l’exploitation illégale des ressources naturelles.</p>\n",
+    "options": [
+      "L'égoïsme",
+      "La miséricorde",
+      "Compassion",
+      "L'altruisme"
+    ],
+    "correctIndex": 0,
+    "explanation": "Pour la question 17, \"l'égoïsme\" est le terme correct, car il fait référence à la cupidité et à la corruption qui sont des actes égoïstes, contrastant avec la paix et la dignité humaine.",
+    "passage_html": "<p>Malheureusement, notre humanité voit encore aujourd’hui des millions de personnes vivre dans des conditions (1) …… en raison de la guerre et de la violence, qui les empêchent de vivre leur condition humaine dans la dignité. Des millions de gens meurent en raison de l’absence de paix, de la guerre et de la violence dues à (2) ……, la cupidité, la corruption, ainsi qu’à l’exploitation illégale des ressources naturelles.</p>\n",
+    "correct_index": 0,
+    "correct_text": "L'égoïsme"
+  },
+  {
+    "number": 18,
+    "prompt": "18.Quelle cantine scolaire limite la consommation de la viande ?",
+    "passage": "Caves 1: À l’école, la cantine offre une grande variété de plats, permettant aux élèves de choisir entre différents types de repas. Les options incluent des mets traditionnels, internationaux, ainsi que des choix végétariens, garantissant une alimentation équilibrée et plaisante pour tous les goûts. Caves 2: La cantine scolaire accueille tous les élèves, y compris ceux en situation financière difficile. Elle propose des repas nutritifs à des tarifs réduits ou gratuits, garantissant que chaque enfant puisse bénéficier d’une alimentation saine et équilibrée, indépendamment de sa situation économique. Caves 3: À l’école, la cantine propose des repas diversifiés en restreignant les plats carnés. Les élèves bénéficient d’options équilibrées, favorisant des choix alimentaires plus durables. L’objectif est de promouvoir une alimentation variée et respectueuse de l’environnement. Caves 4: La cantine scolaire met l’accent sur des choix alimentaires sains en proposant des repas équilibrés, riches en fruits, légumes et protéines maigres. Les élèves bénéficient d’options nutritives qui favorisent une alimentation saine et un mode de vie actif tout au long de l’année.",
+    "passageHtml": "<p>Caves 1:<br>\nÀ l’école, la cantine offre une grande variété de plats, permettant aux élèves de choisir entre différents types de repas. Les options incluent des mets traditionnels, internationaux, ainsi que des choix végétariens, garantissant une alimentation équilibrée et plaisante pour tous les goûts.</p>\n<p>Caves 2:<br>\nLa cantine scolaire accueille tous les élèves, y compris ceux en situation financière difficile. Elle propose des repas nutritifs à des tarifs réduits ou gratuits, garantissant que chaque enfant puisse bénéficier d’une alimentation saine et équilibrée, indépendamment de sa situation économique.</p>\n<p>Caves 3:<br>\nÀ l’école, la cantine propose des repas diversifiés en restreignant les plats carnés. Les élèves bénéficient d’options équilibrées, favorisant des choix alimentaires plus durables. L’objectif est de promouvoir une alimentation variée et respectueuse de l’environnement.</p>\n<p>Caves 4:<br>\nLa cantine scolaire met l’accent sur des choix alimentaires sains en proposant des repas équilibrés, riches en fruits, légumes et protéines maigres. Les élèves bénéficient d’options nutritives qui favorisent une alimentation saine et un mode de vie actif tout au long de l’année.</p>\n",
+    "options": [
+      "Caves 1",
+      "Caves 2",
+      "Caves 3",
+      "Caves 4"
+    ],
+    "correctIndex": 2,
+    "explanation": "La cantine mentionnée dans Caves 3 est celle qui limite spécifiquement la consommation de viande en proposant des repas diversifiés tout en restreignant les plats carnés.",
+    "passage_html": "<p>Caves 1:<br>\nÀ l’école, la cantine offre une grande variété de plats, permettant aux élèves de choisir entre différents types de repas. Les options incluent des mets traditionnels, internationaux, ainsi que des choix végétariens, garantissant une alimentation équilibrée et plaisante pour tous les goûts.</p>\n<p>Caves 2:<br>\nLa cantine scolaire accueille tous les élèves, y compris ceux en situation financière difficile. Elle propose des repas nutritifs à des tarifs réduits ou gratuits, garantissant que chaque enfant puisse bénéficier d’une alimentation saine et équilibrée, indépendamment de sa situation économique.</p>\n<p>Caves 3:<br>\nÀ l’école, la cantine propose des repas diversifiés en restreignant les plats carnés. Les élèves bénéficient d’options équilibrées, favorisant des choix alimentaires plus durables. L’objectif est de promouvoir une alimentation variée et respectueuse de l’environnement.</p>\n<p>Caves 4:<br>\nLa cantine scolaire met l’accent sur des choix alimentaires sains en proposant des repas équilibrés, riches en fruits, légumes et protéines maigres. Les élèves bénéficient d’options nutritives qui favorisent une alimentation saine et un mode de vie actif tout au long de l’année.</p>\n",
+    "correct_index": 2,
+    "correct_text": "Caves 3"
+  },
+  {
+    "number": 19,
+    "prompt": "19.Quelle personne a eu du mal à mettre un terme à la consommation du tabac ?",
+    "passage": "Personne 1: Pour Julie, tirer un trait sur sa consommation de tabac n’a pas été le parcours du combattant. Elle a trouvé la transition plutôt fluide, grâce à sa volonté ferme et au soutien de ses proches, ce qui a rendu l’expérience étonnamment favorable pour elle. Personne 2: Malgré sa détermination, Marc a bataillé pour se défaire de la dépendance au tabac. Chaque tentative semblait vouée à l’échec, mais il persévérait, cherchant sans cesse des méthodes pour vaincre cette habitude tenace qui le hantait. Personne 3: Pierre ne cesse de fumer malgré ses tentatives pour changer. Il trouve réconfort et plaisir dans cette habitude, et bien qu’il ait envisagé de modifier son comportement, il n’a pas encore réussi à s’en défaire complètement. Personne 4: Sophie a tourné la page du tabac avec une aisance surprenante. Sans douleur ni défis majeurs, elle a simplement changé ses habitudes, se concentrant sur ses nouvelles passions, et a découvert un bien-être inattendu dans cette transition douce.",
+    "passageHtml": "<p>Personne 1:<br>\nPour Julie, tirer un trait sur sa consommation de tabac n’a pas été le parcours du combattant. Elle a trouvé la transition plutôt fluide, grâce à sa volonté ferme et au soutien de ses proches, ce qui a rendu l’expérience étonnamment favorable pour elle.</p>\n<p>Personne 2:<br>\nMalgré sa détermination, Marc a bataillé pour se défaire de la dépendance au tabac. Chaque tentative semblait vouée à l’échec, mais il persévérait, cherchant sans cesse des méthodes pour vaincre cette habitude tenace qui le hantait.</p>\n<p>Personne 3:<br>\nPierre ne cesse de fumer malgré ses tentatives pour changer. Il trouve réconfort et plaisir dans cette habitude, et bien qu’il ait envisagé de modifier son comportement, il n’a pas encore réussi à s’en défaire complètement.</p>\n<p>Personne 4:<br>\nSophie a tourné la page du tabac avec une aisance surprenante. Sans douleur ni défis majeurs, elle a simplement changé ses habitudes, se concentrant sur ses nouvelles passions, et a découvert un bien-être inattendu dans cette transition douce.</p>\n",
+    "options": [
+      "Personne 1",
+      "Personne 2",
+      "Personne 3",
+      "Personne 4"
+    ],
+    "correctIndex": 1,
+    "explanation": "Personne 2 (Marc) a eu du mal à se défaire de la dépendance au tabac, malgré sa détermination et ses multiples tentatives. Cela est clairement exprimé dans le texte qui parle de ses échecs répétés et de sa lutte constante.",
+    "passage_html": "<p>Personne 1:<br>\nPour Julie, tirer un trait sur sa consommation de tabac n’a pas été le parcours du combattant. Elle a trouvé la transition plutôt fluide, grâce à sa volonté ferme et au soutien de ses proches, ce qui a rendu l’expérience étonnamment favorable pour elle.</p>\n<p>Personne 2:<br>\nMalgré sa détermination, Marc a bataillé pour se défaire de la dépendance au tabac. Chaque tentative semblait vouée à l’échec, mais il persévérait, cherchant sans cesse des méthodes pour vaincre cette habitude tenace qui le hantait.</p>\n<p>Personne 3:<br>\nPierre ne cesse de fumer malgré ses tentatives pour changer. Il trouve réconfort et plaisir dans cette habitude, et bien qu’il ait envisagé de modifier son comportement, il n’a pas encore réussi à s’en défaire complètement.</p>\n<p>Personne 4:<br>\nSophie a tourné la page du tabac avec une aisance surprenante. Sans douleur ni défis majeurs, elle a simplement changé ses habitudes, se concentrant sur ses nouvelles passions, et a découvert un bien-être inattendu dans cette transition douce.</p>\n",
+    "correct_index": 1,
+    "correct_text": "Personne 2"
+  },
+  {
+    "number": 20,
+    "prompt": "20.Quel spectacle convient le mieux aux personnes ayant des défis financiers ?",
+    "passage": "Spectacle 1: Le spectacle “Isidore le drôle” a été conçu pour satisfaire même les bourses légères. Avec des prix variés et une programmation captivante, il a attiré un large public, offrant à chacun l’opportunité de profiter d’une expérience enrichissante. Spectacle 2: Le spectacle “Éclat et Prestige” a été conçu pour les amateurs de luxe. Offrant une expérience raffinée avec des prestations de haute qualité, il a attiré un public exigeant en quête d’élégance et de sophistication dans chaque détail. Spectacle 3: Ce gala cible les personnes opulentes, proposant une soirée exceptionnelle avec des performances exclusives et des décors somptueux. Chaque aspect de l’événement a été pensé pour satisfaire les goûts raffinés d’un public opulent. Spectacle 4: Ce spectacle s’adresse aux élites fortunées, offrant une expérience somptueuse avec des prestations exceptionnelles. Chaque détail a été soigneusement conçu pour répondre aux attentes d’un public privilégié en quête de raffinement.",
+    "passageHtml": "<p>Spectacle 1:<br>\nLe spectacle “Isidore le drôle” a été conçu pour satisfaire même les bourses légères. Avec des prix variés et une programmation captivante, il a attiré un large public, offrant à chacun l’opportunité de profiter d’une expérience enrichissante.</p>\n<p>Spectacle 2:<br>\nLe spectacle “Éclat et Prestige” a été conçu pour les amateurs de luxe. Offrant une expérience raffinée avec des prestations de haute qualité, il a attiré un public exigeant en quête d’élégance et de sophistication dans chaque détail.</p>\n<p>Spectacle 3:<br>\nCe gala cible les personnes opulentes, proposant une soirée exceptionnelle avec des performances exclusives et des décors somptueux. Chaque aspect de l’événement a été pensé pour satisfaire les goûts raffinés d’un public opulent.</p>\n<p>Spectacle 4:<br>\nCe spectacle s’adresse aux élites fortunées, offrant une expérience somptueuse avec des prestations exceptionnelles. Chaque détail a été soigneusement conçu pour répondre aux attentes d’un public privilégié en quête de raffinement.</p>\n",
+    "options": [
+      "Spectacle 1",
+      "Spectacle 2",
+      "Spectacle 3",
+      "Spectacle 4"
+    ],
+    "correctIndex": 0,
+    "explanation": "Le spectacle 1 est le plus adapté aux personnes ayant des défis financiers, car il est spécifiquement conçu pour satisfaire les bourses légères, offrant des prix variés et accessibles, ce qui le rend accessible à un large public, indépendamment de ses moyens financiers.",
+    "passage_html": "<p>Spectacle 1:<br>\nLe spectacle “Isidore le drôle” a été conçu pour satisfaire même les bourses légères. Avec des prix variés et une programmation captivante, il a attiré un large public, offrant à chacun l’opportunité de profiter d’une expérience enrichissante.</p>\n<p>Spectacle 2:<br>\nLe spectacle “Éclat et Prestige” a été conçu pour les amateurs de luxe. Offrant une expérience raffinée avec des prestations de haute qualité, il a attiré un public exigeant en quête d’élégance et de sophistication dans chaque détail.</p>\n<p>Spectacle 3:<br>\nCe gala cible les personnes opulentes, proposant une soirée exceptionnelle avec des performances exclusives et des décors somptueux. Chaque aspect de l’événement a été pensé pour satisfaire les goûts raffinés d’un public opulent.</p>\n<p>Spectacle 4:<br>\nCe spectacle s’adresse aux élites fortunées, offrant une expérience somptueuse avec des prestations exceptionnelles. Chaque détail a été soigneusement conçu pour répondre aux attentes d’un public privilégié en quête de raffinement.</p>\n",
+    "correct_index": 0,
+    "correct_text": "Spectacle 1"
+  },
+  {
+    "number": 21,
+    "prompt": "21.Quelle personne télétravaille ?",
+    "passage": "Personne 1: Il bénéficie du contact direct avec ses collaborateurs. Tandis que d’autres choisissent le télétravail, il trouve dans l’environnement physique une source d’inspiration et de motivation, favorisant ainsi des collaborations plus dynamiques et efficaces. Personne 2: Chaque matin, il allume son ordinateur et commence sa journée. Entouré de collègues, il échange, collabore et résout des problèmes en temps réel, profitant de l’énergie collective qui anime l’espace de travail partagé. Personne 3: Installée chez elle, elle gère ses projets avec discipline et autonomie. Son ordinateur est son principal outil, lui permettant d’échanger avec son équipe et de remplir ses missions sans quitter son domicile. Personne 4: Chaque jour, elle se rend au bureau, préférant l’interaction directe à la communication virtuelle. Le télétravail ne l’attire guère; elle apprécie l’énergie du lieu et le contact humain, qui lui permettent de se concentrer pleinement sur ses tâches.",
+    "passageHtml": "<p>Personne 1:<br>\nIl bénéficie du contact direct avec ses collaborateurs. Tandis que d’autres choisissent le télétravail, il trouve dans l’environnement physique une source d’inspiration et de motivation, favorisant ainsi des collaborations plus dynamiques et efficaces.</p>\n<p>Personne 2:<br>\nChaque matin, il allume son ordinateur et commence sa journée. Entouré de collègues, il échange, collabore et résout des problèmes en temps réel, profitant de l’énergie collective qui anime l’espace de travail partagé.</p>\n<p>Personne 3:<br>\nInstallée chez elle, elle gère ses projets avec discipline et autonomie. Son ordinateur est son principal outil, lui permettant d’échanger avec son équipe et de remplir ses missions sans quitter son domicile.</p>\n<p>Personne 4:<br>\nChaque jour, elle se rend au bureau, préférant l’interaction directe à la communication virtuelle. Le télétravail ne l’attire guère; elle apprécie l’énergie du lieu et le contact humain, qui lui permettent de se concentrer pleinement sur ses tâches.</p>\n",
+    "options": [
+      "Personne 1",
+      "Personne 2",
+      "Personne 3",
+      "Personne 4"
+    ],
+    "correctIndex": 2,
+    "explanation": "La personne 3 télétravaille, comme indiqué dans le texte, où elle gère ses projets depuis chez elle, utilisant son ordinateur pour échanger avec son équipe sans quitter son domicile.",
+    "passage_html": "<p>Personne 1:<br>\nIl bénéficie du contact direct avec ses collaborateurs. Tandis que d’autres choisissent le télétravail, il trouve dans l’environnement physique une source d’inspiration et de motivation, favorisant ainsi des collaborations plus dynamiques et efficaces.</p>\n<p>Personne 2:<br>\nChaque matin, il allume son ordinateur et commence sa journée. Entouré de collègues, il échange, collabore et résout des problèmes en temps réel, profitant de l’énergie collective qui anime l’espace de travail partagé.</p>\n<p>Personne 3:<br>\nInstallée chez elle, elle gère ses projets avec discipline et autonomie. Son ordinateur est son principal outil, lui permettant d’échanger avec son équipe et de remplir ses missions sans quitter son domicile.</p>\n<p>Personne 4:<br>\nChaque jour, elle se rend au bureau, préférant l’interaction directe à la communication virtuelle. Le télétravail ne l’attire guère; elle apprécie l’énergie du lieu et le contact humain, qui lui permettent de se concentrer pleinement sur ses tâches.</p>\n",
+    "correct_index": 2,
+    "correct_text": "Personne 3"
+  },
+  {
+    "number": 22,
+    "prompt": "22.Quel graphique correspond au commentaire suivant ?",
+    "passage": "Cette année, l’État a consenti un investissement majeur dans la sécurité pour contrer l’insécurité grandissante et ce, au détriment des autres secteurs. Les fonds alloués visent à renforcer les dispositifs de prévention et d’intervention, améliorant ainsi la protection des citoyens et la stabilité publique.",
+    "passageHtml": "<p>Cette année, l’État a consenti un investissement majeur dans la sécurité pour contrer l’insécurité grandissante et ce, au détriment des autres secteurs. Les fonds alloués visent à renforcer les dispositifs de prévention et d’intervention, améliorant ainsi la protection des citoyens et la stabilité publique.</p>\n",
+    "options": [
+      "Graphique 1",
+      "Graphique 2",
+      "Graphique 3",
+      "Graphique 4"
+    ],
+    "correctIndex": 3,
+    "explanation": "Le commentaire indique un investissement accru dans la sécurité au détriment d'autres secteurs. Cela suggère que le graphique pourrait montrer une augmentation significative des fonds alloués à la sécurité, avec une diminution des fonds pour d'autres secteurs. Le graphique correspondant serait celui qui reflète ce changement.",
+    "passage_html": "<p>Cette année, l’État a consenti un investissement majeur dans la sécurité pour contrer l’insécurité grandissante et ce, au détriment des autres secteurs. Les fonds alloués visent à renforcer les dispositifs de prévention et d’intervention, améliorant ainsi la protection des citoyens et la stabilité publique.</p>\n",
+    "correct_index": 3,
+    "correct_text": "Graphique 4"
+  },
+  {
+    "number": 23,
+    "prompt": "23.Ce laissez-passer…",
+    "passage": "Laissez-passer U-Pass Ces droits ont été établis par un référendum tenu en 2016 auprès de la population étudiante de l’Université d’Ottawa dans le but de fournir un moyen de transport abordable à toutes les étudiantes et tous les étudiants. Ils donnent accès aux services de transport en commun offerts par OC Transpo et la Société de transport de l’Outaouais (STO). Le programme U-Pass est régi par une entente contractuelle conclue entre l’Université d’Ottawa, la Ville d’Ottawa, le SÉUO et la GSAÉD. Le prix du laissez-passer est fixé par cette entente, qui couvre uniquement le coût des services de transport en commun. Ces droits sont obligatoires pour l’ensemble des étudiantes et étudiants de l’Université d’Ottawa inscrits à temps plein afin que le laissez-passer reste le moins cher possible.",
+    "passageHtml": "<p>Laissez-passer U-Pass</p>\n<p>Ces droits ont été établis par un référendum tenu en 2016 auprès de la population étudiante de l’Université d’Ottawa dans le but de fournir un moyen de transport abordable à toutes les étudiantes et tous les étudiants. Ils donnent accès aux services de transport en commun offerts par OC Transpo et la Société de transport de l’Outaouais (STO).</p>\n<p>Le programme U-Pass est régi par une entente contractuelle conclue entre l’Université d’Ottawa, la Ville d’Ottawa, le SÉUO et la GSAÉD. Le prix du laissez-passer est fixé par cette entente, qui couvre uniquement le coût des services de transport en commun. Ces droits sont obligatoires pour l’ensemble des étudiantes et étudiants de l’Université d’Ottawa inscrits à temps plein afin que le laissez-passer reste le moins cher possible.</p>\n",
+    "options": [
+      "Permet aux étudiants de se déplacer sans frais.",
+      "Favorise le déplacement des étudiants de l'université d'Ottawa.",
+      "Donne un accès illimité à tous les services de transport de la ville.",
+      "Permet aux étudiants de bénéficier gratuitement des services publics."
+    ],
+    "correctIndex": 1,
+    "explanation": "Le laissez-passer permet aux étudiants de l'université d'Ottawa d'avoir un moyen de transport abordable, mais pas nécessairement sans frais ou pour tous les services publics. La meilleure réponse est qu'il favorise leur déplacement dans la région.",
+    "passage_html": "<p>Laissez-passer U-Pass</p>\n<p>Ces droits ont été établis par un référendum tenu en 2016 auprès de la population étudiante de l’Université d’Ottawa dans le but de fournir un moyen de transport abordable à toutes les étudiantes et tous les étudiants. Ils donnent accès aux services de transport en commun offerts par OC Transpo et la Société de transport de l’Outaouais (STO).</p>\n<p>Le programme U-Pass est régi par une entente contractuelle conclue entre l’Université d’Ottawa, la Ville d’Ottawa, le SÉUO et la GSAÉD. Le prix du laissez-passer est fixé par cette entente, qui couvre uniquement le coût des services de transport en commun. Ces droits sont obligatoires pour l’ensemble des étudiantes et étudiants de l’Université d’Ottawa inscrits à temps plein afin que le laissez-passer reste le moins cher possible.</p>\n",
+    "correct_index": 1,
+    "correct_text": "Favorise le déplacement des étudiants de l'université d'Ottawa."
+  },
+  {
+    "number": 24,
+    "prompt": "24.Ce laissez-passer est valable…",
+    "passage": "Laissez-passer U-Pass Ces droits ont été établis par un référendum tenu en 2016 auprès de la population étudiante de l’Université d’Ottawa dans le but de fournir un moyen de transport abordable à toutes les étudiantes et tous les étudiants. Ils donnent accès aux services de transport en commun offerts par OC Transpo et la Société de transport de l’Outaouais (STO). Le programme U-Pass est régi par une entente contractuelle conclue entre l’Université d’Ottawa, la Ville d’Ottawa, le SÉUO et la GSAÉD. Le prix du laissez-passer est fixé par cette entente, qui couvre uniquement le coût des services de transport en commun. Ces droits sont obligatoires pour l’ensemble des étudiantes et étudiants de l’Université d’Ottawa inscrits à temps plein afin que le laissez-passer reste le moins cher possible.",
+    "passageHtml": "<p>Laissez-passer U-Pass</p>\n<p>Ces droits ont été établis par un référendum tenu en 2016 auprès de la population étudiante de l’Université d’Ottawa dans le but de fournir un moyen de transport abordable à toutes les étudiantes et tous les étudiants. Ils donnent accès aux services de transport en commun offerts par OC Transpo et la Société de transport de l’Outaouais (STO).</p>\n<p>Le programme U-Pass est régi par une entente contractuelle conclue entre l’Université d’Ottawa, la Ville d’Ottawa, le SÉUO et la GSAÉD. Le prix du laissez-passer est fixé par cette entente, qui couvre uniquement le coût des services de transport en commun. Ces droits sont obligatoires pour l’ensemble des étudiantes et étudiants de l’Université d’Ottawa inscrits à temps plein afin que le laissez-passer reste le moins cher possible.</p>\n",
+    "options": [
+      "Uniquement pour les étudiants en formation à temps complet.",
+      "Pour les étudiants et le personnel de l'institution.",
+      "Uniquement pour les étudiants en fin de cycle.",
+      "Pour tous les étudiants de l'université d'Ottawa."
+    ],
+    "correctIndex": 0,
+    "explanation": "Selon le texte, le laissez-passer est obligatoire uniquement pour les étudiants inscrits à temps plein.",
+    "passage_html": "<p>Laissez-passer U-Pass</p>\n<p>Ces droits ont été établis par un référendum tenu en 2016 auprès de la population étudiante de l’Université d’Ottawa dans le but de fournir un moyen de transport abordable à toutes les étudiantes et tous les étudiants. Ils donnent accès aux services de transport en commun offerts par OC Transpo et la Société de transport de l’Outaouais (STO).</p>\n<p>Le programme U-Pass est régi par une entente contractuelle conclue entre l’Université d’Ottawa, la Ville d’Ottawa, le SÉUO et la GSAÉD. Le prix du laissez-passer est fixé par cette entente, qui couvre uniquement le coût des services de transport en commun. Ces droits sont obligatoires pour l’ensemble des étudiantes et étudiants de l’Université d’Ottawa inscrits à temps plein afin que le laissez-passer reste le moins cher possible.</p>\n",
+    "correct_index": 0,
+    "correct_text": "Uniquement pour les étudiants en formation à temps complet."
+  },
+  {
+    "number": 25,
+    "prompt": "25.Ce courrier est…",
+    "passage": "Georges Larry 12, rue Montcalm Québec Le 15 août 2023 Objet: Demande d’aide Madame, Je me permets de vous écrire pour solliciter une aide financière exceptionnelle. En raison de frais médicaux imprévus pour un proche, je rencontre des difficultés financières momentanées. Je souhaiterais savoir s’il serait possible d’obtenir un acompte sur salaire, selon vos possibilités. Je vous remercie par avance pour votre compréhension et votre aide en cette période difficile. Je reste à votre disposition pour toute information complémentaire. Veuillez agréer, Madame, Monsieur, l’expression de mes salutations distinguées. Georges Larry",
+    "passageHtml": "<p>Georges Larry<br>\n 12, rue Montcalm<br>\n Québec<br>\n Le 15 août 2023</p>\n<p>Objet: Demande d’aide</p>\n<p>Madame,</p>\n<p>Je me permets de vous écrire pour solliciter une aide financière exceptionnelle. En raison de frais médicaux imprévus pour un proche, je rencontre des difficultés financières momentanées.</p>\n<p>Je souhaiterais savoir s’il serait possible d’obtenir un acompte sur salaire, selon vos possibilités.</p>\n<p>Je vous remercie par avance pour votre compréhension et votre aide en cette période difficile. Je reste à votre disposition pour toute information complémentaire.</p>\n<p>Veuillez agréer, Madame, Monsieur, l’expression de mes salutations distinguées.</p>\n<p>Georges Larry</p>\n",
+    "options": [
+      "Une lettre de remerciements.",
+      "Une lettre de départ.",
+      "Une lettre formelle.",
+      "Un compte rendu."
+    ],
+    "correctIndex": 2,
+    "explanation": "Le ton et la structure du courrier, ainsi que l'objet de la demande d'aide, en font une lettre formelle.",
+    "passage_html": "<p>Georges Larry<br>\n 12, rue Montcalm<br>\n Québec<br>\n Le 15 août 2023</p>\n<p>Objet: Demande d’aide</p>\n<p>Madame,</p>\n<p>Je me permets de vous écrire pour solliciter une aide financière exceptionnelle. En raison de frais médicaux imprévus pour un proche, je rencontre des difficultés financières momentanées.</p>\n<p>Je souhaiterais savoir s’il serait possible d’obtenir un acompte sur salaire, selon vos possibilités.</p>\n<p>Je vous remercie par avance pour votre compréhension et votre aide en cette période difficile. Je reste à votre disposition pour toute information complémentaire.</p>\n<p>Veuillez agréer, Madame, Monsieur, l’expression de mes salutations distinguées.</p>\n<p>Georges Larry</p>\n",
+    "correct_index": 2,
+    "correct_text": "Une lettre formelle."
+  },
+  {
+    "number": 26,
+    "prompt": "26.L’auteur de cette lettre écrit pour…",
+    "passage": "Georges Larry 12, rue Montcalm Québec Le 15 août 2023 Objet: Demande d’aide Madame, Je me permets de vous écrire pour solliciter une aide financière exceptionnelle. En raison de frais médicaux imprévus pour un proche, je rencontre des difficultés financières momentanées. Je souhaiterais savoir s’il serait possible d’obtenir un acompte sur salaire, selon vos possibilités. Je vous remercie par avance pour votre compréhension et votre aide en cette période difficile. Je reste à votre disposition pour toute information complémentaire. Veuillez agréer, Madame, Monsieur, l’expression de mes salutations distinguées. Georges Larry",
+    "passageHtml": "<p>Georges Larry<br>\n 12, rue Montcalm<br>\n Québec<br>\n Le 15 août 2023</p>\n<p>Objet: Demande d’aide</p>\n<p>Madame,</p>\n<p>Je me permets de vous écrire pour solliciter une aide financière exceptionnelle. En raison de frais médicaux imprévus pour un proche, je rencontre des difficultés financières momentanées.</p>\n<p>Je souhaiterais savoir s’il serait possible d’obtenir un acompte sur salaire, selon vos possibilités.</p>\n<p>Je vous remercie par avance pour votre compréhension et votre aide en cette période difficile. Je reste à votre disposition pour toute information complémentaire.</p>\n<p>Veuillez agréer, Madame, Monsieur, l’expression de mes salutations distinguées.</p>\n<p>Georges Larry</p>\n",
+    "options": [
+      "Solliciter le versement anticipé d'une partie de sa rémunération.",
+      "Demander une augmentation de salaire en raison d'une maladie.",
+      "Solliciter une assistance financière pour ses soins médicaux.",
+      "Présenter un cas de maladie à son employeur."
+    ],
+    "correctIndex": 0,
+    "explanation": "L'auteur demande un acompte sur salaire en raison de difficultés financières liées à des frais médicaux imprévus pour un proche.",
+    "passage_html": "<p>Georges Larry<br>\n 12, rue Montcalm<br>\n Québec<br>\n Le 15 août 2023</p>\n<p>Objet: Demande d’aide</p>\n<p>Madame,</p>\n<p>Je me permets de vous écrire pour solliciter une aide financière exceptionnelle. En raison de frais médicaux imprévus pour un proche, je rencontre des difficultés financières momentanées.</p>\n<p>Je souhaiterais savoir s’il serait possible d’obtenir un acompte sur salaire, selon vos possibilités.</p>\n<p>Je vous remercie par avance pour votre compréhension et votre aide en cette période difficile. Je reste à votre disposition pour toute information complémentaire.</p>\n<p>Veuillez agréer, Madame, Monsieur, l’expression de mes salutations distinguées.</p>\n<p>Georges Larry</p>\n",
+    "correct_index": 0,
+    "correct_text": "Solliciter le versement anticipé d'une partie de sa rémunération."
+  },
+  {
+    "number": 27,
+    "prompt": "27.L’abonné peut obtenir un plafonnement de sa facture d’eau…",
+    "passage": "Retour à la liste de questions : Les fuites d’eau Suite à une fuite d’eau, ma facture peut-elle être réduite ? Votre facture peut être plafonnée si vous remplissez 5 conditions. Vous pouvez alors déposer votre dossier en ligne. 1 – Le local alimenté doit être un local d’habitation. 2 – La consommation inhabituelle doit être due à une fuite sur canalisation survenue entre le compteur et vos équipements privatifs. Sont exclues les fuites dues aux appareils ménagers, chasse d’eau, robinetterie, cumulus ou système d’arrosage hors canalisations d’alimentation… 3 – La consommation d’eau doit excéder au moins le double du volume d’eau moyen consommé dans le même local d’habitation pendant une période équivalente, au cours des 3 années précédentes. 4 – Fournir une attestation d’une entreprise de plomberie que la fuite a bien été réparée. Téléchargez ici le modèle d’attestation. L’attestation doit spécifier la localisation de la fuite, la date de réparation et l’index du jour de la réparation. Une réparation effectuée par vos soins ne sera pas considérée comme recevable. 5 – La fuite doit être réparée dans un délai d’un mois après réception de la première alerte d’anomalie de consommation ou, à défaut d’information préalable, de la réception de la facture.",
+    "passageHtml": "<p>Retour à la liste de questions : Les fuites d’eau</p>\n<p>Suite à une fuite d’eau, ma facture peut-elle être réduite ?</p>\n<p>Votre facture peut être plafonnée si vous remplissez 5 conditions. Vous pouvez alors déposer votre dossier en ligne.<br>\n1 – Le local alimenté doit être un local d’habitation.</p>\n<p>2 – La consommation inhabituelle doit être due à une fuite sur canalisation survenue entre le compteur et vos équipements privatifs. Sont exclues les fuites dues aux appareils ménagers, chasse d’eau, robinetterie, cumulus ou système d’arrosage hors canalisations d’alimentation…</p>\n<p>3 – La consommation d’eau doit excéder au moins le double du volume d’eau moyen consommé dans le même local d’habitation pendant une période équivalente, au cours des 3 années précédentes.</p>\n<p>4 – Fournir une attestation d’une entreprise de plomberie que la fuite a bien été réparée. Téléchargez ici le modèle d’attestation. L’attestation doit spécifier la localisation de la fuite, la date de réparation et l’index du jour de la réparation. Une réparation effectuée par vos soins ne sera pas considérée comme recevable.</p>\n<p>5 – La fuite doit être réparée dans un délai d’un mois après réception de la première alerte d’anomalie de consommation ou, à défaut d’information préalable, de la réception de la facture.</p>\n",
+    "options": [
+      "En cas d'anomalie de consommation sur un équipement sanitaire.",
+      "En cas de fuite d'eau enregistrée sur un équipement privatif.",
+      "En cas de fuite dans la conduite d'eau après le compteur.",
+      "Au cas où sa consommation mensuelle est négligeable."
+    ],
+    "correctIndex": 2,
+    "explanation": "Le plafonnement de la facture est prévu si la fuite d'eau concerne une canalisation après le compteur, c'est-à-dire dans la conduite d'alimentation d'eau.",
+    "passage_html": "<p>Retour à la liste de questions : Les fuites d’eau</p>\n<p>Suite à une fuite d’eau, ma facture peut-elle être réduite ?</p>\n<p>Votre facture peut être plafonnée si vous remplissez 5 conditions. Vous pouvez alors déposer votre dossier en ligne.<br>\n1 – Le local alimenté doit être un local d’habitation.</p>\n<p>2 – La consommation inhabituelle doit être due à une fuite sur canalisation survenue entre le compteur et vos équipements privatifs. Sont exclues les fuites dues aux appareils ménagers, chasse d’eau, robinetterie, cumulus ou système d’arrosage hors canalisations d’alimentation…</p>\n<p>3 – La consommation d’eau doit excéder au moins le double du volume d’eau moyen consommé dans le même local d’habitation pendant une période équivalente, au cours des 3 années précédentes.</p>\n<p>4 – Fournir une attestation d’une entreprise de plomberie que la fuite a bien été réparée. Téléchargez ici le modèle d’attestation. L’attestation doit spécifier la localisation de la fuite, la date de réparation et l’index du jour de la réparation. Une réparation effectuée par vos soins ne sera pas considérée comme recevable.</p>\n<p>5 – La fuite doit être réparée dans un délai d’un mois après réception de la première alerte d’anomalie de consommation ou, à défaut d’information préalable, de la réception de la facture.</p>\n",
+    "correct_index": 2,
+    "correct_text": "En cas de fuite dans la conduite d'eau après le compteur."
+  },
+  {
+    "number": 28,
+    "prompt": "28.Le plafonnement sera rejeté si…",
+    "passage": "Retour à la liste de questions : Les fuites d’eau Suite à une fuite d’eau, ma facture peut-elle être réduite ? Votre facture peut être plafonnée si vous remplissez 5 conditions. Vous pouvez alors déposer votre dossier en ligne. 1 – Le local alimenté doit être un local d’habitation. 2 – La consommation inhabituelle doit être due à une fuite sur canalisation survenue entre le compteur et vos équipements privatifs. Sont exclues les fuites dues aux appareils ménagers, chasse d’eau, robinetterie, cumulus ou système d’arrosage hors canalisations d’alimentation… 3 – La consommation d’eau doit excéder au moins le double du volume d’eau moyen consommé dans le même local d’habitation pendant une période équivalente, au cours des 3 années précédentes. 4 – Fournir une attestation d’une entreprise de plomberie que la fuite a bien été réparée. Téléchargez ici le modèle d’attestation. L’attestation doit spécifier la localisation de la fuite, la date de réparation et l’index du jour de la réparation. Une réparation effectuée par vos soins ne sera pas considérée comme recevable. 5 – La fuite doit être réparée dans un délai d’un mois après réception de la première alerte d’anomalie de consommation ou, à défaut d’information préalable, de la réception de la facture.",
+    "passageHtml": "<p>Retour à la liste de questions : Les fuites d’eau</p>\n<p>Suite à une fuite d’eau, ma facture peut-elle être réduite ?</p>\n<p>Votre facture peut être plafonnée si vous remplissez 5 conditions. Vous pouvez alors déposer votre dossier en ligne.<br>\n1 – Le local alimenté doit être un local d’habitation.</p>\n<p>2 – La consommation inhabituelle doit être due à une fuite sur canalisation survenue entre le compteur et vos équipements privatifs. Sont exclues les fuites dues aux appareils ménagers, chasse d’eau, robinetterie, cumulus ou système d’arrosage hors canalisations d’alimentation…</p>\n<p>3 – La consommation d’eau doit excéder au moins le double du volume d’eau moyen consommé dans le même local d’habitation pendant une période équivalente, au cours des 3 années précédentes.</p>\n<p>4 – Fournir une attestation d’une entreprise de plomberie que la fuite a bien été réparée. Téléchargez ici le modèle d’attestation. L’attestation doit spécifier la localisation de la fuite, la date de réparation et l’index du jour de la réparation. Une réparation effectuée par vos soins ne sera pas considérée comme recevable.</p>\n<p>5 – La fuite doit être réparée dans un délai d’un mois après réception de la première alerte d’anomalie de consommation ou, à défaut d’information préalable, de la réception de la facture.</p>\n",
+    "options": [
+      "Le montant de la réparation est élevé.",
+      "Une entreprise de plomberie a solutionné le problème.",
+      "La requête est faite tardivement.",
+      "La preuve d'une intervention par un service technique ne figure pas."
+    ],
+    "correctIndex": 3,
+    "explanation": "Si l'attestation d'une entreprise de plomberie ne figure pas, la demande de plafonnement sera rejetée, car la réparation doit être validée par un professionnel.",
+    "passage_html": "<p>Retour à la liste de questions : Les fuites d’eau</p>\n<p>Suite à une fuite d’eau, ma facture peut-elle être réduite ?</p>\n<p>Votre facture peut être plafonnée si vous remplissez 5 conditions. Vous pouvez alors déposer votre dossier en ligne.<br>\n1 – Le local alimenté doit être un local d’habitation.</p>\n<p>2 – La consommation inhabituelle doit être due à une fuite sur canalisation survenue entre le compteur et vos équipements privatifs. Sont exclues les fuites dues aux appareils ménagers, chasse d’eau, robinetterie, cumulus ou système d’arrosage hors canalisations d’alimentation…</p>\n<p>3 – La consommation d’eau doit excéder au moins le double du volume d’eau moyen consommé dans le même local d’habitation pendant une période équivalente, au cours des 3 années précédentes.</p>\n<p>4 – Fournir une attestation d’une entreprise de plomberie que la fuite a bien été réparée. Téléchargez ici le modèle d’attestation. L’attestation doit spécifier la localisation de la fuite, la date de réparation et l’index du jour de la réparation. Une réparation effectuée par vos soins ne sera pas considérée comme recevable.</p>\n<p>5 – La fuite doit être réparée dans un délai d’un mois après réception de la première alerte d’anomalie de consommation ou, à défaut d’information préalable, de la réception de la facture.</p>\n",
+    "correct_index": 3,
+    "correct_text": "La preuve d'une intervention par un service technique ne figure pas."
+  },
+  {
+    "number": 29,
+    "prompt": "29.En quoi cette exposition est-elle particulière ?",
+    "passage": "L’EXPOSITION ILS EN PARLENT DEVENEZ MEMBRE Première exposition sur l’art autochtone canadien à circuler sur la scène internationale, Premiers jours. Œuvres autochtones de la Collection McMichael d’art canadien sera présentée en exclusivité québécoise au MNBAQ. Orchestrée par la Collection McMichael d’art canadien, en collaboration avec des intervenantes et des intervenants autochtones – spécialistes universitaires et artistes vivants, l’exposition rassemble des éléments d’art historique ainsi que des œuvres contemporaines en provenance de tout le territoire canadien. La diversité et la vitalité de l’art autochtone au Canada Premiers jours permettra au public d’apprécier un riche panorama de près de 200 ans de création avec des objets allant des insignes de cérémonie du 18º siècle aux œuvres des artistes actuels, en passant par le travail des artistes avant-gardistes des années 1960, 1970 et 1980. L’exposition comprendra également des acquisitions récentes. Cette exposition majeure explorera également notre relation à la terre, aux ancêtres ainsi que les liens que nous entretenons les uns envers les autres. Un rendez-vous nécessaire entremêlant cultures et histoire souvent méconnue.",
+    "passageHtml": "<p>L’EXPOSITION<br>\nILS EN PARLENT<br>\nDEVENEZ MEMBRE</p>\n<p>Première exposition sur l’art autochtone canadien à circuler sur la scène internationale, Premiers jours. Œuvres autochtones de la Collection McMichael d’art canadien sera présentée en exclusivité québécoise au MNBAQ. Orchestrée par la Collection McMichael d’art canadien, en collaboration avec des intervenantes et des intervenants autochtones – spécialistes universitaires et artistes vivants, l’exposition rassemble des éléments d’art historique ainsi que des œuvres contemporaines en provenance de tout le territoire canadien.</p>\n<p>La diversité et la vitalité de l’art autochtone au Canada</p>\n<p>Premiers jours permettra au public d’apprécier un riche panorama de près de 200 ans de création avec des objets allant des insignes de cérémonie du 18º siècle aux œuvres des artistes actuels, en passant par le travail des artistes avant-gardistes des années 1960, 1970 et 1980. L’exposition comprendra également des acquisitions récentes.</p>\n<p>Cette exposition majeure explorera également notre relation à la terre, aux ancêtres ainsi que les liens que nous entretenons les uns envers les autres. Un rendez-vous nécessaire entremêlant cultures et histoire souvent méconnue.</p>\n",
+    "options": [
+      "C'est un évènement inédit.",
+      "Elle se tient dans la salle la plus gigantesque du territoire Canadien.",
+      "C'est une exposition à l'ère moderne.",
+      "Elle fait seulement intervenir des artistes étrangers."
+    ],
+    "correctIndex": 0,
+    "explanation": "Cette exposition est particulière car elle est la première à circuler sur la scène internationale sur l'art autochtone canadien, et elle réunit à la fois des œuvres historiques et contemporaines, ce qui en fait un événement inédit.",
+    "passage_html": "<p>L’EXPOSITION<br>\nILS EN PARLENT<br>\nDEVENEZ MEMBRE</p>\n<p>Première exposition sur l’art autochtone canadien à circuler sur la scène internationale, Premiers jours. Œuvres autochtones de la Collection McMichael d’art canadien sera présentée en exclusivité québécoise au MNBAQ. Orchestrée par la Collection McMichael d’art canadien, en collaboration avec des intervenantes et des intervenants autochtones – spécialistes universitaires et artistes vivants, l’exposition rassemble des éléments d’art historique ainsi que des œuvres contemporaines en provenance de tout le territoire canadien.</p>\n<p>La diversité et la vitalité de l’art autochtone au Canada</p>\n<p>Premiers jours permettra au public d’apprécier un riche panorama de près de 200 ans de création avec des objets allant des insignes de cérémonie du 18º siècle aux œuvres des artistes actuels, en passant par le travail des artistes avant-gardistes des années 1960, 1970 et 1980. L’exposition comprendra également des acquisitions récentes.</p>\n<p>Cette exposition majeure explorera également notre relation à la terre, aux ancêtres ainsi que les liens que nous entretenons les uns envers les autres. Un rendez-vous nécessaire entremêlant cultures et histoire souvent méconnue.</p>\n",
+    "correct_index": 0,
+    "correct_text": "C'est un évènement inédit."
+  },
+  {
+    "number": 30,
+    "prompt": "30.Cette exposition vise…",
+    "passage": "L’EXPOSITION ILS EN PARLENT DEVENEZ MEMBRE Première exposition sur l’art autochtone canadien à circuler sur la scène internationale, Premiers jours. Œuvres autochtones de la Collection McMichael d’art canadien sera présentée en exclusivité québécoise au MNBAQ. Orchestrée par la Collection McMichael d’art canadien, en collaboration avec des intervenantes et des intervenants autochtones – spécialistes universitaires et artistes vivants, l’exposition rassemble des éléments d’art historique ainsi que des œuvres contemporaines en provenance de tout le territoire canadien. La diversité et la vitalité de l’art autochtone au Canada Premiers jours permettra au public d’apprécier un riche panorama de près de 200 ans de création avec des objets allant des insignes de cérémonie du 18º siècle aux œuvres des artistes actuels, en passant par le travail des artistes avant-gardistes des années 1960, 1970 et 1980. L’exposition comprendra également des acquisitions récentes. Cette exposition majeure explorera également notre relation à la terre, aux ancêtres ainsi que les liens que nous entretenons les uns envers les autres. Un rendez-vous nécessaire entremêlant cultures et histoire souvent méconnue.",
+    "passageHtml": "<p>L’EXPOSITION<br>\nILS EN PARLENT<br>\nDEVENEZ MEMBRE</p>\n<p>Première exposition sur l’art autochtone canadien à circuler sur la scène internationale, Premiers jours. Œuvres autochtones de la Collection McMichael d’art canadien sera présentée en exclusivité québécoise au MNBAQ. Orchestrée par la Collection McMichael d’art canadien, en collaboration avec des intervenantes et des intervenants autochtones – spécialistes universitaires et artistes vivants, l’exposition rassemble des éléments d’art historique ainsi que des œuvres contemporaines en provenance de tout le territoire canadien.</p>\n<p>La diversité et la vitalité de l’art autochtone au Canada</p>\n<p>Premiers jours permettra au public d’apprécier un riche panorama de près de 200 ans de création avec des objets allant des insignes de cérémonie du 18º siècle aux œuvres des artistes actuels, en passant par le travail des artistes avant-gardistes des années 1960, 1970 et 1980. L’exposition comprendra également des acquisitions récentes.</p>\n<p>Cette exposition majeure explorera également notre relation à la terre, aux ancêtres ainsi que les liens que nous entretenons les uns envers les autres. Un rendez-vous nécessaire entremêlant cultures et histoire souvent méconnue.</p>\n",
+    "options": [
+      "Uniquement à démocratiser la pratique de l'art contemporain.",
+      "Principalement à promouvoir les artistes contemporains.",
+      "Uniquement la commercialisation des objets d'art.",
+      "Entre autres, la reconnaissance du patrimoine historique."
+    ],
+    "correctIndex": 3,
+    "explanation": "L'exposition vise non seulement à montrer des œuvres contemporaines, mais aussi à mettre en valeur un large éventail de créations artistiques, incluant des objets historiques, dans le but de reconnaître et de valoriser le patrimoine historique et culturel autochtone.",
+    "passage_html": "<p>L’EXPOSITION<br>\nILS EN PARLENT<br>\nDEVENEZ MEMBRE</p>\n<p>Première exposition sur l’art autochtone canadien à circuler sur la scène internationale, Premiers jours. Œuvres autochtones de la Collection McMichael d’art canadien sera présentée en exclusivité québécoise au MNBAQ. Orchestrée par la Collection McMichael d’art canadien, en collaboration avec des intervenantes et des intervenants autochtones – spécialistes universitaires et artistes vivants, l’exposition rassemble des éléments d’art historique ainsi que des œuvres contemporaines en provenance de tout le territoire canadien.</p>\n<p>La diversité et la vitalité de l’art autochtone au Canada</p>\n<p>Premiers jours permettra au public d’apprécier un riche panorama de près de 200 ans de création avec des objets allant des insignes de cérémonie du 18º siècle aux œuvres des artistes actuels, en passant par le travail des artistes avant-gardistes des années 1960, 1970 et 1980. L’exposition comprendra également des acquisitions récentes.</p>\n<p>Cette exposition majeure explorera également notre relation à la terre, aux ancêtres ainsi que les liens que nous entretenons les uns envers les autres. Un rendez-vous nécessaire entremêlant cultures et histoire souvent méconnue.</p>\n",
+    "correct_index": 3,
+    "correct_text": "Entre autres, la reconnaissance du patrimoine historique."
+  },
+  {
+    "number": 31,
+    "prompt": "31.Cette infrastructure…",
+    "passage": "Hôtellerie Cachou Hébergement temporaire Pour les familles habitant à 55 km et moins de Montréal, l’Hôtellerie Chez Cachou héberge selon les disponibilités et les priorités établies par l’établissement: • Les mamans qui allaitent et dont le bébé est hospitalisé en pouponnière ou en néonatalogie; • Les parents dont le bébé est hospitalisé au département de néonatalogie; • Les parents d’un patient hospitalisé ne pouvant résider dans la chambre de celui-ci. Seuls les parents des enfants hospitalisés sont admis à l’Hôtellerie Chez Cachou. Les frais sont de 15 $ par nuit. La location d’une chambre est sujette à l’approbation au préalable du service de l’admission. Trousses pour les parents Les trousses d’hygiène personnelle remises aux familles qui séjournent à l’Hôtellerie Cachou sont une gracieuseté du Groupe Jean Coutu.",
+    "passageHtml": "<p>Hôtellerie Cachou<br>\nHébergement temporaire</p>\n<p>Pour les familles habitant à 55 km et moins de Montréal, l’Hôtellerie Chez Cachou héberge selon les disponibilités et les priorités établies par l’établissement:<br>\n• Les mamans qui allaitent et dont le bébé est hospitalisé en pouponnière ou en néonatalogie;<br>\n• Les parents dont le bébé est hospitalisé au département de néonatalogie;<br>\n• Les parents d’un patient hospitalisé ne pouvant résider dans la chambre de celui-ci.</p>\n<p>Seuls les parents des enfants hospitalisés sont admis à l’Hôtellerie Chez Cachou.</p>\n<p>Les frais sont de 15 $ par nuit.</p>\n<p>La location d’une chambre est sujette à l’approbation au préalable du service de l’admission.</p>\n<p>Trousses pour les parents</p>\n<p>Les trousses d’hygiène personnelle remises aux familles qui séjournent à l’Hôtellerie Cachou sont une gracieuseté du Groupe Jean Coutu.</p>\n",
+    "options": [
+      "A pour vocation l'hébergement des patients.",
+      "Héberge les parents des patients moyennant des frais.",
+      "Fournit des soins de santé aux enfants à moindre coût.",
+      "Assure l'hospitalisation des patients limités financièrement."
+    ],
+    "correctIndex": 1,
+    "explanation": "L'Hôtellerie Cachou héberge les parents des patients, en particulier ceux dont les enfants sont hospitalisés, moyennant des frais de 15 $ par nuit.",
+    "passage_html": "<p>Hôtellerie Cachou<br>\nHébergement temporaire</p>\n<p>Pour les familles habitant à 55 km et moins de Montréal, l’Hôtellerie Chez Cachou héberge selon les disponibilités et les priorités établies par l’établissement:<br>\n• Les mamans qui allaitent et dont le bébé est hospitalisé en pouponnière ou en néonatalogie;<br>\n• Les parents dont le bébé est hospitalisé au département de néonatalogie;<br>\n• Les parents d’un patient hospitalisé ne pouvant résider dans la chambre de celui-ci.</p>\n<p>Seuls les parents des enfants hospitalisés sont admis à l’Hôtellerie Chez Cachou.</p>\n<p>Les frais sont de 15 $ par nuit.</p>\n<p>La location d’une chambre est sujette à l’approbation au préalable du service de l’admission.</p>\n<p>Trousses pour les parents</p>\n<p>Les trousses d’hygiène personnelle remises aux familles qui séjournent à l’Hôtellerie Cachou sont une gracieuseté du Groupe Jean Coutu.</p>\n",
+    "correct_index": 1,
+    "correct_text": "Héberge les parents des patients moyennant des frais."
+  },
+  {
+    "number": 32,
+    "prompt": "32.Il faut obtenir l’aval du service compétent pour…",
+    "passage": "Hôtellerie Cachou Hébergement temporaire Pour les familles habitant à 55 km et moins de Montréal, l’Hôtellerie Chez Cachou héberge selon les disponibilités et les priorités établies par l’établissement: • Les mamans qui allaitent et dont le bébé est hospitalisé en pouponnière ou en néonatalogie; • Les parents dont le bébé est hospitalisé au département de néonatalogie; • Les parents d’un patient hospitalisé ne pouvant résider dans la chambre de celui-ci. Seuls les parents des enfants hospitalisés sont admis à l’Hôtellerie Chez Cachou. Les frais sont de 15 $ par nuit. La location d’une chambre est sujette à l’approbation au préalable du service de l’admission. Trousses pour les parents Les trousses d’hygiène personnelle remises aux familles qui séjournent à l’Hôtellerie Cachou sont une gracieuseté du Groupe Jean Coutu.",
+    "passageHtml": "<p>Hôtellerie Cachou<br>\nHébergement temporaire</p>\n<p>Pour les familles habitant à 55 km et moins de Montréal, l’Hôtellerie Chez Cachou héberge selon les disponibilités et les priorités établies par l’établissement:<br>\n• Les mamans qui allaitent et dont le bébé est hospitalisé en pouponnière ou en néonatalogie;<br>\n• Les parents dont le bébé est hospitalisé au département de néonatalogie;<br>\n• Les parents d’un patient hospitalisé ne pouvant résider dans la chambre de celui-ci.</p>\n<p>Seuls les parents des enfants hospitalisés sont admis à l’Hôtellerie Chez Cachou.</p>\n<p>Les frais sont de 15 $ par nuit.</p>\n<p>La location d’une chambre est sujette à l’approbation au préalable du service de l’admission.</p>\n<p>Trousses pour les parents</p>\n<p>Les trousses d’hygiène personnelle remises aux familles qui séjournent à l’Hôtellerie Cachou sont une gracieuseté du Groupe Jean Coutu.</p>\n",
+    "options": [
+      "Obtenir un traitement.",
+      "Bénéficier d'un rabais.",
+      "Interner son enfant.",
+      "Occuper un lit."
+    ],
+    "correctIndex": 3,
+    "explanation": "La location d'une chambre à l'Hôtellerie Cachou est sujette à l'approbation préalable du service d'admission, c'est-à-dire pour occuper un lit.",
+    "passage_html": "<p>Hôtellerie Cachou<br>\nHébergement temporaire</p>\n<p>Pour les familles habitant à 55 km et moins de Montréal, l’Hôtellerie Chez Cachou héberge selon les disponibilités et les priorités établies par l’établissement:<br>\n• Les mamans qui allaitent et dont le bébé est hospitalisé en pouponnière ou en néonatalogie;<br>\n• Les parents dont le bébé est hospitalisé au département de néonatalogie;<br>\n• Les parents d’un patient hospitalisé ne pouvant résider dans la chambre de celui-ci.</p>\n<p>Seuls les parents des enfants hospitalisés sont admis à l’Hôtellerie Chez Cachou.</p>\n<p>Les frais sont de 15 $ par nuit.</p>\n<p>La location d’une chambre est sujette à l’approbation au préalable du service de l’admission.</p>\n<p>Trousses pour les parents</p>\n<p>Les trousses d’hygiène personnelle remises aux familles qui séjournent à l’Hôtellerie Cachou sont une gracieuseté du Groupe Jean Coutu.</p>\n",
+    "correct_index": 3,
+    "correct_text": "Occuper un lit."
+  },
+  {
+    "number": 33,
+    "prompt": "33.Les villes organisant les jeux olympiques…",
+    "passage": "Cachez ces pauvres qui gâchent les JO ! En temps normal, on compte un peu moins de 4 000 sans-abris dans les rues parisiennes. Les pouvoirs publics offrent des solutions, souvent d’urgence et trop peu nombreuses malheureusement. Mais grâce au soutien de nombreuses associations, beaucoup sont nourris, soignés, vêtus… mais tout le monde ne peut pas être logé. À l’approche des Jeux olympiques, que faire de ces pauvres qui risqueraient de gâcher les selfies des touristes ? La solution pourrait être de les loger évidemment. En plus d’aider des gens à sortir de la grande précarité, on viderait ainsi les rues de ces tentes disgracieuses – et au passage on économiserait de l’argent. Mais les autorités, à tous les niveaux et depuis des années, en ont décidé autrement. Leur alternative: cachons-les! D’après le collectif le Revers de la médaille, groupement de plusieurs dizaines d’associations, le « nettoyage social » a commencé il y a plus d’un an. Leur recensement montre en effet que les expulsions ont augmenté de presque 40%. Les contrôles de police se sont aussi considérablement intensifiés à l’encontre des squats et camps informels de réfugiés mais également des travailleuses du sexe. (…) Certes, l’Etat a créé dix « sas régionaux » d’une cinquantaine de places chacun pour soutenir la capitale en accueillant une partie des sans- abris en province… Mais à ce jour, on estime que ce sont plus de 12 000 personnes qui ont été expulsées d’Ile-de-France ! De plus, ce sont des structures d’urgence où la prise en charge ne dure que trois semaines. Comment imaginer que celles-ci pourraient accueillir un afflux soudain aussi important? (…)",
+    "passageHtml": "<p>Cachez ces pauvres qui gâchent les JO !</p>\n<p>En temps normal, on compte un peu moins de 4 000 sans-abris dans les rues parisiennes. Les pouvoirs publics offrent des solutions, souvent d’urgence et trop peu nombreuses malheureusement. Mais grâce au soutien de nombreuses associations, beaucoup sont nourris, soignés, vêtus… mais tout le monde ne peut pas être logé. À l’approche des Jeux olympiques, que faire de ces pauvres qui risqueraient de gâcher les selfies des touristes ?</p>\n<p>La solution pourrait être de les loger évidemment. En plus d’aider des gens à sortir de la grande précarité, on viderait ainsi les rues de ces tentes disgracieuses – et au passage on économiserait de l’argent. Mais les autorités, à tous les niveaux et depuis des années, en ont décidé autrement. Leur alternative: cachons-les!</p>\n<p>D’après le collectif le Revers de la médaille, groupement de plusieurs dizaines d’associations, le « nettoyage social » a commencé il y a plus d’un an. Leur recensement montre en effet que les expulsions ont augmenté de presque 40%. Les contrôles de police se sont aussi considérablement intensifiés à l’encontre des squats et camps informels de réfugiés mais également des travailleuses du sexe. (…)</p>\n<p>Certes, l’Etat a créé dix « sas régionaux » d’une cinquantaine de places chacun pour soutenir la capitale en accueillant une partie des sans- abris en province… Mais à ce jour, on estime que ce sont plus de 12 000 personnes qui ont été expulsées d’Ile-de-France ! De plus, ce sont des structures d’urgence où la prise en charge ne dure que trois semaines. Comment imaginer que celles-ci pourraient accueillir un afflux soudain aussi important? (…)</p>\n",
+    "options": [
+      "S'attèlent à infester l'espace public.",
+      "Mettent des logements permanents à la disposition des sans-abris.",
+      "Rechignent à expulser les sans-abris de l'espace public.",
+      "Invisibilisent les indésirables."
+    ],
+    "correctIndex": 3,
+    "explanation": "L'article critique le traitement des sans-abris à l'approche des JO et indique que les autorités choisissent de \"cacher\" les sans-abris plutôt que de les loger, en les expulsant et en invisibilisant leur présence.",
+    "passage_html": "<p>Cachez ces pauvres qui gâchent les JO !</p>\n<p>En temps normal, on compte un peu moins de 4 000 sans-abris dans les rues parisiennes. Les pouvoirs publics offrent des solutions, souvent d’urgence et trop peu nombreuses malheureusement. Mais grâce au soutien de nombreuses associations, beaucoup sont nourris, soignés, vêtus… mais tout le monde ne peut pas être logé. À l’approche des Jeux olympiques, que faire de ces pauvres qui risqueraient de gâcher les selfies des touristes ?</p>\n<p>La solution pourrait être de les loger évidemment. En plus d’aider des gens à sortir de la grande précarité, on viderait ainsi les rues de ces tentes disgracieuses – et au passage on économiserait de l’argent. Mais les autorités, à tous les niveaux et depuis des années, en ont décidé autrement. Leur alternative: cachons-les!</p>\n<p>D’après le collectif le Revers de la médaille, groupement de plusieurs dizaines d’associations, le « nettoyage social » a commencé il y a plus d’un an. Leur recensement montre en effet que les expulsions ont augmenté de presque 40%. Les contrôles de police se sont aussi considérablement intensifiés à l’encontre des squats et camps informels de réfugiés mais également des travailleuses du sexe. (…)</p>\n<p>Certes, l’Etat a créé dix « sas régionaux » d’une cinquantaine de places chacun pour soutenir la capitale en accueillant une partie des sans- abris en province… Mais à ce jour, on estime que ce sont plus de 12 000 personnes qui ont été expulsées d’Ile-de-France ! De plus, ce sont des structures d’urgence où la prise en charge ne dure que trois semaines. Comment imaginer que celles-ci pourraient accueillir un afflux soudain aussi important? (…)</p>\n",
+    "correct_index": 3,
+    "correct_text": "Invisibilisent les indésirables."
+  },
+  {
+    "number": 34,
+    "prompt": "34.L’auteur…",
+    "passage": "Cachez ces pauvres qui gâchent les JO ! En temps normal, on compte un peu moins de 4 000 sans-abris dans les rues parisiennes. Les pouvoirs publics offrent des solutions, souvent d’urgence et trop peu nombreuses malheureusement. Mais grâce au soutien de nombreuses associations, beaucoup sont nourris, soignés, vêtus… mais tout le monde ne peut pas être logé. À l’approche des Jeux olympiques, que faire de ces pauvres qui risqueraient de gâcher les selfies des touristes ? La solution pourrait être de les loger évidemment. En plus d’aider des gens à sortir de la grande précarité, on viderait ainsi les rues de ces tentes disgracieuses – et au passage on économiserait de l’argent. Mais les autorités, à tous les niveaux et depuis des années, en ont décidé autrement. Leur alternative: cachons-les! D’après le collectif le Revers de la médaille, groupement de plusieurs dizaines d’associations, le « nettoyage social » a commencé il y a plus d’un an. Leur recensement montre en effet que les expulsions ont augmenté de presque 40%. Les contrôles de police se sont aussi considérablement intensifiés à l’encontre des squats et camps informels de réfugiés mais également des travailleuses du sexe. (…) Certes, l’Etat a créé dix « sas régionaux » d’une cinquantaine de places chacun pour soutenir la capitale en accueillant une partie des sans- abris en province… Mais à ce jour, on estime que ce sont plus de 12 000 personnes qui ont été expulsées d’Ile-de-France ! De plus, ce sont des structures d’urgence où la prise en charge ne dure que trois semaines. Comment imaginer que celles-ci pourraient accueillir un afflux soudain aussi important? (…)",
+    "passageHtml": "<p>Cachez ces pauvres qui gâchent les JO !</p>\n<p>En temps normal, on compte un peu moins de 4 000 sans-abris dans les rues parisiennes. Les pouvoirs publics offrent des solutions, souvent d’urgence et trop peu nombreuses malheureusement. Mais grâce au soutien de nombreuses associations, beaucoup sont nourris, soignés, vêtus… mais tout le monde ne peut pas être logé. À l’approche des Jeux olympiques, que faire de ces pauvres qui risqueraient de gâcher les selfies des touristes ?</p>\n<p>La solution pourrait être de les loger évidemment. En plus d’aider des gens à sortir de la grande précarité, on viderait ainsi les rues de ces tentes disgracieuses – et au passage on économiserait de l’argent. Mais les autorités, à tous les niveaux et depuis des années, en ont décidé autrement. Leur alternative: cachons-les!</p>\n<p>D’après le collectif le Revers de la médaille, groupement de plusieurs dizaines d’associations, le « nettoyage social » a commencé il y a plus d’un an. Leur recensement montre en effet que les expulsions ont augmenté de presque 40%. Les contrôles de police se sont aussi considérablement intensifiés à l’encontre des squats et camps informels de réfugiés mais également des travailleuses du sexe. (…)</p>\n<p>Certes, l’Etat a créé dix « sas régionaux » d’une cinquantaine de places chacun pour soutenir la capitale en accueillant une partie des sans- abris en province… Mais à ce jour, on estime que ce sont plus de 12 000 personnes qui ont été expulsées d’Ile-de-France ! De plus, ce sont des structures d’urgence où la prise en charge ne dure que trois semaines. Comment imaginer que celles-ci pourraient accueillir un afflux soudain aussi important? (…)</p>\n",
+    "options": [
+      "Décrie l'éviction des sans-abris de l'espace public.",
+      "Trouve que les sans-abris devraient être intégrés à la fête.",
+      "Soutient que les politiques de dispersion éloignent de l'accompagnement social.",
+      "Trouve pragmatiques, les moyens mis en œuvre pour étouffer la présence des sans-abris."
+    ],
+    "correctIndex": 0,
+    "explanation": "L'auteur dénonce l'éviction des sans-abris de l'espace public, soulignant que les expulsions et les mesures prises pour les \"cacher\" sont des actions négatives.",
+    "passage_html": "<p>Cachez ces pauvres qui gâchent les JO !</p>\n<p>En temps normal, on compte un peu moins de 4 000 sans-abris dans les rues parisiennes. Les pouvoirs publics offrent des solutions, souvent d’urgence et trop peu nombreuses malheureusement. Mais grâce au soutien de nombreuses associations, beaucoup sont nourris, soignés, vêtus… mais tout le monde ne peut pas être logé. À l’approche des Jeux olympiques, que faire de ces pauvres qui risqueraient de gâcher les selfies des touristes ?</p>\n<p>La solution pourrait être de les loger évidemment. En plus d’aider des gens à sortir de la grande précarité, on viderait ainsi les rues de ces tentes disgracieuses – et au passage on économiserait de l’argent. Mais les autorités, à tous les niveaux et depuis des années, en ont décidé autrement. Leur alternative: cachons-les!</p>\n<p>D’après le collectif le Revers de la médaille, groupement de plusieurs dizaines d’associations, le « nettoyage social » a commencé il y a plus d’un an. Leur recensement montre en effet que les expulsions ont augmenté de presque 40%. Les contrôles de police se sont aussi considérablement intensifiés à l’encontre des squats et camps informels de réfugiés mais également des travailleuses du sexe. (…)</p>\n<p>Certes, l’Etat a créé dix « sas régionaux » d’une cinquantaine de places chacun pour soutenir la capitale en accueillant une partie des sans- abris en province… Mais à ce jour, on estime que ce sont plus de 12 000 personnes qui ont été expulsées d’Ile-de-France ! De plus, ce sont des structures d’urgence où la prise en charge ne dure que trois semaines. Comment imaginer que celles-ci pourraient accueillir un afflux soudain aussi important? (…)</p>\n",
+    "correct_index": 0,
+    "correct_text": "Décrie l'éviction des sans-abris de l'espace public."
+  },
+  {
+    "number": 35,
+    "prompt": "35.Quelle remarque est faite concernant l’évolution du mariage ?",
+    "passage": "Au cours des dernières années, le débat sur la reproduction sociale des élites s’est cristallisé autour de ce que Pierre Bourdieu appelait l’habitus, c’est-à-dire la captation par la bourgeoisie d’usages, barrières à l’entrée de classe. Plus récemment, Thomas Piketty mettait en évidence dans Le Capital au XXIe siècle le poids de l’héritage dans la transmission des inégalités intergénérationnelles. Néanmoins, un nouveau front encore peu défriché commence à nourrir ce débat outre-Atlantique : l’endogamie matrimoniale. Le mariage s’impose aujourd’hui comme une sanctuarisation de la position sociale. Selon un rapport de l’OCDE de 2011, 40% des couples mariés ont un niveau de rémunération comparable, alors qu’ils n’étaient que 33% il y a vingt ans. Parmi ces 40%, deux tiers des couples ont le même niveau d’éducation. Dans un essai très remarqué paru en 2012, l’économiste conservateur Charles Murray pointait qu’entre 1960 et 2005, la part des hommes diplômés du supérieur se mariant à des femmes, elles aussi, diplômées du supérieur a doublé, passant de 25 à 48 %. (…) L’inflation des frais de scolarité des établissements dans l’enseignement supérieur et leur fermeture aux milieux modestes a renforcé l’endogamie, étant donné leur importance en tant que lieux de rencontres. Enfin, les effets spatiaux de l’économie numérique, ont poussé à la concentration des personnes les plus diplômées dans les hypercentres des métropoles, accroissant les opportunités de rencontres endogamiques (…) Cette tendance renforce le phénomène de sécession des élites, dont l’extraction progressive du reste de la population nourrit les passions délétères, et mine toujours un peu plus la cohésion du corps social. Extrait de Libération",
+    "passageHtml": "<p>Au cours des dernières années, le débat sur la reproduction sociale des élites s’est cristallisé autour de ce que Pierre Bourdieu appelait l’habitus, c’est-à-dire la captation par la bourgeoisie d’usages, barrières à l’entrée de classe. Plus récemment, Thomas Piketty mettait en évidence dans Le Capital au XXIe siècle le poids de l’héritage dans la transmission des inégalités intergénérationnelles. Néanmoins, un nouveau front encore peu défriché commence à nourrir ce débat outre-Atlantique : l’endogamie matrimoniale.</p>\n<p>Le mariage s’impose aujourd’hui comme une sanctuarisation de la position sociale. Selon un rapport de l’OCDE de 2011, 40% des couples mariés ont un niveau de rémunération comparable, alors qu’ils n’étaient que 33% il y a vingt ans. Parmi ces 40%, deux tiers des couples ont le même niveau d’éducation. Dans un essai très remarqué paru en 2012, l’économiste conservateur Charles Murray pointait qu’entre 1960 et 2005, la part des hommes diplômés du supérieur se mariant à des femmes, elles aussi, diplômées du supérieur a doublé, passant de 25 à 48 %. (…)</p>\n<p>L’inflation des frais de scolarité des établissements dans l’enseignement supérieur et leur fermeture aux milieux modestes a renforcé l’endogamie, étant donné leur importance en tant que lieux de rencontres. Enfin, les effets spatiaux de l’économie numérique, ont poussé à la concentration des personnes les plus diplômées dans les hypercentres des métropoles, accroissant les opportunités de rencontres endogamiques (…)</p>\n<p>Cette tendance renforce le phénomène de sécession des élites, dont l’extraction progressive du reste de la population nourrit les passions délétères, et mine toujours un peu plus la cohésion du corps social.</p>\n<p>Extrait de Libération</p>\n",
+    "options": [
+      "L'affaiblissement du nombre de mariages.",
+      "Les femmes diplômées se mettent davantage en ménage.",
+      "La tendance à se marier à l'intérieur de son groupe social.",
+      "L'émancipation économique des femmes fragilise le mariage."
+    ],
+    "correctIndex": 2,
+    "explanation": "L'extrait souligne que l'endogamie matrimoniale se renforce, c'est-à-dire que de plus en plus de personnes se marient au sein de leur groupe social ou niveau d'éducation similaire. L'OCDE mentionne que 40% des couples mariés ont un niveau de rémunération comparable et que deux tiers de ces couples ont le même niveau d'éducation. Cela reflète la tendance du mariage comme moyen de sanctuarisation de la position sociale.",
+    "passage_html": "<p>Au cours des dernières années, le débat sur la reproduction sociale des élites s’est cristallisé autour de ce que Pierre Bourdieu appelait l’habitus, c’est-à-dire la captation par la bourgeoisie d’usages, barrières à l’entrée de classe. Plus récemment, Thomas Piketty mettait en évidence dans Le Capital au XXIe siècle le poids de l’héritage dans la transmission des inégalités intergénérationnelles. Néanmoins, un nouveau front encore peu défriché commence à nourrir ce débat outre-Atlantique : l’endogamie matrimoniale.</p>\n<p>Le mariage s’impose aujourd’hui comme une sanctuarisation de la position sociale. Selon un rapport de l’OCDE de 2011, 40% des couples mariés ont un niveau de rémunération comparable, alors qu’ils n’étaient que 33% il y a vingt ans. Parmi ces 40%, deux tiers des couples ont le même niveau d’éducation. Dans un essai très remarqué paru en 2012, l’économiste conservateur Charles Murray pointait qu’entre 1960 et 2005, la part des hommes diplômés du supérieur se mariant à des femmes, elles aussi, diplômées du supérieur a doublé, passant de 25 à 48 %. (…)</p>\n<p>L’inflation des frais de scolarité des établissements dans l’enseignement supérieur et leur fermeture aux milieux modestes a renforcé l’endogamie, étant donné leur importance en tant que lieux de rencontres. Enfin, les effets spatiaux de l’économie numérique, ont poussé à la concentration des personnes les plus diplômées dans les hypercentres des métropoles, accroissant les opportunités de rencontres endogamiques (…)</p>\n<p>Cette tendance renforce le phénomène de sécession des élites, dont l’extraction progressive du reste de la population nourrit les passions délétères, et mine toujours un peu plus la cohésion du corps social.</p>\n<p>Extrait de Libération</p>\n",
+    "correct_index": 2,
+    "correct_text": "La tendance à se marier à l'intérieur de son groupe social."
+  },
+  {
+    "number": 36,
+    "prompt": "36.L’auteur qualifie le mariage de…",
+    "passage": "Au cours des dernières années, le débat sur la reproduction sociale des élites s’est cristallisé autour de ce que Pierre Bourdieu appelait l’habitus, c’est-à-dire la captation par la bourgeoisie d’usages, barrières à l’entrée de classe. Plus récemment, Thomas Piketty mettait en évidence dans Le Capital au XXIe siècle le poids de l’héritage dans la transmission des inégalités intergénérationnelles. Néanmoins, un nouveau front encore peu défriché commence à nourrir ce débat outre-Atlantique : l’endogamie matrimoniale. Le mariage s’impose aujourd’hui comme une sanctuarisation de la position sociale. Selon un rapport de l’OCDE de 2011, 40% des couples mariés ont un niveau de rémunération comparable, alors qu’ils n’étaient que 33% il y a vingt ans. Parmi ces 40%, deux tiers des couples ont le même niveau d’éducation. Dans un essai très remarqué paru en 2012, l’économiste conservateur Charles Murray pointait qu’entre 1960 et 2005, la part des hommes diplômés du supérieur se mariant à des femmes, elles aussi, diplômées du supérieur a doublé, passant de 25 à 48 %. (…) L’inflation des frais de scolarité des établissements dans l’enseignement supérieur et leur fermeture aux milieux modestes a renforcé l’endogamie, étant donné leur importance en tant que lieux de rencontres. Enfin, les effets spatiaux de l’économie numérique, ont poussé à la concentration des personnes les plus diplômées dans les hypercentres des métropoles, accroissant les opportunités de rencontres endogamiques (…) Cette tendance renforce le phénomène de sécession des élites, dont l’extraction progressive du reste de la population nourrit les passions délétères, et mine toujours un peu plus la cohésion du corps social. Extrait de Libération",
+    "passageHtml": "<p>Au cours des dernières années, le débat sur la reproduction sociale des élites s’est cristallisé autour de ce que Pierre Bourdieu appelait l’habitus, c’est-à-dire la captation par la bourgeoisie d’usages, barrières à l’entrée de classe. Plus récemment, Thomas Piketty mettait en évidence dans Le Capital au XXIe siècle le poids de l’héritage dans la transmission des inégalités intergénérationnelles. Néanmoins, un nouveau front encore peu défriché commence à nourrir ce débat outre-Atlantique : l’endogamie matrimoniale.</p>\n<p>Le mariage s’impose aujourd’hui comme une sanctuarisation de la position sociale. Selon un rapport de l’OCDE de 2011, 40% des couples mariés ont un niveau de rémunération comparable, alors qu’ils n’étaient que 33% il y a vingt ans. Parmi ces 40%, deux tiers des couples ont le même niveau d’éducation. Dans un essai très remarqué paru en 2012, l’économiste conservateur Charles Murray pointait qu’entre 1960 et 2005, la part des hommes diplômés du supérieur se mariant à des femmes, elles aussi, diplômées du supérieur a doublé, passant de 25 à 48 %. (…)</p>\n<p>L’inflation des frais de scolarité des établissements dans l’enseignement supérieur et leur fermeture aux milieux modestes a renforcé l’endogamie, étant donné leur importance en tant que lieux de rencontres. Enfin, les effets spatiaux de l’économie numérique, ont poussé à la concentration des personnes les plus diplômées dans les hypercentres des métropoles, accroissant les opportunités de rencontres endogamiques (…)</p>\n<p>Cette tendance renforce le phénomène de sécession des élites, dont l’extraction progressive du reste de la population nourrit les passions délétères, et mine toujours un peu plus la cohésion du corps social.</p>\n<p>Extrait de Libération</p>\n",
+    "options": [
+      "Marqueur des inégalités sociales.",
+      "Union légitime de deux personnes.",
+      "Lien sacré pour la fondation de la famille.",
+      "Facteur renforçant la cohésion du corps social."
+    ],
+    "correctIndex": 0,
+    "explanation": "L'auteur décrit le mariage comme un phénomène qui renforce la reproduction sociale des élites, contribuant à la sécession des classes sociales. Il met en évidence comment l'endogamie et les barrières sociales dans l'éducation et l'économie agissent pour maintenir les élites séparées du reste de la population, accentuant ainsi les inégalités sociales.",
+    "passage_html": "<p>Au cours des dernières années, le débat sur la reproduction sociale des élites s’est cristallisé autour de ce que Pierre Bourdieu appelait l’habitus, c’est-à-dire la captation par la bourgeoisie d’usages, barrières à l’entrée de classe. Plus récemment, Thomas Piketty mettait en évidence dans Le Capital au XXIe siècle le poids de l’héritage dans la transmission des inégalités intergénérationnelles. Néanmoins, un nouveau front encore peu défriché commence à nourrir ce débat outre-Atlantique : l’endogamie matrimoniale.</p>\n<p>Le mariage s’impose aujourd’hui comme une sanctuarisation de la position sociale. Selon un rapport de l’OCDE de 2011, 40% des couples mariés ont un niveau de rémunération comparable, alors qu’ils n’étaient que 33% il y a vingt ans. Parmi ces 40%, deux tiers des couples ont le même niveau d’éducation. Dans un essai très remarqué paru en 2012, l’économiste conservateur Charles Murray pointait qu’entre 1960 et 2005, la part des hommes diplômés du supérieur se mariant à des femmes, elles aussi, diplômées du supérieur a doublé, passant de 25 à 48 %. (…)</p>\n<p>L’inflation des frais de scolarité des établissements dans l’enseignement supérieur et leur fermeture aux milieux modestes a renforcé l’endogamie, étant donné leur importance en tant que lieux de rencontres. Enfin, les effets spatiaux de l’économie numérique, ont poussé à la concentration des personnes les plus diplômées dans les hypercentres des métropoles, accroissant les opportunités de rencontres endogamiques (…)</p>\n<p>Cette tendance renforce le phénomène de sécession des élites, dont l’extraction progressive du reste de la population nourrit les passions délétères, et mine toujours un peu plus la cohésion du corps social.</p>\n<p>Extrait de Libération</p>\n",
+    "correct_index": 0,
+    "correct_text": "Marqueur des inégalités sociales."
+  },
+  {
+    "number": 37,
+    "prompt": "37.L’auteur de cet article s’insurge contre…",
+    "passage": "Les prisons débordent… La délinquance n’explose pas et pourtant le gouvernement ne cesse de renforcer les peines passibles d’emprisonnement, ce qui a entraîné une augmentation d’un tiers du nombre de détenus depuis quatre ans. Une politique inhumaine, s’insurge Prune Missoffe, responsable du plaidoyer de l’Observatoire international des prisons. << Plus vite, plus haut, plus fort. >> Cette devise olympique n’est plus circonscrite au champ sportif, car elle semble reprise de manière dramatique par les institutions répressives, sous la forme de << Plus d'enfermement, plus de surpopulation, plus d'indignité ». (...) Concrètement, cela signifie que toujours plus de personnes sont soumises à des traitements inhumains ou dégradants, ou qu'elles y sont soumises pour une durée plus longue. Car loin des clichés trop souvent relayés de personnes « logées, nourries, blanchies » en prison, les conditions de détention sont majoritairement indignes. (...). L'augmentation continue du nombre de personnes détenues aggrave de fait une surpopulation carcérale devenue endémique. (...) La construction de nouvelles places de prison n'y fera rien: le parc pénitentiaire n'a jamais été aussi vaste, et la surpopulation carcérale n'a jamais été aussi grave. Pour une raison, somme toute, assez logique: tant que les causes de l'augmentation du nombre de personnes détenues seront ignorées, cela reviendra à mettre un pansement sur une plaie béante. Ces causes sont pourtant largement identifiées. La surincarcération est la conséquence directe de politiques judiciaires de plus en plus répressives. Le nombre de comportements passibles d'emprisonnement, la durée des peines encourues et le nombre de peines fermes prononcées ne cessent d'augmenter. Résultat, en quarante ans, le nombre de personnes détenues pour 100 000 habitants a doublé. Sans corrélation avec l'évolution de la délinquance. Extrait de Libération",
+    "passageHtml": "<p>Les prisons débordent…</p>\n<p>La délinquance n’explose pas et pourtant le gouvernement ne cesse de renforcer les peines passibles d’emprisonnement, ce qui a entraîné une augmentation d’un tiers du nombre de détenus depuis quatre ans. Une politique inhumaine, s’insurge Prune Missoffe, responsable du plaidoyer de l’Observatoire international des prisons.</p>\n<p>&lt;&lt; Plus vite, plus haut, plus fort. &gt;&gt; Cette devise olympique n’est plus circonscrite au champ sportif, car elle semble reprise de manière dramatique par les institutions répressives, sous la forme de &lt;&lt; Plus d'enfermement, plus de surpopulation, plus d'indignité ». (...)\n\nConcrètement, cela signifie que toujours plus de personnes sont soumises à des traitements inhumains ou dégradants, ou qu'elles y sont soumises pour une durée plus longue. Car loin des clichés trop souvent relayés de personnes « logées, nourries, blanchies » en prison, les conditions de détention sont majoritairement indignes. (...). L'augmentation continue du nombre de personnes détenues aggrave de fait une surpopulation carcérale devenue endémique. (...)\n\nLa construction de nouvelles places de prison n'y fera rien: le parc pénitentiaire n'a jamais été aussi vaste, et la surpopulation carcérale n'a jamais été aussi grave. Pour une raison, somme toute, assez logique: tant que les causes de l'augmentation du nombre de personnes détenues seront ignorées, cela reviendra à mettre un pansement sur une plaie béante.\n\nCes causes sont pourtant largement identifiées. La surincarcération est la conséquence directe de politiques judiciaires de plus en plus répressives. Le nombre de comportements passibles d'emprisonnement, la durée des peines encourues et le nombre de peines fermes prononcées ne cessent d'augmenter. Résultat, en quarante ans, le nombre de personnes détenues pour 100 000 habitants a doublé. Sans corrélation avec l'évolution de la délinquance.\n\nExtrait de Libération\n\n</p>\n",
+    "options": [
+      "La montée croissante de l'insécurité.",
+      "Le laxisme des pouvoirs publics face à la délinquance.",
+      "La multiplication des établissements carcéraux.",
+      "La multiplication du nombre d'incarcérations."
+    ],
+    "correctIndex": 3,
+    "explanation": "L'article met en évidence la critique de l'augmentation du nombre de détenus et l'impact des politiques répressives, notamment l'augmentation des peines et du nombre d'incarcérations, sans lien avec l'évolution de la délinquance. L'auteur dénonce les effets de cette politique, notamment la surpopulation carcérale et les conditions de détention inhumaines, plutôt que de se concentrer sur l'augmentation des prisons en soi. Cela pointe donc vers la critique de l'augmentation du nombre d'incarcérations, qui est la conséquence directe des politiques répressives.",
+    "passage_html": "<p>Les prisons débordent…</p>\n<p>La délinquance n’explose pas et pourtant le gouvernement ne cesse de renforcer les peines passibles d’emprisonnement, ce qui a entraîné une augmentation d’un tiers du nombre de détenus depuis quatre ans. Une politique inhumaine, s’insurge Prune Missoffe, responsable du plaidoyer de l’Observatoire international des prisons.</p>\n<p>&lt;&lt; Plus vite, plus haut, plus fort. &gt;&gt; Cette devise olympique n’est plus circonscrite au champ sportif, car elle semble reprise de manière dramatique par les institutions répressives, sous la forme de &lt;&lt; Plus d'enfermement, plus de surpopulation, plus d'indignité ». (...)\n\nConcrètement, cela signifie que toujours plus de personnes sont soumises à des traitements inhumains ou dégradants, ou qu'elles y sont soumises pour une durée plus longue. Car loin des clichés trop souvent relayés de personnes « logées, nourries, blanchies » en prison, les conditions de détention sont majoritairement indignes. (...). L'augmentation continue du nombre de personnes détenues aggrave de fait une surpopulation carcérale devenue endémique. (...)\n\nLa construction de nouvelles places de prison n'y fera rien: le parc pénitentiaire n'a jamais été aussi vaste, et la surpopulation carcérale n'a jamais été aussi grave. Pour une raison, somme toute, assez logique: tant que les causes de l'augmentation du nombre de personnes détenues seront ignorées, cela reviendra à mettre un pansement sur une plaie béante.\n\nCes causes sont pourtant largement identifiées. La surincarcération est la conséquence directe de politiques judiciaires de plus en plus répressives. Le nombre de comportements passibles d'emprisonnement, la durée des peines encourues et le nombre de peines fermes prononcées ne cessent d'augmenter. Résultat, en quarante ans, le nombre de personnes détenues pour 100 000 habitants a doublé. Sans corrélation avec l'évolution de la délinquance.\n\nExtrait de Libération\n\n</p>\n",
+    "correct_index": 3,
+    "correct_text": "La multiplication du nombre d'incarcérations."
+  },
+  {
+    "number": 38,
+    "prompt": "38.L’explosion du taux d’occupation des prisons est due à…",
+    "passage": "Les prisons débordent… La délinquance n’explose pas et pourtant le gouvernement ne cesse de renforcer les peines passibles d’emprisonnement, ce qui a entraîné une augmentation d’un tiers du nombre de détenus depuis quatre ans. Une politique inhumaine, s’insurge Prune Missoffe, responsable du plaidoyer de l’Observatoire international des prisons. << Plus vite, plus haut, plus fort. >> Cette devise olympique n’est plus circonscrite au champ sportif, car elle semble reprise de manière dramatique par les institutions répressives, sous la forme de << Plus d'enfermement, plus de surpopulation, plus d'indignité ». (...) Concrètement, cela signifie que toujours plus de personnes sont soumises à des traitements inhumains ou dégradants, ou qu'elles y sont soumises pour une durée plus longue. Car loin des clichés trop souvent relayés de personnes « logées, nourries, blanchies » en prison, les conditions de détention sont majoritairement indignes. (...). L'augmentation continue du nombre de personnes détenues aggrave de fait une surpopulation carcérale devenue endémique. (...) La construction de nouvelles places de prison n'y fera rien: le parc pénitentiaire n'a jamais été aussi vaste, et la surpopulation carcérale n'a jamais été aussi grave. Pour une raison, somme toute, assez logique: tant que les causes de l'augmentation du nombre de personnes détenues seront ignorées, cela reviendra à mettre un pansement sur une plaie béante. Ces causes sont pourtant largement identifiées. La surincarcération est la conséquence directe de politiques judiciaires de plus en plus répressives. Le nombre de comportements passibles d'emprisonnement, la durée des peines encourues et le nombre de peines fermes prononcées ne cessent d'augmenter. Résultat, en quarante ans, le nombre de personnes détenues pour 100 000 habitants a doublé. Sans corrélation avec l'évolution de la délinquance. Extrait de Libération",
+    "passageHtml": "<p>Les prisons débordent…</p>\n<p>La délinquance n’explose pas et pourtant le gouvernement ne cesse de renforcer les peines passibles d’emprisonnement, ce qui a entraîné une augmentation d’un tiers du nombre de détenus depuis quatre ans. Une politique inhumaine, s’insurge Prune Missoffe, responsable du plaidoyer de l’Observatoire international des prisons.</p>\n<p>&lt;&lt; Plus vite, plus haut, plus fort. &gt;&gt; Cette devise olympique n’est plus circonscrite au champ sportif, car elle semble reprise de manière dramatique par les institutions répressives, sous la forme de &lt;&lt; Plus d'enfermement, plus de surpopulation, plus d'indignité ». (...)\n\nConcrètement, cela signifie que toujours plus de personnes sont soumises à des traitements inhumains ou dégradants, ou qu'elles y sont soumises pour une durée plus longue. Car loin des clichés trop souvent relayés de personnes « logées, nourries, blanchies » en prison, les conditions de détention sont majoritairement indignes. (...). L'augmentation continue du nombre de personnes détenues aggrave de fait une surpopulation carcérale devenue endémique. (...)\n\nLa construction de nouvelles places de prison n'y fera rien: le parc pénitentiaire n'a jamais été aussi vaste, et la surpopulation carcérale n'a jamais été aussi grave. Pour une raison, somme toute, assez logique: tant que les causes de l'augmentation du nombre de personnes détenues seront ignorées, cela reviendra à mettre un pansement sur une plaie béante.\n\nCes causes sont pourtant largement identifiées. La surincarcération est la conséquence directe de politiques judiciaires de plus en plus répressives. Le nombre de comportements passibles d'emprisonnement, la durée des peines encourues et le nombre de peines fermes prononcées ne cessent d'augmenter. Résultat, en quarante ans, le nombre de personnes détenues pour 100 000 habitants a doublé. Sans corrélation avec l'évolution de la délinquance.\n\nExtrait de Libération\n\n</p>\n",
+    "options": [
+      "La mise en place de lois pénales trop strictes.",
+      "Une évolution nette de la délinquance dans la société.",
+      "Le manque de programmes de réinsertion pour les détenus.",
+      "L'absence de ressources pour les alternatives à l'incarcération."
+    ],
+    "correctIndex": 0,
+    "explanation": "L'article explique que la surincarcération est due aux politiques judiciaires de plus en plus répressives, avec l'augmentation du nombre de comportements passibles d'emprisonnement, de la durée des peines et du nombre de peines fermes. Cela signifie que la surpopulation carcérale est la conséquence directe de lois pénales de plus en plus strictes, et non d'une évolution de la délinquance elle-même.",
+    "passage_html": "<p>Les prisons débordent…</p>\n<p>La délinquance n’explose pas et pourtant le gouvernement ne cesse de renforcer les peines passibles d’emprisonnement, ce qui a entraîné une augmentation d’un tiers du nombre de détenus depuis quatre ans. Une politique inhumaine, s’insurge Prune Missoffe, responsable du plaidoyer de l’Observatoire international des prisons.</p>\n<p>&lt;&lt; Plus vite, plus haut, plus fort. &gt;&gt; Cette devise olympique n’est plus circonscrite au champ sportif, car elle semble reprise de manière dramatique par les institutions répressives, sous la forme de &lt;&lt; Plus d'enfermement, plus de surpopulation, plus d'indignité ». (...)\n\nConcrètement, cela signifie que toujours plus de personnes sont soumises à des traitements inhumains ou dégradants, ou qu'elles y sont soumises pour une durée plus longue. Car loin des clichés trop souvent relayés de personnes « logées, nourries, blanchies » en prison, les conditions de détention sont majoritairement indignes. (...). L'augmentation continue du nombre de personnes détenues aggrave de fait une surpopulation carcérale devenue endémique. (...)\n\nLa construction de nouvelles places de prison n'y fera rien: le parc pénitentiaire n'a jamais été aussi vaste, et la surpopulation carcérale n'a jamais été aussi grave. Pour une raison, somme toute, assez logique: tant que les causes de l'augmentation du nombre de personnes détenues seront ignorées, cela reviendra à mettre un pansement sur une plaie béante.\n\nCes causes sont pourtant largement identifiées. La surincarcération est la conséquence directe de politiques judiciaires de plus en plus répressives. Le nombre de comportements passibles d'emprisonnement, la durée des peines encourues et le nombre de peines fermes prononcées ne cessent d'augmenter. Résultat, en quarante ans, le nombre de personnes détenues pour 100 000 habitants a doublé. Sans corrélation avec l'évolution de la délinquance.\n\nExtrait de Libération\n\n</p>\n",
+    "correct_index": 0,
+    "correct_text": "La mise en place de lois pénales trop strictes."
+  },
+  {
+    "number": 39,
+    "prompt": "39.Selon l’auteur, les violences subies par les femmes s’expliquent par…",
+    "passage": "Le féminisme transforme d’abord les hommes Le milieu dans lequel je suis né et où j’ai grandi ne me prédisposait pas à devenir écologiste et encore moins promoteur du féminisme. Enfant, adolescent, jeune homme, j’ai toujours vu ma mère et toutes les femmes de ma famille accepter leur condition de “soumises” sans se plaindre. C’était comme ça. Le monde était ainsi fait. Peut-être rêvaient-elles de le changer les jours de grande lassitude, mais dans leur milieu, très marqué par la religion catholique, la femme étant la subordonnée de l’homme, elles restaient taiseuses. (…) Cette image de la femme s’est imprimée en moi, comme chez beaucoup de petits bourgeois de ma génération qui ont reproduit le modèle dans leur couple et, par extension, dans leur milieu de travail. On découvre aujourd’hui les dégâts que ce modèle a causés, des violences faites aux femmes derrière les murs de la respectabilité au refus de disposer de leur corps soutenu par une Eglise qui, à l’instar des deux autres grandes religions monothéistes, a fait de l’homme, l’avenir de la femme. C’est tout un travail de déconstruction qu’il m’a fallu engager pour m’extraire de ce modèle. En effet, la remise en cause d’un tel conditionnement ne se fait pas en un jour, pas plus qu’elle ne peut s’accomplir seul. On passe forcément par des moments de doute et on souffre des déchirements liés à la prise de distance – et quelquefois à la rupture – d’avec ceux des siens restés enfermés dans la vision d’un monde figé et ordonné selon des principes qui ressemblent à des injonctions. Mais quelle euphorie une fois la frontière franchie grâce à quelques passeuses opportunément rencontrées sur le chemin de l’émancipation! (…) Extrait de Libération",
+    "passageHtml": "<p>Le féminisme transforme d’abord les hommes</p>\n<p>Le milieu dans lequel je suis né et où j’ai grandi ne me prédisposait pas à devenir écologiste et encore moins promoteur du féminisme. Enfant, adolescent, jeune homme, j’ai toujours vu ma mère et toutes les femmes de ma famille accepter leur condition de “soumises” sans se plaindre. C’était comme ça. Le monde était ainsi fait. Peut-être rêvaient-elles de le changer les jours de grande lassitude, mais dans leur milieu, très marqué par la religion catholique, la femme étant la subordonnée de l’homme, elles restaient taiseuses. (…)</p>\n<p>Cette image de la femme s’est imprimée en moi, comme chez beaucoup de petits bourgeois de ma génération qui ont reproduit le modèle dans leur couple et, par extension, dans leur milieu de travail. On découvre aujourd’hui les dégâts que ce modèle a causés, des violences faites aux femmes derrière les murs de la respectabilité au refus de disposer de leur corps soutenu par une Eglise qui, à l’instar des deux autres grandes religions monothéistes, a fait de l’homme, l’avenir de la femme.</p>\n<p>C’est tout un travail de déconstruction qu’il m’a fallu engager pour m’extraire de ce modèle. En effet, la remise en cause d’un tel conditionnement ne se fait pas en un jour, pas plus qu’elle ne peut s’accomplir seul. On passe forcément par des moments de doute et on souffre des déchirements liés à la prise de distance – et quelquefois à la rupture – d’avec ceux des siens restés enfermés dans la vision d’un monde figé et ordonné selon des principes qui ressemblent à des injonctions. Mais quelle euphorie une fois la frontière franchie grâce à quelques passeuses opportunément rencontrées sur le chemin de l’émancipation! (…)</p>\n<p>Extrait de Libération</p>\n",
+    "options": [
+      "Le manque d'accès aux services de soutien.",
+      "La dépendance économique des femmes.",
+      "Des structures sociales patriarcales.",
+      "Une quête accrue d'émancipation."
+    ],
+    "correctIndex": 2,
+    "explanation": "The author emphasizes that the violence women experience is rooted in patriarchal social structures that enforce their subordination. These societal norms and religious influences are what perpetuate women's mistreatment.",
+    "passage_html": "<p>Le féminisme transforme d’abord les hommes</p>\n<p>Le milieu dans lequel je suis né et où j’ai grandi ne me prédisposait pas à devenir écologiste et encore moins promoteur du féminisme. Enfant, adolescent, jeune homme, j’ai toujours vu ma mère et toutes les femmes de ma famille accepter leur condition de “soumises” sans se plaindre. C’était comme ça. Le monde était ainsi fait. Peut-être rêvaient-elles de le changer les jours de grande lassitude, mais dans leur milieu, très marqué par la religion catholique, la femme étant la subordonnée de l’homme, elles restaient taiseuses. (…)</p>\n<p>Cette image de la femme s’est imprimée en moi, comme chez beaucoup de petits bourgeois de ma génération qui ont reproduit le modèle dans leur couple et, par extension, dans leur milieu de travail. On découvre aujourd’hui les dégâts que ce modèle a causés, des violences faites aux femmes derrière les murs de la respectabilité au refus de disposer de leur corps soutenu par une Eglise qui, à l’instar des deux autres grandes religions monothéistes, a fait de l’homme, l’avenir de la femme.</p>\n<p>C’est tout un travail de déconstruction qu’il m’a fallu engager pour m’extraire de ce modèle. En effet, la remise en cause d’un tel conditionnement ne se fait pas en un jour, pas plus qu’elle ne peut s’accomplir seul. On passe forcément par des moments de doute et on souffre des déchirements liés à la prise de distance – et quelquefois à la rupture – d’avec ceux des siens restés enfermés dans la vision d’un monde figé et ordonné selon des principes qui ressemblent à des injonctions. Mais quelle euphorie une fois la frontière franchie grâce à quelques passeuses opportunément rencontrées sur le chemin de l’émancipation! (…)</p>\n<p>Extrait de Libération</p>\n",
+    "correct_index": 2,
+    "correct_text": "Des structures sociales patriarcales."
+  },
+  {
+    "number": 40,
+    "prompt": "40.Pour se libérer des normes viriliste et masculiniste, l’auteur est passé par…",
+    "passage": "Le féminisme transforme d’abord les hommes Le milieu dans lequel je suis né et où j’ai grandi ne me prédisposait pas à devenir écologiste et encore moins promoteur du féminisme. Enfant, adolescent, jeune homme, j’ai toujours vu ma mère et toutes les femmes de ma famille accepter leur condition de “soumises” sans se plaindre. C’était comme ça. Le monde était ainsi fait. Peut-être rêvaient-elles de le changer les jours de grande lassitude, mais dans leur milieu, très marqué par la religion catholique, la femme étant la subordonnée de l’homme, elles restaient taiseuses. (…) Cette image de la femme s’est imprimée en moi, comme chez beaucoup de petits bourgeois de ma génération qui ont reproduit le modèle dans leur couple et, par extension, dans leur milieu de travail. On découvre aujourd’hui les dégâts que ce modèle a causés, des violences faites aux femmes derrière les murs de la respectabilité au refus de disposer de leur corps soutenu par une Eglise qui, à l’instar des deux autres grandes religions monothéistes, a fait de l’homme, l’avenir de la femme. C’est tout un travail de déconstruction qu’il m’a fallu engager pour m’extraire de ce modèle. En effet, la remise en cause d’un tel conditionnement ne se fait pas en un jour, pas plus qu’elle ne peut s’accomplir seul. On passe forcément par des moments de doute et on souffre des déchirements liés à la prise de distance – et quelquefois à la rupture – d’avec ceux des siens restés enfermés dans la vision d’un monde figé et ordonné selon des principes qui ressemblent à des injonctions. Mais quelle euphorie une fois la frontière franchie grâce à quelques passeuses opportunément rencontrées sur le chemin de l’émancipation! (…) Extrait de Libération",
+    "passageHtml": "<p>Le féminisme transforme d’abord les hommes</p>\n<p>Le milieu dans lequel je suis né et où j’ai grandi ne me prédisposait pas à devenir écologiste et encore moins promoteur du féminisme. Enfant, adolescent, jeune homme, j’ai toujours vu ma mère et toutes les femmes de ma famille accepter leur condition de “soumises” sans se plaindre. C’était comme ça. Le monde était ainsi fait. Peut-être rêvaient-elles de le changer les jours de grande lassitude, mais dans leur milieu, très marqué par la religion catholique, la femme étant la subordonnée de l’homme, elles restaient taiseuses. (…)</p>\n<p>Cette image de la femme s’est imprimée en moi, comme chez beaucoup de petits bourgeois de ma génération qui ont reproduit le modèle dans leur couple et, par extension, dans leur milieu de travail. On découvre aujourd’hui les dégâts que ce modèle a causés, des violences faites aux femmes derrière les murs de la respectabilité au refus de disposer de leur corps soutenu par une Eglise qui, à l’instar des deux autres grandes religions monothéistes, a fait de l’homme, l’avenir de la femme.</p>\n<p>C’est tout un travail de déconstruction qu’il m’a fallu engager pour m’extraire de ce modèle. En effet, la remise en cause d’un tel conditionnement ne se fait pas en un jour, pas plus qu’elle ne peut s’accomplir seul. On passe forcément par des moments de doute et on souffre des déchirements liés à la prise de distance – et quelquefois à la rupture – d’avec ceux des siens restés enfermés dans la vision d’un monde figé et ordonné selon des principes qui ressemblent à des injonctions. Mais quelle euphorie une fois la frontière franchie grâce à quelques passeuses opportunément rencontrées sur le chemin de l’émancipation! (…)</p>\n<p>Extrait de Libération</p>\n",
+    "options": [
+      "Un processus de transformation long et complexe.",
+      "Une intégration immédiate des principes féministes.",
+      "Un processus rapide et facile.",
+      "Une deconstruction solitaire."
+    ],
+    "correctIndex": 0,
+    "explanation": "The author describes the process of breaking away from traditional gender norms as a long and complex transformation, filled with doubts and struggles. It was not a quick or solitary change but rather a gradual journey with the support of others along the way.",
+    "passage_html": "<p>Le féminisme transforme d’abord les hommes</p>\n<p>Le milieu dans lequel je suis né et où j’ai grandi ne me prédisposait pas à devenir écologiste et encore moins promoteur du féminisme. Enfant, adolescent, jeune homme, j’ai toujours vu ma mère et toutes les femmes de ma famille accepter leur condition de “soumises” sans se plaindre. C’était comme ça. Le monde était ainsi fait. Peut-être rêvaient-elles de le changer les jours de grande lassitude, mais dans leur milieu, très marqué par la religion catholique, la femme étant la subordonnée de l’homme, elles restaient taiseuses. (…)</p>\n<p>Cette image de la femme s’est imprimée en moi, comme chez beaucoup de petits bourgeois de ma génération qui ont reproduit le modèle dans leur couple et, par extension, dans leur milieu de travail. On découvre aujourd’hui les dégâts que ce modèle a causés, des violences faites aux femmes derrière les murs de la respectabilité au refus de disposer de leur corps soutenu par une Eglise qui, à l’instar des deux autres grandes religions monothéistes, a fait de l’homme, l’avenir de la femme.</p>\n<p>C’est tout un travail de déconstruction qu’il m’a fallu engager pour m’extraire de ce modèle. En effet, la remise en cause d’un tel conditionnement ne se fait pas en un jour, pas plus qu’elle ne peut s’accomplir seul. On passe forcément par des moments de doute et on souffre des déchirements liés à la prise de distance – et quelquefois à la rupture – d’avec ceux des siens restés enfermés dans la vision d’un monde figé et ordonné selon des principes qui ressemblent à des injonctions. Mais quelle euphorie une fois la frontière franchie grâce à quelques passeuses opportunément rencontrées sur le chemin de l’émancipation! (…)</p>\n<p>Extrait de Libération</p>\n",
+    "correct_index": 0,
+    "correct_text": "Un processus de transformation long et complexe."
+  }
+]

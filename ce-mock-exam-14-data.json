@@ -1,0 +1,682 @@
+[
+  {
+    "number": 1,
+    "prompt": "1.D’après ce document,",
+    "passage": "Monsieur et Madame Merad recevront pour leurs filles Olivia et Martine Samedi 5 août à partir de 21h à la salle des fêtes de Laval 3, Place de la Mairie. R.S.V.P. 41 rue Saint Denis – H2W 2M5 Montréal, Québec 514-187-3254",
+    "passageHtml": "<p>Monsieur et Madame Merad recevront pour leurs filles</p>\n<p>Olivia et Martine</p>\n<p>Samedi 5 août à partir de 21h à la salle des fêtes de Laval 3, Place de la Mairie.</p>\n<p>R.S.V.P.</p>\n<p>41 rue Saint Denis – H2W 2M5 Montréal, Québec 514-187-3254</p>\n",
+    "options": [
+      "Olivia et Martine sont collègues.",
+      "Olivia et Martine sont cousines.",
+      "Olivia et Martine sont amies.",
+      "Olivia et Martine sont sœurs."
+    ],
+    "correctIndex": 3,
+    "explanation": "Le texte mentionne que Monsieur et Madame Merad organisent un événement pour leurs filles, ce qui suggère que Olivia et Martine sont leurs filles, donc elles sont sœurs.",
+    "passage_html": "<p>Monsieur et Madame Merad recevront pour leurs filles</p>\n<p>Olivia et Martine</p>\n<p>Samedi 5 août à partir de 21h à la salle des fêtes de Laval 3, Place de la Mairie.</p>\n<p>R.S.V.P.</p>\n<p>41 rue Saint Denis – H2W 2M5 Montréal, Québec 514-187-3254</p>\n",
+    "correct_index": 3,
+    "correct_text": "Olivia et Martine sont sœurs."
+  },
+  {
+    "number": 2,
+    "prompt": "2.Ce document",
+    "passage": "Anniversaire du dimanche. Vous êtes sur la bonne voie. Restez ferme en ce qui concerne les affaires professionnelles. Faites passer les affaires de cœur au second plan. Si vous décidez de faire de gros achats, regardez d’abord votre compte en banque et ne vous laissez pas influencer. Vous serez appelé à beaucoup voyager, gare à la fatigue.",
+    "passageHtml": "<p>Anniversaire du dimanche.</p>\n<p>Vous êtes sur la bonne voie. Restez ferme en ce qui concerne les affaires professionnelles. Faites passer les affaires de cœur au second plan. Si vous décidez de faire de gros achats, regardez d’abord votre compte en banque et ne vous laissez pas influencer. Vous serez appelé à beaucoup voyager, gare à la fatigue.</p>\n",
+    "options": [
+      "donne des conseils variés.",
+      "informe sur l'actualité locale.",
+      "annonce des événements à venir.",
+      "propose un programme d'activités."
+    ],
+    "correctIndex": 0,
+    "explanation": "Le texte fournit des conseils sur la gestion des affaires professionnelles, des achats, des voyages et des préoccupations personnelles, ce qui correspond à une série de conseils variés.",
+    "passage_html": "<p>Anniversaire du dimanche.</p>\n<p>Vous êtes sur la bonne voie. Restez ferme en ce qui concerne les affaires professionnelles. Faites passer les affaires de cœur au second plan. Si vous décidez de faire de gros achats, regardez d’abord votre compte en banque et ne vous laissez pas influencer. Vous serez appelé à beaucoup voyager, gare à la fatigue.</p>\n",
+    "correct_index": 0,
+    "correct_text": "donne des conseils variés."
+  },
+  {
+    "number": 3,
+    "prompt": "3.Ce document est…",
+    "passage": "Soirée 18h02 – Bigfoot Junior – Grand public – FILM 19h44 – Grizzly et les lemmings – 6 à 8 ans – ÉMISSION 20h02 – Cette année-là – Grand public – ÉMISSION 21h02 – De garde 24/7 – Grand public – DOCUMENTAIRE",
+    "passageHtml": "<p>Soirée</p>\n<p>18h02 – Bigfoot Junior – Grand public – FILM</p>\n<p>19h44 – Grizzly et les lemmings – 6 à 8 ans – ÉMISSION</p>\n<p>20h02 – Cette année-là – Grand public – ÉMISSION</p>\n<p>21h02 – De garde 24/7 – Grand public – DOCUMENTAIRE</p>\n",
+    "options": [
+      "un ticket de caisse.",
+      "une petite annonce.",
+      "un programme télé.",
+      "un courrier d'invitation."
+    ],
+    "correctIndex": 2,
+    "explanation": "Le document présente une grille horaire avec les titres, genres et publics visés pour différents films, émissions et documentaires, ce qui correspond clairement à un programme de télévision.",
+    "passage_html": "<p>Soirée</p>\n<p>18h02 – Bigfoot Junior – Grand public – FILM</p>\n<p>19h44 – Grizzly et les lemmings – 6 à 8 ans – ÉMISSION</p>\n<p>20h02 – Cette année-là – Grand public – ÉMISSION</p>\n<p>21h02 – De garde 24/7 – Grand public – DOCUMENTAIRE</p>\n",
+    "correct_index": 2,
+    "correct_text": "un programme télé."
+  },
+  {
+    "number": 4,
+    "prompt": "4.L’entreprise Natur’Aliments…",
+    "passage": "Le Prix Santé Entrepreneurs valorise des actions originales pour la santé et le bien-être dans l’entreprise. Le dernier lauréat est l’entreprise familiale Natur’Aliments, qui réunit une fois par an ses salariés pour décider en commun de projets à mener, par exemple un jardin partagé sur le toit ou la construction d’une cantine autogérée.",
+    "passageHtml": "<p>Le Prix Santé Entrepreneurs valorise des actions originales pour la santé et le bien-être dans l’entreprise. Le dernier lauréat est l’entreprise familiale Natur’Aliments, qui réunit une fois par an ses salariés pour décider en commun de projets à mener, par exemple un jardin partagé sur le toit ou la construction d’une cantine autogérée.</p>\n",
+    "options": [
+      "a reçu un label qualité pour ses produits.",
+      "a financé la reconversion de ses salariés.",
+      "a été récompensée pour ses initiatives.",
+      "a créé un espace santé pour le personnel."
+    ],
+    "correctIndex": 2,
+    "explanation": "Natur'Aliments est mentionnée comme lauréate du Prix Santé Entrepreneurs, ce qui signifie qu’elle a été récompensée pour ses initiatives en faveur du bien-être des salariés.",
+    "passage_html": "<p>Le Prix Santé Entrepreneurs valorise des actions originales pour la santé et le bien-être dans l’entreprise. Le dernier lauréat est l’entreprise familiale Natur’Aliments, qui réunit une fois par an ses salariés pour décider en commun de projets à mener, par exemple un jardin partagé sur le toit ou la construction d’une cantine autogérée.</p>\n",
+    "correct_index": 2,
+    "correct_text": "a été récompensée pour ses initiatives."
+  },
+  {
+    "number": 5,
+    "prompt": "5.Ce document s’adresse aux personnes qui souhaitent…",
+    "passage": "Troisième Brocante – Vide-greniers de la Croix-Rousse ? Samedi 18 juin – De 7h à 19h ? Place de la Croix-Rousse – Lyon 4ème ? Professionnels et particuliers : 5€/mètre/jour ? Réservation : 04 70 20 50 00 ?️ Entrée gratuite ? Boissons fraîches, Restauration et Bonne humeur ! ? Organisée par Triangle Génération Humanitaire",
+    "passageHtml": "<p>Troisième Brocante – Vide-greniers de la Croix-Rousse</p>\n<p> ? Samedi 18 juin – De 7h à 19h<br>\n ? Place de la Croix-Rousse – Lyon 4ème</p>\n<p>? Professionnels et particuliers : 5€/mètre/jour<br>\n ? Réservation : 04 70 20 50 00<br>\n ?️ Entrée gratuite<br>\n ? Boissons fraîches, Restauration et Bonne humeur !<br>\n ? Organisée par Triangle Génération Humanitaire</p>\n",
+    "options": [
+      "Adhérer à une association humanitaire",
+      "S'installer à Lyon",
+      "Exposer des objets anciens",
+      "Ouvrir un commerce"
+    ],
+    "correctIndex": 2,
+    "explanation": "Il s'agit d'une annonce pour une brocante / vide-greniers, événement où les particuliers et professionnels peuvent réserver un espace pour vendre ou exposer des objets, souvent anciens ou d'occasion.",
+    "passage_html": "<p>Troisième Brocante – Vide-greniers de la Croix-Rousse</p>\n<p> ? Samedi 18 juin – De 7h à 19h<br>\n ? Place de la Croix-Rousse – Lyon 4ème</p>\n<p>? Professionnels et particuliers : 5€/mètre/jour<br>\n ? Réservation : 04 70 20 50 00<br>\n ?️ Entrée gratuite<br>\n ? Boissons fraîches, Restauration et Bonne humeur !<br>\n ? Organisée par Triangle Génération Humanitaire</p>\n",
+    "correct_index": 2,
+    "correct_text": "Exposer des objets anciens"
+  },
+  {
+    "number": 6,
+    "prompt": "6.Quel est le coût pour un professionnel souhaitant exposer pendant une journée ?",
+    "passage": "Troisième Brocante – Vide-greniers de la Croix-Rousse ? Samedi 18 juin – de 7h à 19h ? Place de la Croix-Rousse, Lyon 4e ? Professionnels et particuliers : 5€/mètre/jour ? Réservation : 04 70 20 50 00 ?️ Entrée gratuite ?️ Boissons fraîches, restauration et bonne humeur ! ? Organisée par Triangle Génération Humanitaire",
+    "passageHtml": "<p>Troisième Brocante – Vide-greniers de la Croix-Rousse</p>\n<p> ? Samedi 18 juin – de 7h à 19h<br>\n ? Place de la Croix-Rousse, Lyon 4e<br>\n ? Professionnels et particuliers : 5€/mètre/jour<br>\n ? Réservation : 04 70 20 50 00<br>\n ?️ Entrée gratuite<br>\n ?️ Boissons fraîches, restauration et bonne humeur !<br>\n ? Organisée par Triangle Génération Humanitaire</p>\n",
+    "options": [
+      "L'entrée est gratuite pour les exposants",
+      "5€ par mètre pour une journée",
+      "5€ par stand pour toute la journée",
+      "5€ par mètre pour le week-end"
+    ],
+    "correctIndex": 1,
+    "explanation": "Le document indique clairement : \"Professionnels et particuliers : 5€/mètre/jour\", ce qui signifie que le coût est de 5 euros par mètre d’espace réservé, pour une journée.",
+    "passage_html": "<p>Troisième Brocante – Vide-greniers de la Croix-Rousse</p>\n<p> ? Samedi 18 juin – de 7h à 19h<br>\n ? Place de la Croix-Rousse, Lyon 4e<br>\n ? Professionnels et particuliers : 5€/mètre/jour<br>\n ? Réservation : 04 70 20 50 00<br>\n ?️ Entrée gratuite<br>\n ?️ Boissons fraîches, restauration et bonne humeur !<br>\n ? Organisée par Triangle Génération Humanitaire</p>\n",
+    "correct_index": 1,
+    "correct_text": "5€ par mètre pour une journée"
+  },
+  {
+    "number": 7,
+    "prompt": "7.Dans ce roman, l’auteure décrit…",
+    "passage": "Les yeux rouges Une animatrice radio reçoit un message d’un admirateur sur Facebook. Elle ne répond pas, il insiste. C’est l’amorce d’un piège suffocant… Superbe récit sur les méfaits des réseaux sociaux. Myriam Leroy relate les discussions stériles, méchantes et agressives qui foisonnent sur Internet. Elle dénonce la misogynie, la violence, la haine que l’être humain est capable de développer. Myriam Leroy est journaliste et écrivain belge. Les yeux rouges est son deuxième roman.",
+    "passageHtml": "<p>Les yeux rouges</p>\n<p>Une animatrice radio reçoit un message d’un admirateur sur Facebook. Elle ne répond pas, il insiste. C’est l’amorce d’un piège suffocant… Superbe récit sur les méfaits des réseaux sociaux. Myriam Leroy relate les discussions stériles, méchantes et agressives qui foisonnent sur Internet. Elle dénonce la misogynie, la violence, la haine que l’être humain est capable de développer. Myriam Leroy est journaliste et écrivain belge. Les yeux rouges est son deuxième roman.</p>\n",
+    "options": [
+      "une histoire d'amour qui finit mal.",
+      "le travail quotidien d'une journaliste.",
+      "le sexisme dans le monde de la radio.",
+      "une situation de harcèlement numérique."
+    ],
+    "correctIndex": 3,
+    "explanation": "Le texte parle d’un message insistant d’un admirateur, qui se transforme en piège suffocant, et mentionne la violence et la haine sur Internet, ce qui décrit clairement une situation de harcèlement en ligne.",
+    "passage_html": "<p>Les yeux rouges</p>\n<p>Une animatrice radio reçoit un message d’un admirateur sur Facebook. Elle ne répond pas, il insiste. C’est l’amorce d’un piège suffocant… Superbe récit sur les méfaits des réseaux sociaux. Myriam Leroy relate les discussions stériles, méchantes et agressives qui foisonnent sur Internet. Elle dénonce la misogynie, la violence, la haine que l’être humain est capable de développer. Myriam Leroy est journaliste et écrivain belge. Les yeux rouges est son deuxième roman.</p>\n",
+    "correct_index": 3,
+    "correct_text": "une situation de harcèlement numérique."
+  },
+  {
+    "number": 8,
+    "prompt": "8.______ de l’augmentation des prix, la demande a diminué.",
+    "passage": "",
+    "passageHtml": "",
+    "options": [
+      "À cause",
+      "Par conséquent",
+      "Parce que",
+      "En raison"
+    ],
+    "correctIndex": 3,
+    "explanation": "",
+    "passage_html": "",
+    "correct_index": 3,
+    "correct_text": "En raison"
+  },
+  {
+    "number": 9,
+    "prompt": "9.L’entreprise a connu une forte _______ de son chiffre d’affaires.",
+    "passage": "",
+    "passageHtml": "",
+    "options": [
+      "augmenter",
+      "augmentation",
+      "augmenté",
+      "augmentée"
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "passage_html": "",
+    "correct_index": 1,
+    "correct_text": "augmentation"
+  },
+  {
+    "number": 10,
+    "prompt": "10.Ce projet a été lancé _____ l’approbation du conseil d’administration.",
+    "passage": "",
+    "passageHtml": "",
+    "options": [
+      "après",
+      "sans",
+      "avant",
+      "avec"
+    ],
+    "correctIndex": 3,
+    "explanation": "",
+    "passage_html": "",
+    "correct_index": 3,
+    "correct_text": "avec"
+  },
+  {
+    "number": 11,
+    "prompt": "11.Il a travaillé ______ pour préparer le rapport final à temps.",
+    "passage": "",
+    "passageHtml": "",
+    "options": [
+      "à l'aise",
+      "sans effort",
+      "calmement",
+      "d'arrache-pied"
+    ],
+    "correctIndex": 3,
+    "explanation": "",
+    "passage_html": "",
+    "correct_index": 3,
+    "correct_text": "d'arrache-pied"
+  },
+  {
+    "number": 12,
+    "prompt": "12.Les résultats de l’enquête sont ______ à la fin du mois.",
+    "passage": "",
+    "passageHtml": "",
+    "options": [
+      "attendus",
+      "prévus",
+      "réalisés",
+      "planifiés"
+    ],
+    "correctIndex": 1,
+    "explanation": "",
+    "passage_html": "",
+    "correct_index": 1,
+    "correct_text": "prévus"
+  },
+  {
+    "number": 13,
+    "prompt": "13.Le rapport contient des _____ qui permettent de mieux comprendre la situation financière.",
+    "passage": "",
+    "passageHtml": "",
+    "options": [
+      "informations",
+      "données",
+      "éléments",
+      "faits"
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "passage_html": "",
+    "correct_index": 2,
+    "correct_text": "éléments"
+  },
+  {
+    "number": 14,
+    "prompt": "14.(1)",
+    "passage": "Le changement climatique est un enjeu majeur de notre époque. Les scientifiques alertent sur l’augmentation des températures et la fonte des (1) ______. Ces phénomènes ont des conséquences directes sur la biodiversité et les écosystèmes. Face à cette situation, de nombreux gouvernements adoptent des politiques pour limiter les émissions de (2) ______et encourager l’utilisation des énergies renouvelables.",
+    "passageHtml": "<p> Le changement climatique est un enjeu majeur de notre époque. Les scientifiques alertent sur l’augmentation des températures et la fonte des (1) ______. Ces phénomènes ont des conséquences directes sur la biodiversité et les écosystèmes.</p>\n<p> Face à cette situation, de nombreux gouvernements adoptent des politiques pour limiter les émissions de (2) ______et encourager l’utilisation des énergies renouvelables.</p>\n",
+    "options": [
+      "océans",
+      "glaciers",
+      "forêts",
+      "montagnes"
+    ],
+    "correctIndex": 1,
+    "explanation": "La fonte des glaciers est un phénomène clé du changement climatique, car elle contribue à l'élévation du niveau de la mer.",
+    "passage_html": "<p> Le changement climatique est un enjeu majeur de notre époque. Les scientifiques alertent sur l’augmentation des températures et la fonte des (1) ______. Ces phénomènes ont des conséquences directes sur la biodiversité et les écosystèmes.</p>\n<p> Face à cette situation, de nombreux gouvernements adoptent des politiques pour limiter les émissions de (2) ______et encourager l’utilisation des énergies renouvelables.</p>\n",
+    "correct_index": 1,
+    "correct_text": "glaciers"
+  },
+  {
+    "number": 15,
+    "prompt": "15.(2)",
+    "passage": "Le changement climatique est un enjeu majeur de notre époque. Les scientifiques alertent sur l’augmentation des températures et la fonte des (1) ______. Ces phénomènes ont des conséquences directes sur la biodiversité et les écosystèmes. Face à cette situation, de nombreux gouvernements adoptent des politiques pour limiter les émissions de (2) ______et encourager l’utilisation des énergies renouvelables.",
+    "passageHtml": "<p> Le changement climatique est un enjeu majeur de notre époque. Les scientifiques alertent sur l’augmentation des températures et la fonte des (1) ______. Ces phénomènes ont des conséquences directes sur la biodiversité et les écosystèmes.</p>\n<p> Face à cette situation, de nombreux gouvernements adoptent des politiques pour limiter les émissions de (2) ______et encourager l’utilisation des énergies renouvelables.</p>\n",
+    "options": [
+      "bruit",
+      "lumière",
+      "gaz",
+      "déchets"
+    ],
+    "correctIndex": 2,
+    "explanation": "Les émissions de gaz, comme le CO2, sont les principaux responsables du réchauffement climatique.",
+    "passage_html": "<p> Le changement climatique est un enjeu majeur de notre époque. Les scientifiques alertent sur l’augmentation des températures et la fonte des (1) ______. Ces phénomènes ont des conséquences directes sur la biodiversité et les écosystèmes.</p>\n<p> Face à cette situation, de nombreux gouvernements adoptent des politiques pour limiter les émissions de (2) ______et encourager l’utilisation des énergies renouvelables.</p>\n",
+    "correct_index": 2,
+    "correct_text": "gaz"
+  },
+  {
+    "number": 16,
+    "prompt": "16.(1)",
+    "passage": "La lecture joue un rôle essentiel dans le développement intellectuel. Elle permet d’améliorer la (1) ______ et d’acquérir de nouvelles connaissances. Cependant, avec l’essor des technologies numériques, de nombreuses personnes préfèrent regarder des vidéos ou utiliser des applications interactives plutôt que de lire un (2) ______.",
+    "passageHtml": "<p> La lecture joue un rôle essentiel dans le développement intellectuel. Elle permet d’améliorer la (1) ______ et d’acquérir de nouvelles connaissances. Cependant, avec l’essor des technologies numériques, de nombreuses personnes préfèrent regarder des vidéos ou utiliser des applications interactives plutôt que de lire un (2) ______.</p>\n",
+    "options": [
+      "mémoire",
+      "cuisine",
+      "fatigue",
+      "vitesse"
+    ],
+    "correctIndex": 0,
+    "explanation": "La lecture améliore la mémoire en activant différentes régions du cerveau et en favorisant la rétention d'informations.",
+    "passage_html": "<p> La lecture joue un rôle essentiel dans le développement intellectuel. Elle permet d’améliorer la (1) ______ et d’acquérir de nouvelles connaissances. Cependant, avec l’essor des technologies numériques, de nombreuses personnes préfèrent regarder des vidéos ou utiliser des applications interactives plutôt que de lire un (2) ______.</p>\n",
+    "correct_index": 0,
+    "correct_text": "mémoire"
+  },
+  {
+    "number": 17,
+    "prompt": "17.(2)",
+    "passage": "La lecture joue un rôle essentiel dans le développement intellectuel. Elle permet d’améliorer la (1) ______ et d’acquérir de nouvelles connaissances. Cependant, avec l’essor des technologies numériques, de nombreuses personnes préfèrent regarder des vidéos ou utiliser des applications interactives plutôt que de lire un (2) ______.",
+    "passageHtml": "<p> La lecture joue un rôle essentiel dans le développement intellectuel. Elle permet d’améliorer la (1) ______ et d’acquérir de nouvelles connaissances. Cependant, avec l’essor des technologies numériques, de nombreuses personnes préfèrent regarder des vidéos ou utiliser des applications interactives plutôt que de lire un (2) ______.</p>\n",
+    "options": [
+      "écran",
+      "journal",
+      "roman",
+      "livre"
+    ],
+    "correctIndex": 3,
+    "explanation": "Le texte parle de la préférence des gens pour des vidéos ou des applications interactives par rapport à la lecture d'un livre, qui est un support traditionnel de lecture.",
+    "passage_html": "<p> La lecture joue un rôle essentiel dans le développement intellectuel. Elle permet d’améliorer la (1) ______ et d’acquérir de nouvelles connaissances. Cependant, avec l’essor des technologies numériques, de nombreuses personnes préfèrent regarder des vidéos ou utiliser des applications interactives plutôt que de lire un (2) ______.</p>\n",
+    "correct_index": 3,
+    "correct_text": "livre"
+  },
+  {
+    "number": 18,
+    "prompt": "18.Quelle critique est la plus positive ?",
+    "passage": "Critique 1Cuisine de laboratoire ? Sans nul doute. Provocation ? Sans doute pas. Car les goûts sont dosés, justes, précis, même s’il y a parfois une saveur en sus et que flans ou gelée sont parfois un peu trop présents. Reste que voilà de la cuisine de créateur comme il s’en trouve peu. Critique 2Il est très probablement le meilleur cuisinier du monde. Je l’admire énormément. C’est un génie qui innove sans cesse, repousse les barrières du possible et de l’imaginable. On ne peut pas sortir de table dans ce restaurant sans s’en trouver transfiguré. Mais tout de même, l’utilisation d’additifs, de gélifiants et d’émulsifiants à tout va, ça peut vite devenir dangereux et lassant… Critique 3Générant une file d’attente conséquente, ce restaurant a lancé la mode des coffee shops gourmands à Paris, où cafés de spécialités et cuisine métissée vont de pair. Désormais, ce sont de petites assiettes joliment travaillées qu’on partage sur les confortables banquettes. Les influences sont internationales et les saveurs au rendez-vous. Mention spéciale pour les séduisant desserts. Une réputation non usurpée ! Critique 4Ce restaurant prépare tous les jours des plats réconfortants dans son petit local. Il ne réinvente pas la roue, vous retrouverez plusieurs choix de soupes ainsi que des plats de viandes grillés. La cuisine du restaurant propose des goûts riches et francs comme on aime. Le restaurant ne se distingue pas par son décor, mais bien par son menu abordable.",
+    "passageHtml": "<p>Critique 1<br>Cuisine de laboratoire ? Sans nul doute. Provocation ? Sans doute pas. Car les goûts sont dosés, justes, précis, même s’il y a parfois une saveur en sus et que flans ou gelée sont parfois un peu trop présents. Reste que voilà de la cuisine de créateur comme il s’en trouve peu.</p>\n<p>Critique 2<br>Il est très probablement le meilleur cuisinier du monde. Je l’admire énormément. C’est un génie qui innove sans cesse, repousse les barrières du possible et de l’imaginable. On ne peut pas sortir de table dans ce restaurant sans s’en trouver transfiguré. Mais tout de même, l’utilisation d’additifs, de gélifiants et d’émulsifiants à tout va, ça peut vite devenir dangereux et lassant…</p>\n<p>Critique 3<br>Générant une file d’attente conséquente, ce restaurant a lancé la mode des coffee shops gourmands à Paris, où cafés de spécialités et cuisine métissée vont de pair. Désormais, ce sont de petites assiettes joliment travaillées qu’on partage sur les confortables banquettes. Les influences sont internationales et les saveurs au rendez-vous. Mention spéciale pour les séduisant desserts. Une réputation non usurpée !</p>\n<p>Critique 4<br>Ce restaurant prépare tous les jours des plats réconfortants dans son petit local. Il ne réinvente pas la roue, vous retrouverez plusieurs choix de soupes ainsi que des plats de viandes grillés. La cuisine du restaurant propose des goûts riches et francs comme on aime. Le restaurant ne se distingue pas par son décor, mais bien par son menu abordable.</p>\n",
+    "options": [
+      "Critique 1",
+      "Critique 2",
+      "Critique 3",
+      "Critique 4"
+    ],
+    "correctIndex": 2,
+    "explanation": "La critique 3 est la plus positive car elle met en avant la qualité des plats, la créativité du restaurant et la diversité des saveurs, tout en soulignant l’ambiance agréable et la réputation bien méritée de l’établissement, sans émettre de critiques importantes.",
+    "passage_html": "<p>Critique 1<br>Cuisine de laboratoire ? Sans nul doute. Provocation ? Sans doute pas. Car les goûts sont dosés, justes, précis, même s’il y a parfois une saveur en sus et que flans ou gelée sont parfois un peu trop présents. Reste que voilà de la cuisine de créateur comme il s’en trouve peu.</p>\n<p>Critique 2<br>Il est très probablement le meilleur cuisinier du monde. Je l’admire énormément. C’est un génie qui innove sans cesse, repousse les barrières du possible et de l’imaginable. On ne peut pas sortir de table dans ce restaurant sans s’en trouver transfiguré. Mais tout de même, l’utilisation d’additifs, de gélifiants et d’émulsifiants à tout va, ça peut vite devenir dangereux et lassant…</p>\n<p>Critique 3<br>Générant une file d’attente conséquente, ce restaurant a lancé la mode des coffee shops gourmands à Paris, où cafés de spécialités et cuisine métissée vont de pair. Désormais, ce sont de petites assiettes joliment travaillées qu’on partage sur les confortables banquettes. Les influences sont internationales et les saveurs au rendez-vous. Mention spéciale pour les séduisant desserts. Une réputation non usurpée !</p>\n<p>Critique 4<br>Ce restaurant prépare tous les jours des plats réconfortants dans son petit local. Il ne réinvente pas la roue, vous retrouverez plusieurs choix de soupes ainsi que des plats de viandes grillés. La cuisine du restaurant propose des goûts riches et francs comme on aime. Le restaurant ne se distingue pas par son décor, mais bien par son menu abordable.</p>\n",
+    "correct_index": 2,
+    "correct_text": "Critique 3"
+  },
+  {
+    "number": 19,
+    "prompt": "19.Laquelle de ces formations peut permettre de devenir avocat ?",
+    "passage": "Formation 1 Ce nouveau cursus proposé par notre université se donne pour objectif de dispenser une formation initiale de base dans les différents champs disciplinaires du droit afin de permettre à l’étudiant de construire un projet professionnel débouchant sur le choix d’une spécialisation Master. Formation 2 Cette formation a pour but de fournir aux étudiants des connaissances solides en mathématiques pures et appliquées tout en gardant un contact étroit avec les disciplines voisines (informatique et physique). La formation vise aussi à assurer une connaissance du monde professionnel et socio-économique. Formation 3 S’engager dans une LAS permet de se constituer un dossier solide afin de postuler en médecine et dans d’autres filières médicales. Chaque étudiant peut postuler deux fois pendant sa licence. Des capacités d’accueil par filière médicale sont réservées à chaque type de LAS, selon les parcours et le niveau. Formation 4 Ce parcours d’études propose à tous les bacheliers des enseignements de littérature française, de littérature comparée et de francophonie, de linguistique et stylistique françaises, de langue et littérature latines et grecques. L’objectif est de former des spécialistes de l’écrit, de l’analyse des textes et des documents.",
+    "passageHtml": "<p>Formation 1<br>\n Ce nouveau cursus proposé par notre université se donne pour objectif de dispenser une formation initiale de base dans les différents champs disciplinaires du droit afin de permettre à l’étudiant de construire un projet professionnel débouchant sur le choix d’une spécialisation Master.</p>\n<p>Formation 2<br>\n Cette formation a pour but de fournir aux étudiants des connaissances solides en mathématiques pures et appliquées tout en gardant un contact étroit avec les disciplines voisines (informatique et physique). La formation vise aussi à assurer une connaissance du monde professionnel et socio-économique.</p>\n<p>Formation 3<br>\n S’engager dans une LAS permet de se constituer un dossier solide afin de postuler en médecine et dans d’autres filières médicales. Chaque étudiant peut postuler deux fois pendant sa licence. Des capacités d’accueil par filière médicale sont réservées à chaque type de LAS, selon les parcours et le niveau.</p>\n<p>Formation 4<br>\n Ce parcours d’études propose à tous les bacheliers des enseignements de littérature française, de littérature comparée et de francophonie, de linguistique et stylistique françaises, de langue et littérature latines et grecques. L’objectif est de former des spécialistes de l’écrit, de l’analyse des textes et des documents.</p>\n",
+    "options": [
+      "Formation 1",
+      "Formation 2",
+      "Formation 3",
+      "Formation 4"
+    ],
+    "correctIndex": 0,
+    "explanation": "La Formation 1 mentionne explicitement le domaine du droit, ce qui est essentiel pour devenir avocat, en permettant de se spécialiser ensuite dans une branche spécifique grâce à un Master en droit.",
+    "passage_html": "<p>Formation 1<br>\n Ce nouveau cursus proposé par notre université se donne pour objectif de dispenser une formation initiale de base dans les différents champs disciplinaires du droit afin de permettre à l’étudiant de construire un projet professionnel débouchant sur le choix d’une spécialisation Master.</p>\n<p>Formation 2<br>\n Cette formation a pour but de fournir aux étudiants des connaissances solides en mathématiques pures et appliquées tout en gardant un contact étroit avec les disciplines voisines (informatique et physique). La formation vise aussi à assurer une connaissance du monde professionnel et socio-économique.</p>\n<p>Formation 3<br>\n S’engager dans une LAS permet de se constituer un dossier solide afin de postuler en médecine et dans d’autres filières médicales. Chaque étudiant peut postuler deux fois pendant sa licence. Des capacités d’accueil par filière médicale sont réservées à chaque type de LAS, selon les parcours et le niveau.</p>\n<p>Formation 4<br>\n Ce parcours d’études propose à tous les bacheliers des enseignements de littérature française, de littérature comparée et de francophonie, de linguistique et stylistique françaises, de langue et littérature latines et grecques. L’objectif est de former des spécialistes de l’écrit, de l’analyse des textes et des documents.</p>\n",
+    "correct_index": 0,
+    "correct_text": "Formation 1"
+  },
+  {
+    "number": 20,
+    "prompt": "20.Quel message mentionne une mauvaise météo ?",
+    "passage": "Message 1 Souvenirs de nos vacances en Gaspésie… Nous espérons vous retrouver en bonne santé à notre retour, mais en attendant, la nature nous appelle, même si le temps est capricieux. Amitiés de nous quatre à toute la famille. Message 2 Bonjour les collègues, Une pensée de mes vacances en Colombie-Britannique qui se passent très bien. Ça fait plaisir de ne pas travailler ! Je pêche et attrape beaucoup de poissons. Il fait aussi très beau ici. À bientôt ! Message 3 Chère maman, Nous avons un temps splendide depuis que nous sommes arrivés en Nouvelle-Écosse. Nous allons profiter de la plage pour y faire des activités sportives et de détente. Bons baisers et à bientôt. Message 4 C’est assis en pleine chaleur à côté d’un lac magnifique que je t’envoie cette carte du Manitoba. Les gens sont très accueillants et chaleureux, et j’aimerais que mes vacances ici ne s’arrêtent jamais…",
+    "passageHtml": "<p>Message 1<br>\n Souvenirs de nos vacances en Gaspésie… Nous espérons vous retrouver en bonne santé à notre retour, mais en attendant, la nature nous appelle, même si le temps est capricieux. Amitiés de nous quatre à toute la famille.</p>\n<p>Message 2<br>\n Bonjour les collègues,<br>\n Une pensée de mes vacances en Colombie-Britannique qui se passent très bien. Ça fait plaisir de ne pas travailler ! Je pêche et attrape beaucoup de poissons. Il fait aussi très beau ici.<br>\n À bientôt !</p>\n<p>Message 3<br>\n Chère maman,<br>\n Nous avons un temps splendide depuis que nous sommes arrivés en Nouvelle-Écosse. Nous allons profiter de la plage pour y faire des activités sportives et de détente.<br>\n Bons baisers et à bientôt.</p>\n<p>Message 4<br>\n C’est assis en pleine chaleur à côté d’un lac magnifique que je t’envoie cette carte du Manitoba. Les gens sont très accueillants et chaleureux, et j’aimerais que mes vacances ici ne s’arrêtent jamais…</p>\n",
+    "options": [
+      "Message 1",
+      "Message 2",
+      "Message 3",
+      "Message 4"
+    ],
+    "correctIndex": 0,
+    "explanation": "Le Message 1 fait référence à un temps \"capricieux\", indiquant que la météo n'est pas idéale, contrairement aux autres messages qui mentionnent tous un temps agréable.",
+    "passage_html": "<p>Message 1<br>\n Souvenirs de nos vacances en Gaspésie… Nous espérons vous retrouver en bonne santé à notre retour, mais en attendant, la nature nous appelle, même si le temps est capricieux. Amitiés de nous quatre à toute la famille.</p>\n<p>Message 2<br>\n Bonjour les collègues,<br>\n Une pensée de mes vacances en Colombie-Britannique qui se passent très bien. Ça fait plaisir de ne pas travailler ! Je pêche et attrape beaucoup de poissons. Il fait aussi très beau ici.<br>\n À bientôt !</p>\n<p>Message 3<br>\n Chère maman,<br>\n Nous avons un temps splendide depuis que nous sommes arrivés en Nouvelle-Écosse. Nous allons profiter de la plage pour y faire des activités sportives et de détente.<br>\n Bons baisers et à bientôt.</p>\n<p>Message 4<br>\n C’est assis en pleine chaleur à côté d’un lac magnifique que je t’envoie cette carte du Manitoba. Les gens sont très accueillants et chaleureux, et j’aimerais que mes vacances ici ne s’arrêtent jamais…</p>\n",
+    "correct_index": 0,
+    "correct_text": "Message 1"
+  },
+  {
+    "number": 21,
+    "prompt": "21.Quelle annonce n’est pas une publicité ?",
+    "passage": "Annonce 1 Avec le poisson frit, il a tout compris! Envie de manger sain et équilibré, mais aussi de vous faire plaisir ? Nos produits sont faits pour vous ! Promotion en cours: 2 paquets achetés, le troisième offert. Annonce 2 La bière, c’est bon, mais c’est parfois dangereux pour la santé. C’est un produit à consommer avec modération, pour votre santé et celle de votre entourage. Un verre, ça fait plaisir, mais plusieurs, ça peut être trop. Annonce 3 Encore une nouveauté chez <<<< Les desserts de la vie » ! La nouvelle mousse au chocolat blanc donnera le sourire à vos enfants, petits et grands. Le deuxième pack est à -60%, profitez-en! Annonce 4 Avec notre jus d'orange écologique, la journée peut commencer. Des fruits pressés, de la vitamine D et sans sucres ajoutés, c'est la boisson parfaite pour vos petits déjeuners. Alors, qu'attendez-vous ?",
+    "passageHtml": "<p>Annonce 1<br>\n Avec le poisson frit, il a tout compris! Envie de manger sain et équilibré, mais aussi de vous faire plaisir ? Nos produits sont faits pour vous ! Promotion en cours: 2 paquets achetés, le troisième offert.</p>\n<p>Annonce 2<br>\n La bière, c’est bon, mais c’est parfois dangereux pour la santé. C’est un produit à consommer avec modération, pour votre santé et celle de votre entourage. Un verre, ça fait plaisir, mais plusieurs, ça peut être trop.</p>\n<p>Annonce 3<br>\n Encore une nouveauté chez &lt;&lt;&lt;&lt; Les desserts de la vie » ! La nouvelle mousse au chocolat blanc donnera le sourire à vos enfants, petits et grands. Le deuxième pack est à -60%, profitez-en!\n\nAnnonce 4\n Avec notre jus d'orange écologique, la journée peut commencer. Des fruits pressés, de la vitamine D et sans sucres ajoutés, c'est la boisson parfaite pour vos petits déjeuners. Alors, qu'attendez-vous ?\n\n</p>\n",
+    "options": [
+      "Annonce 1",
+      "Annonce 2",
+      "Annonce 3",
+      "Annonce 4"
+    ],
+    "correctIndex": 1,
+    "explanation": "L'Annonce 2 n'est pas une publicité traditionnelle, mais un avertissement sur la consommation de bière, soulignant la modération pour des raisons de santé. Les autres annonces sont des publicités qui promeuvent des produits spécifiques avec des offres ou des avantages.",
+    "passage_html": "<p>Annonce 1<br>\n Avec le poisson frit, il a tout compris! Envie de manger sain et équilibré, mais aussi de vous faire plaisir ? Nos produits sont faits pour vous ! Promotion en cours: 2 paquets achetés, le troisième offert.</p>\n<p>Annonce 2<br>\n La bière, c’est bon, mais c’est parfois dangereux pour la santé. C’est un produit à consommer avec modération, pour votre santé et celle de votre entourage. Un verre, ça fait plaisir, mais plusieurs, ça peut être trop.</p>\n<p>Annonce 3<br>\n Encore une nouveauté chez &lt;&lt;&lt;&lt; Les desserts de la vie » ! La nouvelle mousse au chocolat blanc donnera le sourire à vos enfants, petits et grands. Le deuxième pack est à -60%, profitez-en!\n\nAnnonce 4\n Avec notre jus d'orange écologique, la journée peut commencer. Des fruits pressés, de la vitamine D et sans sucres ajoutés, c'est la boisson parfaite pour vos petits déjeuners. Alors, qu'attendez-vous ?\n\n</p>\n",
+    "correct_index": 1,
+    "correct_text": "Annonce 2"
+  },
+  {
+    "number": 22,
+    "prompt": "22.Quel graphique correspond au commentaire suivant ?",
+    "passage": "Les ventes d’électroménager, bien qu’en recul, demeure la partie la plus importante de nos revenus. De plus, les ventes de portables ont maintenant dépassé celles de produits tels que les téléviseurs et ordinateurs.",
+    "passageHtml": "<p>Les ventes d’électroménager, bien qu’en recul, demeure la partie la plus importante de nos revenus. De plus, les ventes de portables ont maintenant dépassé celles de produits tels que les téléviseurs et ordinateurs.</p>\n",
+    "options": [
+      "Graphique 1",
+      "Graphique 2",
+      "Graphique 3",
+      "Graphique 4"
+    ],
+    "correctIndex": 2,
+    "explanation": "",
+    "passage_html": "<p>Les ventes d’électroménager, bien qu’en recul, demeure la partie la plus importante de nos revenus. De plus, les ventes de portables ont maintenant dépassé celles de produits tels que les téléviseurs et ordinateurs.</p>\n",
+    "correct_index": 2,
+    "correct_text": "Graphique 3"
+  },
+  {
+    "number": 23,
+    "prompt": "23.À quoi sert ce document ?",
+    "passage": "Pour bénéficier d’une bourse universitaire, l’étudiant doit être inscrit dans un établissement reconnu et justifier d’un excellent dossier académique. Certaines bourses nécessitent également un critère de revenu familial limité. Le dossier de candidature doit être soumis avant la date limite indiquée par l’institution.",
+    "passageHtml": "<p>Pour bénéficier d’une bourse universitaire, l’étudiant doit être inscrit dans un établissement reconnu et justifier d’un excellent dossier académique. Certaines bourses nécessitent également un critère de revenu familial limité. Le dossier de candidature doit être soumis avant la date limite indiquée par l’institution.</p>\n",
+    "options": [
+      "À choisir une université.",
+      "À expliquer comment obtenir une bourse.",
+      "À fixer les frais de scolarité.",
+      "À proposer des offres d'emploi."
+    ],
+    "correctIndex": 1,
+    "explanation": "Le texte donne des informations sur les conditions à remplir pour obtenir une bourse universitaire (inscription, dossier académique, revenu familial, date limite). Il explique donc comment obtenir une bourse.",
+    "passage_html": "<p>Pour bénéficier d’une bourse universitaire, l’étudiant doit être inscrit dans un établissement reconnu et justifier d’un excellent dossier académique. Certaines bourses nécessitent également un critère de revenu familial limité. Le dossier de candidature doit être soumis avant la date limite indiquée par l’institution.</p>\n",
+    "correct_index": 1,
+    "correct_text": "À expliquer comment obtenir une bourse."
+  },
+  {
+    "number": 24,
+    "prompt": "24.Quelle condition est obligatoire pour obtenir une bourse ?",
+    "passage": "Pour bénéficier d’une bourse universitaire, l’étudiant doit être inscrit dans un établissement reconnu et justifier d’un excellent dossier académique. Certaines bourses nécessitent également un critère de revenu familial limité. Le dossier de candidature doit être soumis avant la date limite indiquée par l’institution.",
+    "passageHtml": "<p>Pour bénéficier d’une bourse universitaire, l’étudiant doit être inscrit dans un établissement reconnu et justifier d’un excellent dossier académique. Certaines bourses nécessitent également un critère de revenu familial limité. Le dossier de candidature doit être soumis avant la date limite indiquée par l’institution.</p>\n",
+    "options": [
+      "Être citoyen du pays.",
+      "Avoir un bon dossier académique.",
+      "Être salarié à temps partiel.",
+      "Résider dans une grande ville."
+    ],
+    "correctIndex": 1,
+    "explanation": "Le texte dit clairement que l’étudiant doit \"justifier d’un excellent dossier académique\", ce qui en fait une condition obligatoire. Les autres options ne sont pas mentionnées.",
+    "passage_html": "<p>Pour bénéficier d’une bourse universitaire, l’étudiant doit être inscrit dans un établissement reconnu et justifier d’un excellent dossier académique. Certaines bourses nécessitent également un critère de revenu familial limité. Le dossier de candidature doit être soumis avant la date limite indiquée par l’institution.</p>\n",
+    "correct_index": 1,
+    "correct_text": "Avoir un bon dossier académique."
+  },
+  {
+    "number": 25,
+    "prompt": "25.Pourquoi ce document est-il important ?",
+    "passage": "Les clients ont 14 jours après la réception de leur commande pour demander un remboursement. Le produit doit être retourné en parfait état et dans son emballage d’origine. Certains articles, comme les produits personnalisés, ne sont pas remboursables. Les frais de retour sont à la charge du client, sauf en cas d’erreur de notre part. Le remboursement sera effectué après réception et vérification du produit retourné.",
+    "passageHtml": "<p>Les clients ont 14 jours après la réception de leur commande pour demander un remboursement. Le produit doit être retourné en parfait état et dans son emballage d’origine. Certains articles, comme les produits personnalisés, ne sont pas remboursables. Les frais de retour sont à la charge du client, sauf en cas d’erreur de notre part. Le remboursement sera effectué après réception et vérification du produit retourné.</p>\n",
+    "options": [
+      "il fixe les prix des produits",
+      "il protège les droits des clients",
+      "il donne des conseils de mode",
+      "il informe sur les promotions"
+    ],
+    "correctIndex": 1,
+    "explanation": "Ce document décrit la politique de remboursement et de retour des produits. Il informe les clients sur leur droit à un remboursement sous certaines conditions, ce qui protège leurs droits en tant que consommateurs. Il explique également les obligations du vendeur, comme le remboursement après vérification du produit retourné.",
+    "passage_html": "<p>Les clients ont 14 jours après la réception de leur commande pour demander un remboursement. Le produit doit être retourné en parfait état et dans son emballage d’origine. Certains articles, comme les produits personnalisés, ne sont pas remboursables. Les frais de retour sont à la charge du client, sauf en cas d’erreur de notre part. Le remboursement sera effectué après réception et vérification du produit retourné.</p>\n",
+    "correct_index": 1,
+    "correct_text": "il protège les droits des clients"
+  },
+  {
+    "number": 26,
+    "prompt": "26.Quel produit ne peut pas être remboursé ?",
+    "passage": "Les clients ont 14 jours après la réception de leur commande pour demander un remboursement. Le produit doit être retourné en parfait état et dans son emballage d’origine. Certains articles, comme les produits personnalisés, ne sont pas remboursables. Les frais de retour sont à la charge du client, sauf en cas d’erreur de notre part. Le remboursement sera effectué après réception et vérification du produit retourné.",
+    "passageHtml": "<p>Les clients ont 14 jours après la réception de leur commande pour demander un remboursement. Le produit doit être retourné en parfait état et dans son emballage d’origine. Certains articles, comme les produits personnalisés, ne sont pas remboursables. Les frais de retour sont à la charge du client, sauf en cas d’erreur de notre part. Le remboursement sera effectué après réception et vérification du produit retourné.</p>\n",
+    "options": [
+      "un article soldé",
+      "un produit personnalisé.",
+      "un vêtement non porté",
+      "un accessoire électronique"
+    ],
+    "correctIndex": 1,
+    "explanation": "Le texte précise que certains produits, comme les produits personnalisés, ne sont pas remboursables. Cela est dû au fait que ces produits ont été modifiés selon les spécifications du client, ce qui les rend difficilement revendables.",
+    "passage_html": "<p>Les clients ont 14 jours après la réception de leur commande pour demander un remboursement. Le produit doit être retourné en parfait état et dans son emballage d’origine. Certains articles, comme les produits personnalisés, ne sont pas remboursables. Les frais de retour sont à la charge du client, sauf en cas d’erreur de notre part. Le remboursement sera effectué après réception et vérification du produit retourné.</p>\n",
+    "correct_index": 1,
+    "correct_text": "un produit personnalisé."
+  },
+  {
+    "number": 27,
+    "prompt": "27.Que décrit ce document ?",
+    "passage": "Pour obtenir un visa étudiant, le candidat doit présenter une lettre d’admission d’un établissement reconnu, une preuve de ressources financières suffisantes et une assurance santé. Il doit également passer un entretien consulaire et payer les frais de dossier. Certaines ambassades peuvent demander des documents supplémentaires, comme un certificat de casier judiciaire ou un justificatif de logement. Le traitement de la demande peut prendre plusieurs semaines, il est donc recommandé d’anticiper les démarches. En cas de refus, le candidat peut généralement faire appel ou soumettre une nouvelle demande en corrigeant les éléments problématiques.",
+    "passageHtml": "<p>Pour obtenir un visa étudiant, le candidat doit présenter une lettre d’admission d’un établissement reconnu, une preuve de ressources financières suffisantes et une assurance santé. Il doit également passer un entretien consulaire et payer les frais de dossier. Certaines ambassades peuvent demander des documents supplémentaires, comme un certificat de casier judiciaire ou un justificatif de logement. Le traitement de la demande peut prendre plusieurs semaines, il est donc recommandé d’anticiper les démarches. En cas de refus, le candidat peut généralement faire appel ou soumettre une nouvelle demande en corrigeant les éléments problématiques.</p>\n",
+    "options": [
+      "les conditions d'admission dans une université",
+      "les étapes pour obtenir un visa étudiant",
+      "les droits des étudiants étrangers",
+      "les modalités de paiement des frais de scolarité"
+    ],
+    "correctIndex": 1,
+    "explanation": "Le texte explique les démarches nécessaires pour obtenir un visa étudiant, comme fournir une lettre d'admission, des preuves financières, et passer un entretien consulaire. Il détaille aussi les documents supplémentaires et le traitement de la demande, ce qui en fait une description des étapes à suivre pour obtenir un visa étudiant.",
+    "passage_html": "<p>Pour obtenir un visa étudiant, le candidat doit présenter une lettre d’admission d’un établissement reconnu, une preuve de ressources financières suffisantes et une assurance santé. Il doit également passer un entretien consulaire et payer les frais de dossier. Certaines ambassades peuvent demander des documents supplémentaires, comme un certificat de casier judiciaire ou un justificatif de logement. Le traitement de la demande peut prendre plusieurs semaines, il est donc recommandé d’anticiper les démarches. En cas de refus, le candidat peut généralement faire appel ou soumettre une nouvelle demande en corrigeant les éléments problématiques.</p>\n",
+    "correct_index": 1,
+    "correct_text": "les étapes pour obtenir un visa étudiant"
+  },
+  {
+    "number": 28,
+    "prompt": "28.Quel critère est évalué avant l’octroi du visa ?",
+    "passage": "Pour obtenir un visa étudiant, le candidat doit présenter une lettre d’admission d’un établissement reconnu, une preuve de ressources financières suffisantes et une assurance santé. Il doit également passer un entretien consulaire et payer les frais de dossier. Certaines ambassades peuvent demander des documents supplémentaires, comme un certificat de casier judiciaire ou un justificatif de logement. Le traitement de la demande peut prendre plusieurs semaines, il est donc recommandé d’anticiper les démarches. En cas de refus, le candidat peut généralement faire appel ou soumettre une nouvelle demande en corrigeant les éléments problématiques.",
+    "passageHtml": "<p>Pour obtenir un visa étudiant, le candidat doit présenter une lettre d’admission d’un établissement reconnu, une preuve de ressources financières suffisantes et une assurance santé. Il doit également passer un entretien consulaire et payer les frais de dossier. Certaines ambassades peuvent demander des documents supplémentaires, comme un certificat de casier judiciaire ou un justificatif de logement. Le traitement de la demande peut prendre plusieurs semaines, il est donc recommandé d’anticiper les démarches. En cas de refus, le candidat peut généralement faire appel ou soumettre une nouvelle demande en corrigeant les éléments problématiques.</p>\n",
+    "options": [
+      "la couleur du passeport",
+      "l'état de santé du demandeur",
+      "la capacité financière du candidat.",
+      "l'âge du demandeur"
+    ],
+    "correctIndex": 2,
+    "explanation": "Le document mentionne que le candidat doit prouver qu'il dispose de ressources financières suffisantes pour pouvoir étudier et vivre dans le pays. Ce critère est donc essentiel avant d'accorder le visa étudiant.",
+    "passage_html": "<p>Pour obtenir un visa étudiant, le candidat doit présenter une lettre d’admission d’un établissement reconnu, une preuve de ressources financières suffisantes et une assurance santé. Il doit également passer un entretien consulaire et payer les frais de dossier. Certaines ambassades peuvent demander des documents supplémentaires, comme un certificat de casier judiciaire ou un justificatif de logement. Le traitement de la demande peut prendre plusieurs semaines, il est donc recommandé d’anticiper les démarches. En cas de refus, le candidat peut généralement faire appel ou soumettre une nouvelle demande en corrigeant les éléments problématiques.</p>\n",
+    "correct_index": 2,
+    "correct_text": "la capacité financière du candidat."
+  },
+  {
+    "number": 29,
+    "prompt": "29.Quelle est la raison principale de ce document ?",
+    "passage": "Tous les employés doivent porter une tenue professionnelle adaptée à leur fonction. Les vêtements trop décontractés, comme les tongs ou les shorts, sont interdits. Le non-respect du code vestimentaire peut entraîner une remarque écrite ou une interdiction d’accès au bureau. L’objectif est de garantir une image professionnelle et un environnement de travail approprié. Certains secteurs peuvent exiger des tenues spécifiques pour des raisons de sécurité ou de représentation. Les employés sont encouragés à se référer au règlement interne pour toute précision sur les exigences vestimentaires.",
+    "passageHtml": "<p>Tous les employés doivent porter une tenue professionnelle adaptée à leur fonction. Les vêtements trop décontractés, comme les tongs ou les shorts, sont interdits. Le non-respect du code vestimentaire peut entraîner une remarque écrite ou une interdiction d’accès au bureau. L’objectif est de garantir une image professionnelle et un environnement de travail approprié. Certains secteurs peuvent exiger des tenues spécifiques pour des raisons de sécurité ou de représentation. Les employés sont encouragés à se référer au règlement interne pour toute précision sur les exigences vestimentaires.</p>\n",
+    "options": [
+      "Encourager la mode au travail.",
+      "Expliquer comment organiser une réunion.",
+      "Établir les règles vestimentaires en entreprise.",
+      "Décrire les avantages des employés."
+    ],
+    "correctIndex": 2,
+    "explanation": "Ce document sert principalement à définir les attentes concernant la tenue vestimentaire des employés. Il précise les types de vêtements autorisés et les conséquences du non-respect du code vestimentaire, dans le but de maintenir une image professionnelle en entreprise.",
+    "passage_html": "<p>Tous les employés doivent porter une tenue professionnelle adaptée à leur fonction. Les vêtements trop décontractés, comme les tongs ou les shorts, sont interdits. Le non-respect du code vestimentaire peut entraîner une remarque écrite ou une interdiction d’accès au bureau. L’objectif est de garantir une image professionnelle et un environnement de travail approprié. Certains secteurs peuvent exiger des tenues spécifiques pour des raisons de sécurité ou de représentation. Les employés sont encouragés à se référer au règlement interne pour toute précision sur les exigences vestimentaires.</p>\n",
+    "correct_index": 2,
+    "correct_text": "Établir les règles vestimentaires en entreprise."
+  },
+  {
+    "number": 30,
+    "prompt": "30.Quelle conséquence peut avoir un non-respect du code vestimentaire ?",
+    "passage": "Tous les employés doivent porter une tenue professionnelle adaptée à leur fonction. Les vêtements trop décontractés, comme les tongs ou les shorts, sont interdits. Le non-respect du code vestimentaire peut entraîner une remarque écrite ou une interdiction d’accès au bureau. L’objectif est de garantir une image professionnelle et un environnement de travail approprié. Certains secteurs peuvent exiger des tenues spécifiques pour des raisons de sécurité ou de représentation. Les employés sont encouragés à se référer au règlement interne pour toute précision sur les exigences vestimentaires.",
+    "passageHtml": "<p>Tous les employés doivent porter une tenue professionnelle adaptée à leur fonction. Les vêtements trop décontractés, comme les tongs ou les shorts, sont interdits. Le non-respect du code vestimentaire peut entraîner une remarque écrite ou une interdiction d’accès au bureau. L’objectif est de garantir une image professionnelle et un environnement de travail approprié. Certains secteurs peuvent exiger des tenues spécifiques pour des raisons de sécurité ou de représentation. Les employés sont encouragés à se référer au règlement interne pour toute précision sur les exigences vestimentaires.</p>\n",
+    "options": [
+      "Une interdiction d'accès au bureau.",
+      "Une promotion.",
+      "Une augmentation de salaire.",
+      "Un congé supplémentaire."
+    ],
+    "correctIndex": 0,
+    "explanation": "Le non-respect du code vestimentaire peut entraîner une interdiction d'accès au bureau, comme mentionné dans le texte. Il précise que des sanctions peuvent être appliquées, telles que des remarques écrites ou même une interdiction d'accès, afin d'assurer le respect des normes vestimentaires.",
+    "passage_html": "<p>Tous les employés doivent porter une tenue professionnelle adaptée à leur fonction. Les vêtements trop décontractés, comme les tongs ou les shorts, sont interdits. Le non-respect du code vestimentaire peut entraîner une remarque écrite ou une interdiction d’accès au bureau. L’objectif est de garantir une image professionnelle et un environnement de travail approprié. Certains secteurs peuvent exiger des tenues spécifiques pour des raisons de sécurité ou de représentation. Les employés sont encouragés à se référer au règlement interne pour toute précision sur les exigences vestimentaires.</p>\n",
+    "correct_index": 0,
+    "correct_text": "Une interdiction d'accès au bureau."
+  },
+  {
+    "number": 31,
+    "prompt": "31.Quel est le but de cet article ?",
+    "passage": "Le sport féminin connaît une croissance sans précédent ces dernières années. De plus en plus de compétitions sont retransmises à la télévision, et les audiences ne cessent d’augmenter. Les fédérations sportives investissent davantage pour encourager la participation des femmes dans toutes les disciplines. Les marques sponsorisent de plus en plus d’athlètes féminines, contribuant ainsi à une meilleure visibilité. Cependant, l’égalité salariale entre hommes et femmes dans le sport reste un défi majeur. Malgré les avancées, certaines disciplines peinent encore à attirer des financements équivalents à ceux du sport masculin. De nombreuses associations militent pour une meilleure reconnaissance des performances féminines. Avec les Jeux Olympiques et les Coupes du Monde, le sport féminin continue de gagner en légitimité et en popularité.",
+    "passageHtml": "<p>Le sport féminin connaît une croissance sans précédent ces dernières années. De plus en plus de compétitions sont retransmises à la télévision, et les audiences ne cessent d’augmenter. Les fédérations sportives investissent davantage pour encourager la participation des femmes dans toutes les disciplines. Les marques sponsorisent de plus en plus d’athlètes féminines, contribuant ainsi à une meilleure visibilité. Cependant, l’égalité salariale entre hommes et femmes dans le sport reste un défi majeur. Malgré les avancées, certaines disciplines peinent encore à attirer des financements équivalents à ceux du sport masculin. De nombreuses associations militent pour une meilleure reconnaissance des performances féminines. Avec les Jeux Olympiques et les Coupes du Monde, le sport féminin continue de gagner en légitimité et en popularité.</p>\n",
+    "options": [
+      "Mettre en avant la croissance du sport féminin.",
+      "Analyser les performances des équipes masculines.",
+      "Expliquer les règles du football féminin.",
+      "Présenter les nouvelles disciplines sportives."
+    ],
+    "correctIndex": 0,
+    "explanation": "L'article se concentre sur la croissance et l'essor du sport féminin, mettant en lumière l'augmentation des compétitions retransmises à la télévision, le soutien accru des fédérations et des sponsors, ainsi que les défis concernant l'égalité salariale.",
+    "passage_html": "<p>Le sport féminin connaît une croissance sans précédent ces dernières années. De plus en plus de compétitions sont retransmises à la télévision, et les audiences ne cessent d’augmenter. Les fédérations sportives investissent davantage pour encourager la participation des femmes dans toutes les disciplines. Les marques sponsorisent de plus en plus d’athlètes féminines, contribuant ainsi à une meilleure visibilité. Cependant, l’égalité salariale entre hommes et femmes dans le sport reste un défi majeur. Malgré les avancées, certaines disciplines peinent encore à attirer des financements équivalents à ceux du sport masculin. De nombreuses associations militent pour une meilleure reconnaissance des performances féminines. Avec les Jeux Olympiques et les Coupes du Monde, le sport féminin continue de gagner en légitimité et en popularité.</p>\n",
+    "correct_index": 0,
+    "correct_text": "Mettre en avant la croissance du sport féminin."
+  },
+  {
+    "number": 32,
+    "prompt": "32.Quel est le but de cet article ?",
+    "passage": "Le sport féminin connaît une croissance sans précédent ces dernières années. De plus en plus de compétitions sont retransmises à la télévision, et les audiences ne cessent d’augmenter. Les fédérations sportives investissent davantage pour encourager la participation des femmes dans toutes les disciplines. Les marques sponsorisent de plus en plus d’athlètes féminines, contribuant ainsi à une meilleure visibilité. Cependant, l’égalité salariale entre hommes et femmes dans le sport reste un défi majeur. Malgré les avancées, certaines disciplines peinent encore à attirer des financements équivalents à ceux du sport masculin. De nombreuses associations militent pour une meilleure reconnaissance des performances féminines. Avec les Jeux Olympiques et les Coupes du Monde, le sport féminin continue de gagner en légitimité et en popularité.",
+    "passageHtml": "<p>Le sport féminin connaît une croissance sans précédent ces dernières années. De plus en plus de compétitions sont retransmises à la télévision, et les audiences ne cessent d’augmenter. Les fédérations sportives investissent davantage pour encourager la participation des femmes dans toutes les disciplines. Les marques sponsorisent de plus en plus d’athlètes féminines, contribuant ainsi à une meilleure visibilité. Cependant, l’égalité salariale entre hommes et femmes dans le sport reste un défi majeur. Malgré les avancées, certaines disciplines peinent encore à attirer des financements équivalents à ceux du sport masculin. De nombreuses associations militent pour une meilleure reconnaissance des performances féminines. Avec les Jeux Olympiques et les Coupes du Monde, le sport féminin continue de gagner en légitimité et en popularité.</p>\n",
+    "options": [
+      "Mettre en avant la croissance du sport féminin.",
+      "Analyser les performances des équipes masculines.",
+      "Expliquer les règles du football féminin.",
+      "Présenter les nouvelles disciplines sportives."
+    ],
+    "correctIndex": 0,
+    "explanation": "Comme la question précédente, l'objectif de cet article est de mettre en avant la croissance du sport féminin, soulignant les progrès réalisés, les défis qui persistent, et la manière dont le sport féminin gagne en popularité et en légitimité.",
+    "passage_html": "<p>Le sport féminin connaît une croissance sans précédent ces dernières années. De plus en plus de compétitions sont retransmises à la télévision, et les audiences ne cessent d’augmenter. Les fédérations sportives investissent davantage pour encourager la participation des femmes dans toutes les disciplines. Les marques sponsorisent de plus en plus d’athlètes féminines, contribuant ainsi à une meilleure visibilité. Cependant, l’égalité salariale entre hommes et femmes dans le sport reste un défi majeur. Malgré les avancées, certaines disciplines peinent encore à attirer des financements équivalents à ceux du sport masculin. De nombreuses associations militent pour une meilleure reconnaissance des performances féminines. Avec les Jeux Olympiques et les Coupes du Monde, le sport féminin continue de gagner en légitimité et en popularité.</p>\n",
+    "correct_index": 0,
+    "correct_text": "Mettre en avant la croissance du sport féminin."
+  },
+  {
+    "number": 33,
+    "prompt": "33.Quel est le sujet principal de cet article ?",
+    "passage": "La croissance démographique et l’urbanisation rapide posent de sérieux défis aux systèmes de transport. Dans les grandes villes, les embouteillages sont devenus un problème quotidien pour des millions de travailleurs. Les autorités cherchent des solutions pour améliorer la mobilité urbaine tout en réduisant l’empreinte carbone. Les transports en commun, tels que les métros et les tramways, sont encouragés pour diminuer la dépendance aux voitures individuelles. Certaines villes développent également des pistes cyclables pour favoriser les déplacements en vélo. Les nouvelles technologies, comme les applications de covoiturage et les voitures électriques, offrent des alternatives intéressantes. Malgré ces efforts, le financement des infrastructures reste un enjeu majeur. Une politique de transport efficace est essentielle pour garantir une meilleure qualité de vie aux citadins.",
+    "passageHtml": "<p>La croissance démographique et l’urbanisation rapide posent de sérieux défis aux systèmes de transport. Dans les grandes villes, les embouteillages sont devenus un problème quotidien pour des millions de travailleurs. Les autorités cherchent des solutions pour améliorer la mobilité urbaine tout en réduisant l’empreinte carbone. Les transports en commun, tels que les métros et les tramways, sont encouragés pour diminuer la dépendance aux voitures individuelles. Certaines villes développent également des pistes cyclables pour favoriser les déplacements en vélo. Les nouvelles technologies, comme les applications de covoiturage et les voitures électriques, offrent des alternatives intéressantes. Malgré ces efforts, le financement des infrastructures reste un enjeu majeur. Une politique de transport efficace est essentielle pour garantir une meilleure qualité de vie aux citadins.</p>\n",
+    "options": [
+      "Les problèmes et solutions du transport urbain.",
+      "L'histoire des premières voitures électriques.",
+      "Le développement du transport maritime.",
+      "Les moyens de transport dans les villages."
+    ],
+    "correctIndex": 0,
+    "explanation": "Le texte parle principalement des défis liés à la croissance démographique et à l'urbanisation rapide, en mettant en évidence les embouteillages et les solutions proposées pour améliorer la mobilité, telles que les transports en commun, les pistes cyclables et les nouvelles technologies. L'option A est donc correcte.",
+    "passage_html": "<p>La croissance démographique et l’urbanisation rapide posent de sérieux défis aux systèmes de transport. Dans les grandes villes, les embouteillages sont devenus un problème quotidien pour des millions de travailleurs. Les autorités cherchent des solutions pour améliorer la mobilité urbaine tout en réduisant l’empreinte carbone. Les transports en commun, tels que les métros et les tramways, sont encouragés pour diminuer la dépendance aux voitures individuelles. Certaines villes développent également des pistes cyclables pour favoriser les déplacements en vélo. Les nouvelles technologies, comme les applications de covoiturage et les voitures électriques, offrent des alternatives intéressantes. Malgré ces efforts, le financement des infrastructures reste un enjeu majeur. Une politique de transport efficace est essentielle pour garantir une meilleure qualité de vie aux citadins.</p>\n",
+    "correct_index": 0,
+    "correct_text": "Les problèmes et solutions du transport urbain."
+  },
+  {
+    "number": 34,
+    "prompt": "34.Quelle solution est encouragée pour réduire les embouteillages ?",
+    "passage": "La croissance démographique et l’urbanisation rapide posent de sérieux défis aux systèmes de transport. Dans les grandes villes, les embouteillages sont devenus un problème quotidien pour des millions de travailleurs. Les autorités cherchent des solutions pour améliorer la mobilité urbaine tout en réduisant l’empreinte carbone. Les transports en commun, tels que les métros et les tramways, sont encouragés pour diminuer la dépendance aux voitures individuelles. Certaines villes développent également des pistes cyclables pour favoriser les déplacements en vélo. Les nouvelles technologies, comme les applications de covoiturage et les voitures électriques, offrent des alternatives intéressantes. Malgré ces efforts, le financement des infrastructures reste un enjeu majeur. Une politique de transport efficace est essentielle pour garantir une meilleure qualité de vie aux citadins.",
+    "passageHtml": "<p>La croissance démographique et l’urbanisation rapide posent de sérieux défis aux systèmes de transport. Dans les grandes villes, les embouteillages sont devenus un problème quotidien pour des millions de travailleurs. Les autorités cherchent des solutions pour améliorer la mobilité urbaine tout en réduisant l’empreinte carbone. Les transports en commun, tels que les métros et les tramways, sont encouragés pour diminuer la dépendance aux voitures individuelles. Certaines villes développent également des pistes cyclables pour favoriser les déplacements en vélo. Les nouvelles technologies, comme les applications de covoiturage et les voitures électriques, offrent des alternatives intéressantes. Malgré ces efforts, le financement des infrastructures reste un enjeu majeur. Une politique de transport efficace est essentielle pour garantir une meilleure qualité de vie aux citadins.</p>\n",
+    "options": [
+      "L'utilisation des transports en commun.",
+      "L'augmentation du nombre de voitures.",
+      "La construction de nouveaux parkings.",
+      "L'interdiction des vélos en ville."
+    ],
+    "correctIndex": 0,
+    "explanation": "L'article mentionne spécifiquement l'encouragement des transports en commun (métros et tramways) comme une solution pour réduire les embouteillages et la dépendance aux voitures. L'option A est donc la bonne réponse.",
+    "passage_html": "<p>La croissance démographique et l’urbanisation rapide posent de sérieux défis aux systèmes de transport. Dans les grandes villes, les embouteillages sont devenus un problème quotidien pour des millions de travailleurs. Les autorités cherchent des solutions pour améliorer la mobilité urbaine tout en réduisant l’empreinte carbone. Les transports en commun, tels que les métros et les tramways, sont encouragés pour diminuer la dépendance aux voitures individuelles. Certaines villes développent également des pistes cyclables pour favoriser les déplacements en vélo. Les nouvelles technologies, comme les applications de covoiturage et les voitures électriques, offrent des alternatives intéressantes. Malgré ces efforts, le financement des infrastructures reste un enjeu majeur. Une politique de transport efficace est essentielle pour garantir une meilleure qualité de vie aux citadins.</p>\n",
+    "correct_index": 0,
+    "correct_text": "L'utilisation des transports en commun."
+  },
+  {
+    "number": 35,
+    "prompt": "35.Quel est le principal enjeu pour les magasins physiques ?",
+    "passage": "L’essor du commerce en ligne et ses impacts sur les magasins physiques Avec la croissance du commerce en ligne, les magasins physiques doivent s’adapter pour survivre. De plus en plus de consommateurs préfèrent acheter sur Internet, attirés par les prix compétitifs et la commodité des livraisons rapides. Cette tendance pousse les enseignes traditionnelles à repenser leurs stratégies, en mettant en place des expériences en magasin plus interactives. Certaines entreprises combinent vente en ligne et en boutique pour offrir un service plus complet. Cependant, cette transition peut être coûteuse et nécessite une transformation numérique efficace. La fermeture de plusieurs commerces de proximité témoigne des difficultés rencontrées par certains acteurs du marché. Pour rester compétitifs, les magasins doivent innover en proposant des services personnalisés et des offres exclusives.",
+    "passageHtml": "<p>L’essor du commerce en ligne et ses impacts sur les magasins physiques</p>\n<p> Avec la croissance du commerce en ligne, les magasins physiques doivent s’adapter pour survivre. De plus en plus de consommateurs préfèrent acheter sur Internet, attirés par les prix compétitifs et la commodité des livraisons rapides. Cette tendance pousse les enseignes traditionnelles à repenser leurs stratégies, en mettant en place des expériences en magasin plus interactives. Certaines entreprises combinent vente en ligne et en boutique pour offrir un service plus complet. Cependant, cette transition peut être coûteuse et nécessite une transformation numérique efficace. La fermeture de plusieurs commerces de proximité témoigne des difficultés rencontrées par certains acteurs du marché. Pour rester compétitifs, les magasins doivent innover en proposant des services personnalisés et des offres exclusives.</p>\n",
+    "options": [
+      "Trouver de nouveaux fournisseurs.",
+      "S'adapter à la montée du commerce en ligne.",
+      "Construire plus de centres commerciaux.",
+      "Vendre uniquement des produits haut de gamme."
+    ],
+    "correctIndex": 1,
+    "explanation": "Le texte mentionne que les magasins physiques doivent s'adapter à la croissance du commerce en ligne pour survivre, en repensant leurs stratégies et en innovant. L'option B est donc la bonne réponse.",
+    "passage_html": "<p>L’essor du commerce en ligne et ses impacts sur les magasins physiques</p>\n<p> Avec la croissance du commerce en ligne, les magasins physiques doivent s’adapter pour survivre. De plus en plus de consommateurs préfèrent acheter sur Internet, attirés par les prix compétitifs et la commodité des livraisons rapides. Cette tendance pousse les enseignes traditionnelles à repenser leurs stratégies, en mettant en place des expériences en magasin plus interactives. Certaines entreprises combinent vente en ligne et en boutique pour offrir un service plus complet. Cependant, cette transition peut être coûteuse et nécessite une transformation numérique efficace. La fermeture de plusieurs commerces de proximité témoigne des difficultés rencontrées par certains acteurs du marché. Pour rester compétitifs, les magasins doivent innover en proposant des services personnalisés et des offres exclusives.</p>\n",
+    "correct_index": 1,
+    "correct_text": "S'adapter à la montée du commerce en ligne."
+  },
+  {
+    "number": 36,
+    "prompt": "36.Quel avantage du commerce en ligne attire les consommateurs?",
+    "passage": "L’essor du commerce en ligne et ses impacts sur les magasins physiques Avec la croissance du commerce en ligne, les magasins physiques doivent s’adapter pour survivre. De plus en plus de consommateurs préfèrent acheter sur Internet, attirés par les prix compétitifs et la commodité des livraisons rapides. Cette tendance pousse les enseignes traditionnelles à repenser leurs stratégies, en mettant en place des expériences en magasin plus interactives. Certaines entreprises combinent vente en ligne et en boutique pour offrir un service plus complet. Cependant, cette transition peut être coûteuse et nécessite une transformation numérique efficace. La fermeture de plusieurs commerces de proximité témoigne des difficultés rencontrées par certains acteurs du marché. Pour rester compétitifs, les magasins doivent innover en proposant des services personnalisés et des offres exclusives.",
+    "passageHtml": "<p>L’essor du commerce en ligne et ses impacts sur les magasins physiques</p>\n<p> Avec la croissance du commerce en ligne, les magasins physiques doivent s’adapter pour survivre. De plus en plus de consommateurs préfèrent acheter sur Internet, attirés par les prix compétitifs et la commodité des livraisons rapides. Cette tendance pousse les enseignes traditionnelles à repenser leurs stratégies, en mettant en place des expériences en magasin plus interactives. Certaines entreprises combinent vente en ligne et en boutique pour offrir un service plus complet. Cependant, cette transition peut être coûteuse et nécessite une transformation numérique efficace. La fermeture de plusieurs commerces de proximité témoigne des difficultés rencontrées par certains acteurs du marché. Pour rester compétitifs, les magasins doivent innover en proposant des services personnalisés et des offres exclusives.</p>\n",
+    "options": [
+      "Les expériences interactives en magasin.",
+      "La proximité avec les vendeurs.",
+      "La rapidité et la commodité des livraisons.",
+      "L'accès limité aux promotions."
+    ],
+    "correctIndex": 2,
+    "explanation": "Le texte souligne que la commodité des livraisons rapides et les prix compétitifs sont des avantages du commerce en ligne qui attirent les consommateurs. L'option C est donc correcte.",
+    "passage_html": "<p>L’essor du commerce en ligne et ses impacts sur les magasins physiques</p>\n<p> Avec la croissance du commerce en ligne, les magasins physiques doivent s’adapter pour survivre. De plus en plus de consommateurs préfèrent acheter sur Internet, attirés par les prix compétitifs et la commodité des livraisons rapides. Cette tendance pousse les enseignes traditionnelles à repenser leurs stratégies, en mettant en place des expériences en magasin plus interactives. Certaines entreprises combinent vente en ligne et en boutique pour offrir un service plus complet. Cependant, cette transition peut être coûteuse et nécessite une transformation numérique efficace. La fermeture de plusieurs commerces de proximité témoigne des difficultés rencontrées par certains acteurs du marché. Pour rester compétitifs, les magasins doivent innover en proposant des services personnalisés et des offres exclusives.</p>\n",
+    "correct_index": 2,
+    "correct_text": "La rapidité et la commodité des livraisons."
+  },
+  {
+    "number": 37,
+    "prompt": "37.Quel est le principal sujet de cet article ?",
+    "passage": "L’impact environnemental des voitures électriques Les voitures électriques sont souvent présentées comme une alternative écologique aux véhicules thermiques. Elles ne produisent pas d’émissions directes de CO2, ce qui réduit la pollution atmosphérique en milieu urbain. Cependant, leur fabrication, notamment celle des batteries au lithium, a un impact environnemental important. L’extraction des métaux rares nécessaires à ces batteries entraîne une déforestation et une consommation d’eau élevée. De plus, le recyclage des batteries usagées reste un défi majeur pour l’industrie automobile. Malgré ces limites, les gouvernements encouragent leur adoption avec des subventions et des infrastructures de recharge en expansion. Le développement de nouvelles technologies, comme les batteries solides, pourrait réduire ces impacts à l’avenir. D’autre part, l’impact environnemental des voitures électriques dépend aussi de la source d’électricité utilisée pour les recharger. Dans les pays où l’électricité provient majoritairement du charbon ou du gaz, l’empreinte carbone reste significative. À l’inverse, une production d’énergie basée sur des sources renouvelables comme l’éolien ou le solaire améliore leur bilan écologique. Il est également crucial d’améliorer l’efficacité du recyclage des batteries pour limiter les déchets toxiques et la dépendance aux métaux rares. En fin de compte, les voitures électriques ne sont pas totalement exemptes d’impact environnemental, mais elles constituent une avancée vers une mobilité plus durable.",
+    "passageHtml": "<p>L’impact environnemental des voitures électriques</p>\n<p> Les voitures électriques sont souvent présentées comme une alternative écologique aux véhicules thermiques. Elles ne produisent pas d’émissions directes de CO2, ce qui réduit la pollution atmosphérique en milieu urbain. Cependant, leur fabrication, notamment celle des batteries au lithium, a un impact environnemental important. L’extraction des métaux rares nécessaires à ces batteries entraîne une déforestation et une consommation d’eau élevée. De plus, le recyclage des batteries usagées reste un défi majeur pour l’industrie automobile. Malgré ces limites, les gouvernements encouragent leur adoption avec des subventions et des infrastructures de recharge en expansion. Le développement de nouvelles technologies, comme les batteries solides, pourrait réduire ces impacts à l’avenir.</p>\n<p>D’autre part, l’impact environnemental des voitures électriques dépend aussi de la source d’électricité utilisée pour les recharger. Dans les pays où l’électricité provient majoritairement du charbon ou du gaz, l’empreinte carbone reste significative. À l’inverse, une production d’énergie basée sur des sources renouvelables comme l’éolien ou le solaire améliore leur bilan écologique. Il est également crucial d’améliorer l’efficacité du recyclage des batteries pour limiter les déchets toxiques et la dépendance aux métaux rares. En fin de compte, les voitures électriques ne sont pas totalement exemptes d’impact environnemental, mais elles constituent une avancée vers une mobilité plus durable.</p>\n",
+    "options": [
+      "Les avantages et inconvénients des voitures électriques.",
+      "L'histoire des premières voitures à essence.",
+      "Les nouvelles réglementations du permis de conduire.",
+      "Les innovations dans l'aviation."
+    ],
+    "correctIndex": 0,
+    "explanation": "L'article parle des avantages et des inconvénients des voitures électriques, notamment en matière d'impact environnemental lié à la production de batteries et au recyclage. L'option A est donc correcte.",
+    "passage_html": "<p>L’impact environnemental des voitures électriques</p>\n<p> Les voitures électriques sont souvent présentées comme une alternative écologique aux véhicules thermiques. Elles ne produisent pas d’émissions directes de CO2, ce qui réduit la pollution atmosphérique en milieu urbain. Cependant, leur fabrication, notamment celle des batteries au lithium, a un impact environnemental important. L’extraction des métaux rares nécessaires à ces batteries entraîne une déforestation et une consommation d’eau élevée. De plus, le recyclage des batteries usagées reste un défi majeur pour l’industrie automobile. Malgré ces limites, les gouvernements encouragent leur adoption avec des subventions et des infrastructures de recharge en expansion. Le développement de nouvelles technologies, comme les batteries solides, pourrait réduire ces impacts à l’avenir.</p>\n<p>D’autre part, l’impact environnemental des voitures électriques dépend aussi de la source d’électricité utilisée pour les recharger. Dans les pays où l’électricité provient majoritairement du charbon ou du gaz, l’empreinte carbone reste significative. À l’inverse, une production d’énergie basée sur des sources renouvelables comme l’éolien ou le solaire améliore leur bilan écologique. Il est également crucial d’améliorer l’efficacité du recyclage des batteries pour limiter les déchets toxiques et la dépendance aux métaux rares. En fin de compte, les voitures électriques ne sont pas totalement exemptes d’impact environnemental, mais elles constituent une avancée vers une mobilité plus durable.</p>\n",
+    "correct_index": 0,
+    "correct_text": "Les avantages et inconvénients des voitures électriques."
+  },
+  {
+    "number": 38,
+    "prompt": "38.Quel est l’un des problèmes des voitures électriques ?",
+    "passage": "L’impact environnemental des voitures électriques Les voitures électriques sont souvent présentées comme une alternative écologique aux véhicules thermiques. Elles ne produisent pas d’émissions directes de CO2, ce qui réduit la pollution atmosphérique en milieu urbain. Cependant, leur fabrication, notamment celle des batteries au lithium, a un impact environnemental important. L’extraction des métaux rares nécessaires à ces batteries entraîne une déforestation et une consommation d’eau élevée. De plus, le recyclage des batteries usagées reste un défi majeur pour l’industrie automobile. Malgré ces limites, les gouvernements encouragent leur adoption avec des subventions et des infrastructures de recharge en expansion. Le développement de nouvelles technologies, comme les batteries solides, pourrait réduire ces impacts à l’avenir. D’autre part, l’impact environnemental des voitures électriques dépend aussi de la source d’électricité utilisée pour les recharger. Dans les pays où l’électricité provient majoritairement du charbon ou du gaz, l’empreinte carbone reste significative. À l’inverse, une production d’énergie basée sur des sources renouvelables comme l’éolien ou le solaire améliore leur bilan écologique. Il est également crucial d’améliorer l’efficacité du recyclage des batteries pour limiter les déchets toxiques et la dépendance aux métaux rares. En fin de compte, les voitures électriques ne sont pas totalement exemptes d’impact environnemental, mais elles constituent une avancée vers une mobilité plus durable.",
+    "passageHtml": "<p>L’impact environnemental des voitures électriques</p>\n<p> Les voitures électriques sont souvent présentées comme une alternative écologique aux véhicules thermiques. Elles ne produisent pas d’émissions directes de CO2, ce qui réduit la pollution atmosphérique en milieu urbain. Cependant, leur fabrication, notamment celle des batteries au lithium, a un impact environnemental important. L’extraction des métaux rares nécessaires à ces batteries entraîne une déforestation et une consommation d’eau élevée. De plus, le recyclage des batteries usagées reste un défi majeur pour l’industrie automobile. Malgré ces limites, les gouvernements encouragent leur adoption avec des subventions et des infrastructures de recharge en expansion. Le développement de nouvelles technologies, comme les batteries solides, pourrait réduire ces impacts à l’avenir.</p>\n<p>D’autre part, l’impact environnemental des voitures électriques dépend aussi de la source d’électricité utilisée pour les recharger. Dans les pays où l’électricité provient majoritairement du charbon ou du gaz, l’empreinte carbone reste significative. À l’inverse, une production d’énergie basée sur des sources renouvelables comme l’éolien ou le solaire améliore leur bilan écologique. Il est également crucial d’améliorer l’efficacité du recyclage des batteries pour limiter les déchets toxiques et la dépendance aux métaux rares. En fin de compte, les voitures électriques ne sont pas totalement exemptes d’impact environnemental, mais elles constituent une avancée vers une mobilité plus durable.</p>\n",
+    "options": [
+      "Leur faible autonomie.",
+      "Le recyclage des batteries.",
+      "L'interdiction de rouler en ville.",
+      "Leur absence d'impact environnemental."
+    ],
+    "correctIndex": 1,
+    "explanation": "L'article mentionne que l'un des problèmes des voitures électriques est le recyclage des batteries, qui reste un défi majeur pour l'industrie automobile. L'option B est donc la bonne réponse.",
+    "passage_html": "<p>L’impact environnemental des voitures électriques</p>\n<p> Les voitures électriques sont souvent présentées comme une alternative écologique aux véhicules thermiques. Elles ne produisent pas d’émissions directes de CO2, ce qui réduit la pollution atmosphérique en milieu urbain. Cependant, leur fabrication, notamment celle des batteries au lithium, a un impact environnemental important. L’extraction des métaux rares nécessaires à ces batteries entraîne une déforestation et une consommation d’eau élevée. De plus, le recyclage des batteries usagées reste un défi majeur pour l’industrie automobile. Malgré ces limites, les gouvernements encouragent leur adoption avec des subventions et des infrastructures de recharge en expansion. Le développement de nouvelles technologies, comme les batteries solides, pourrait réduire ces impacts à l’avenir.</p>\n<p>D’autre part, l’impact environnemental des voitures électriques dépend aussi de la source d’électricité utilisée pour les recharger. Dans les pays où l’électricité provient majoritairement du charbon ou du gaz, l’empreinte carbone reste significative. À l’inverse, une production d’énergie basée sur des sources renouvelables comme l’éolien ou le solaire améliore leur bilan écologique. Il est également crucial d’améliorer l’efficacité du recyclage des batteries pour limiter les déchets toxiques et la dépendance aux métaux rares. En fin de compte, les voitures électriques ne sont pas totalement exemptes d’impact environnemental, mais elles constituent une avancée vers une mobilité plus durable.</p>\n",
+    "correct_index": 1,
+    "correct_text": "Le recyclage des batteries."
+  },
+  {
+    "number": 39,
+    "prompt": "39.Quel est le principal sujet abordé dans cet article ?",
+    "passage": "Les défis du logement dans les grandes villes Trouver un logement abordable dans une grande ville est devenu un véritable défi. La demande est souvent supérieure à l’offre, ce qui fait grimper les prix des loyers et des achats immobiliers. De nombreux jeunes actifs peinent à se loger à proximité de leur lieu de travail, ce qui allonge leur temps de trajet. Certaines municipalités mettent en place des programmes d’encadrement des loyers pour limiter cette hausse. D’autres encouragent la construction de logements sociaux pour répondre aux besoins des ménages les plus modestes. La colocation devient une solution de plus en plus prisée par les étudiants et les jeunes professionnels. Cependant, cette situation n’est pas uniforme à travers toutes les grandes villes. Certaines villes mettent en place des politiques ambitieuses pour favoriser la construction de nouveaux logements, tandis que d’autres peinent à répondre à l’explosion démographique. La crise du logement est un enjeu majeur pour les pouvoirs publics, qui doivent concilier développement urbain et accessibilité financière. Le manque de logements accessibles touche également les familles nombreuses et les personnes âgées. Avec la hausse des loyers et le faible nombre de logements à prix abordables, ces groupes se retrouvent souvent dans des situations précaires. Pour tenter de résoudre cette crise, certaines villes se tournent vers des solutions innovantes, comme la construction de logements modulaires ou l’utilisation de terrains inexploités en périphérie. Parallèlement, le télétravail, qui s’est développé avec la pandémie, permet à certains travailleurs de s’installer dans des zones moins chères tout en maintenant un lien avec leur entreprise. Cependant, l’urbanisation rapide et les défis associés restent des problèmes complexes à résoudre.",
+    "passageHtml": "<p>Les défis du logement dans les grandes villes</p>\n<p> Trouver un logement abordable dans une grande ville est devenu un véritable défi. La demande est souvent supérieure à l’offre, ce qui fait grimper les prix des loyers et des achats immobiliers. De nombreux jeunes actifs peinent à se loger à proximité de leur lieu de travail, ce qui allonge leur temps de trajet. Certaines municipalités mettent en place des programmes d’encadrement des loyers pour limiter cette hausse. D’autres encouragent la construction de logements sociaux pour répondre aux besoins des ménages les plus modestes. La colocation devient une solution de plus en plus prisée par les étudiants et les jeunes professionnels. Cependant, cette situation n’est pas uniforme à travers toutes les grandes villes. Certaines villes mettent en place des politiques ambitieuses pour favoriser la construction de nouveaux logements, tandis que d’autres peinent à répondre à l’explosion démographique. La crise du logement est un enjeu majeur pour les pouvoirs publics, qui doivent concilier développement urbain et accessibilité financière.</p>\n<p>Le manque de logements accessibles touche également les familles nombreuses et les personnes âgées. Avec la hausse des loyers et le faible nombre de logements à prix abordables, ces groupes se retrouvent souvent dans des situations précaires. Pour tenter de résoudre cette crise, certaines villes se tournent vers des solutions innovantes, comme la construction de logements modulaires ou l’utilisation de terrains inexploités en périphérie. Parallèlement, le télétravail, qui s’est développé avec la pandémie, permet à certains travailleurs de s’installer dans des zones moins chères tout en maintenant un lien avec leur entreprise. Cependant, l’urbanisation rapide et les défis associés restent des problèmes complexes à résoudre.</p>\n",
+    "options": [
+      "Présenter les défis du logement en ville.",
+      "Encourager l'achat de maisons de campagne.",
+      "Expliquer comment rénover un appartement.",
+      "Proposer des conseils pour déménager."
+    ],
+    "correctIndex": 0,
+    "explanation": "L'article se concentre principalement sur les défis liés au logement dans les grandes villes, notamment la hausse des loyers, la demande de logements et les politiques mises en place pour y faire face. L'option A est donc la réponse correcte.",
+    "passage_html": "<p>Les défis du logement dans les grandes villes</p>\n<p> Trouver un logement abordable dans une grande ville est devenu un véritable défi. La demande est souvent supérieure à l’offre, ce qui fait grimper les prix des loyers et des achats immobiliers. De nombreux jeunes actifs peinent à se loger à proximité de leur lieu de travail, ce qui allonge leur temps de trajet. Certaines municipalités mettent en place des programmes d’encadrement des loyers pour limiter cette hausse. D’autres encouragent la construction de logements sociaux pour répondre aux besoins des ménages les plus modestes. La colocation devient une solution de plus en plus prisée par les étudiants et les jeunes professionnels. Cependant, cette situation n’est pas uniforme à travers toutes les grandes villes. Certaines villes mettent en place des politiques ambitieuses pour favoriser la construction de nouveaux logements, tandis que d’autres peinent à répondre à l’explosion démographique. La crise du logement est un enjeu majeur pour les pouvoirs publics, qui doivent concilier développement urbain et accessibilité financière.</p>\n<p>Le manque de logements accessibles touche également les familles nombreuses et les personnes âgées. Avec la hausse des loyers et le faible nombre de logements à prix abordables, ces groupes se retrouvent souvent dans des situations précaires. Pour tenter de résoudre cette crise, certaines villes se tournent vers des solutions innovantes, comme la construction de logements modulaires ou l’utilisation de terrains inexploités en périphérie. Parallèlement, le télétravail, qui s’est développé avec la pandémie, permet à certains travailleurs de s’installer dans des zones moins chères tout en maintenant un lien avec leur entreprise. Cependant, l’urbanisation rapide et les défis associés restent des problèmes complexes à résoudre.</p>\n",
+    "correct_index": 0,
+    "correct_text": "Présenter les défis du logement en ville."
+  },
+  {
+    "number": 40,
+    "prompt": "40.Quelle solution les jeunes adoptent-ils souvent pour se loger ?",
+    "passage": "Les défis du logement dans les grandes villes Trouver un logement abordable dans une grande ville est devenu un véritable défi. La demande est souvent supérieure à l’offre, ce qui fait grimper les prix des loyers et des achats immobiliers. De nombreux jeunes actifs peinent à se loger à proximité de leur lieu de travail, ce qui allonge leur temps de trajet. Certaines municipalités mettent en place des programmes d’encadrement des loyers pour limiter cette hausse. D’autres encouragent la construction de logements sociaux pour répondre aux besoins des ménages les plus modestes. La colocation devient une solution de plus en plus prisée par les étudiants et les jeunes professionnels. Cependant, cette situation n’est pas uniforme à travers toutes les grandes villes. Certaines villes mettent en place des politiques ambitieuses pour favoriser la construction de nouveaux logements, tandis que d’autres peinent à répondre à l’explosion démographique. La crise du logement est un enjeu majeur pour les pouvoirs publics, qui doivent concilier développement urbain et accessibilité financière. Le manque de logements accessibles touche également les familles nombreuses et les personnes âgées. Avec la hausse des loyers et le faible nombre de logements à prix abordables, ces groupes se retrouvent souvent dans des situations précaires. Pour tenter de résoudre cette crise, certaines villes se tournent vers des solutions innovantes, comme la construction de logements modulaires ou l’utilisation de terrains inexploités en périphérie. Parallèlement, le télétravail, qui s’est développé avec la pandémie, permet à certains travailleurs de s’installer dans des zones moins chères tout en maintenant un lien avec leur entreprise. Cependant, l’urbanisation rapide et les défis associés restent des problèmes complexes à résoudre.",
+    "passageHtml": "<p>Les défis du logement dans les grandes villes</p>\n<p> Trouver un logement abordable dans une grande ville est devenu un véritable défi. La demande est souvent supérieure à l’offre, ce qui fait grimper les prix des loyers et des achats immobiliers. De nombreux jeunes actifs peinent à se loger à proximité de leur lieu de travail, ce qui allonge leur temps de trajet. Certaines municipalités mettent en place des programmes d’encadrement des loyers pour limiter cette hausse. D’autres encouragent la construction de logements sociaux pour répondre aux besoins des ménages les plus modestes. La colocation devient une solution de plus en plus prisée par les étudiants et les jeunes professionnels. Cependant, cette situation n’est pas uniforme à travers toutes les grandes villes. Certaines villes mettent en place des politiques ambitieuses pour favoriser la construction de nouveaux logements, tandis que d’autres peinent à répondre à l’explosion démographique. La crise du logement est un enjeu majeur pour les pouvoirs publics, qui doivent concilier développement urbain et accessibilité financière.</p>\n<p>Le manque de logements accessibles touche également les familles nombreuses et les personnes âgées. Avec la hausse des loyers et le faible nombre de logements à prix abordables, ces groupes se retrouvent souvent dans des situations précaires. Pour tenter de résoudre cette crise, certaines villes se tournent vers des solutions innovantes, comme la construction de logements modulaires ou l’utilisation de terrains inexploités en périphérie. Parallèlement, le télétravail, qui s’est développé avec la pandémie, permet à certains travailleurs de s’installer dans des zones moins chères tout en maintenant un lien avec leur entreprise. Cependant, l’urbanisation rapide et les défis associés restent des problèmes complexes à résoudre.</p>\n",
+    "options": [
+      "La colocation.",
+      "L'achat d'une villa.",
+      "L'installation dans une zone industrielle.",
+      "L'abandon du logement."
+    ],
+    "correctIndex": 0,
+    "explanation": "L'article mentionne que la colocation est une solution de plus en plus adoptée par les jeunes pour se loger, en particulier les étudiants et jeunes professionnels. L'option A est la bonne réponse.",
+    "passage_html": "<p>Les défis du logement dans les grandes villes</p>\n<p> Trouver un logement abordable dans une grande ville est devenu un véritable défi. La demande est souvent supérieure à l’offre, ce qui fait grimper les prix des loyers et des achats immobiliers. De nombreux jeunes actifs peinent à se loger à proximité de leur lieu de travail, ce qui allonge leur temps de trajet. Certaines municipalités mettent en place des programmes d’encadrement des loyers pour limiter cette hausse. D’autres encouragent la construction de logements sociaux pour répondre aux besoins des ménages les plus modestes. La colocation devient une solution de plus en plus prisée par les étudiants et les jeunes professionnels. Cependant, cette situation n’est pas uniforme à travers toutes les grandes villes. Certaines villes mettent en place des politiques ambitieuses pour favoriser la construction de nouveaux logements, tandis que d’autres peinent à répondre à l’explosion démographique. La crise du logement est un enjeu majeur pour les pouvoirs publics, qui doivent concilier développement urbain et accessibilité financière.</p>\n<p>Le manque de logements accessibles touche également les familles nombreuses et les personnes âgées. Avec la hausse des loyers et le faible nombre de logements à prix abordables, ces groupes se retrouvent souvent dans des situations précaires. Pour tenter de résoudre cette crise, certaines villes se tournent vers des solutions innovantes, comme la construction de logements modulaires ou l’utilisation de terrains inexploités en périphérie. Parallèlement, le télétravail, qui s’est développé avec la pandémie, permet à certains travailleurs de s’installer dans des zones moins chères tout en maintenant un lien avec leur entreprise. Cependant, l’urbanisation rapide et les défis associés restent des problèmes complexes à résoudre.</p>\n",
+    "correct_index": 0,
+    "correct_text": "La colocation."
+  }
+]
